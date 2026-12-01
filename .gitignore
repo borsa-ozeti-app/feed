@@ -1,0 +1,8 @@
+*.apk
+__pycache__/
+*.pyc
+.env
+*.png
+!piyasa_sade_engine/output/economy_feed.json
+!piyasa_sade_engine/output/movers_feed.json
+!piyasa_sade_engine/output/daily_briefing.json

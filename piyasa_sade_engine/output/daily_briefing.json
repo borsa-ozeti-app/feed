@@ -1,0 +1,98 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-11-30T19:00:52.212069+00:00",
+  "istanbul_time": "30.11.2026 22:00",
+  "date": "30.11.2026",
+  "market_status": "closed",
+  "active_mode": "evening",
+  "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
+  "breadth": {
+    "advancers": 160,
+    "decliners": 449,
+    "unchanged": 16,
+    "total": 625
+  },
+  "indices": {
+    "XU100": {
+      "symbol": "XU100",
+      "name": "BIST 100",
+      "price": 10944.88,
+      "previous_close": 10977.01,
+      "change_percent": -0.29,
+      "as_of": "2026-11-30T19:00:50.362587+00:00"
+    },
+    "XU030": {
+      "symbol": "XU030",
+      "name": "BIST 30",
+      "price": 13763.81,
+      "previous_close": 13763.83,
+      "change_percent": -0.0,
+      "as_of": "2026-11-30T19:00:50.362587+00:00"
+    },
+    "USDTRY": {
+      "symbol": "USDTRY",
+      "name": "Dolar / TL",
+      "price": 50.8038,
+      "previous_close": 50.745,
+      "change_percent": 0.12,
+      "as_of": "2026-11-30T19:00:50.362587+00:00"
+    },
+    "EURTRY": {
+      "symbol": "EURTRY",
+      "name": "Euro / TL",
+      "price": 55.3559,
+      "previous_close": 55.4944,
+      "change_percent": -0.25,
+      "as_of": "2026-11-30T19:00:50.362587+00:00"
+    },
+    "GOLD": {
+      "symbol": "GOLD",
+      "name": "Ons Altın",
+      "price": 3663.7,
+      "previous_close": 3668.5,
+      "change_percent": -0.13,
+      "as_of": "2026-11-30T19:00:50.362587+00:00"
+    },
+    "GRAM_ALTIN": {
+      "symbol": "GRAM_ALTIN",
+      "name": "Gram Altın (TL)",
+      "price": 5984.21,
+      "previous_close": 5985.12,
+      "change_percent": -0.02,
+      "as_of": "2026-11-30T19:00:50.362587+00:00"
+    }
+  },
+  "morning": {
+    "id": "morning-2026-11-30",
+    "type": "morning",
+    "date": "30.11.2026",
+    "ready_at_tr": "09:30",
+    "title": "☀️ Piyasa Açılışına 30 dk: Enflasyon Beklentisi ve Küresel Piyasalar",
+    "headline": "Yeni haftaya başlarken, altın yükselişle başladı, küresel piyasalarda karışık seyir izlenirken, enflasyon beklentileri piyasaların odağında.",
+    "notification_body": "Altın haftaya yükselişle başlarken, Kasım ayı enflasyon verileri öncesi piyasalarda hareketlilik bekleniyor. Fed beklentileri de takipte.",
+    "bullets": [
+      "Kasım ayı enflasyon verileri Salı günü açıklanacak olup, piyasaların bu beklentilere odaklandığı gözleniyor.",
+      "Fed'in faiz artırımı beklentileri ve doların küresel piyasalardaki güçlü seyri yakından izleniyor.",
+      "Borsa İstanbul'da bazı hisseler için Yakın İzleme Pazarı kararı ve devre kesici uygulamaları gündemde.",
+      "Hazine ve Maliye Bakanı Şimşek'in Londra temasları ve Borsa İstanbul'a olası etkileri takip ediliyor."
+    ],
+    "ai_generated": true
+  },
+  "evening": {
+    "id": "evening-2026-11-30",
+    "type": "evening",
+    "date": "30.11.2026",
+    "ready_at_tr": "18:25",
+    "title": "🌙 Borsa Kapanış Özeti: BIST Düşüşle Kapattı, Altın Geriledi",
+    "headline": "Borsa İstanbul günü düşüşle tamamlarken, dolar yükselişini sürdürdü, altın fiyatları geriledi.",
+    "notification_body": "BIST 100 endeksi günü düşüşle kapattı. Dolar yükselirken, gram ve ons altın değer kaybetti. Piyasa genişliğinde düşüşler öne çıktı.",
+    "bullets": [
+      "BIST 100 endeksi günü %0.29 düşüşle 10.944,88 puandan tamamlarken, piyasa genelinde 449 hisse değer kaybetti, 160 hisse yükseldi.",
+      "Dolar/TL kuru %0.12 artışla 50.8074 seviyesine yükselirken, Fed'in faiz artırımı beklentileri doların güçlü seyrini destekledi.",
+      "Gram altın %0.33, ons altın ise %0.45 düşüşle günü tamamladı; ons altın kasım ayını %6'nın üzerinde kayıpla kapatma yolunda.",
+      "Günün öne çıkan hisseleri arasında tavan yapan QUAGR, SMART, LIDER, GZNMI, BIGEN yer alırken, NETGL, UFUK, IEYHO, KONTR, LYDHO gibi hisseler taban seviyelerini gördü.",
+      "Borsa İstanbul'dan 3 hisseye Yakın İzleme Pazarı kararı ve bazı hisselerde devre kesici uygulamaları gün içinde dikkat çekti."
+    ],
+    "ai_generated": true
+  }
+}

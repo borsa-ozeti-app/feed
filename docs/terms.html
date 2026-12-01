@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Borsa Özeti — Kullanım Koşulları &amp; SPK Uyarısı</title>
+  <style>
+    :root {
+      --bg: #07090f;
+      --card: #111622;
+      --border: #1f273a;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #6366f1;
+      --warn-bg: rgba(245, 158, 11, 0.12);
+      --warn-border: rgba(245, 158, 11, 0.45);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #4f46e5;
+        --warn-bg: rgba(245, 158, 11, 0.12);
+        --warn-border: rgba(217, 119, 6, 0.45);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 20px 16px 48px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 22px;
+      margin-bottom: 16px;
+    }
+    .warn {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 1.6rem; margin: 0 0 6px; }
+    h2 { font-size: 1.12rem; margin: 0 0 10px; color: var(--accent); }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    .muted { color: var(--muted); font-size: 0.88rem; }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav { display: flex; gap: 14px; margin-bottom: 16px; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <a href="privacy.html">Gizlilik Politikası</a>
+      <span>·</span>
+      <a href="terms.html"><strong>Kullanım Koşulları &amp; SPK Uyarısı</strong></a>
+    </div>
+
+    <div class="card">
+      <h1>Borsa Özeti — Kullanım Koşulları</h1>
+      <p class="muted">Son güncelleme: 28 Kasım 2026 · Uygulama paketi: <code>com.piyasasade.app</code></p>
+      <p>
+        Borsa Özeti uygulamasını kullanarak aşağıdaki bilgilendirme ve kullanım koşullarını kabul etmiş sayılırsınız.
+      </p>
+    </div>
+
+    <div class="warn">
+      <h2>SPK Mevzuatı Uyarınca Yasal Uyarı (YTD)</h2>
+      <p>
+        Bu uygulamada yer alan piyasa verileri, grafikler, karşılaştırmalar, haber özetleri ve yapay zekâ destekli
+        bültenler <strong>kesinlikle yatırım danışmanlığı kapsamında değildir</strong>. Uygulama hiçbir şekilde
+        "al", "sat", "tut", hedef fiyat veya getiri garantisi sunmaz. Yatırım danışmanlığı hizmeti yalnızca yetkili
+        kuruluşlar tarafından, kişilerin risk ve getiri tercihleri dikkate alınarak kişiye özel sunulur.
+        Burada yer alan bilgilere dayanarak alınacak yatırım kararlarının sorumluluğu tamamen kullanıcıya aittir.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>1. Veri Kaynakları ve 15 Dakika Gecikme Beyanı</h2>
+      <ul>
+        <li>Borsa İstanbul (BIST) hisse ve endeks fiyatları, kamuya açık piyasa veri sağlayıcıları üzerinden derlenir ve seans içi fiyatlar <strong>yaklaşık 15 dakika gecikmeli</strong> olabilir.</li>
+        <li><strong>Gram Altın (Spot/Banka):</strong> Uluslararası ons altın ve USD/TL kuru üzerinden (<code>Ons × USD/TL ÷ 31,1034768</code>) hesaplanır; Kapalıçarşı fiziki piyasa veya banka alış/satış makaslarından farklılık gösterebilir.</li>
+        <li>Hafta sonu ve resmi BIST tatillerinde endeks ve hisse verileri son işlem günü kapanışını yansıtır.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>2. Ekonomi Haberleri ve Telif Hakları</h2>
+      <ul>
+        <li>Haber başlıkları ve bağlantıları ilgili orijinal yayıncılara aittir; Borsa Özeti haberlerin tam metnini kopyalamaz.</li>
+        <li>Uygulamada sunulan kısa özetler, kullanıcıya hızlı bilgi sağlamak amacıyla başlıklardan üretilmiş tarafsız özetlerdir; haberin tamamı için her kartta orijinal kaynak bağlantısı sunulur.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>3. Sorumluluk Sınırı</h2>
+      <p>
+        Üçüncü taraf veri kaynaklarındaki geçici kesintiler, gecikmeler, bölünme/temettü düzeltme farkları veya
+        kullanıcının kendi girdiği portföy kayıtlarındaki hatalardan kaynaklanabilecek doğrudan ya da dolaylı
+        zararlardan Borsa Özeti sorumlu tutulamaz. İşlem yapmadan önce her zaman aracı kurumunuzun resmi
+        ekranlarından anlık fiyatları teyit ediniz.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>4. İletişim</h2>
+      <p>
+        Soru, telif bildirimi veya destek talepleri için:<br />
+        E-posta: <a href="mailto:meretgulkazakova@gmail.com">meretgulkazakova@gmail.com</a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>
