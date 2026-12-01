@@ -63,6 +63,12 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python piyasa_sade_engine/daily_briefing_generator.py
 
+      - name: Gerçek FCM Push Bildirimlerini Gönder (Sabah, 10:15 Açılış, Kapanış, Flaş)
+        continue-on-error: true
+        env:
+          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+        run: python -m piyasa_sade_engine.fcm_notifier
+
       - name: Çıktı Makullük ve Bayatlık (Staleness) Kapısı
         run: |
           python -c "
@@ -99,6 +105,7 @@ jobs:
           git config user.name "Piyasa Sade Bot"
           git config user.email "bot@piyasasade.app"
           git add piyasa_sade_engine/output/economy_feed.json piyasa_sade_engine/output/movers_feed.json piyasa_sade_engine/output/daily_briefing.json piyasa_sade_engine/output/bist_catalog.json piyasa_sade_engine/data/bist_companies_v1.json
+          if [ -f piyasa_sade_engine/output/fcm_state.json ]; then git add piyasa_sade_engine/output/fcm_state.json; fi
           if ! git diff --staged --quiet; then
             git commit -m "chore(feed): update validated AI news, BIST 625 movers and daily briefings"
             git pull --rebase -X ours origin main

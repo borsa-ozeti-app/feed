@@ -1,0 +1,304 @@
+"""
+Borsa Özeti — Sunucu Taraflı Gerçek FCM Push Motoru ($0 Maliyet, GitHub Actions)
+
+Xiaomi HyperOS / Samsung Doze pil kısıtlamalarını aşarak kullanıcılara:
+1) 09:15–09:50 TR (BIST iş günleri): Sabah Bülteni (topic: borsa_morning)
+2) 10:10–10:50 TR (BIST iş günleri): BIST Açılış Nabzı — yüksek mi/düşük mü açtı (topic: borsa_open)
+3) 18:15–19:00 TR (BIST iş günleri): Akşam Kapanış Özeti (topic: borsa_evening)
+4) Her zaman (4 saatten taze high-impact haber): Flaş Ekonomi (topic: borsa_breaking)
+
+Gereksinim: GitHub Actions Secret `FIREBASE_SERVICE_ACCOUNT_JSON` (Firebase Service Account JSON).
+Secret tanımlı değilse hata vermeden temiz biçimde çıkar.
+"""
+from __future__ import annotations
+
+import json
+import os
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any
+
+import requests
+
+from piyasa_sade_engine.bist_calendar import IST_TZ, is_bist_trading_day
+
+OUT_DIR = Path(__file__).resolve().parent / "output"
+STATE_FILE = OUT_DIR / "fcm_state.json"
+
+FCM_SCOPE = "https://www.googleapis.com/auth/firebase.messaging"
+
+
+def _load_state() -> dict[str, Any]:
+    if not STATE_FILE.exists():
+        return {}
+    try:
+        data = json.loads(STATE_FILE.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def _save_state(state: dict[str, Any]) -> None:
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    tmp = STATE_FILE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
+    tmp.replace(STATE_FILE)
+
+
+def _get_fcm_access_token(sa_info: dict[str, Any]) -> tuple[str, str]:
+    from google.auth.transport.requests import Request
+    from google.oauth2 import service_account
+
+    project_id = str(sa_info.get("project_id", "")).strip()
+    if not project_id:
+        raise ValueError("Service account JSON içinde project_id eksik.")
+    creds = service_account.Credentials.from_service_account_info(
+        sa_info,
+        scopes=[FCM_SCOPE],
+    )
+    creds.refresh(Request())
+    if not creds.token:
+        raise RuntimeError("FCM OAuth2 erişim jetonu alınamadı.")
+    return project_id, creds.token
+
+
+def send_topic_push(
+    *,
+    project_id: str,
+    access_token: str,
+    topic: str,
+    title: str,
+    body: str,
+    channel_id: str = "piyasa_sade_briefing",
+    tab: str = "home",
+    news_id: str = "",
+) -> bool:
+    url = f"https://fcm.googleapis.com/v1/projects/{project_id}/messages:send"
+    payload = {
+        "message": {
+            "topic": topic,
+            "notification": {
+                "title": title[:100],
+                "body": body[:240],
+            },
+            "data": {
+                "title": title[:100],
+                "body": body[:240],
+                "tab": tab,
+                "news_id": news_id,
+            },
+            "android": {
+                "priority": "HIGH",
+                "notification": {
+                    "channel_id": channel_id,
+                    "sound": "default",
+                },
+            },
+        }
+    }
+    resp = requests.post(
+        url,
+        headers={
+            "Authorization": f"Bearer {access_token}",
+            "Content-Type": "application/json; charset=UTF-8",
+        },
+        json=payload,
+        timeout=15,
+    )
+    if 200 <= resp.status_code < 300:
+        print(f"[FCM] Sent topic={topic} title={title!r}")
+        return True
+    print(f"[FCM] Failed topic={topic} HTTP {resp.status_code}: {resp.text[:200]}")
+    return False
+
+
+def _fetch_xu100_live_pct() -> tuple[float, float] | None:
+    try:
+        resp = requests.get(
+            "https://query1.finance.yahoo.com/v8/finance/chart/XU100.IS",
+            params={"interval": "5m", "range": "1d"},
+            headers={"User-Agent": "Mozilla/5.0 BorsaOzeti/1.8"},
+            timeout=10,
+        )
+        if resp.status_code != 200:
+            return None
+        meta = resp.json()["chart"]["result"][0]["meta"]
+        price = float(meta["regularMarketPrice"])
+        prev = float(meta.get("previousClose") or meta.get("chartPreviousClose") or 0)
+        if price > 0 and prev > 0:
+            return price, ((price - prev) / prev) * 100.0
+    except Exception:
+        return None
+    return None
+
+
+def _fmt_pct(pct: float) -> str:
+    s = f"{abs(pct):.2f}".replace(".", ",")
+    if pct > 0:
+        return f"+%{s}"
+    if pct < 0:
+        return f"-%{s}"
+    return f"%{s}"
+
+
+def build_open_pulse_message(
+    xu100: tuple[float, float] | None,
+    briefing: dict[str, Any],
+    movers: dict[str, Any],
+) -> tuple[str, str] | None:
+    if xu100 is None:
+        return None
+    price, pct = xu100
+    if pct >= 0.35:
+        title = f"🟢 BIST 100 Güne Yükselişle Başladı ({_fmt_pct(pct)})"
+    elif pct <= -0.35:
+        title = f"🔴 BIST 100 Güne Düşüşle Başladı ({_fmt_pct(pct)})"
+    else:
+        title = f"⚪ BIST 100 Güne Yatay Başladı ({_fmt_pct(pct)})"
+
+    parts = [f"Endeks {price:,.0f}".replace(",", ".")]
+    breadth = briefing.get("breadth") or {}
+    if breadth.get("total", 0) > 0:
+        parts.append(
+            f"{breadth.get('advancers', 0)} yükselen / {breadth.get('decliners', 0)} düşen"
+        )
+    p1 = (movers.get("periods") or {}).get("1") or {}
+    gainers = p1.get("gainers") or []
+    if gainers:
+        top = gainers[0]
+        parts.append(f"Lider: {top['symbol']} {_fmt_pct(float(top['change_percent']))}")
+    return title, " • ".join(parts)
+
+
+def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
+    raw_sa = os.environ.get("FIREBASE_SERVICE_ACCOUNT_JSON", "").strip()
+    if not raw_sa:
+        print("[FCM] FIREBASE_SERVICE_ACCOUNT_JSON tanımlı değil; push adımı atlandı.")
+        return 0
+
+    try:
+        sa_info = json.loads(raw_sa)
+        project_id, access_token = _get_fcm_access_token(sa_info)
+    except Exception as exc:
+        print(f"[FCM] Kimlik doğrulama hatası: {exc}")
+        return 0
+
+    now_utc = now_utc or datetime.now(timezone.utc)
+    ist_now = now_utc.astimezone(IST_TZ)
+    today_key = ist_now.date().isoformat()
+    mins = ist_now.hour * 60 + ist_now.minute
+    is_trading = is_bist_trading_day(ist_now.date())
+
+    state = _load_state()
+    briefing = (
+        json.loads((OUT_DIR / "daily_briefing.json").read_text(encoding="utf-8"))
+        if (OUT_DIR / "daily_briefing.json").exists()
+        else {}
+    )
+    movers = (
+        json.loads((OUT_DIR / "movers_feed.json").read_text(encoding="utf-8"))
+        if (OUT_DIR / "movers_feed.json").exists()
+        else {}
+    )
+    economy = (
+        json.loads((OUT_DIR / "economy_feed.json").read_text(encoding="utf-8"))
+        if (OUT_DIR / "economy_feed.json").exists()
+        else {}
+    )
+
+    sent_count = 0
+
+    # 1) 09:15 - 09:50 TR: Sabah Bülteni
+    if is_trading and (9 * 60 + 15) <= mins <= (9 * 60 + 50):
+        morning = briefing.get("morning") or {}
+        if state.get("last_morning_date") != today_key and morning.get("notification_body"):
+            ok = send_topic_push(
+                project_id=project_id,
+                access_token=access_token,
+                topic="borsa_morning",
+                title="☀️ Sabah Bülteni • Borsa Özeti",
+                body=str(morning["notification_body"]),
+                channel_id="piyasa_sade_briefing",
+                tab="home",
+            )
+            if ok:
+                state["last_morning_date"] = today_key
+                sent_count += 1
+
+    # 2) 10:10 - 10:50 TR: BIST 10:15 Açılış Nabzı
+    if is_trading and (10 * 60 + 10) <= mins <= (10 * 60 + 50):
+        if state.get("last_open_date") != today_key:
+            msg = build_open_pulse_message(_fetch_xu100_live_pct(), briefing, movers)
+            if msg is not None:
+                ok = send_topic_push(
+                    project_id=project_id,
+                    access_token=access_token,
+                    topic="borsa_open",
+                    title=msg[0],
+                    body=msg[1],
+                    channel_id="piyasa_sade_briefing",
+                    tab="home",
+                )
+                if ok:
+                    state["last_open_date"] = today_key
+                    sent_count += 1
+
+    # 3) 18:15 - 19:00 TR: Akşam Kapanış Özeti
+    if is_trading and (18 * 60 + 15) <= mins <= (19 * 60):
+        evening = briefing.get("evening") or {}
+        if state.get("last_evening_date") != today_key and evening.get("notification_body"):
+            ok = send_topic_push(
+                project_id=project_id,
+                access_token=access_token,
+                topic="borsa_evening",
+                title="🌇 Günün Özeti • BIST Kapanış",
+                body=str(evening["notification_body"]),
+                channel_id="piyasa_sade_briefing",
+                tab="home",
+            )
+            if ok:
+                state["last_evening_date"] = today_key
+                sent_count += 1
+
+    # 4) Her zaman: 4 saatten taze yüksek etkili flaş haber
+    last_breaking_id = str(state.get("last_breaking_id", ""))
+    for art in economy.get("articles") or []:
+        if art.get("impact_level") != "high":
+            continue
+        art_id = str(art.get("id", "")).strip()
+        if not art_id or art_id == last_breaking_id:
+            break
+        pub_raw = str(art.get("published_at", ""))
+        try:
+            pub_dt = datetime.fromisoformat(pub_raw.replace("Z", "+00:00"))
+        except Exception:
+            continue
+        if (now_utc - pub_dt) > timedelta(hours=4):
+            continue
+        src = str(art.get("source", "Ekonomi")).strip()
+        title_text = str(art.get("title", "")).strip()
+        if not title_text:
+            continue
+        ok = send_topic_push(
+            project_id=project_id,
+            access_token=access_token,
+            topic="borsa_breaking",
+            title=f"🚨 Flaş Ekonomi • {src}",
+            body=title_text,
+            channel_id="piyasa_sade_economy",
+            tab="news",
+            news_id=art_id,
+        )
+        if ok:
+            state["last_breaking_id"] = art_id
+            sent_count += 1
+        break
+
+    if sent_count > 0:
+        _save_state(state)
+    print(f"[FCM] Dispatch complete: sent={sent_count}")
+    return sent_count
+
+
+if __name__ == "__main__":
+    run_fcm_dispatch()
