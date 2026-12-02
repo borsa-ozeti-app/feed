@@ -128,42 +128,82 @@ def _build_fallback_briefings(
     trading_day = is_bist_trading_day(ist_now.date())
     market_status = get_market_status(ist_now)
 
-    evening_bullets = [
-        (
-            f"Taranan {tot} ana BIST hissesinden {adv} tanesi son işlem gününü yükselişle, {dec} tanesi düşüşle tamamladı."
-            if not trading_day
-            else f"Taranan {tot} ana BIST hissesinden {adv} tanesi günü yükselişle, {dec} tanesi düşüşle tamamladı."
-        ),
-        f"{xu100_str}" + (f" · {usd_str}" if usd_str else "") + (f" · {gram_str}" if gram_str else "") + ".",
+    # Yaklaşan resmi makro takvim (yarının beklentileri için doğrulanmış veri)
+    upcoming_events = [
+        ("2026-12-03", "TÜİK Kasım Enflasyonu (TÜFE)"),
+        ("2026-12-10", "TCMB PPK Faiz Kararı"),
+        ("2026-12-16", "Fed FOMC Faiz Kararı"),
+        ("2027-01-04", "TÜİK Aralık Enflasyonu (TÜFE)"),
+        ("2027-01-21", "TCMB PPK Faiz Kararı"),
+        ("2027-02-03", "TÜİK Ocak Enflasyonu (TÜFE)"),
+        ("2027-02-18", "TCMB PPK Faiz Kararı"),
+        ("2027-03-03", "TÜİK Şubat Enflasyonu (TÜFE)"),
+        ("2027-03-18", "TCMB PPK Faiz Kararı"),
     ]
-    if top_g:
-        g_txt = ", ".join(f"{x['symbol']} ({_fmt_pct(x['change_percent'])})" for x in top_g)
-        evening_bullets.append(f"Son seansta öne çıkan yükselenler: {g_txt}.")
-    if top_l:
-        l_txt = ", ".join(f"{x['symbol']} ({_fmt_pct(x['change_percent'])})" for x in top_l)
-        evening_bullets.append(f"Satış baskısının yoğunlaştığı hisseler: {l_txt}.")
-    if safe_headlines:
-        evening_bullets.append(f"Öne çıkan ekonomi başlığı: {safe_headlines[0]}.")
+    today_date = ist_now.date()
+    next_event_line = ""
+    for ev_iso, ev_name in upcoming_events:
+        ev_d = datetime.strptime(ev_iso, "%Y-%m-%d").date()
+        delta = (ev_d - today_date).days
+        if delta == 0:
+            next_event_line = f"Bugün takip edilecek kritik veri: {ev_name}."
+            break
+        if delta == 1:
+            next_event_line = f"Yarının kritik verisi: {ev_name} ({ev_d.strftime('%d.%m.%Y')}) — açılış ve gün içi fiyatlamalarda belirleyici olacak."
+            break
+        if delta > 1:
+            next_event_line = f"Yarın ve yaklaşan takvim: {ev_name} ({delta} gün kaldı, {ev_d.strftime('%d.%m.%Y')}) piyasanın ana odağında."
+            break
 
+    # 1) SABAH & GÜN İÇİ BÜLTENİ: Dünün Özeti + Bugünün Güncel Verileri (tekrarsız)
     morning_bullets = [
-        f"Son işlem gününde {xu100_str} seviyesinden kapandı; {tot} ana hisseden {adv} hisse artıda, {dec} hisse ekside yer aldı.",
+        f"Dünkü/son kapanış referansı: {xu100_str}.",
     ]
     if usd_str or gram_str:
-        morning_bullets.append(f"Döviz ve emtia görünümü: {' · '.join(x for x in (usd_str, gram_str) if x)}.")
-    for h in safe_headlines[:3]:
-        morning_bullets.append(f"Gündem başlığı: {h}.")
+        morning_bullets.append(
+            f"Bugünün güncel döviz ve altın verileri: {' · '.join(x for x in (usd_str, gram_str) if x)}."
+        )
+    if top_g:
+        g_txt = ", ".join(f"{x['symbol']} ({_fmt_pct(x['change_percent'])})" for x in top_g[:3])
+        morning_bullets.append(f"Güncel seansta öne çıkan ilk hareketler: {g_txt}.")
+    if safe_headlines:
+        morning_bullets.append(f"Bugünün sıcak gündemi: {safe_headlines[0]}.")
+    if len(safe_headlines) > 1:
+        morning_bullets.append(f"İzlenen ikinci başlık: {safe_headlines[1]}.")
+
+    # 2) AKŞAM (19:00+) BÜLTENİ: Bugünün Kapanış Özeti + Yarının Beklentileri (sabahla sıfır tekrar)
+    evening_bullets = [
+        (
+            f"Bugünün kapanış tablosu: {xu100_str}; taranan {tot} BIST hissesinden {adv} hisse artıda, {dec} hisse ekside kapattı."
+            if trading_day
+            else f"Son işlem günü kapanışı: {xu100_str}; {tot} BIST hissesinden {adv} hisse artıda, {dec} hisse ekside yer aldı."
+        ),
+    ]
+    if top_g or top_l:
+        parts = []
+        if top_g:
+            parts.append("Yükselenler: " + ", ".join(f"{x['symbol']} ({_fmt_pct(x['change_percent'])})" for x in top_g[:2]))
+        if top_l:
+            parts.append("Baskı görenler: " + ", ".join(f"{x['symbol']} ({_fmt_pct(x['change_percent'])})" for x in top_l[:2]))
+        evening_bullets.append("Günün öne çıkanları — " + " | ".join(parts) + ".")
+    if next_event_line:
+        evening_bullets.append(next_event_line)
+    # Sabah bülteninde kullanılan ilk 2 başlıktan FARKLI başlık seç (sıfır tekrar!)
+    evening_news = safe_headlines[2:4] if len(safe_headlines) > 2 else safe_headlines[-1:]
+    for h in evening_news:
+        evening_bullets.append(f"Yarına taşınan başlık: {h}.")
 
     if not trading_day:
         closed_label = "Hafta Sonu" if market_status == "weekend" else "Resmi Tatil"
-        morning_title = f"📅 {closed_label} Piyasa Özeti • {date_tr}"
-        morning_headline = f"Borsa İstanbul {closed_label.lower()} nedeniyle kapalı; son seans ve ekonomi gündemi ({date_tr})"
-        evening_title = f"📊 Son İşlem Günü Özeti • {xu100_str}"
-        evening_headline = f"Borsa İstanbul {closed_label.lower()} nedeniyle kapalı; son seansta {adv} yükselen, {dec} düşen ({date_tr})"
+        morning_title = f"📅 {closed_label} · Dünün Özeti & Güncel Kur ({date_tr})"
+        morning_headline = f"Borsa İstanbul {closed_label.lower()} nedeniyle kapalı; son kapanış ve güncel döviz/altın ({date_tr})"
+        evening_title = f"🌙 {closed_label} · Yeni Hafta Beklentileri ({date_tr})"
+        evening_headline = f"Son seans kapanışı ({adv} yükselen, {dec} düşen) ve açılış öncesi takip edilecekler"
     else:
-        morning_title = f"☀️ Piyasa Açılışına 30 dk • {date_tr}"
-        morning_headline = f"BIST açılışı öncesi piyasa görünümü ve günün başlıkları ({date_tr})"
-        evening_title = f"🌙 Borsa Kapanış Özeti • {xu100_str}"
-        evening_headline = f"Borsa İstanbul gün sonu özeti: {adv} yükselen, {dec} düşen ({date_tr})"
+        morning_title = f"☀️ Dünün Özeti & Bugünün Verileri • {date_tr}"
+        morning_headline = f"Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi ({date_tr})"
+        evening_title = f"🌙 Bugünün Özeti & Yarının Beklentileri • {xu100_str}"
+        evening_headline = f"Bugün {adv} yükselen / {dec} düşenle kapandı — yarın izlenecek kritik başlıklar ({date_tr})"
 
     morning = {
         "id": f"morning-{date_iso}",
@@ -239,14 +279,13 @@ def _call_gemini_briefings(
         "Sen 'Piyasa Sade' finans uygulamasının kıdemli Türkçe piyasa editörüsün.\n"
         "Aşağıdaki DOĞRULANMIŞ gerçek piyasa verileri ve güncel ekonomi/KAP haber başlıklarını kullanarak "
         "iki ayrı bülten üret:\n"
-        "1) `morning` (Sabah Bülteni — BIST açılmadan 30 dk önce 09:30 bildirimi): "
-        "Önceki işlem gününde BIST/altın/dövizde ne olduğunu kısaca özetle ve BUGÜN takip edilecek en önemli "
-        "3-5 gelişmeyi (TCMB/Fed/enflasyon/ekonomik veri, önemli KAP/şirket davası/bilanço/ihale veya küresel etki — "
-        "YALNIZCA aşağıdaki haberlerde gerçekten geçen olayları yaz, ASLA uydurma tarih veya olay ekleme!) maddeler halinde ver.\n"
-        "2) `evening` (Akşam Kapanış Özeti — BIST kapandıktan 15 dk sonra 18:25 bildirimi): "
-        "Bugün Borsa İstanbul'da taranan hisselerin kaçının düştüğünü/yükseldiğini, BIST 100, Dolar ve Gram Altın'daki "
-        "hareketi, öne çıkan hisse/sektörleri ve haber başlıklarına göre bu hareketin arkasındaki olası nedenleri "
-        "3-5 akıcı, sade Türkçe madde halinde yorumla.\n\n"
+        "1) `morning` (Sabah & Gün İçi — Dünün Özeti + Bugünün Güncel Verileri): "
+        "Dünkü kapanışı 1 cümlede özetle, ardından BUGÜNÜN güncel Dolar/TL, Gram Altın, BIST açılış/gün içi verilerini ve "
+        "bugün takip edilen sıcak başlıkları 3-4 net maddede ver.\n"
+        "2) `evening` (Akşam 19:00+ — Bugünün Özeti + Yarının Beklentileri): "
+        "Bugünün gün sonu BIST kapanışını (kaç hisse yükseldi/düştü, öne çıkan hisseler) özetle ve YARININ beklentilerini "
+        "(yaklaşan TCMB/TÜFE/Fed verileri, yarına taşınan önemli KAP/ekonomi başlıkları) 3-4 net maddede ver. "
+        "ÖNEMLİ: `morning` ve `evening` içinde AYNI cümleleri veya AYNI haber başlıklarını ASLA tekrar etme!\n\n"
         "KESİN KURALLAR:\n"
         "- SPK mevzuatına %100 uy: ASLA al/sat/tut tavsiyesi, hedef fiyat veya kesin getiri vaadi verme.\n"
         "- ASLA aşağıdaki verilerde olmayan bir sayı, hisse veya dava/karar uydurma.\n"
@@ -388,8 +427,9 @@ def generate_daily_briefing(output_dir: Path) -> Dict[str, Any]:
     if trading_day and has_frozen_evening:
         evening = prev_evening
 
-    # Morning mode strictly 06:00 - 12:00 TR on official BIST trading days; Evening/Closed summary otherwise
-    active_mode = "morning" if (trading_day and 6 <= ist_now.hour < 12) else "evening"
+    # Morning/Intraday mode: 06:00 - 18:59 TR (Dünün özeti + bugünün güncel verileri)
+    # Evening/Tomorrow mode: 19:00 - 05:59 TR (Bugünün özeti + yarının beklentileri)
+    active_mode = "morning" if (trading_day and 6 <= ist_now.hour < 19) else "evening"
 
     payload = {
         "schema_version": 2,
