@@ -5,6 +5,12 @@ on:
     # 08:20 TR'den 23:50 TR'ye kadar her 30 dakikada bir (09:20 TR ve 18:20 TR tam isabet, gece 00-08 arası gereksiz çalışma yok)
     - cron: "20,50 5-20 * * *"
   workflow_dispatch:
+    inputs:
+      force_test_push:
+        description: "Test için şimdi canlı FCM bildirimleri gönder"
+        required: false
+        default: "false"
+        type: string
   push:
     branches: [main]
     paths:
@@ -67,6 +73,7 @@ jobs:
         continue-on-error: true
         env:
           FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+          FORCE_FCM_TEST: ${{ github.event.inputs.force_test_push }}
         run: python -m piyasa_sade_engine.fcm_notifier
 
       - name: Çıktı Makullük ve Bayatlık (Staleness) Kapısı

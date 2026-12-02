@@ -207,6 +207,39 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
     )
 
     sent_count = 0
+    force_test = os.environ.get("FORCE_FCM_TEST", "").strip().lower() in (
+        "1",
+        "true",
+        "yes",
+    )
+
+    if force_test:
+        msg = build_open_pulse_message(_fetch_xu100_live_pct(), briefing, movers)
+        if msg is not None:
+            if send_topic_push(
+                project_id=project_id,
+                access_token=access_token,
+                topic="borsa_open",
+                title=msg[0],
+                body=msg[1],
+                channel_id="piyasa_sade_briefing",
+                tab="home",
+            ):
+                sent_count += 1
+        evening = briefing.get("evening") or {}
+        if evening.get("notification_body"):
+            if send_topic_push(
+                project_id=project_id,
+                access_token=access_token,
+                topic="borsa_evening",
+                title=str(evening.get("title") or "🌇 Günün Özeti • BIST Kapanış"),
+                body=str(evening["notification_body"]),
+                channel_id="piyasa_sade_briefing",
+                tab="home",
+            ):
+                sent_count += 1
+        print(f"[FCM] Force test push complete: sent={sent_count}")
+        return sent_count
 
     # 1) 09:15 - 09:50 TR: Sabah Bülteni
     if is_trading and (9 * 60 + 15) <= mins <= (9 * 60 + 50):
