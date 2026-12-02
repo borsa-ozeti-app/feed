@@ -116,16 +116,21 @@ def _fetch_xu100_live_pct() -> tuple[float, float] | None:
     try:
         resp = requests.get(
             "https://query1.finance.yahoo.com/v8/finance/chart/XU100.IS",
-            params={"interval": "5m", "range": "1d"},
+            params={"interval": "1d", "range": "5d"},
             headers={"User-Agent": "Mozilla/5.0 BorsaOzeti/1.8"},
             timeout=10,
         )
         if resp.status_code != 200:
             return None
-        meta = resp.json()["chart"]["result"][0]["meta"]
-        price = float(meta["regularMarketPrice"])
-        prev = float(meta.get("previousClose") or meta.get("chartPreviousClose") or 0)
-        if price > 0 and prev > 0:
+        result = resp.json()["chart"]["result"][0]
+        closes = [
+            float(c)
+            for c in (result["indicators"]["quote"][0].get("close") or [])
+            if c is not None and float(c) > 0
+        ]
+        if len(closes) >= 2:
+            price = closes[-1]
+            prev = closes[-2]
             return price, ((price - prev) / prev) * 100.0
     except Exception:
         return None
