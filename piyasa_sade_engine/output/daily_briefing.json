@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T12:33:14.624815+00:00",
-  "istanbul_time": "02.12.2026 15:33",
+  "generated_at": "2026-12-02T15:03:15.689277+00:00",
+  "istanbul_time": "02.12.2026 18:03",
   "date": "02.12.2026",
   "market_status": "open",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 168,
-    "decliners": 430,
-    "unchanged": 27,
+    "advancers": 150,
+    "decliners": 457,
+    "unchanged": 18,
     "total": 625
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11121.85,
+      "price": 11109.21,
       "previous_close": 11140.63,
-      "change_percent": -0.17,
-      "as_of": "2026-12-02T12:33:12.139477+00:00"
+      "change_percent": -0.28,
+      "as_of": "2026-12-02T15:03:10.563955+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13970.78,
+      "price": 13963.74,
       "previous_close": 13983.85,
-      "change_percent": -0.09,
-      "as_of": "2026-12-02T12:33:12.139477+00:00"
+      "change_percent": -0.14,
+      "as_of": "2026-12-02T15:03:10.563955+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 50.8567,
+      "price": 50.859,
       "previous_close": 50.8431,
       "change_percent": 0.03,
-      "as_of": "2026-12-02T12:33:12.139477+00:00"
+      "as_of": "2026-12-02T15:03:10.563955+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2905,
+      "price": 55.257,
       "previous_close": 55.1658,
-      "change_percent": 0.23,
-      "as_of": "2026-12-02T12:33:12.139477+00:00"
+      "change_percent": 0.17,
+      "as_of": "2026-12-02T15:03:10.563955+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3664.2,
+      "price": 3687.6,
       "previous_close": 3627.7,
-      "change_percent": 1.01,
-      "as_of": "2026-12-02T12:33:12.139477+00:00"
+      "change_percent": 1.65,
+      "as_of": "2026-12-02T15:03:10.563955+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 5991.26,
+      "price": 6029.8,
       "previous_close": 5930.0,
-      "change_percent": 1.03,
-      "as_of": "2026-12-02T12:33:12.139477+00:00"
+      "change_percent": 1.68,
+      "as_of": "2026-12-02T15:03:10.563955+00:00"
     }
   },
   "morning": {
@@ -69,13 +69,13 @@
     "ready_at_tr": "09:30",
     "title": "☀️ Piyasa Açılışına 30 dk • 02.12.2026",
     "headline": "BIST açılışı öncesi piyasa görünümü ve günün başlıkları (02.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 11121.85 (-%0.17). Döviz ve emtia görünümü: Dolar/TL 50.8567 (+%0.03) · Gram Altın 5991.26 TL (+%1.03).",
+    "notification_body": "Son kapanış: BIST 100 11109.21 (-%0.28). Döviz ve emtia görünümü: Dolar/TL 50.859 (+%0.03) · Gram Altın 6029.8 TL (+%1.68).",
     "bullets": [
-      "Son işlem gününde BIST 100 11121.85 (-%0.17) seviyesinden kapandı; 625 ana hisseden 168 hisse artıda, 430 hisse ekside yer aldı.",
-      "Döviz ve emtia görünümü: Dolar/TL 50.8567 (+%0.03) · Gram Altın 5991.26 TL (+%1.03).",
-      "Gündem başlığı: Borsa İstanbul: UFUK hissesinde devre kesici uygulandı.",
-      "Gündem başlığı: Bakan Şimşek Londra'da MSCI heyetiyle görüştü: Borsada yeni düzenlemeler yolda.",
-      "Gündem başlığı: Avrupa'da enflasyon geriledi, faiz artırımı gündemden düşmedi."
+      "Son işlem gününde BIST 100 11109.21 (-%0.28) seviyesinden kapandı; 625 ana hisseden 150 hisse artıda, 457 hisse ekside yer aldı.",
+      "Döviz ve emtia görünümü: Dolar/TL 50.859 (+%0.03) · Gram Altın 6029.8 TL (+%1.68).",
+      "Gündem başlığı: KAP — BORSA İSTANBUL A.Ş. — İşlem İptali.",
+      "Gündem başlığı: Fed faiz indirimini erteleyebilir: Citigroup’ten 2027 için yeni senaryo.",
+      "Gündem başlığı: Son dakika: Altın ve gümüş fiyatına ABD verisi dopingi: Gram altın 6 bin TL'yi aştı, gümüş yüzde 3 yükseldi."
     ],
     "ai_generated": false
   },
@@ -84,15 +84,15 @@
     "type": "evening",
     "date": "02.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti • BIST 100 11121.85 (-%0.17)",
-    "headline": "Borsa İstanbul gün sonu özeti: 168 yükselen, 430 düşen (02.12.2026)",
-    "notification_body": "BIST 100 11121.85 (-%0.17). 625 ana BIST hissesinden 430 tanesi düşüşte, 168 tanesi yükselişte kapattı.",
+    "title": "🌙 Borsa Kapanış Özeti • BIST 100 11109.21 (-%0.28)",
+    "headline": "Borsa İstanbul gün sonu özeti: 150 yükselen, 457 düşen (02.12.2026)",
+    "notification_body": "BIST 100 11109.21 (-%0.28). 625 ana BIST hissesinden 457 tanesi düşüşte, 150 tanesi yükselişte kapattı.",
     "bullets": [
-      "Taranan 625 ana BIST hissesinden 168 tanesi günü yükselişle, 430 tanesi düşüşle tamamladı.",
-      "BIST 100 11121.85 (-%0.17) · Dolar/TL 50.8567 (+%0.03) · Gram Altın 5991.26 TL (+%1.03).",
-      "Son seansta öne çıkan yükselenler: HEDEF (+%10.00), ARENA (+%9.99), BIENY (+%9.98).",
-      "Satış baskısının yoğunlaştığı hisseler: PRZMA (-%9.97), GUNDG (-%9.97), TRHOL (-%9.95).",
-      "Öne çıkan ekonomi başlığı: Borsa İstanbul: UFUK hissesinde devre kesici uygulandı."
+      "Taranan 625 ana BIST hissesinden 150 tanesi günü yükselişle, 457 tanesi düşüşle tamamladı.",
+      "BIST 100 11109.21 (-%0.28) · Dolar/TL 50.859 (+%0.03) · Gram Altın 6029.8 TL (+%1.68).",
+      "Son seansta öne çıkan yükselenler: HEDEF (+%10.00), ARENA (+%9.99), DSTKF (+%9.99).",
+      "Satış baskısının yoğunlaştığı hisseler: VKING (-%10.00), PRZMA (-%9.97), GUNDG (-%9.97).",
+      "Öne çıkan ekonomi başlığı: KAP — BORSA İSTANBUL A.Ş. — İşlem İptali."
     ],
     "ai_generated": false
   }
