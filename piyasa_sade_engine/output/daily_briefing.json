@@ -1,98 +1,98 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T20:55:23.186997+00:00",
-  "istanbul_time": "01.12.2026 23:55",
-  "date": "01.12.2026",
-  "market_status": "closed",
-  "active_mode": "evening",
+  "generated_at": "2026-12-02T07:38:41.960361+00:00",
+  "istanbul_time": "02.12.2026 10:38",
+  "date": "02.12.2026",
+  "market_status": "open",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 504,
-    "decliners": 105,
-    "unchanged": 16,
+    "advancers": 272,
+    "decliners": 279,
+    "unchanged": 74,
     "total": 625
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11140.63,
-      "previous_close": 10944.88,
-      "change_percent": 1.79,
-      "as_of": "2026-12-01T20:55:21.627431+00:00"
+      "price": 11170.45,
+      "previous_close": 11140.63,
+      "change_percent": 0.27,
+      "as_of": "2026-12-02T07:38:38.552427+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13983.85,
-      "previous_close": 13763.81,
-      "change_percent": 1.6,
-      "as_of": "2026-12-01T20:55:21.627431+00:00"
+      "price": 14026.98,
+      "previous_close": 13983.85,
+      "change_percent": 0.31,
+      "as_of": "2026-12-02T07:38:38.552427+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 50.8271,
-      "previous_close": 50.8104,
+      "price": 50.8598,
+      "previous_close": 50.8431,
       "change_percent": 0.03,
-      "as_of": "2026-12-01T20:55:21.627431+00:00"
+      "as_of": "2026-12-02T07:38:38.552427+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2299,
-      "previous_close": 55.3039,
-      "change_percent": -0.13,
-      "as_of": "2026-12-01T20:55:21.627431+00:00"
+      "price": 55.302,
+      "previous_close": 55.1658,
+      "change_percent": 0.25,
+      "as_of": "2026-12-02T07:38:38.552427+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3644.1,
-      "previous_close": 3665.8,
-      "change_percent": -0.59,
-      "as_of": "2026-12-01T20:55:21.627431+00:00"
+      "price": 3633.9,
+      "previous_close": 3627.7,
+      "change_percent": 0.17,
+      "as_of": "2026-12-02T07:38:38.552427+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 5954.93,
-      "previous_close": 5988.42,
-      "change_percent": -0.56,
-      "as_of": "2026-12-01T20:55:21.627431+00:00"
+      "price": 5942.08,
+      "previous_close": 5930.0,
+      "change_percent": 0.2,
+      "as_of": "2026-12-02T07:38:38.552427+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-01",
+    "id": "morning-2026-12-02",
     "type": "morning",
-    "date": "01.12.2026",
+    "date": "02.12.2026",
     "ready_at_tr": "09:30",
-    "title": "☀️ Piyasa Açılışına 30 dk • 01.12.2026",
-    "headline": "BIST açılışı öncesi piyasa görünümü ve günün başlıkları (01.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 11140.63 (+%1.79). Döviz ve emtia görünümü: Dolar/TL 50.8271 (+%0.03) · Gram Altın 5954.93 TL (-%0.56).",
+    "title": "☀️ Piyasa Açılışına 30 dk • 02.12.2026",
+    "headline": "BIST açılışı öncesi piyasa görünümü ve günün başlıkları (02.12.2026)",
+    "notification_body": "Son kapanış: BIST 100 11170.45 (+%0.27). Döviz ve emtia görünümü: Dolar/TL 50.8598 (+%0.03) · Gram Altın 5942.08 TL (+%0.20).",
     "bullets": [
-      "Son işlem gününde BIST 100 11140.63 (+%1.79) seviyesinden kapandı; 625 ana hisseden 504 hisse artıda, 105 hisse ekside yer aldı.",
-      "Döviz ve emtia görünümü: Dolar/TL 50.8271 (+%0.03) · Gram Altın 5954.93 TL (-%0.56).",
-      "Gündem başlığı: SPK'dan 5 hisseye yönelik soruşturma kararı: Çok sayıda kişiye 2 yıl işlem yasağı.",
-      "Gündem başlığı: SPK, 26 fonu yeniden işleme açtı.",
-      "Gündem başlığı: SPK’dan 26 Fon İçin İşlem Açıklaması."
+      "Son işlem gününde BIST 100 11170.45 (+%0.27) seviyesinden kapandı; 625 ana hisseden 272 hisse artıda, 279 hisse ekside yer aldı.",
+      "Döviz ve emtia görünümü: Dolar/TL 50.8598 (+%0.03) · Gram Altın 5942.08 TL (+%0.20).",
+      "Gündem başlığı: Borsa İstanbul güne yükselişle başladı.",
+      "Gündem başlığı: Altın fiyatlarında düşüş! Gram ve çeyrek altın geriledi.",
+      "Gündem başlığı: BIST 100 kaç puanda? 2 Aralık 2026 borsada son durum."
     ],
     "ai_generated": false
   },
   "evening": {
-    "id": "evening-2026-12-01",
+    "id": "evening-2026-12-02",
     "type": "evening",
-    "date": "01.12.2026",
+    "date": "02.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti • BIST 100 11140.63 (+%1.79)",
-    "headline": "Borsa İstanbul gün sonu özeti: 504 yükselen, 105 düşen (01.12.2026)",
-    "notification_body": "BIST 100 11140.63 (+%1.79). 625 ana BIST hissesinden 105 tanesi düşüşte, 504 tanesi yükselişte kapattı.",
+    "title": "🌙 Borsa Kapanış Özeti • BIST 100 11170.45 (+%0.27)",
+    "headline": "Borsa İstanbul gün sonu özeti: 272 yükselen, 279 düşen (02.12.2026)",
+    "notification_body": "BIST 100 11170.45 (+%0.27). 625 ana BIST hissesinden 279 tanesi düşüşte, 272 tanesi yükselişte kapattı.",
     "bullets": [
-      "Taranan 625 ana BIST hissesinden 504 tanesi günü yükselişle, 105 tanesi düşüşle tamamladı.",
-      "BIST 100 11140.63 (+%1.79) · Dolar/TL 50.8271 (+%0.03) · Gram Altın 5954.93 TL (-%0.56).",
-      "Son seansta öne çıkan yükselenler: PKENT (+%10.00), POLHO (+%10.00), DSTKF (+%10.00).",
-      "Satış baskısının yoğunlaştığı hisseler: SEKUR (-%10.00), UFUK (-%10.00), BSOKE (-%9.97).",
-      "Öne çıkan ekonomi başlığı: SPK'dan 5 hisseye yönelik soruşturma kararı: Çok sayıda kişiye 2 yıl işlem yasağı."
+      "Taranan 625 ana BIST hissesinden 272 tanesi günü yükselişle, 279 tanesi düşüşle tamamladı.",
+      "BIST 100 11170.45 (+%0.27) · Dolar/TL 50.8598 (+%0.03) · Gram Altın 5942.08 TL (+%0.20).",
+      "Son seansta öne çıkan yükselenler: BIENY (+%9.98), SDTTR (+%9.96), GZNMI (+%9.95).",
+      "Satış baskısının yoğunlaştığı hisseler: PRZMA (-%9.97), GUNDG (-%9.97), TRHOL (-%9.95).",
+      "Öne çıkan ekonomi başlığı: Borsa İstanbul güne yükselişle başladı."
     ],
     "ai_generated": false
   }
