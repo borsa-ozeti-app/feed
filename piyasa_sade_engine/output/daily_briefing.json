@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T21:44:47.394137+00:00",
-  "istanbul_time": "03.12.2026 00:44",
+  "generated_at": "2026-12-03T07:42:13.946137+00:00",
+  "istanbul_time": "03.12.2026 10:42",
   "date": "03.12.2026",
-  "market_status": "closed",
-  "active_mode": "evening",
+  "market_status": "open",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 155,
-    "decliners": 454,
-    "unchanged": 16,
+    "advancers": 382,
+    "decliners": 189,
+    "unchanged": 54,
     "total": 625
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11107.58,
-      "previous_close": 11140.63,
-      "change_percent": -0.3,
-      "as_of": "2026-12-02T21:44:45.952691+00:00"
+      "price": 11118.44,
+      "previous_close": 11107.58,
+      "change_percent": 0.1,
+      "as_of": "2026-12-03T07:42:10.873362+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13960.45,
-      "previous_close": 13983.85,
-      "change_percent": -0.17,
-      "as_of": "2026-12-02T21:44:45.952691+00:00"
+      "price": 13970.42,
+      "previous_close": 13960.45,
+      "change_percent": 0.07,
+      "as_of": "2026-12-03T07:42:10.873362+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 50.8518,
-      "previous_close": 50.8431,
-      "change_percent": 0.02,
-      "as_of": "2026-12-02T21:44:45.952691+00:00"
+      "price": 50.8845,
+      "previous_close": 50.8627,
+      "change_percent": 0.04,
+      "as_of": "2026-12-03T07:42:10.873362+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1277,
-      "previous_close": 55.1658,
-      "change_percent": -0.07,
-      "as_of": "2026-12-02T21:44:45.952691+00:00"
+      "price": 55.213,
+      "previous_close": 55.1337,
+      "change_percent": 0.14,
+      "as_of": "2026-12-03T07:42:10.873362+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3686.3,
-      "previous_close": 3627.7,
-      "change_percent": 1.62,
-      "as_of": "2026-12-02T21:44:45.952691+00:00"
+      "price": 3690.7,
+      "previous_close": 3679.5,
+      "change_percent": 0.3,
+      "as_of": "2026-12-03T07:42:10.873362+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6026.82,
-      "previous_close": 5930.0,
-      "change_percent": 1.63,
-      "as_of": "2026-12-02T21:44:45.952691+00:00"
+      "price": 6037.89,
+      "previous_close": 6016.99,
+      "change_percent": 0.35,
+      "as_of": "2026-12-03T07:42:10.873362+00:00"
     }
   },
   "morning": {
@@ -69,13 +69,13 @@
     "ready_at_tr": "09:30",
     "title": "☀️ Dünün Özeti & Bugünün Verileri • 03.12.2026",
     "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (03.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 11107.58 (-%0.30). Bugünün güncel döviz ve altın verileri: Dolar/TL 50.8518 (+%0.02) · Gram Altın 6026.82 TL (+%1.63).",
+    "notification_body": "Son kapanış: BIST 100 11118.44 (+%0.10). Bugünün güncel döviz ve altın verileri: Dolar/TL 50.8845 (+%0.04) · Gram Altın 6037.89 TL (+%0.35).",
     "bullets": [
-      "Dünkü/son kapanış referansı: BIST 100 11107.58 (-%0.30).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 50.8518 (+%0.02) · Gram Altın 6026.82 TL (+%1.63).",
-      "Güncel seansta öne çıkan ilk hareketler: HEDEF (+%10.00), ARENA (+%9.99), DSTKF (+%9.99).",
-      "Bugünün sıcak gündemi: Piyasalar FED'e kilitlendi!.",
-      "İzlenen ikinci başlık: Borsa İstanbul'da Para Çıkışı Olan Hisseler (2 Aralık 2026)."
+      "Dünkü/son kapanış referansı: BIST 100 11118.44 (+%0.10).",
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 50.8845 (+%0.04) · Gram Altın 6037.89 TL (+%0.35).",
+      "Güncel seansta öne çıkan ilk hareketler: LYDYE (+%10.00), GZNMI (+%9.99), PRKAB (+%9.98).",
+      "Bugünün sıcak gündemi: Altın fiyatlarına ABD etkisi: Yükselişe geçti.",
+      "İzlenen ikinci başlık: Borsa İstanbul: TATGD hissesinde devre kesici uygulandı."
     ],
     "ai_generated": false
   },
@@ -84,15 +84,15 @@
     "type": "evening",
     "date": "03.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 11107.58 (-%0.30)",
-    "headline": "Bugün 155 yükselen / 454 düşenle kapandı — yarın izlenecek kritik başlıklar (03.12.2026)",
-    "notification_body": "BIST 100 11107.58 (-%0.30). 625 ana BIST hissesinden 454 tanesi düşüşte, 155 tanesi yükselişte kapattı.",
+    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 11118.44 (+%0.10)",
+    "headline": "Bugün 382 yükselen / 189 düşenle kapandı — yarın izlenecek kritik başlıklar (03.12.2026)",
+    "notification_body": "BIST 100 11118.44 (+%0.10). 625 ana BIST hissesinden 189 tanesi düşüşte, 382 tanesi yükselişte kapattı.",
     "bullets": [
-      "Bugünün kapanış tablosu: BIST 100 11107.58 (-%0.30); taranan 625 BIST hissesinden 155 hisse artıda, 454 hisse ekside kapattı.",
-      "Günün öne çıkanları — Yükselenler: HEDEF (+%10.00), ARENA (+%9.99) | Baskı görenler: VKING (-%10.00), ISBIR (-%9.98).",
+      "Bugünün kapanış tablosu: BIST 100 11118.44 (+%0.10); taranan 625 BIST hissesinden 382 hisse artıda, 189 hisse ekside kapattı.",
+      "Günün öne çıkanları — Yükselenler: LYDYE (+%10.00), GZNMI (+%9.99) | Baskı görenler: GUNDG (-%9.96), TRHOL (-%9.95).",
       "Bugün takip edilecek kritik veri: TÜİK Kasım Enflasyonu (TÜFE).",
-      "Yarına taşınan başlık: Borsa günü düşüşle tamamladı.",
-      "Yarına taşınan başlık: SPK'dan kritik uyarı: Fon soruşturması bahanesiyle tuzak kuruyorlar."
+      "Yarına taşınan başlık: Borsa bugün kaç puan? 3 Aralık 2026 BIST 100 verileri.",
+      "Yarına taşınan başlık: Orta Doğu gerilimi ve Fed beklentileri küresel piyasaları şekillendiriyor."
     ],
     "ai_generated": false
   }
