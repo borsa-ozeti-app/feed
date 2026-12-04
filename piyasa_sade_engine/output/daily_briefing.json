@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T22:25:34.753391+00:00",
-  "istanbul_time": "04.12.2026 01:25",
+  "generated_at": "2026-12-04T06:23:34.242308+00:00",
+  "istanbul_time": "04.12.2026 09:23",
   "date": "04.12.2026",
-  "market_status": "closed",
-  "active_mode": "evening",
+  "market_status": "pre_market",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 146,
@@ -19,7 +19,7 @@
       "price": 10888.2,
       "previous_close": 11107.58,
       "change_percent": -1.98,
-      "as_of": "2026-12-03T22:25:33.215889+00:00"
+      "as_of": "2026-12-04T06:23:32.874714+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,39 +27,39 @@
       "price": 13665.19,
       "previous_close": 13960.45,
       "change_percent": -2.11,
-      "as_of": "2026-12-03T22:25:33.215889+00:00"
+      "as_of": "2026-12-04T06:23:32.874714+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 50.7846,
-      "previous_close": 50.8627,
-      "change_percent": -0.15,
-      "as_of": "2026-12-03T22:25:33.215889+00:00"
+      "price": 50.9784,
+      "previous_close": 50.9235,
+      "change_percent": 0.11,
+      "as_of": "2026-12-04T06:23:32.874714+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1496,
-      "previous_close": 55.1337,
-      "change_percent": 0.03,
-      "as_of": "2026-12-03T22:25:33.215889+00:00"
+      "price": 55.1787,
+      "previous_close": 55.1503,
+      "change_percent": 0.05,
+      "as_of": "2026-12-04T06:23:32.874714+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3758.8,
-      "previous_close": 3679.5,
-      "change_percent": 2.16,
-      "as_of": "2026-12-03T22:25:33.215889+00:00"
+      "price": 3672.1,
+      "previous_close": 3770.9,
+      "change_percent": -2.62,
+      "as_of": "2026-12-04T06:23:32.874714+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6137.23,
-      "previous_close": 6016.99,
-      "change_percent": 2.0,
-      "as_of": "2026-12-03T22:25:33.215889+00:00"
+      "price": 6018.55,
+      "previous_close": 6173.83,
+      "change_percent": -2.52,
+      "as_of": "2026-12-04T06:23:32.874714+00:00"
     }
   },
   "morning": {
@@ -69,13 +69,13 @@
     "ready_at_tr": "09:30",
     "title": "☀️ Dünün Özeti & Bugünün Verileri • 04.12.2026",
     "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (04.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10888.2 (-%1.98). Bugünün güncel döviz ve altın verileri: Dolar/TL 50.7846 (-%0.15) · Gram Altın 6137.23 TL (+%2.00).",
+    "notification_body": "Son kapanış: BIST 100 10888.2 (-%1.98). Bugünün güncel döviz ve altın verileri: Dolar/TL 50.9784 (+%0.11) · Gram Altın 6018.55 TL (-%2.52).",
     "bullets": [
       "Dünkü/son kapanış referansı: BIST 100 10888.2 (-%1.98).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 50.7846 (-%0.15) · Gram Altın 6137.23 TL (+%2.00).",
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 50.9784 (+%0.11) · Gram Altın 6018.55 TL (-%2.52).",
       "Güncel seansta öne çıkan ilk hareketler: LYDYE (+%10.00), PRKAB (+%9.98), ANELE (+%9.98).",
-      "Bugünün sıcak gündemi: Küresel Piyasalar: Wall Street’te YZ rallisi, Hürmüz’de petrol krizi, altında satış baskısı.",
-      "İzlenen ikinci başlık: HSBC Borsa İstanbul 3 Aralık Takas İşlemleri Ve Analizi."
+      "Bugünün sıcak gündemi: Son dakika: Gram altın için 6.181 TL'den sert dönüş: Fed için son kritik sınav bugün saat 16.30'da.",
+      "İzlenen ikinci başlık: Altın yeniden yükselişte: Gram fiyatı 6 bin TL’yi aştı."
     ],
     "ai_generated": false
   },
@@ -91,8 +91,8 @@
       "Bugünün kapanış tablosu: BIST 100 10888.2 (-%1.98); taranan 625 BIST hissesinden 146 hisse artıda, 458 hisse ekside kapattı.",
       "Günün öne çıkanları — Yükselenler: LYDYE (+%10.00), PRKAB (+%9.98) | Baskı görenler: GUNDG (-%9.96), SMART (-%9.96).",
       "Yarın ve yaklaşan takvim: TCMB PPK Faiz Kararı (6 gün kaldı, 10.12.2026) piyasanın ana odağında.",
-      "Yarına taşınan başlık: Ak Yatırım'dan Sert Düşüşe Rağmen 2,37 Milyar TL'lik Alım.",
-      "Yarına taşınan başlık: Altın 6 bin lirayı aştı: Altının yönünü bu üç tarih belirleyecek."
+      "Yarına taşınan başlık: Gram altın güne nasıl başladı? – 4 Aralık 2026.",
+      "Yarına taşınan başlık: Altın iki haftanın zirvesinden geri döndü."
     ],
     "ai_generated": false
   }
