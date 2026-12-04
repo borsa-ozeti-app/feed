@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T19:54:22.287460+00:00",
-  "istanbul_time": "04.12.2026 22:54",
-  "date": "04.12.2026",
-  "market_status": "closed",
+  "generated_at": "2026-12-04T21:12:01.658809+00:00",
+  "istanbul_time": "05.12.2026 00:12",
+  "date": "05.12.2026",
+  "market_status": "weekend",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
@@ -19,7 +19,7 @@
       "price": 10922.46,
       "previous_close": 10888.2,
       "change_percent": 0.31,
-      "as_of": "2026-12-04T19:54:20.936161+00:00"
+      "as_of": "2026-12-04T21:12:00.059669+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,52 +27,52 @@
       "price": 13719.64,
       "previous_close": 13665.19,
       "change_percent": 0.4,
-      "as_of": "2026-12-04T19:54:20.936161+00:00"
+      "as_of": "2026-12-04T21:12:00.059669+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 50.9846,
+      "price": 50.9858,
       "previous_close": 50.9235,
       "change_percent": 0.12,
-      "as_of": "2026-12-04T19:54:20.936161+00:00"
+      "as_of": "2026-12-04T21:12:00.059669+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2494,
+      "price": 55.2448,
       "previous_close": 55.1503,
-      "change_percent": 0.18,
-      "as_of": "2026-12-04T19:54:20.936161+00:00"
+      "change_percent": 0.17,
+      "as_of": "2026-12-04T21:12:00.059669+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3806.3,
+      "price": 3809.0,
       "previous_close": 3770.9,
-      "change_percent": 0.94,
-      "as_of": "2026-12-04T19:54:20.936161+00:00"
+      "change_percent": 1.01,
+      "as_of": "2026-12-04T21:12:00.059669+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6239.26,
+      "price": 6243.83,
       "previous_close": 6173.83,
-      "change_percent": 1.06,
-      "as_of": "2026-12-04T19:54:20.936161+00:00"
+      "change_percent": 1.13,
+      "as_of": "2026-12-04T21:12:00.059669+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-04",
+    "id": "morning-2026-12-05",
     "type": "morning",
-    "date": "04.12.2026",
-    "ready_at_tr": "09:30",
-    "title": "☀️ Dünün Özeti & Bugünün Verileri • 04.12.2026",
-    "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (04.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10922.46 (+%0.31). Bugünün güncel döviz ve altın verileri: Dolar/TL 50.9846 (+%0.12) · Gram Altın 6239.26 TL (+%1.06).",
+    "date": "05.12.2026",
+    "ready_at_tr": "kapali",
+    "title": "📅 Hafta Sonu · Dünün Özeti & Güncel Kur (05.12.2026)",
+    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son kapanış ve güncel döviz/altın (05.12.2026)",
+    "notification_body": "Son kapanış: BIST 100 10922.46 (+%0.31). Bugünün güncel döviz ve altın verileri: Dolar/TL 50.9858 (+%0.12) · Gram Altın 6243.83 TL (+%1.13).",
     "bullets": [
       "Dünkü/son kapanış referansı: BIST 100 10922.46 (+%0.31).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 50.9846 (+%0.12) · Gram Altın 6239.26 TL (+%1.06).",
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 50.9858 (+%0.12) · Gram Altın 6243.83 TL (+%1.13).",
       "Güncel seansta öne çıkan ilk hareketler: MAKTK (+%10.00), INTEK (+%10.00), ACSEL (+%10.00).",
       "Bugünün sıcak gündemi: Ekonomist Sertaç Ekeke'den 2027 tahminleri: Dolar, altın ve borsada hangi seviyeleri bekliyor?.",
       "İzlenen ikinci başlık: Borsa İstanbul'da 26 Şirketten Pay Geri Alım Hamlesi."
@@ -80,17 +80,17 @@
     "ai_generated": false
   },
   "evening": {
-    "id": "evening-2026-12-04",
+    "id": "evening-2026-12-05",
     "type": "evening",
-    "date": "04.12.2026",
-    "ready_at_tr": "18:25",
-    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 10922.46 (+%0.31)",
-    "headline": "Bugün 188 yükselen / 397 düşenle kapandı — yarın izlenecek kritik başlıklar (04.12.2026)",
+    "date": "05.12.2026",
+    "ready_at_tr": "kapali",
+    "title": "🌙 Hafta Sonu · Yeni Hafta Beklentileri (05.12.2026)",
+    "headline": "Son seans kapanışı (188 yükselen, 397 düşen) ve açılış öncesi takip edilecekler",
     "notification_body": "BIST 100 10922.46 (+%0.31). 625 ana BIST hissesinden 397 tanesi düşüşte, 188 tanesi yükselişte kapattı.",
     "bullets": [
-      "Bugünün kapanış tablosu: BIST 100 10922.46 (+%0.31); taranan 625 BIST hissesinden 188 hisse artıda, 397 hisse ekside kapattı.",
+      "Son işlem günü kapanışı: BIST 100 10922.46 (+%0.31); 625 BIST hissesinden 188 hisse artıda, 397 hisse ekside yer aldı.",
       "Günün öne çıkanları — Yükselenler: MAKTK (+%10.00), INTEK (+%10.00) | Baskı görenler: GUNDG (-%10.00), DUNYH (-%9.99).",
-      "Yarın ve yaklaşan takvim: TCMB PPK Faiz Kararı (6 gün kaldı, 10.12.2026) piyasanın ana odağında.",
+      "Yarın ve yaklaşan takvim: TCMB PPK Faiz Kararı (5 gün kaldı, 10.12.2026) piyasanın ana odağında.",
       "Yarına taşınan başlık: Borsa İstanbul günü yükselişle tamamladı.",
       "Yarına taşınan başlık: TCMB Kasım enflasyonunda gıda etkisine dikkat çekti."
     ],
