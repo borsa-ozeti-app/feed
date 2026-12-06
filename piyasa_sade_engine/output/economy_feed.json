@@ -1,18 +1,45 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T16:07:46.189122+00:00",
+  "generated_at": "2026-12-06T17:09:18.650377+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
+    {
+      "id": "cluster-15ac1521fd32",
+      "headline": "Trump'tan Fed'e faiz baskısı: Büyük bir indirime ihtiyacımız var",
+      "category": "Küresel",
+      "is_breaking": false,
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "İstanbul Ticaret Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd3o0QWJQRU9ORExhaEM2Tllsano5MlFGSWw3djJsU0ZwdFMtUHgzY3N1Y2lMRktZS3NXUm9INVFPajJ5WGFvVWpIU2x4TTNYWVZMZ0padlFac0VhZ3k0dkFTRWZUazY0S2l5N01jT3BfZXdqRnV2Z01wMlB2SlVacTBaallpazBDSE44em9Qdl8zX1czWEo4Z0g0RldBQQ?oc=5"
+        },
+        {
+          "name": "Paratic Haber",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeFR4YWk2bEM1YUdHU01yMEVwSWtZTDdtek5YTl82cDc5c2tNYjFhbHg5WFhOdThhdnhrWlIzRzgyVXczT1pENi10MktCZlp0S0tod1B5QXkyc2R0d1NDVUUwSnlOSWNmM2NFR2Nmc0p4NEt5U2drNGkwa2tXNlJ3TldkRVUwakdScEpR?oc=5"
+        }
+      ],
+      "published_at": "2026-12-06T16:51:51+00:00",
+      "bullets": [
+        "2 farklı ekonomi kaynağında öne çıkan başlık.",
+        "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
+      ],
+      "ai_synthesized": false
+    },
     {
       "id": "cluster-bf018642fd48",
       "headline": "Fed’in faiz artırımı piyasaları nasıl etkiler? Brooks açıkladı",
       "category": "Makro & TCMB",
       "is_breaking": false,
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         {
           "name": "Paratic Haber",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaDYybm9XZ2VHUmw1a2s4aDNXbi1RMkFicDVsRzlzdGVoOGo3VDdZNUV2UFNGXzRDLWhzNEp4VVIxZFdiS0k2SUdXa1dxbkdXY280TWg5cU5vQkRKdFV2TkM1LXJUMzYxTlc1bUxJOVc2UFFCOW5kSkVPTnMzT2FXRzF4d0x4Zlkw?oc=5"
+        },
+        {
+          "name": "Foreks.com",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSjJKTURRUkVGZFVKaXR0c1B3aVZhQTZNUFhVUy1OU2Y0ZlhwbF9UZDZuSnFlSnRuR2l0VXp5WmtRNHRmTS1TUTBCMklTaFVUcV85NlI4RW02RG5JODlJX1JBdkt5OHI5UFFjbjc2Zk9kS1Flb3cyS3V1YlBiM3p1MmpscGdPZE5IbXktNkJKSU0yczlyaUZvVEFGN3J2Y3NvMHg3MnJkTk90aG9VQUktUEo0Mjlxa29pM1ZVWTVSVndld1RQLUxGcnR1cHhDcUNYWGtMWldJdGZqNE0?oc=5"
         },
         {
           "name": "Haber 7",
@@ -21,7 +48,7 @@
       ],
       "published_at": "2026-12-06T16:04:08+00:00",
       "bullets": [
-        "2 farklı ekonomi kaynağında öne çıkan başlık.",
+        "3 farklı ekonomi kaynağında öne çıkan başlık.",
         "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
       ],
       "ai_synthesized": false
@@ -54,6 +81,25 @@
       "ai_synthesized": false
     },
     {
+      "id": "cluster-e51ffd8720d0",
+      "headline": "KAP Radarı",
+      "category": "Borsa & KAP",
+      "is_breaking": true,
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "Finans Hattı",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqbjkySE5sNEVBY1phNU83QTlzWERYelJtZ1dFdHcyWFZZZVgzcFFJREF6LUZfc2FCWHFFY01mcVl5VDdmSDRrM1NtNA?oc=5"
+        }
+      ],
+      "published_at": "2026-12-06T14:55:54+00:00",
+      "bullets": [
+        "1 farklı ekonomi kaynağında öne çıkan başlık.",
+        "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
+      ],
+      "ai_synthesized": false
+    },
+    {
       "id": "cluster-dd362a17b70d",
       "headline": "Gram Altın 8 Bin TL'yi Görecek mi? Yatırımcılar 9 ve 10 Aralık'a Kilitlendi!",
       "category": "Altın & Döviz",
@@ -79,59 +125,21 @@
         "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
       ],
       "ai_synthesized": false
-    },
-    {
-      "id": "cluster-03b776d85fb3",
-      "headline": "Fon vurgunu eleştirisi: İmamoğlu enflasyon, faiz ve asgari ücret dosyasını sertleştirdi",
-      "category": "Makro & TCMB",
-      "is_breaking": false,
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "etvturkiye.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN0ItczRLRVo4MFlZT296N25GNFFORXVrSFJSWDE5WUNsZlphOTJLeDdqTVl3QUV3eEl1bm5uMWVIb2VTOS1vVmVLeVU5Z3BaWTBISDNYY21hUDAyRHhVbGI3MGh2bk1DRVY4STZtcHducjJJVDFYUHBrcW95OFEzV29KS2J5VDh5X21OWHlqNXFSc3BzX2JqMnhBWlhRMTJKd3JFMkVHS3Z3YjR3RTBRV0lGQi0?oc=5"
-        },
-        {
-          "name": "Serbestiyet",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa29FNU03S1M0UkhGc2gwNHVFZ1pQTGtXeThPdzlDcG83bDIzb2ZZa3hfbWNEQUtPOUp0M29wZXhTa0NRNUVhUVRBZTlwWlV5d3JXaTJ4bXpSNzVqVHNWeS1Ca19RSWw3YWNZYUswQU5iNFl5Q1h1LUJIWUZVNW9pTFFpLVlOY0dmdVQ3b05uREM0SEVXVlJNMDdEM0JpRlI2MEsteXI2ZFNHd0o0ckEzMGFxSTNiVy1oLWE3Wm9vV29oOUFIXzRMcXM2RkctM01DXzZJ?oc=5"
-        }
-      ],
-      "published_at": "2026-12-05T21:00:00+00:00",
-      "bullets": [
-        "2 farklı ekonomi kaynağında öne çıkan başlık.",
-        "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
-      ],
-      "ai_synthesized": false
-    },
-    {
-      "id": "cluster-019e4a0b7330",
-      "headline": "Küresel piyasalarda kritik hafta: Fed ve TCMB faiz kararlarını açıklayacak",
-      "category": "Küresel",
-      "is_breaking": false,
-      "source_count": 3,
-      "sources": [
-        {
-          "name": "Borsa Gundem",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQTluNmlwTjc5QXNBQ3FGeFI5MmR3bUNMUUxpZlZqVUFrOVpocmY1UVMwLUJDNTQtY1NmYm5kU3lFaFNlQVMweHVNWU9STGFwbU5LTmtkS1ZONVRFWWJVSk5sVXRKQm9teURleHM3MHBvTjlRRDlmbHc3NUNNVW02QnN5ZnB5clFHWUdlMlNrcFpqb1M0cG9ab29SeEZHSl9ZY1FQVURWNA?oc=5"
-        },
-        {
-          "name": "İstanbul Ticaret Gazetesi",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWZUMFZfcE9MRmRKTWpZcFJzNGdEQ2FUY29IMldfZUQwU0ZJLW05ZG12Nkt5S0I4dkVxNUpzMnlYb3F4djh1MFhqc0JTdWZwVUZIWUpscjZENk92S3laaHNEYkQ3b3gzenVqMTBFVVk1eWxQY0s3RWxfNFNqbnhUY09CSmRHLWZnRHhzNUFEbmF3cnowakdjSVAxOTg0SlRta1ZJUm43bWZUVm82cmVjZGo4dw?oc=5"
-        },
-        {
-          "name": "TRT Haber",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFRuZTlFSWZVNjVUbUlEZnBVZzg2Nk9HajVrQ0d0SkZLR3pWZVY4Ql9Rc2lZdWJxMm54SHo2dHJWS3E3Zm53WFZyTzZwSjBTcVg0dUV0VkNPWGdFS1Z2M0F5eTlWdVdZTXVwM2tZVFlYTTBTUlZSajhqZ0Q5d1h3RG1UT2NLWllGc0loOTRUTV9GMHVRNjE2SzR4VXhjdTA?oc=5"
-        }
-      ],
-      "published_at": "2026-12-05T15:16:00+00:00",
-      "bullets": [
-        "3 farklı ekonomi kaynağında öne çıkan başlık.",
-        "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
-      ],
-      "ai_synthesized": false
     }
   ],
   "articles": [
+    {
+      "id": "15ac1521fd32",
+      "title": "Trump'tan Fed'e faiz baskısı: Büyük bir indirime ihtiyacımız var",
+      "source": "İstanbul Ticaret Gazetesi",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd3o0QWJQRU9ORExhaEM2Tllsano5MlFGSWw3djJsU0ZwdFMtUHgzY3N1Y2lMRktZS3NXUm9INVFPajJ5WGFvVWpIU2x4TTNYWVZMZ0padlFac0VhZ3k0dkFTRWZUazY0S2l5N01jT3BfZXdqRnV2Z01wMlB2SlVacTBaallpazBDSE44em9Qdl8zX1czWEo4Z0g0RldBQQ?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-06T16:51:51+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": []
+    },
     {
       "id": "bf018642fd48",
       "title": "Fed’in faiz artırımı piyasaları nasıl etkiler? Brooks açıkladı",
@@ -154,6 +162,30 @@
       "published_at": "2026-12-06T15:52:36+00:00",
       "is_breaking": false,
       "impact_level": "medium",
+      "related_tickers": []
+    },
+    {
+      "id": "636b8143fdde",
+      "title": "Türkiye, Pakistan'da dün meydana gelen terör saldırısını en güçlü biçimde kınadı",
+      "source": "Yeni Çağrı Gazetesi",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzhReTlDWkFDa2t4c1dBdkVBM0NNYnVNQURzZ1Q2VEdBX1dFbkozUDhDdXZKRnIwVm9pVUV0LVR2Q0Z1VGhxbmZZLXp5d1pMTmdEcDBGLUw2bVZfY1kxTlY4MW9KQUhLX3hwTEpFRS02a0hMN0lXeV9GSW9rRXI3M1FjTlhGWnlBaDVZWmRubUtoajVzamZhWXhaLTFicDRBeFdYQjFqc0dVQmxy0gGsAUFVX3lxTE1HOFF5OUNaQUNra3hzV0F2RUEzQ01idU1BRHNnVDZUR0FfV0VuSjNQOEN1dkpGcjBWb2lVRXQtVHZDRnVUaHFuZlktenl3WkxOZ0RwMEYtTDZtVl9jWTFOVjgxb0pBSEtfeHBMSkVFLTZrSEw3SVd5X0ZJb2tFcjczUWNOWEZaeUFoNVlaZG5tS2hqNXNqZmFZeFotMWJwNEF4V1hCMWpzR1VCbHI?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-06T15:20:00+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": []
+    },
+    {
+      "id": "e51ffd8720d0",
+      "title": "KAP Radarı",
+      "source": "Finans Hattı",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqbjkySE5sNEVBY1phNU83QTlzWERYelJtZ1dFdHcyWFZZZVgzcFFJREF6LUZfc2FCWHFFY01mcVl5VDdmSDRrM1NtNA?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-06T14:55:54+00:00",
+      "is_breaking": true,
+      "impact_level": "high",
       "related_tickers": []
     },
     {
@@ -202,6 +234,18 @@
       "published_at": "2026-12-06T12:55:05+00:00",
       "is_breaking": false,
       "impact_level": "normal",
+      "related_tickers": []
+    },
+    {
+      "id": "b22c86afc282",
+      "title": "Japonya Merkez Bankası faiz artırımı planını hükümete bildirdi",
+      "source": "Foreks.com",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSjJKTURRUkVGZFVKaXR0c1B3aVZhQTZNUFhVUy1OU2Y0ZlhwbF9UZDZuSnFlSnRuR2l0VXp5WmtRNHRmTS1TUTBCMklTaFVUcV85NlI4RW02RG5JODlJX1JBdkt5OHI5UFFjbjc2Zk9kS1Flb3cyS3V1YlBiM3p1MmpscGdPZE5IbXktNkJKSU0yczlyaUZvVEFGN3J2Y3NvMHg3MnJkTk90aG9VQUktUEo0Mjlxa29pM1ZVWTVSVndld1RQLUxGcnR1cHhDcUNYWGtMWldJdGZqNE0?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-06T12:51:38+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
       "related_tickers": []
     },
     {
@@ -409,6 +453,18 @@
       "related_tickers": []
     },
     {
+      "id": "b809011b2013",
+      "title": "İmamoğlu Financial Times'a yazdı: \"Diplomam üç haftada iptal edildi, fon vurgunu için 19 ay beklendi\"",
+      "source": "Serbestiyet",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRkpKSW4yWkJ6aVQ2c2dZZEtDSlQxRlQwR3lxMjZNOHBlZXBkeU5zMVYyV1R1cG1RTTNiME9ybnUwR1c0eENBbGU2N190WTI2N1daQjlzRG5DS1Y2eUM2MEhZWENIbmNKOXVkLWVOZFpCdnU0NEhhM01zNU40cUNpSDZnLTZvSkRDRVlyNGVVMEhtTjVMZHdqUXFyaHlaUDk3ZUV6REJ5YVNrejY5UzVsZTQ3YVpfLWtFczRaYjd4ck5LZGdCaGNGU25xell3MmliX2dz?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-05T19:59:06+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": []
+    },
+    {
       "id": "c2b7d1e44db1",
       "title": "İstanbul'da yarından itibaren soğuk hava ve kar yağışı etkili olacak",
       "source": "Yeni Çağrı Gazetesi",
@@ -428,18 +484,6 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQTluNmlwTjc5QXNBQ3FGeFI5MmR3bUNMUUxpZlZqVUFrOVpocmY1UVMwLUJDNTQtY1NmYm5kU3lFaFNlQVMweHVNWU9STGFwbU5LTmtkS1ZONVRFWWJVSk5sVXRKQm9teURleHM3MHBvTjlRRDlmbHc3NUNNVW02QnN5ZnB5clFHWUdlMlNrcFpqb1M0cG9ab29SeEZHSl9ZY1FQVURWNA?oc=5",
       "category": "Küresel",
       "published_at": "2026-12-05T15:16:00+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "a051d6cc05f0",
-      "title": "Piyasalarda gözler faiz kararlarına çevrildi: Fed ve Merkez Bankası ne yapacak?",
-      "source": "İstanbul Ticaret Gazetesi",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWZUMFZfcE9MRmRKTWpZcFJzNGdEQ2FUY29IMldfZUQwU0ZJLW05ZG12Nkt5S0I4dkVxNUpzMnlYb3F4djh1MFhqc0JTdWZwVUZIWUpscjZENk92S3laaHNEYkQ3b3gzenVqMTBFVVk1eWxQY0s3RWxfNFNqbnhUY09CSmRHLWZnRHhzNUFEbmF3cnowakdjSVAxOTg0SlRta1ZJUm43bWZUVm82cmVjZGo4dw?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-05T14:18:14+00:00",
       "is_breaking": false,
       "impact_level": "high",
       "related_tickers": []
@@ -529,6 +573,18 @@
       "related_tickers": []
     },
     {
+      "id": "7f51bf8f8cb2",
+      "title": "Nihat Zeybekci’den Tera Portföy açıklaması: Yatırdığı 260 milyon liranın 4 milyonunu geri alabildi",
+      "source": "Gazete Oksijen",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ0RwdFlMSll3U0NreEVPRkhHMWNBOUNvRkdZVzJxNmQ0WnNCQ1NWT0kyZHR1bDJxZF9mbUdBRElvU3NNR25Pbzc2RjA0bmJtSUFfVzdYRmNvV3dtOG8zZWZRNmtvN09UZUZBSFFscUYwamloUmxJdEZmV1F1QUhhQlEzTm5zcmZNR0FFT3RybHlzWjNicGVSUUlYZGtoZEs0X2JCLVFlbGk3OEtBbENtaXFBQmFxQWd1NnhsdEFNZnNBcWdzTnlvcURoZmwySDhKZmxF?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-04T18:40:00+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": []
+    },
+    {
       "id": "62c1e38c737b",
       "title": "Merkez bankalarının faiz rotası değişiyor! Piyasaları ne bekliyor?",
       "source": "Haber 7",
@@ -536,42 +592,6 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLWo5ajNoTzZhaG9hQ196b19TZzF2cEg2SWtwdGZCbHVkY2FRWXBLbEl5eU0zVHhPdTFpaDczTmJjMXRMSFhqTGZYOEE1ZS1aeWY1RzhXNjA5TEdhdzBfZS1RSUxDSFJmZlhCLXQyNnZyc2c1OUhCS2FTaThaVVJWdFU4dmVZeGlrSUJoNEQ0SUhkMVdvRVE3RFp0azRPUEs2VTVfcXlsNDRvNTl3Z3lHQkZRb9IBtgFBVV95cUxPem9rTFkxM0VYMDBsUzhCTFlTRGIzdUs4a3pHLXc1Q05LWUhVc2xjZ0tJTEpYVEEtcXZVYkczTGwteF82V3I5T0xSRmV5UklzNHV5d3hiQnVpUTN1a0tlMmV1bE9md0NFRElrVzlMbE1HLXVXVzNFTXhQdjRuVVZVcThpQUxjMVNLRjIxMV9yNkRSaUd1V3JRYWRwWm5aT3pVaTg5NW1qaFpiUGFkbXpJLWhoRHQzUQ?oc=5",
       "category": "Küresel",
       "published_at": "2026-12-04T18:39:12+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "b086f8ad5a8a",
-      "title": "TCMB Kasım enflasyonunda gıda etkisine dikkat çekti",
-      "source": "Paratic Haber",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9heGtacnJmXzF2dzNRQV9reDdmbmZzTFJNb1dQV0JvWFBBNWdzM3ZyUnNnaGhiRWdkRVdzZ3hWekhfczJiSDNRb3FYNkdnQUdQanIyNWMwNWJzLVlSdGJEbG9VZDNKT29kY1ZkNG1MWEtvM1BlS3NxUlhMLWM?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-04T16:42:45+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "9e578cf67327",
-      "title": "Fon mağduru AKP’li Nihat Zeybekci: ”260 milyon liranın yüzde 2’sinden azını geri aldık”",
-      "source": "TR724",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUmxiemgwVHVCcFVDWDJJT1E0U1V6YXFVczJFQnZFOUhiYjBBYnpUMGRUUHdSVEJFdHVwcnNBbzgxZVFiY01lekdMS2R6a3FkU09Jb1VnbUtHM0lEVXpaTXY4WFItdDFzSDVaOE9xb2dUTXhsLWsxMHhtdGhaNFBua3hMYnRLMEllcFhtQmUzNnpWOC1BdlJxcFVad1hYeVpsMFVPeFZIUnE?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-04T16:22:39+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "9b5fa13a54f5",
-      "title": "İmamoğlu Financial Times'a yazdı: \"Diplomam üç haftada iptal edildi, fon vurgunu için 19 ay beklendi\"",
-      "source": "Serbestiyet",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa29FNU03S1M0UkhGc2gwNHVFZ1pQTGtXeThPdzlDcG83bDIzb2ZZa3hfbWNEQUtPOUp0M29wZXhTa0NRNUVhUVRBZTlwWlV5d3JXaTJ4bXpSNzVqVHNWeS1Ca19RSWw3YWNZYUswQU5iNFl5Q1h1LUJIWUZVNW9pTFFpLVlOY0dmdVQ3b05uREM0SEVXVlJNMDdEM0JpRlI2MEsteXI2ZFNHd0o0ckEzMGFxSTNiVy1oLWE3Wm9vV29oOUFIXzRMcXM2RkctM01DXzZJ?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-04T09:40:00+00:00",
       "is_breaking": false,
       "impact_level": "normal",
       "related_tickers": []
@@ -587,31 +607,22 @@
       "is_breaking": false,
       "impact_level": "normal",
       "related_tickers": []
-    },
-    {
-      "id": "652c69360e2e",
-      "title": "EPDK, 2027 petrol ve LPG piyasası gelir payı bedellerini belirledi",
-      "source": "Anadolu Ajansı",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbHRoN1djLW1mVDJjSGtRamNUYXg3MENoNm1icUZWeDRSRjZBTnpBRlZ0cmp6bW9MRDdrZmZON1JWVnZaYlJYOVNxSFplalRESk9zY0d0YVNvQXVtX0otRDhnWjUxUThGVlpPVXJOd1ZvdG90Z21yNDNoWjFvS0FVR2pabHFiQ01CN1otYzdQMG1wNGpYRWFzZC16VnBfMWNhVVlhOXhmbUN4Yk04SEplVDZFeU52SWlUWmfSAcIBQVVfeXFMTlpmeHZoY2VGS2JCci10NkZCdWtkWmpJOGNwVUI5U3ViTUs1ZlB0bzhJTGNOTGJDT1JIdzltWEJGQXhoX3ZLaHdWejZYX1VpLWk2STFjVnAwNkxZaVE3bldZVTVUN1VvYTBNUENick9RcUVieXBvUnFIaE1yOFhGZ0VUWnBoMXktbHJRVGhJWi1IbTBRc05DLWxRaHNXSVRwYlZ5Z2Y5ek5vSUJvMEJjTWN0cDBzZTc0T083aVNqVXJVdmc?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-04T07:23:16+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "b5eb42cfca79",
-      "title": "Tera’da 250 milyon lirası kalan AKP’li dava açacak: Vurguna hepsi seyirci kalmış- Evrensel",
-      "source": "Evrensel",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPQm9BYWp6YzR1N05BNGh0WlUxb1gyaTRMZ214Uy1ROE5DRGhENWl5d2xiUDI5SWNHNnREU0FBa2RXSzN2U2tiWnZvT1VkWmRjRGs1bXVTLVFNbGVEZ2o1OGhhYmo1LUdjSlVlTURWZDVYeWRXX2cyVUVET2VyUW1vcmx2ZWxXc05ZbXl4cGxOal9HaUdmTmVIQm45QklRckFKaXFOOWtFUE5Lc0pmdzhDenRUa1ZaamVnWTNaRVRuenFkMHRXR1N6bXRkaDdlUGVqQkppaE1GZFl2UkdscXAwOXVFaEhSSTE1X05uZGltaGJGYVJ4T09jdFVObHBhM3BzSnBOOWtnN1JOWDAzN3g4?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-04T06:45:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": []
     }
   ],
-  "notification_candidates": []
+  "notification_candidates": [
+    {
+      "id": "e51ffd8720d0",
+      "notification_key": "f01a81496be7",
+      "title": "Borsa & KAP • Finans Hattı",
+      "headline": "KAP Radarı",
+      "body": "KAP Radarı",
+      "source": "Finans Hattı",
+      "category": "Borsa & KAP",
+      "ai_summary": "",
+      "impact_level": "high",
+      "related_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqbjkySE5sNEVBY1phNU83QTlzWERYelJtZ1dFdHcyWFZZZVgzcFFJREF6LUZfc2FCWHFFY01mcVl5VDdmSDRrM1NtNA?oc=5",
+      "published_at": "2026-12-06T14:55:54+00:00"
+    }
+  ]
 }
