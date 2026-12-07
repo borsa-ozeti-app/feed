@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T21:09:49.550178+00:00",
-  "istanbul_time": "07.12.2026 00:09",
+  "generated_at": "2026-12-07T06:40:47.591954+00:00",
+  "istanbul_time": "07.12.2026 09:40",
   "date": "07.12.2026",
-  "market_status": "closed",
-  "active_mode": "evening",
+  "market_status": "pre_market",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 188,
@@ -19,7 +19,7 @@
       "price": 10922.46,
       "previous_close": 10888.2,
       "change_percent": 0.31,
-      "as_of": "2026-12-06T21:09:48.001798+00:00"
+      "as_of": "2026-12-07T06:40:44.122178+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,39 +27,39 @@
       "price": 13719.64,
       "previous_close": 13665.19,
       "change_percent": 0.4,
-      "as_of": "2026-12-06T21:09:48.001798+00:00"
+      "as_of": "2026-12-07T06:40:44.122178+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 50.9679,
-      "previous_close": 50.9235,
-      "change_percent": 0.09,
-      "as_of": "2026-12-06T21:09:48.001798+00:00"
+      "price": 51.0051,
+      "previous_close": 50.9624,
+      "change_percent": 0.08,
+      "as_of": "2026-12-07T06:40:44.122178+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.157,
-      "previous_close": 55.1503,
-      "change_percent": 0.01,
-      "as_of": "2026-12-06T21:09:48.001798+00:00"
+      "price": 55.2152,
+      "previous_close": 55.1637,
+      "change_percent": 0.09,
+      "as_of": "2026-12-07T06:40:44.122178+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3783.3,
+      "price": 3793.7,
       "previous_close": 3783.3,
-      "change_percent": 0.0,
-      "as_of": "2026-12-06T21:09:48.001798+00:00"
+      "change_percent": 0.27,
+      "as_of": "2026-12-07T06:40:44.122178+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6199.53,
-      "previous_close": 6194.13,
-      "change_percent": 0.09,
-      "as_of": "2026-12-06T21:09:48.001798+00:00"
+      "price": 6221.11,
+      "previous_close": 6198.86,
+      "change_percent": 0.36,
+      "as_of": "2026-12-07T06:40:44.122178+00:00"
     }
   },
   "morning": {
@@ -69,13 +69,13 @@
     "ready_at_tr": "09:30",
     "title": "☀️ Dünün Özeti & Bugünün Verileri • 07.12.2026",
     "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (07.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10922.46 (+%0.31). Bugünün güncel döviz ve altın verileri: Dolar/TL 50.9679 (+%0.09) · Gram Altın 6199.53 TL (+%0.09).",
+    "notification_body": "Son kapanış: BIST 100 10922.46 (+%0.31). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0051 (+%0.08) · Gram Altın 6221.11 TL (+%0.36).",
     "bullets": [
       "Dünkü/son kapanış referansı: BIST 100 10922.46 (+%0.31).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 50.9679 (+%0.09) · Gram Altın 6199.53 TL (+%0.09).",
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0051 (+%0.08) · Gram Altın 6221.11 TL (+%0.36).",
       "Güncel seansta öne çıkan ilk hareketler: MAKTK (+%10.00), INTEK (+%10.00), ACSEL (+%10.00).",
-      "Bugünün sıcak gündemi: Kamu yetkisi kullananlara fona girme yasağı gelebilir.",
-      "İzlenen ikinci başlık: Temettü Verecek Şirketler: Aralık 2026 Listesi."
+      "Bugünün sıcak gündemi: SPK'den sermaye piyasalarına yönelik düzenlemeler: Neler değişecek?.",
+      "İzlenen ikinci başlık: SPK'dan sermaye piyasasındaki yeni düzenlemelere ilişkin açıklama."
     ],
     "ai_generated": false
   },
@@ -91,8 +91,8 @@
       "Bugünün kapanış tablosu: BIST 100 10922.46 (+%0.31); taranan 625 BIST hissesinden 188 hisse artıda, 397 hisse ekside kapattı.",
       "Günün öne çıkanları — Yükselenler: MAKTK (+%10.00), INTEK (+%10.00) | Baskı görenler: GUNDG (-%10.00), DUNYH (-%9.99).",
       "Yarın ve yaklaşan takvim: TCMB PPK Faiz Kararı (3 gün kaldı, 10.12.2026) piyasanın ana odağında.",
-      "Yarına taşınan başlık: SPK Başvurusu Yapan Şirketler: 9 Hissede Önemli Gelişmeler.",
-      "Yarına taşınan başlık: THYAO, TUPRS Ve ASTOR'a Yüklü Para Girişi: Borsa Verileri."
+      "Yarına taşınan başlık: SPK'dan sermaye piyasalarında yeni dönem: Borsada nitelikli yatırımcı olmanın bedeli 50 milyon TL'ye çıktı.",
+      "Yarına taşınan başlık: Ali Babacan’dan kritik uyarı: Ekonomide güven sağlanamazsa kriz derinleşir, bedeli çok ağır olur."
     ],
     "ai_generated": false
   }
