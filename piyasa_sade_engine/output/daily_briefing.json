@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T06:40:47.591954+00:00",
-  "istanbul_time": "07.12.2026 09:40",
+  "generated_at": "2026-12-07T08:26:48.287033+00:00",
+  "istanbul_time": "07.12.2026 11:26",
   "date": "07.12.2026",
-  "market_status": "pre_market",
+  "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 188,
-    "decliners": 397,
-    "unchanged": 40,
+    "advancers": 116,
+    "decliners": 487,
+    "unchanged": 22,
     "total": 625
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10922.46,
-      "previous_close": 10888.2,
-      "change_percent": 0.31,
-      "as_of": "2026-12-07T06:40:44.122178+00:00"
+      "price": 10779.16,
+      "previous_close": 10922.46,
+      "change_percent": -1.31,
+      "as_of": "2026-12-07T08:26:44.665608+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13719.64,
-      "previous_close": 13665.19,
-      "change_percent": 0.4,
-      "as_of": "2026-12-07T06:40:44.122178+00:00"
+      "price": 13542.05,
+      "previous_close": 13719.64,
+      "change_percent": -1.29,
+      "as_of": "2026-12-07T08:26:44.665608+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.0051,
+      "price": 50.937,
       "previous_close": 50.9624,
-      "change_percent": 0.08,
-      "as_of": "2026-12-07T06:40:44.122178+00:00"
+      "change_percent": -0.05,
+      "as_of": "2026-12-07T08:26:44.665608+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2152,
+      "price": 55.3819,
       "previous_close": 55.1637,
-      "change_percent": 0.09,
-      "as_of": "2026-12-07T06:40:44.122178+00:00"
+      "change_percent": 0.4,
+      "as_of": "2026-12-07T08:26:44.665608+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3793.7,
+      "price": 3815.2,
       "previous_close": 3783.3,
-      "change_percent": 0.27,
-      "as_of": "2026-12-07T06:40:44.122178+00:00"
+      "change_percent": 0.84,
+      "as_of": "2026-12-07T08:26:44.665608+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6221.11,
+      "price": 6248.01,
       "previous_close": 6198.86,
-      "change_percent": 0.36,
-      "as_of": "2026-12-07T06:40:44.122178+00:00"
+      "change_percent": 0.79,
+      "as_of": "2026-12-07T08:26:44.665608+00:00"
     }
   },
   "morning": {
@@ -69,13 +69,13 @@
     "ready_at_tr": "09:30",
     "title": "☀️ Dünün Özeti & Bugünün Verileri • 07.12.2026",
     "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (07.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10922.46 (+%0.31). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0051 (+%0.08) · Gram Altın 6221.11 TL (+%0.36).",
+    "notification_body": "Son kapanış: BIST 100 10779.16 (-%1.31). Bugünün güncel döviz ve altın verileri: Dolar/TL 50.937 (-%0.05) · Gram Altın 6248.01 TL (+%0.79).",
     "bullets": [
-      "Dünkü/son kapanış referansı: BIST 100 10922.46 (+%0.31).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0051 (+%0.08) · Gram Altın 6221.11 TL (+%0.36).",
-      "Güncel seansta öne çıkan ilk hareketler: MAKTK (+%10.00), INTEK (+%10.00), ACSEL (+%10.00).",
-      "Bugünün sıcak gündemi: SPK'den sermaye piyasalarına yönelik düzenlemeler: Neler değişecek?.",
-      "İzlenen ikinci başlık: SPK'dan sermaye piyasasındaki yeni düzenlemelere ilişkin açıklama."
+      "Dünkü/son kapanış referansı: BIST 100 10779.16 (-%1.31).",
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 50.937 (-%0.05) · Gram Altın 6248.01 TL (+%0.79).",
+      "Güncel seansta öne çıkan ilk hareketler: DSTKF (+%10.00), EPLAS (+%9.98), ANELE (+%9.97).",
+      "Bugünün sıcak gündemi: ABD’de Fed ve enflasyon haftası, küresel piyasalar hangi gelişmeleri izleyecek?.",
+      "İzlenen ikinci başlık: Borsa İstanbul: COSMO hissesinde devre kesici uygulandı."
     ],
     "ai_generated": false
   },
@@ -84,15 +84,15 @@
     "type": "evening",
     "date": "07.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 10922.46 (+%0.31)",
-    "headline": "Bugün 188 yükselen / 397 düşenle kapandı — yarın izlenecek kritik başlıklar (07.12.2026)",
-    "notification_body": "BIST 100 10922.46 (+%0.31). 625 ana BIST hissesinden 397 tanesi düşüşte, 188 tanesi yükselişte kapattı.",
+    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 10779.16 (-%1.31)",
+    "headline": "Bugün 116 yükselen / 487 düşenle kapandı — yarın izlenecek kritik başlıklar (07.12.2026)",
+    "notification_body": "BIST 100 10779.16 (-%1.31). 625 ana BIST hissesinden 487 tanesi düşüşte, 116 tanesi yükselişte kapattı.",
     "bullets": [
-      "Bugünün kapanış tablosu: BIST 100 10922.46 (+%0.31); taranan 625 BIST hissesinden 188 hisse artıda, 397 hisse ekside kapattı.",
-      "Günün öne çıkanları — Yükselenler: MAKTK (+%10.00), INTEK (+%10.00) | Baskı görenler: GUNDG (-%10.00), DUNYH (-%9.99).",
+      "Bugünün kapanış tablosu: BIST 100 10779.16 (-%1.31); taranan 625 BIST hissesinden 116 hisse artıda, 487 hisse ekside kapattı.",
+      "Günün öne çıkanları — Yükselenler: DSTKF (+%10.00), EPLAS (+%9.98) | Baskı görenler: SODSN (-%10.00), TRHOL (-%9.95).",
       "Yarın ve yaklaşan takvim: TCMB PPK Faiz Kararı (3 gün kaldı, 10.12.2026) piyasanın ana odağında.",
-      "Yarına taşınan başlık: SPK'dan sermaye piyasalarında yeni dönem: Borsada nitelikli yatırımcı olmanın bedeli 50 milyon TL'ye çıktı.",
-      "Yarına taşınan başlık: Ali Babacan’dan kritik uyarı: Ekonomide güven sağlanamazsa kriz derinleşir, bedeli çok ağır olur."
+      "Yarına taşınan başlık: SPK, sermaye piyasalarında atılan adımları ve gelecek planlarını duyurdu.",
+      "Yarına taşınan başlık: Altın fiyatları yeni haftaya nasıl başladı? 7 Aralık gram, çeyrek ve Cumhuriyet altını fiyatları."
     ],
     "ai_generated": false
   }
