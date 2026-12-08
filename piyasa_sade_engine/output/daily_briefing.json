@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T21:25:37.581081+00:00",
-  "istanbul_time": "08.12.2026 00:25",
+  "generated_at": "2026-12-08T06:21:15.160307+00:00",
+  "istanbul_time": "08.12.2026 09:21",
   "date": "08.12.2026",
-  "market_status": "closed",
-  "active_mode": "evening",
+  "market_status": "pre_market",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 68,
@@ -19,7 +19,7 @@
       "price": 10692.37,
       "previous_close": 10922.46,
       "change_percent": -2.11,
-      "as_of": "2026-12-07T21:25:35.881095+00:00"
+      "as_of": "2026-12-08T06:21:13.784127+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,39 +27,39 @@
       "price": 13446.83,
       "previous_close": 13719.64,
       "change_percent": -1.99,
-      "as_of": "2026-12-07T21:25:35.881095+00:00"
+      "as_of": "2026-12-08T06:21:13.784127+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.0003,
-      "previous_close": 50.9624,
-      "change_percent": 0.07,
-      "as_of": "2026-12-07T21:25:35.881095+00:00"
+      "price": 51.0421,
+      "previous_close": 51.0189,
+      "change_percent": 0.05,
+      "as_of": "2026-12-08T06:21:13.784127+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.4621,
-      "previous_close": 55.1637,
-      "change_percent": 0.54,
-      "as_of": "2026-12-07T21:25:35.881095+00:00"
+      "price": 55.5258,
+      "previous_close": 55.4009,
+      "change_percent": 0.23,
+      "as_of": "2026-12-08T06:21:13.784127+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3805.2,
-      "previous_close": 3783.3,
-      "change_percent": 0.58,
-      "as_of": "2026-12-07T21:25:35.881095+00:00"
+      "price": 3805.1,
+      "previous_close": 3784.8,
+      "change_percent": 0.54,
+      "as_of": "2026-12-08T06:21:13.784127+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6239.38,
-      "previous_close": 6198.86,
-      "change_percent": 0.65,
-      "as_of": "2026-12-07T21:25:35.881095+00:00"
+      "price": 6244.33,
+      "previous_close": 6208.19,
+      "change_percent": 0.58,
+      "as_of": "2026-12-08T06:21:13.784127+00:00"
     }
   },
   "morning": {
@@ -69,13 +69,13 @@
     "ready_at_tr": "09:30",
     "title": "☀️ Dünün Özeti & Bugünün Verileri • 08.12.2026",
     "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (08.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10692.37 (-%2.11). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0003 (+%0.07) · Gram Altın 6239.38 TL (+%0.65).",
+    "notification_body": "Son kapanış: BIST 100 10692.37 (-%2.11). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0421 (+%0.05) · Gram Altın 6244.33 TL (+%0.58).",
     "bullets": [
       "Dünkü/son kapanış referansı: BIST 100 10692.37 (-%2.11).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0003 (+%0.07) · Gram Altın 6239.38 TL (+%0.65).",
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0421 (+%0.05) · Gram Altın 6244.33 TL (+%0.58).",
       "Güncel seansta öne çıkan ilk hareketler: SARAE (+%9.98), EPLAS (+%9.98), BAHKM (+%9.97).",
-      "Bugünün sıcak gündemi: Fed faiz kararı 9 Aralık’ta: Piyasa artırım bekliyor.",
-      "İzlenen ikinci başlık: BIST 100’de Dikkat Çeken 15 Hissede Özel Emirle İşlem Yapıldı."
+      "Bugünün sıcak gündemi: Gram altın güne nasıl başladı? – 8 Aralık 2026.",
+      "İzlenen ikinci başlık: Küresel piyasalar Fed kararına odaklandı."
     ],
     "ai_generated": false
   },
@@ -91,8 +91,8 @@
       "Bugünün kapanış tablosu: BIST 100 10692.37 (-%2.11); taranan 625 BIST hissesinden 68 hisse artıda, 548 hisse ekside kapattı.",
       "Günün öne çıkanları — Yükselenler: SARAE (+%9.98), EPLAS (+%9.98) | Baskı görenler: SMRTG (-%10.00), SKYLP (-%10.00).",
       "Yarın ve yaklaşan takvim: TCMB PPK Faiz Kararı (2 gün kaldı, 10.12.2026) piyasanın ana odağında.",
-      "Yarına taşınan başlık: BIST 100 Düşerken Para Girişi Olan Hisseler - 7 Aralık.",
-      "Yarına taşınan başlık: Borsa İstanbul’da 26 Şirketten Pay Geri Alım Hamlesi."
+      "Yarına taşınan başlık: Borsa İstanbul Şirket Haberleri (8 Aralık).",
+      "Yarına taşınan başlık: Gram altın için kritik gelişme! Altın fiyatlarının yönü değişecek mi?."
     ],
     "ai_generated": false
   }
