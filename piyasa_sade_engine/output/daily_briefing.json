@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T14:35:37.219011+00:00",
-  "istanbul_time": "08.12.2026 17:35",
+  "generated_at": "2026-12-08T15:45:25.435302+00:00",
+  "istanbul_time": "08.12.2026 18:45",
   "date": "08.12.2026",
-  "market_status": "open",
+  "market_status": "closed",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 287,
-    "decliners": 300,
-    "unchanged": 38,
+    "advancers": 277,
+    "decliners": 316,
+    "unchanged": 32,
     "total": 625
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10645.93,
+      "price": 10665.3,
       "previous_close": 10692.37,
-      "change_percent": -0.43,
-      "as_of": "2026-12-08T14:35:33.121168+00:00"
+      "change_percent": -0.25,
+      "as_of": "2026-12-08T15:45:19.720290+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13381.97,
+      "price": 13414.95,
       "previous_close": 13446.83,
-      "change_percent": -0.48,
-      "as_of": "2026-12-08T14:35:33.121168+00:00"
+      "change_percent": -0.24,
+      "as_of": "2026-12-08T15:45:19.720290+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.0312,
+      "price": 51.0426,
       "previous_close": 51.0189,
-      "change_percent": 0.02,
-      "as_of": "2026-12-08T14:35:33.121168+00:00"
+      "change_percent": 0.05,
+      "as_of": "2026-12-08T15:45:19.720290+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.4869,
+      "price": 55.4432,
       "previous_close": 55.4009,
-      "change_percent": 0.16,
-      "as_of": "2026-12-08T14:35:33.121168+00:00"
+      "change_percent": 0.08,
+      "as_of": "2026-12-08T15:45:19.720290+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3803.5,
+      "price": 3797.9,
       "previous_close": 3784.8,
-      "change_percent": 0.49,
-      "as_of": "2026-12-08T14:35:33.121168+00:00"
+      "change_percent": 0.35,
+      "as_of": "2026-12-08T15:45:19.720290+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6240.37,
+      "price": 6232.57,
       "previous_close": 6208.19,
-      "change_percent": 0.52,
-      "as_of": "2026-12-08T14:35:33.121168+00:00"
+      "change_percent": 0.39,
+      "as_of": "2026-12-08T15:45:19.720290+00:00"
     }
   },
   "morning": {
@@ -69,13 +69,13 @@
     "ready_at_tr": "09:30",
     "title": "☀️ Dünün Özeti & Bugünün Verileri • 08.12.2026",
     "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (08.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10645.93 (-%0.43). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0312 (+%0.02) · Gram Altın 6240.37 TL (+%0.52).",
+    "notification_body": "Son kapanış: BIST 100 10665.3 (-%0.25). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0426 (+%0.05) · Gram Altın 6232.57 TL (+%0.39).",
     "bullets": [
-      "Dünkü/son kapanış referansı: BIST 100 10645.93 (-%0.43).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0312 (+%0.02) · Gram Altın 6240.37 TL (+%0.52).",
+      "Dünkü/son kapanış referansı: BIST 100 10665.3 (-%0.25).",
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0426 (+%0.05) · Gram Altın 6232.57 TL (+%0.39).",
       "Güncel seansta öne çıkan ilk hareketler: GZNMI (+%10.00), BRKVY (+%10.00), NETGL (+%10.00).",
-      "Bugünün sıcak gündemi: Borsa İstanbul: ADGYO hissesinde devre kesici uygulandı.",
-      "İzlenen ikinci başlık: ALTIN VE DOLAR İÇİN KRİTİK 48 SAAT! Peş peşe 3 önemli açıklama yapılacak: Piyasaları neler bekliyor?."
+      "Bugünün sıcak gündemi: SON DAKİKA HABERİ: Borsa günü düşüşle tamamladı.",
+      "İzlenen ikinci başlık: KAP — BORSA İSTANBUL A.Ş. — İşlem İptali."
     ],
     "ai_generated": false
   },
@@ -84,15 +84,15 @@
     "type": "evening",
     "date": "08.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 10645.93 (-%0.43)",
-    "headline": "Bugün 287 yükselen / 300 düşenle kapandı — yarın izlenecek kritik başlıklar (08.12.2026)",
-    "notification_body": "BIST 100 10645.93 (-%0.43). 625 ana BIST hissesinden 300 tanesi düşüşte, 287 tanesi yükselişte kapattı.",
+    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 10665.3 (-%0.25)",
+    "headline": "Bugün 277 yükselen / 316 düşenle kapandı — yarın izlenecek kritik başlıklar (08.12.2026)",
+    "notification_body": "BIST 100 10665.3 (-%0.25). 625 ana BIST hissesinden 316 tanesi düşüşte, 277 tanesi yükselişte kapattı.",
     "bullets": [
-      "Bugünün kapanış tablosu: BIST 100 10645.93 (-%0.43); taranan 625 BIST hissesinden 287 hisse artıda, 300 hisse ekside kapattı.",
-      "Günün öne çıkanları — Yükselenler: GZNMI (+%10.00), BRKVY (+%10.00) | Baskı görenler: PRZMA (-%10.00), ARMGD (-%10.00).",
+      "Bugünün kapanış tablosu: BIST 100 10665.3 (-%0.25); taranan 625 BIST hissesinden 277 hisse artıda, 316 hisse ekside kapattı.",
+      "Günün öne çıkanları — Yükselenler: GZNMI (+%10.00), BRKVY (+%10.00) | Baskı görenler: ARMGD (-%10.00), PRZMA (-%10.00).",
       "Yarın ve yaklaşan takvim: TCMB PPK Faiz Kararı (2 gün kaldı, 10.12.2026) piyasanın ana odağında.",
-      "Yarına taşınan başlık: Fed kararı yarın açıklanacak: Aralık ve 2027 için faiz beklentileri.",
-      "Yarına taşınan başlık: 2027 ALTIN FİYATLARI TAHMİNİ! Dev bankalardan peş peşe açıklamalar: 2027'de altın yükselecek mi?."
+      "Yarına taşınan başlık: ALTIN VE DOLAR İÇİN KRİTİK 48 SAAT! Peş peşe 3 önemli açıklama yapılacak: Piyasaları neler bekliyor?.",
+      "Yarına taşınan başlık: Fed kararı yarın açıklanacak: Aralık ve 2027 için faiz beklentileri."
     ],
     "ai_generated": false
   }
