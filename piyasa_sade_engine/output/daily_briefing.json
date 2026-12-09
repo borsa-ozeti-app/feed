@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T21:40:12.739178+00:00",
-  "istanbul_time": "09.12.2026 00:40",
+  "generated_at": "2026-12-09T07:00:27.469068+00:00",
+  "istanbul_time": "09.12.2026 10:00",
   "date": "09.12.2026",
-  "market_status": "closed",
-  "active_mode": "evening",
+  "market_status": "open",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 277,
@@ -19,7 +19,7 @@
       "price": 10665.3,
       "previous_close": 10692.37,
       "change_percent": -0.25,
-      "as_of": "2026-12-08T21:40:11.102273+00:00"
+      "as_of": "2026-12-09T07:00:23.784034+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,39 +27,39 @@
       "price": 13414.95,
       "previous_close": 13446.83,
       "change_percent": -0.24,
-      "as_of": "2026-12-08T21:40:11.102273+00:00"
+      "as_of": "2026-12-09T07:00:23.784034+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.01,
-      "previous_close": 51.0189,
-      "change_percent": -0.02,
-      "as_of": "2026-12-08T21:40:11.102273+00:00"
+      "price": 51.0709,
+      "previous_close": 51.0627,
+      "change_percent": 0.02,
+      "as_of": "2026-12-09T07:00:23.784034+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.4148,
-      "previous_close": 55.4009,
-      "change_percent": 0.03,
-      "as_of": "2026-12-08T21:40:11.102273+00:00"
+      "price": 55.4636,
+      "previous_close": 55.4639,
+      "change_percent": -0.0,
+      "as_of": "2026-12-09T07:00:23.784034+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3782.4,
-      "previous_close": 3784.8,
-      "change_percent": -0.06,
-      "as_of": "2026-12-08T21:40:11.102273+00:00"
+      "price": 3776.7,
+      "previous_close": 3797.1,
+      "change_percent": -0.54,
+      "as_of": "2026-12-09T07:00:23.784034+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6203.17,
-      "previous_close": 6208.19,
-      "change_percent": -0.08,
-      "as_of": "2026-12-08T21:40:11.102273+00:00"
+      "price": 6201.22,
+      "previous_close": 6233.71,
+      "change_percent": -0.52,
+      "as_of": "2026-12-09T07:00:23.784034+00:00"
     }
   },
   "morning": {
@@ -69,13 +69,13 @@
     "ready_at_tr": "09:30",
     "title": "☀️ Dünün Özeti & Bugünün Verileri • 09.12.2026",
     "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (09.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10665.3 (-%0.25). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.01 (-%0.02) · Gram Altın 6203.17 TL (-%0.08).",
+    "notification_body": "Son kapanış: BIST 100 10665.3 (-%0.25). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0709 (+%0.02) · Gram Altın 6201.22 TL (-%0.52).",
     "bullets": [
       "Dünkü/son kapanış referansı: BIST 100 10665.3 (-%0.25).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.01 (-%0.02) · Gram Altın 6203.17 TL (-%0.08).",
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0709 (+%0.02) · Gram Altın 6201.22 TL (-%0.52).",
       "Güncel seansta öne çıkan ilk hareketler: BRKVY (+%10.00), GZNMI (+%10.00), NETGL (+%10.00).",
-      "Bugünün sıcak gündemi: Borsa İstanbul’da düşüş sürdü, hizmet hisseleri yükseldi.",
-      "İzlenen ikinci başlık: TCMB’nin yılın son faiz kararı için hangi beklenti öne çıkıyor?."
+      "Bugünün sıcak gündemi: Fed öncesi gram altın geriledi, ons altın yükselişe geçti.",
+      "İzlenen ikinci başlık: KKTC’de altın fiyatları: Gram altın 6 bin 170 TL."
     ],
     "ai_generated": false
   },
@@ -91,8 +91,8 @@
       "Bugünün kapanış tablosu: BIST 100 10665.3 (-%0.25); taranan 625 BIST hissesinden 277 hisse artıda, 316 hisse ekside kapattı.",
       "Günün öne çıkanları — Yükselenler: BRKVY (+%10.00), GZNMI (+%10.00) | Baskı görenler: ARMGD (-%10.00), PRZMA (-%10.00).",
       "Yarının kritik verisi: TCMB PPK Faiz Kararı (10.12.2026) — açılış ve gün içi fiyatlamalarda belirleyici olacak.",
-      "Yarına taşınan başlık: 14 Şirket Yeni İş İlişkisi Açıklaması Yaptı: THYAO, KLYPV, QNBTR....",
-      "Yarına taşınan başlık: 8 Aralık 2026 Piyasa Kapanışı: BIST 100 %0,25 düştü, dolar 51,0402 ₺, gram altın 6.226 ₺."
+      "Yarına taşınan başlık: Küresel piyasalar Fed kararına odaklandı.",
+      "Yarına taşınan başlık: Küresel piyasalarda Fed öncesi satış baskısı! Teknoloji hisselerinde düşüş dikkat çekti."
     ],
     "ai_generated": false
   }
