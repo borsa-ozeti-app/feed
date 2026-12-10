@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T21:28:21.494204+00:00",
-  "istanbul_time": "10.12.2026 00:28",
+  "generated_at": "2026-12-10T07:05:13.411059+00:00",
+  "istanbul_time": "10.12.2026 10:05",
   "date": "10.12.2026",
-  "market_status": "closed",
-  "active_mode": "evening",
+  "market_status": "open",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 355,
@@ -19,7 +19,7 @@
       "price": 10812.17,
       "previous_close": 10665.3,
       "change_percent": 1.38,
-      "as_of": "2026-12-09T21:28:19.932172+00:00"
+      "as_of": "2026-12-10T07:05:10.451217+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,39 +27,39 @@
       "price": 13626.32,
       "previous_close": 13414.95,
       "change_percent": 1.58,
-      "as_of": "2026-12-09T21:28:19.932172+00:00"
+      "as_of": "2026-12-10T07:05:10.451217+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.0455,
-      "previous_close": 51.0627,
-      "change_percent": -0.03,
-      "as_of": "2026-12-09T21:28:19.932172+00:00"
+      "price": 51.0933,
+      "previous_close": 51.0553,
+      "change_percent": 0.07,
+      "as_of": "2026-12-10T07:05:10.451217+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.6202,
-      "previous_close": 55.4639,
-      "change_percent": 0.28,
-      "as_of": "2026-12-09T21:28:19.932172+00:00"
+      "price": 55.696,
+      "previous_close": 55.6135,
+      "change_percent": 0.15,
+      "as_of": "2026-12-10T07:05:10.451217+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3860.2,
-      "previous_close": 3797.1,
-      "change_percent": 1.66,
-      "as_of": "2026-12-09T21:28:19.932172+00:00"
+      "price": 3806.9,
+      "previous_close": 3801.8,
+      "change_percent": 0.13,
+      "as_of": "2026-12-10T07:05:10.451217+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6335.17,
-      "previous_close": 6233.71,
-      "change_percent": 1.63,
-      "as_of": "2026-12-09T21:28:19.932172+00:00"
+      "price": 6253.55,
+      "previous_close": 6240.53,
+      "change_percent": 0.21,
+      "as_of": "2026-12-10T07:05:10.451217+00:00"
     }
   },
   "morning": {
@@ -69,13 +69,13 @@
     "ready_at_tr": "09:30",
     "title": "☀️ Dünün Özeti & Bugünün Verileri • 10.12.2026",
     "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (10.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10812.17 (+%1.38). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0455 (-%0.03) · Gram Altın 6335.17 TL (+%1.63).",
+    "notification_body": "Son kapanış: BIST 100 10812.17 (+%1.38). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0933 (+%0.07) · Gram Altın 6253.55 TL (+%0.21).",
     "bullets": [
       "Dünkü/son kapanış referansı: BIST 100 10812.17 (+%1.38).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0455 (-%0.03) · Gram Altın 6335.17 TL (+%1.63).",
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.0933 (+%0.07) · Gram Altın 6253.55 TL (+%0.21).",
       "Güncel seansta öne çıkan ilk hareketler: HEDEF (+%10.00), LYDYE (+%10.00), PATEK (+%10.00).",
-      "Bugünün sıcak gündemi: Gram altında sert yükseliş: Günlük %1,59 artışla 6.279,12 TL.",
-      "İzlenen ikinci başlık: SON DAKİKA | Fed faiz kararı belli oldu! Piyasalar ABD'den gelecek haberi bekliyordu."
+      "Bugünün sıcak gündemi: Altın fiyatlarında son durum.",
+      "İzlenen ikinci başlık: Borsa İstanbul ve altında kritik seviyeler takip ediliyor."
     ],
     "ai_generated": false
   },
@@ -91,8 +91,8 @@
       "Bugünün kapanış tablosu: BIST 100 10812.17 (+%1.38); taranan 625 BIST hissesinden 355 hisse artıda, 225 hisse ekside kapattı.",
       "Günün öne çıkanları — Yükselenler: HEDEF (+%10.00), LYDYE (+%10.00) | Baskı görenler: ARMGD (-%10.00), PEKGY (-%10.00).",
       "Bugün takip edilecek kritik veri: TCMB PPK Faiz Kararı.",
-      "Yarına taşınan başlık: Fed yılın son faiz kararını açıkladı: 2027 için önemli sinyaller verdi.",
-      "Yarına taşınan başlık: Fed Faiz Artırdı, Altın Düştü, Dolar Yatay."
+      "Yarına taşınan başlık: Küresel piyasalar ABD enflasyon verisine kilitlendi.",
+      "Yarına taşınan başlık: Borsa İstanbul Şirket Haberleri (10 Aralık)."
     ],
     "ai_generated": false
   }
