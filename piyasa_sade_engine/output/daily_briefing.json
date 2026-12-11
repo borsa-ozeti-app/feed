@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T10:58:56.898615+00:00",
-  "istanbul_time": "11.12.2026 13:58",
+  "generated_at": "2026-12-11T12:47:02.701348+00:00",
+  "istanbul_time": "11.12.2026 15:47",
   "date": "11.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 117,
-    "decliners": 476,
-    "unchanged": 31,
+    "advancers": 147,
+    "decliners": 449,
+    "unchanged": 28,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10758.98,
+      "price": 10791.4,
       "previous_close": 10839.46,
-      "change_percent": -0.74,
-      "as_of": "2026-12-11T10:58:52.489477+00:00"
+      "change_percent": -0.44,
+      "as_of": "2026-12-11T12:46:59.430329+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13568.19,
+      "price": 13615.4,
       "previous_close": 13652.88,
-      "change_percent": -0.62,
-      "as_of": "2026-12-11T10:58:52.489477+00:00"
+      "change_percent": -0.27,
+      "as_of": "2026-12-11T12:46:59.430329+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.2027,
+      "price": 51.2048,
       "previous_close": 51.1353,
-      "change_percent": 0.13,
-      "as_of": "2026-12-11T10:58:52.489477+00:00"
+      "change_percent": 0.14,
+      "as_of": "2026-12-11T12:46:59.430329+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.5198,
+      "price": 55.4499,
       "previous_close": 55.0815,
-      "change_percent": 0.8,
-      "as_of": "2026-12-11T10:58:52.489477+00:00"
+      "change_percent": 0.67,
+      "as_of": "2026-12-11T12:46:59.430329+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3751.9,
+      "price": 3750.2,
       "previous_close": 3745.8,
-      "change_percent": 0.16,
-      "as_of": "2026-12-11T10:58:52.489477+00:00"
+      "change_percent": 0.12,
+      "as_of": "2026-12-11T12:46:59.430329+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6176.4,
+      "price": 6173.85,
       "previous_close": 6158.24,
-      "change_percent": 0.29,
-      "as_of": "2026-12-11T10:58:52.489477+00:00"
+      "change_percent": 0.25,
+      "as_of": "2026-12-11T12:46:59.430329+00:00"
     }
   },
   "morning": {
@@ -69,11 +69,11 @@
     "ready_at_tr": "09:30",
     "title": "☀️ Dünün Özeti & Bugünün Verileri • 11.12.2026",
     "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (11.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10758.98 (-%0.74). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.2027 (+%0.13) · Gram Altın 6176.4 TL (+%0.29).",
+    "notification_body": "Son kapanış: BIST 100 10791.4 (-%0.44). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.2048 (+%0.14) · Gram Altın 6173.85 TL (+%0.25).",
     "bullets": [
-      "Dünkü/son kapanış referansı: BIST 100 10758.98 (-%0.74).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.2027 (+%0.13) · Gram Altın 6176.4 TL (+%0.29).",
-      "Güncel seansta öne çıkan ilk hareketler: VERUS (+%10.00), INVES (+%10.00), INTEK (+%9.99).",
+      "Dünkü/son kapanış referansı: BIST 100 10791.4 (-%0.44).",
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.2048 (+%0.14) · Gram Altın 6173.85 TL (+%0.25).",
+      "Güncel seansta öne çıkan ilk hareketler: MANAS (+%10.00), INVES (+%10.00), VERUS (+%10.00).",
       "Bugünün sıcak gündemi: Piyasalarda Sert Hareketlilik: Dolar ve Euro’da Yükseliş, Borsa İstanbul’da Düşüş!.",
       "İzlenen ikinci başlık: Faiz indirimi için ocak ayı belirsizliği: Morgan Stanley ve MUFG ne bekliyor?."
     ],
@@ -84,12 +84,12 @@
     "type": "evening",
     "date": "11.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 10758.98 (-%0.74)",
-    "headline": "Bugün 117 yükselen / 476 düşenle kapandı — yarın izlenecek kritik başlıklar (11.12.2026)",
-    "notification_body": "BIST 100 10758.98 (-%0.74). 624 ana BIST hissesinden 476 tanesi düşüşte, 117 tanesi yükselişte kapattı.",
+    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 10791.4 (-%0.44)",
+    "headline": "Bugün 147 yükselen / 449 düşenle kapandı — yarın izlenecek kritik başlıklar (11.12.2026)",
+    "notification_body": "BIST 100 10791.4 (-%0.44). 624 ana BIST hissesinden 449 tanesi düşüşte, 147 tanesi yükselişte kapattı.",
     "bullets": [
-      "Bugünün kapanış tablosu: BIST 100 10758.98 (-%0.74); taranan 624 BIST hissesinden 117 hisse artıda, 476 hisse ekside kapattı.",
-      "Günün öne çıkanları — Yükselenler: VERUS (+%10.00), INVES (+%10.00) | Baskı görenler: GUNDG (-%9.99), ANELE (-%9.97).",
+      "Bugünün kapanış tablosu: BIST 100 10791.4 (-%0.44); taranan 624 BIST hissesinden 147 hisse artıda, 449 hisse ekside kapattı.",
+      "Günün öne çıkanları — Yükselenler: MANAS (+%10.00), INVES (+%10.00) | Baskı görenler: ODINE (-%9.99), GUNDG (-%9.99).",
       "Yarın ve yaklaşan takvim: Fed FOMC Faiz Kararı (5 gün kaldı, 16.12.2026) piyasanın ana odağında.",
       "Yarına taşınan başlık: Avrupa borsaları negatif seyrediyor.",
       "Yarına taşınan başlık: Borsa İstanbul güne düşüşle başladı."
