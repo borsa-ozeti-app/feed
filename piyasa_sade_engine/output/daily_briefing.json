@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T20:55:03.259306+00:00",
-  "istanbul_time": "11.12.2026 23:55",
-  "date": "11.12.2026",
-  "market_status": "closed",
+  "generated_at": "2026-12-12T06:46:22.130090+00:00",
+  "istanbul_time": "12.12.2026 09:46",
+  "date": "12.12.2026",
+  "market_status": "weekend",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 199,
-    "decliners": 395,
+    "decliners": 396,
     "unchanged": 30,
-    "total": 624
+    "total": 625
   },
   "indices": {
     "XU100": {
@@ -19,7 +19,7 @@
       "price": 10775.95,
       "previous_close": 10839.46,
       "change_percent": -0.59,
-      "as_of": "2026-12-11T20:55:01.563190+00:00"
+      "as_of": "2026-12-12T06:46:20.672993+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,72 +27,72 @@
       "price": 13591.05,
       "previous_close": 13652.88,
       "change_percent": -0.45,
-      "as_of": "2026-12-11T20:55:01.563190+00:00"
+      "as_of": "2026-12-12T06:46:20.672993+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.1995,
+      "price": 51.152,
       "previous_close": 51.1353,
-      "change_percent": 0.13,
-      "as_of": "2026-12-11T20:55:01.563190+00:00"
+      "change_percent": 0.03,
+      "as_of": "2026-12-12T06:46:20.672993+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2344,
+      "price": 55.1619,
       "previous_close": 55.0815,
-      "change_percent": 0.28,
-      "as_of": "2026-12-11T20:55:01.563190+00:00"
+      "change_percent": 0.15,
+      "as_of": "2026-12-12T06:46:20.672993+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3742.6,
+      "price": 3743.7,
       "previous_close": 3745.8,
-      "change_percent": -0.09,
-      "as_of": "2026-12-11T20:55:01.563190+00:00"
+      "change_percent": -0.06,
+      "as_of": "2026-12-12T06:46:20.672993+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6160.7,
+      "price": 6156.8,
       "previous_close": 6158.24,
-      "change_percent": 0.04,
-      "as_of": "2026-12-11T20:55:01.563190+00:00"
+      "change_percent": -0.02,
+      "as_of": "2026-12-12T06:46:20.672993+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-11",
+    "id": "morning-2026-12-12",
     "type": "morning",
-    "date": "11.12.2026",
-    "ready_at_tr": "09:30",
-    "title": "☀️ Dünün Özeti & Bugünün Verileri • 11.12.2026",
-    "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (11.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10775.95 (-%0.59). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.1995 (+%0.13) · Gram Altın 6160.7 TL (+%0.04).",
+    "date": "12.12.2026",
+    "ready_at_tr": "kapali",
+    "title": "📅 Hafta Sonu · Dünün Özeti & Güncel Kur (12.12.2026)",
+    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son kapanış ve güncel döviz/altın (12.12.2026)",
+    "notification_body": "Son kapanış: BIST 100 10775.95 (-%0.59). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.152 (+%0.03) · Gram Altın 6156.8 TL (-%0.02).",
     "bullets": [
       "Dünkü/son kapanış referansı: BIST 100 10775.95 (-%0.59).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.1995 (+%0.13) · Gram Altın 6160.7 TL (+%0.04).",
-      "Güncel seansta öne çıkan ilk hareketler: MANAS (+%10.00), PRZMA (+%10.00), INVES (+%10.00).",
-      "Bugünün sıcak gündemi: Haftanın kazandıran ve kaybettiren yatırımları belli oldu: Bir fon bir de dolar kazandırdı.",
-      "İzlenen ikinci başlık: Borsa İstanbul'dan 5 Hissede Tedbir Uygulaması Başladı."
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.152 (+%0.03) · Gram Altın 6156.8 TL (-%0.02).",
+      "Güncel seansta öne çıkan ilk hareketler: MANAS (+%10.00), PRZMA (+%10.00), LIDER (+%10.00).",
+      "Bugünün sıcak gündemi: 12 Aralık 2026 güncel altın alış ve satış fiyatları.",
+      "İzlenen ikinci başlık: Altın geriledi, dolar yükseldi! Piyasalarda haftanın son tablosu."
     ],
     "ai_generated": false
   },
   "evening": {
-    "id": "evening-2026-12-11",
+    "id": "evening-2026-12-12",
     "type": "evening",
-    "date": "11.12.2026",
-    "ready_at_tr": "18:25",
-    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 10775.95 (-%0.59)",
-    "headline": "Bugün 199 yükselen / 395 düşenle kapandı — yarın izlenecek kritik başlıklar (11.12.2026)",
-    "notification_body": "BIST 100 10775.95 (-%0.59). 624 ana BIST hissesinden 395 tanesi düşüşte, 199 tanesi yükselişte kapattı.",
+    "date": "12.12.2026",
+    "ready_at_tr": "kapali",
+    "title": "🌙 Hafta Sonu · Yeni Hafta Beklentileri (12.12.2026)",
+    "headline": "Son seans kapanışı (199 yükselen, 396 düşen) ve açılış öncesi takip edilecekler",
+    "notification_body": "BIST 100 10775.95 (-%0.59). 625 ana BIST hissesinden 396 tanesi düşüşte, 199 tanesi yükselişte kapattı.",
     "bullets": [
-      "Bugünün kapanış tablosu: BIST 100 10775.95 (-%0.59); taranan 624 BIST hissesinden 199 hisse artıda, 395 hisse ekside kapattı.",
+      "Son işlem günü kapanışı: BIST 100 10775.95 (-%0.59); 625 BIST hissesinden 199 hisse artıda, 396 hisse ekside yer aldı.",
       "Günün öne çıkanları — Yükselenler: MANAS (+%10.00), PRZMA (+%10.00) | Baskı görenler: DURDO (-%9.98), ANELE (-%9.97).",
-      "Yarın ve yaklaşan takvim: Fed FOMC Faiz Kararı (5 gün kaldı, 16.12.2026) piyasanın ana odağında.",
-      "Yarına taşınan başlık: Bu hafta hangi yatırım aracı kazandırdı? Altın, dolar, Euro ve borsanın performansı.",
-      "Yarına taşınan başlık: Fed/Goolsbee: Faiz artırımlarında geç kalma riski var."
+      "Yarın ve yaklaşan takvim: Fed FOMC Faiz Kararı (4 gün kaldı, 16.12.2026) piyasanın ana odağında.",
+      "Yarına taşınan başlık: Kredi kartında vatandaşa nefes.",
+      "Yarına taşınan başlık: » Altın için 2027 senaryoları."
     ],
     "ai_generated": false
   }
