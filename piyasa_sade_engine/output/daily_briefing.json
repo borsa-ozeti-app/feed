@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T20:06:21.222262+00:00",
-  "istanbul_time": "13.12.2026 23:06",
-  "date": "13.12.2026",
-  "market_status": "weekend",
+  "generated_at": "2026-12-13T21:23:44.627044+00:00",
+  "istanbul_time": "14.12.2026 00:23",
+  "date": "14.12.2026",
+  "market_status": "closed",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
@@ -19,7 +19,7 @@
       "price": 10775.95,
       "previous_close": 10839.46,
       "change_percent": -0.59,
-      "as_of": "2026-12-13T20:06:19.832216+00:00"
+      "as_of": "2026-12-13T21:23:42.976609+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,7 +27,7 @@
       "price": 13591.05,
       "previous_close": 13652.88,
       "change_percent": -0.45,
-      "as_of": "2026-12-13T20:06:19.832216+00:00"
+      "as_of": "2026-12-13T21:23:42.976609+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
@@ -35,7 +35,7 @@
       "price": 50.845,
       "previous_close": 51.1353,
       "change_percent": -0.57,
-      "as_of": "2026-12-13T20:06:19.832216+00:00"
+      "as_of": "2026-12-13T21:23:42.976609+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
@@ -43,54 +43,54 @@
       "price": 55.1619,
       "previous_close": 55.0815,
       "change_percent": 0.15,
-      "as_of": "2026-12-13T20:06:19.832216+00:00"
+      "as_of": "2026-12-13T21:23:42.976609+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
       "price": 3743.7,
-      "previous_close": 3745.8,
-      "change_percent": -0.06,
-      "as_of": "2026-12-13T20:06:19.832216+00:00"
+      "previous_close": 3743.7,
+      "change_percent": 0.0,
+      "as_of": "2026-12-13T21:23:42.976609+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
       "price": 6119.84,
-      "previous_close": 6158.24,
-      "change_percent": -0.62,
-      "as_of": "2026-12-13T20:06:19.832216+00:00"
+      "previous_close": 6154.79,
+      "change_percent": -0.57,
+      "as_of": "2026-12-13T21:23:42.976609+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-13",
+    "id": "morning-2026-12-14",
     "type": "morning",
-    "date": "13.12.2026",
-    "ready_at_tr": "kapali",
-    "title": "📅 Hafta Sonu · Dünün Özeti & Güncel Kur (13.12.2026)",
-    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son kapanış ve güncel döviz/altın (13.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10775.95 (-%0.59). Bugünün güncel döviz ve altın verileri: Dolar/TL 50.845 (-%0.57) · Gram Altın 6119.84 TL (-%0.62).",
+    "date": "14.12.2026",
+    "ready_at_tr": "09:30",
+    "title": "☀️ Dünün Özeti & Bugünün Verileri • 14.12.2026",
+    "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (14.12.2026)",
+    "notification_body": "Son kapanış: BIST 100 10775.95 (-%0.59). Bugünün güncel döviz ve altın verileri: Dolar/TL 50.845 (-%0.57) · Gram Altın 6119.84 TL (-%0.57).",
     "bullets": [
       "Dünkü/son kapanış referansı: BIST 100 10775.95 (-%0.59).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 50.845 (-%0.57) · Gram Altın 6119.84 TL (-%0.62).",
-      "Güncel seansta öne çıkan ilk hareketler: MANAS (+%10.00), PRZMA (+%10.00), LIDER (+%10.00).",
-      "Bugünün sıcak gündemi: İslam Memiş'ten 2027 gram ve ons altın tahmini: İlk yarı ve yıl sonu hedefleri.",
-      "İzlenen ikinci başlık: Haftalık Bülten (7-13 Aralık 2026): Bankacılık ve Finans Dünyasından Öne Çıkanlar."
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 50.845 (-%0.57) · Gram Altın 6119.84 TL (-%0.57).",
+      "Güncel seansta öne çıkan ilk hareketler: MANAS (+%10.00), PRZMA (+%10.00), INVES (+%10.00).",
+      "Bugünün sıcak gündemi: Haftalık Bülten (7-13 Aralık 2026): Bankacılık ve Finans Dünyasından Öne Çıkanlar.",
+      "İzlenen ikinci başlık: 12 uzmandan 2027 altın ve gümüş tahmini: Ons altında 3 bin ile 5 bin dolar senaryoları."
     ],
     "ai_generated": false
   },
   "evening": {
-    "id": "evening-2026-12-13",
+    "id": "evening-2026-12-14",
     "type": "evening",
-    "date": "13.12.2026",
-    "ready_at_tr": "kapali",
-    "title": "🌙 Hafta Sonu · Yeni Hafta Beklentileri (13.12.2026)",
-    "headline": "Son seans kapanışı (199 yükselen, 396 düşen) ve açılış öncesi takip edilecekler",
+    "date": "14.12.2026",
+    "ready_at_tr": "18:25",
+    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 10775.95 (-%0.59)",
+    "headline": "Bugün 199 yükselen / 396 düşenle kapandı — yarın izlenecek kritik başlıklar (14.12.2026)",
     "notification_body": "BIST 100 10775.95 (-%0.59). 625 ana BIST hissesinden 396 tanesi düşüşte, 199 tanesi yükselişte kapattı.",
     "bullets": [
-      "Son işlem günü kapanışı: BIST 100 10775.95 (-%0.59); 625 BIST hissesinden 199 hisse artıda, 396 hisse ekside yer aldı.",
+      "Bugünün kapanış tablosu: BIST 100 10775.95 (-%0.59); taranan 625 BIST hissesinden 199 hisse artıda, 396 hisse ekside kapattı.",
       "Günün öne çıkanları — Yükselenler: MANAS (+%10.00), PRZMA (+%10.00) | Baskı görenler: DURDO (-%9.98), ANELE (-%9.97).",
-      "Yarın ve yaklaşan takvim: Fed FOMC Faiz Kararı (3 gün kaldı, 16.12.2026) piyasanın ana odağında.",
+      "Yarın ve yaklaşan takvim: Fed FOMC Faiz Kararı (2 gün kaldı, 16.12.2026) piyasanın ana odağında.",
       "Yarına taşınan başlık: Altın yükselip geri çekildi, petrol sert düştü: Küresel piyasalarda fiyatlamaları değiştiren iki kritik gelişme.",
       "Yarına taşınan başlık: Borsa İstanbul’da 54 Hisse Tedbir Kapsamına Alındı."
     ],
