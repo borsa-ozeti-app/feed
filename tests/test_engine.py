@@ -285,6 +285,98 @@ class EngineAuditTests(unittest.TestCase):
         self.assertIn("6.156,80", morning["bullets"][1])
         self.assertIn("Gram Altın (Spot/Banka)", morning["bullets"][1])
 
+    def test_fcm_notifier_dedupes_multiple_breaking_and_writes_audit_log(self):
+        import os
+        from unittest.mock import patch
+        from piyasa_sade_engine import fcm_notifier
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_dir = Path(tmp)
+            now_utc = datetime(2026, 12, 16, 7, 5, tzinfo=timezone.utc)  # 10:05 TR (wider morning window!)
+            (out_dir / "daily_briefing.json").write_text(
+                json.dumps(
+                    {
+                        "morning": {
+                            "id": "morning-2026-12-16",
+                            "notification_body": "Sabah bülteni hazır.",
+                        },
+                        "evening": {"id": "evening-2026-12-16", "notification_body": "Akşam."},
+                    }
+                ),
+                encoding="utf-8",
+            )
+            (out_dir / "movers_feed.json").write_text(json.dumps({}), encoding="utf-8")
+            (out_dir / "economy_feed.json").write_text(
+                json.dumps(
+                    {
+                        "articles": [
+                            {
+                                "id": "low_tier",
+                                "title": "Bilinmeyen site son dakika",
+                                "source": "Bilinmeyen",
+                                "source_tier": 1,
+                                "is_breaking": True,
+                                "impact_level": "high",
+                                "published_at": (now_utc - timedelta(minutes=10)).isoformat(),
+                            },
+                            {
+                                "id": "hi_1",
+                                "title": "TCMB faiz kararı açıklandı",
+                                "source": "Ekonomim",
+                                "source_tier": 2,
+                                "is_breaking": True,
+                                "impact_level": "high",
+                                "published_at": (now_utc - timedelta(minutes=15)).isoformat(),
+                            },
+                            {
+                                "id": "hi_2",
+                                "title": "SPK bülteninde yeni halka arz onayı",
+                                "source": "Foreks",
+                                "source_tier": 2,
+                                "is_breaking": False,
+                                "impact_level": "high",
+                                "published_at": (now_utc - timedelta(minutes=20)).isoformat(),
+                            },
+                        ]
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            sent_topics = []
+
+            def fake_send(**kwargs):
+                sent_topics.append((kwargs["topic"], kwargs.get("news_id") or kwargs.get("briefing_id")))
+                fcm_notifier._append_audit(
+                    now_utc=now_utc,
+                    event="sent",
+                    topic=kwargs["topic"],
+                    title=kwargs["title"],
+                    news_id=kwargs.get("news_id") or kwargs.get("briefing_id") or "",
+                )
+                return True
+
+            with (
+                patch.object(fcm_notifier, "OUT_DIR", out_dir),
+                patch.object(fcm_notifier, "STATE_FILE", out_dir / "fcm_state.json"),
+                patch.object(fcm_notifier, "AUDIT_FILE", out_dir / "fcm_audit_log.jsonl"),
+                patch.object(fcm_notifier, "_get_fcm_access_token", return_value=("proj", "tok")),
+                patch.object(fcm_notifier, "send_topic_push", side_effect=fake_send),
+                patch.dict(os.environ, {"FIREBASE_SERVICE_ACCOUNT_JSON": '{"project_id":"proj"}'}),
+            ):
+                count1 = fcm_notifier.run_fcm_dispatch(now_utc=now_utc)
+                self.assertEqual(count1, 3)  # 1 morning (10:05 TR!) + 2 breaking (tier>=2 only)
+                self.assertIn(("borsa_morning", "morning-2026-12-16"), sent_topics)
+                self.assertIn(("borsa_breaking", "hi_1"), sent_topics)
+                self.assertIn(("borsa_breaking", "hi_2"), sent_topics)
+                self.assertNotIn(("borsa_breaking", "low_tier"), sent_topics)
+
+                # Re-running must send 0 duplicates
+                count2 = fcm_notifier.run_fcm_dispatch(now_utc=now_utc + timedelta(minutes=1))
+                self.assertEqual(count2, 0)
+                audit_lines = (out_dir / "fcm_audit_log.jsonl").read_text(encoding="utf-8").splitlines()
+                self.assertGreaterEqual(len(audit_lines), 4)
+
 
 if __name__ == "__main__":
     unittest.main()

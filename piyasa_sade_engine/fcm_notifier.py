@@ -24,8 +24,46 @@ from piyasa_sade_engine.bist_calendar import IST_TZ, is_bist_trading_day
 
 OUT_DIR = Path(__file__).resolve().parent / "output"
 STATE_FILE = OUT_DIR / "fcm_state.json"
+AUDIT_FILE = OUT_DIR / "fcm_audit_log.jsonl"
+MAX_AUDIT_LINES = 250
 
 FCM_SCOPE = "https://www.googleapis.com/auth/firebase.messaging"
+
+
+def _append_audit(
+    *,
+    now_utc: datetime,
+    event: str,
+    topic: str = "",
+    title: str = "",
+    news_id: str = "",
+    detail: str = "",
+) -> None:
+    try:
+        OUT_DIR.mkdir(parents=True, exist_ok=True)
+        ist_now = now_utc.astimezone(IST_TZ)
+        entry = {
+            "ts_tr": ist_now.strftime("%d.%m.%Y %H:%M:%S"),
+            "ts_utc": now_utc.isoformat(),
+            "event": event,
+            "topic": topic,
+            "title": title[:120],
+            "news_id": news_id,
+            "detail": detail[:200],
+        }
+        lines: list[str] = []
+        if AUDIT_FILE.exists():
+            lines = [
+                ln for ln in AUDIT_FILE.read_text(encoding="utf-8").splitlines() if ln.strip()
+            ]
+        lines.append(json.dumps(entry, ensure_ascii=False))
+        if len(lines) > MAX_AUDIT_LINES:
+            lines = lines[-MAX_AUDIT_LINES:]
+        tmp = AUDIT_FILE.with_suffix(".tmp")
+        tmp.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        tmp.replace(AUDIT_FILE)
+    except Exception:
+        pass
 
 
 def _load_state() -> dict[str, Any]:
@@ -72,8 +110,11 @@ def send_topic_push(
     channel_id: str = "piyasa_sade_briefing",
     tab: str = "home",
     news_id: str = "",
+    briefing_id: str = "",
+    now_utc: datetime | None = None,
 ) -> bool:
     url = f"https://fcm.googleapis.com/v1/projects/{project_id}/messages:send"
+    ts_utc = now_utc or datetime.now(timezone.utc)
     payload = {
         "message": {
             "topic": topic,
@@ -84,8 +125,12 @@ def send_topic_push(
             "data": {
                 "title": title[:100],
                 "body": body[:240],
+                "topic": topic,
+                "channel_id": channel_id,
                 "tab": tab,
                 "news_id": news_id,
+                "briefing_id": briefing_id,
+                "sent_at_utc": ts_utc.isoformat(),
             },
             "android": {
                 "priority": "HIGH",
@@ -107,8 +152,24 @@ def send_topic_push(
     )
     if 200 <= resp.status_code < 300:
         print(f"[FCM] Sent topic={topic} title={title!r}")
+        _append_audit(
+            now_utc=ts_utc,
+            event="sent",
+            topic=topic,
+            title=title,
+            news_id=news_id or briefing_id,
+            detail=f"HTTP {resp.status_code}",
+        )
         return True
     print(f"[FCM] Failed topic={topic} HTTP {resp.status_code}: {resp.text[:200]}")
+    _append_audit(
+        now_utc=ts_utc,
+        event="failed",
+        topic=topic,
+        title=title,
+        news_id=news_id or briefing_id,
+        detail=f"HTTP {resp.status_code}: {resp.text[:140]}",
+    )
     return False
 
 
@@ -246,8 +307,8 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
         print(f"[FCM] Force test push complete: sent={sent_count}")
         return sent_count
 
-    # 1) 09:15 - 09:50 TR: Sabah Bülteni
-    if is_trading and (9 * 60 + 15) <= mins <= (9 * 60 + 50):
+    # 1) 09:05 - 10:15 TR: Sabah Bülteni (cron gecikmelerine dayanıklı geniş pencere)
+    if is_trading and (9 * 60 + 5) <= mins <= (10 * 60 + 15):
         morning = briefing.get("morning") or {}
         if state.get("last_morning_date") != today_key and morning.get("notification_body"):
             ok = send_topic_push(
@@ -258,13 +319,15 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
                 body=str(morning["notification_body"]),
                 channel_id="piyasa_sade_briefing",
                 tab="home",
+                briefing_id=str(morning.get("id") or f"morning-{today_key}"),
+                now_utc=now_utc,
             )
             if ok:
                 state["last_morning_date"] = today_key
                 sent_count += 1
 
-    # 2) 10:10 - 10:50 TR: BIST 10:15 Açılış Nabzı
-    if is_trading and (10 * 60 + 10) <= mins <= (10 * 60 + 50):
+    # 2) 10:10 - 11:05 TR: BIST 10:15 Açılış Nabzı
+    if is_trading and (10 * 60 + 10) <= mins <= (11 * 60 + 5):
         if state.get("last_open_date") != today_key:
             msg = build_open_pulse_message(_fetch_xu100_live_pct(), briefing, movers)
             if msg is not None:
@@ -276,13 +339,15 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
                     body=msg[1],
                     channel_id="piyasa_sade_briefing",
                     tab="home",
+                    briefing_id=f"open-{today_key}",
+                    now_utc=now_utc,
                 )
                 if ok:
                     state["last_open_date"] = today_key
                     sent_count += 1
 
-    # 3) 18:15 - 19:00 TR: Akşam Kapanış Özeti
-    if is_trading and (18 * 60 + 15) <= mins <= (19 * 60):
+    # 3) 18:15 - 19:50 TR: Akşam Kapanış Özeti (cron gecikmelerine dayanıklı geniş pencere)
+    if is_trading and (18 * 60 + 15) <= mins <= (19 * 60 + 50):
         evening = briefing.get("evening") or {}
         if state.get("last_evening_date") != today_key and evening.get("notification_body"):
             ok = send_topic_push(
@@ -293,21 +358,31 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
                 body=str(evening["notification_body"]),
                 channel_id="piyasa_sade_briefing",
                 tab="home",
+                briefing_id=str(evening.get("id") or f"evening-{today_key}"),
+                now_utc=now_utc,
             )
             if ok:
                 state["last_evening_date"] = today_key
                 sent_count += 1
 
-    # 4) Her zaman: 4 saatten taze, güvenilir (tier >= 2) yüksek etkili veya son dakika flaş haber
-    last_breaking_id = str(state.get("last_breaking_id", ""))
+    # 4) Her zaman: 4 saatten taze, güvenilir (tier >= 2) yüksek etkili veya son dakika flaş haberler (max 2 / run)
+    sent_ids_list = [str(x) for x in (state.get("sent_breaking_ids") or []) if str(x).strip()]
+    last_breaking_id = str(state.get("last_breaking_id", "")).strip()
+    if last_breaking_id and last_breaking_id not in sent_ids_list:
+        sent_ids_list.append(last_breaking_id)
+    sent_ids_set = set(sent_ids_list)
+
+    breaking_sent_this_run = 0
     for art in economy.get("articles") or []:
+        if breaking_sent_this_run >= 2:
+            break
         if int(art.get("source_tier", 1)) < 2:
             continue
         if art.get("impact_level") != "high" and not art.get("is_breaking"):
             continue
         art_id = str(art.get("id", "")).strip()
-        if not art_id or art_id == last_breaking_id:
-            break
+        if not art_id or art_id in sent_ids_set:
+            continue
         pub_raw = str(art.get("published_at", ""))
         try:
             pub_dt = datetime.fromisoformat(pub_raw.replace("Z", "+00:00"))
@@ -328,14 +403,24 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
             channel_id="piyasa_sade_economy",
             tab="news",
             news_id=art_id,
+            now_utc=now_utc,
         )
         if ok:
+            sent_ids_list.append(art_id)
+            sent_ids_set.add(art_id)
             state["last_breaking_id"] = art_id
+            state["sent_breaking_ids"] = sent_ids_list[-50:]
             sent_count += 1
-        break
+            breaking_sent_this_run += 1
 
     if sent_count > 0:
         _save_state(state)
+    else:
+        _append_audit(
+            now_utc=now_utc,
+            event="run_idle",
+            detail=f"trading={is_trading} mins={mins} sent=0",
+        )
     print(f"[FCM] Dispatch complete: sent={sent_count}")
     return sent_count
 

@@ -113,6 +113,7 @@ jobs:
           git config user.email "bot@piyasasade.app"
           git add piyasa_sade_engine/output/economy_feed.json piyasa_sade_engine/output/movers_feed.json piyasa_sade_engine/output/daily_briefing.json piyasa_sade_engine/output/bist_catalog.json piyasa_sade_engine/data/bist_companies_v1.json
           if [ -f piyasa_sade_engine/output/fcm_state.json ]; then git add piyasa_sade_engine/output/fcm_state.json; fi
+          if [ -f piyasa_sade_engine/output/fcm_audit_log.jsonl ]; then git add piyasa_sade_engine/output/fcm_audit_log.jsonl; fi
           if ! git diff --staged --quiet; then
             git commit -m "chore(feed): update validated AI news, BIST 625 movers and daily briefings"
             git pull --rebase -X ours origin main
