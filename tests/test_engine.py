@@ -10,7 +10,11 @@ from piyasa_sade_engine.bist_calendar import (
     is_bist_holiday,
     is_bist_trading_day,
 )
-from piyasa_sade_engine.daily_briefing_generator import _build_fallback_briefings, _fmt_pct
+from piyasa_sade_engine.daily_briefing_generator import (
+    _build_fallback_briefings,
+    _fmt_pct,
+    _fmt_tr_num,
+)
 from piyasa_sade_engine.feed_validator import (
     atomic_write_validated_json,
     validate_daily_briefing,
@@ -28,6 +32,8 @@ from piyasa_sade_engine.news_aggregator import (
     _dedupe_stories,
     _truncate_clean,
     clean_title_and_source,
+    cluster_trending_topics,
+    get_source_tier,
     is_breaking_headline,
     is_noise,
     is_seo_clickbait_article,
@@ -210,7 +216,74 @@ class EngineAuditTests(unittest.TestCase):
         self.assertTrue(_has_unadjusted_split_jump([(date(2026, 11, 20), t0, 100.0), (date(2026, 11, 23), t0 + timedelta(days=3), 12.5)], date(2026, 11, 20)))
         self.assertTrue(_is_bist_session_active(datetime(2026, 11, 26, 11, 0, tzinfo=IST_TZ)))
         self.assertFalse(_is_bist_session_active(datetime(2026, 11, 28, 12, 0, tzinfo=IST_TZ)))
-        self.assertEqual(_fmt_pct(2.345), "+%2.35")
+        self.assertEqual(_fmt_pct(2.345), "+%2,35")
+        self.assertEqual(_fmt_pct(-0.08), "-%0,08")
+        self.assertEqual(_fmt_tr_num(10896.56), "10.896,56")
+
+    def test_low_tier_sources_and_routine_gold_never_become_breaking_clusters(self):
+        self.assertEqual(get_source_tier("Nirvana Haber"), 0)
+        self.assertEqual(get_source_tier("TR724"), 0)
+        self.assertEqual(get_source_tier("EKOTÜRK"), 2)
+        self.assertEqual(get_source_tier("Ekonomim"), 2)
+
+        routine_gold = "Gram altında sert yükseliş: Günlük %1,62 artışla 6.136,34 TL"
+        self.assertTrue(is_seo_clickbait_article(routine_gold))
+        self.assertFalse(is_breaking_headline(routine_gold, source_tier=2))
+        self.assertFalse(is_breaking_headline("Borsa İstanbul'dan sert yükseliş", source_tier=1))
+
+        # Single unknown tier-1 source cannot enter trending clusters alone
+        clusters = cluster_trending_topics(
+            [
+                {
+                    "id": "low1",
+                    "title": "Borsa İstanbul devre kesici uygulandı",
+                    "source": "Bilinmeyen Blog",
+                    "source_tier": 1,
+                    "url": "https://example.com/low1",
+                    "category": "Borsa & KAP",
+                    "published_at": "2026-12-15T18:00:00+00:00",
+                    "is_breaking": True,
+                },
+                {
+                    "id": "hi1",
+                    "title": "Borsa İstanbul'dan dört hisseye bir ay süreyle tedbir",
+                    "source": "EKOTÜRK",
+                    "source_tier": 2,
+                    "url": "https://example.com/hi1",
+                    "category": "Borsa & KAP",
+                    "published_at": "2026-12-15T17:00:00+00:00",
+                    "is_breaking": False,
+                },
+                {
+                    "id": "hi2",
+                    "title": "Borsa İstanbul dört hisseye tedbir kararı açıkladı",
+                    "source": "Ekonomim",
+                    "source_tier": 2,
+                    "url": "https://example.com/hi2",
+                    "category": "Borsa & KAP",
+                    "published_at": "2026-12-15T17:05:00+00:00",
+                    "is_breaking": False,
+                },
+            ]
+        )
+        self.assertEqual(len(clusters), 1)
+        self.assertEqual(clusters[0]["source_count"], 2)
+
+    def test_fallback_briefing_uses_turkish_number_formatting(self):
+        tue = datetime(2026, 12, 15, 20, 0, tzinfo=IST_TZ)
+        movers = {
+            "breadth": {"advancers": 256, "decliners": 333, "total": 624},
+            "indices": {
+                "XU100": {"price": 10896.56, "change_percent": 0.08},
+                "USDTRY": {"price": 51.25, "change_percent": 0.11},
+                "GRAM_ALTIN": {"price": 6156.8, "change_percent": 1.39},
+            },
+        }
+        morning, evening = _build_fallback_briefings(movers, [], tue)
+        self.assertIn("10.896,56", evening["bullets"][0])
+        self.assertIn("+%0,08", evening["bullets"][0])
+        self.assertIn("6.156,80", morning["bullets"][1])
+        self.assertIn("Gram Altın (Spot/Banka)", morning["bullets"][1])
 
 
 if __name__ == "__main__":

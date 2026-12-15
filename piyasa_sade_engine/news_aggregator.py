@@ -42,13 +42,16 @@ BLOCKED_KEYWORDS = {
 BLOCKED_SEO_SOURCES = {
     "manşet izmir", "canlı gaste", "canligaste", "son dakika izmir",
     "haberler.com", "ege haber", "bursa hakimiyet", "antalya körfez",
+    "nirvana haber", "tr724", "bölgenin sesi",
 }
 
 TIER1_ECONOMY_SOURCES = (
-    "bloomberg", "ekonomim", "dünya", "foreks", "anadolu ajansı", "aa",
-    "reuters", "kap", "investing", "habertürk", "ntv", "cnbc-e", "cnbc",
-    "bigpara", "finans gündem", "borsa gündem", "midas", "paratic",
-    "finans hattı", "rota borsa", "ekonomi", "matriks", "gedik", "iş yatırım",
+    "bloomberg", "ekonomim", "ekotürk", "ekoturk", "dünya", "foreks",
+    "anadolu ajansı", "aa", "reuters", "kap", "investing", "habertürk",
+    "ntv", "cnbc-e", "cnbc", "bigpara", "finans gündem", "borsa gündem",
+    "borsa gundem", "borsagündem", "midas", "paratic", "finans hattı",
+    "rota borsa", "ekonomi", "matriks", "gedik", "iş yatırım",
+    "borsa istanbul", "tcmb", "spk", "a para", "cnn türk", "trt haber",
 )
 
 HIGH_IMPACT_REGEX = re.compile(
@@ -187,7 +190,9 @@ SEO_CLICKBAIT_REGEX = re.compile(
     r"işte çeyrek|işte güncel|çeyrek,\s*yarım|çeyrek ve yarım|yarım,\s*tam|tam,\s*çeyrek|"
     r"kaç tl oldu|kaç tl\?|ne kadar,|ne kadar oldu|ne kadar\?|"
     r"en çok kaybettiren hisseler|en çok kazandıran hisseler|"
-    r"bugün altın fiyatları|yükseliş sürecek mi)",
+    r"bugün altın fiyatları|yükseliş sürecek mi|yükselecek mi\?|"
+    r"neden düşüyor\?|neden yükseliyor\?|"
+    r"günlük\s*%\d+[.,]\d+\s*(?:artışla|yükselişle|düşüşle|gerilemeyle))",
     re.IGNORECASE,
 )
 
@@ -215,10 +220,26 @@ def is_seo_clickbait_article(title: str) -> bool:
     return bool(SEO_CLICKBAIT_REGEX.search(title))
 
 
-def is_breaking_headline(title: str) -> bool:
-    if is_seo_clickbait_article(title):
+_ROUTINE_GOLD_FX_RE = re.compile(
+    r"(gram altın|çeyrek altın|ons altın|dolar/tl|euro/tl)",
+    re.IGNORECASE,
+)
+
+_HIGH_AUTHORITY_EVENT_RE = re.compile(
+    r"(rekor kırdı|tcmb|merkez bankası|faiz kararı|fed|enflasyon|spk|kap|devre kesici)",
+    re.IGNORECASE,
+)
+
+
+def is_breaking_headline(title: str, source_tier: int = 2) -> bool:
+    if source_tier < 2 or is_seo_clickbait_article(title):
         return False
-    return bool(BREAKING_REGEX.search(title))
+    if not BREAKING_REGEX.search(title):
+        return False
+    # Rutin günlük altın/döviz fiyat hareketleri rekor/merkez bankası kararı yoksa son dakika sayılmaz
+    if _ROUTINE_GOLD_FX_RE.search(title) and not _HIGH_AUTHORITY_EVENT_RE.search(title):
+        return False
+    return True
 
 
 def _truncate_clean(text: str, limit: int = 95) -> str:
@@ -257,6 +278,7 @@ STOPWORDS = {
     "ve", "veya", "ile", "için", "son", "dakika", "göre", "bir", "bu", "da", "de",
     "ne", "nasıl", "neden", "kadar", "oldu", "olacak", "yeni", "açıklaması",
     "haberleri", "gündem", "türkiye", "ekonomi", "piyasa", "piyasalar",
+    "borsa", "istanbul",
 }
 
 
@@ -303,12 +325,13 @@ def fetch_google_news_rss(category: str, query: str, timeout: int = 12) -> List[
         explicit_source = (source_el.text or "").strip() if source_el is not None else ""
         title, source = clean_title_and_source(raw_title, explicit_source)
         title = sanitize_headline(title)
+        source_tier = get_source_tier(source)
         if (
             not title
             or not link.startswith("http")
             or is_noise(title, source)
             or is_seo_clickbait_article(title)
-            or get_source_tier(source) == 0
+            or source_tier == 0
         ):
             continue
         item_id = hashlib.sha1(link.encode("utf-8")).hexdigest()[:12]
@@ -316,11 +339,11 @@ def fetch_google_news_rss(category: str, query: str, timeout: int = 12) -> List[
             "id": item_id,
             "title": title,
             "source": source,
-            "source_tier": get_source_tier(source),
+            "source_tier": source_tier,
             "url": link,
             "category": category,
             "published_at": parse_pub_date(pub_date),
-            "is_breaking": is_breaking_headline(title),
+            "is_breaking": is_breaking_headline(title, source_tier=source_tier),
             "impact_level": classify_impact_level(title),
             "related_tickers": extract_related_tickers(title),
         })
@@ -352,18 +375,23 @@ def cluster_trending_topics(articles: List[Dict[str, Any]], max_clusters: int = 
             if len(overlap) >= 2:
                 group.append(other)
                 used.add(other["id"])
-        if len(group) >= 2 or article["is_breaking"]:
-            sources = []
-            seen_src = set()
-            for g in group:
-                if g["source"] not in seen_src:
-                    seen_src.add(g["source"])
-                    sources.append({"name": g["source"], "url": g["url"]})
+        sources = []
+        seen_src = set()
+        for g in group:
+            if g["source"] not in seen_src:
+                seen_src.add(g["source"])
+                sources.append({"name": g["source"], "url": g["url"]})
+        max_tier = max(int(g.get("source_tier", 1)) for g in group)
+        has_verified_breaking = any(
+            g.get("is_breaking") and int(g.get("source_tier", 1)) >= 2
+            for g in group
+        )
+        if len(sources) >= 2 or has_verified_breaking:
             clusters.append({
                 "id": f"cluster-{article['id']}",
                 "headline": article["title"],
                 "category": article["category"],
-                "is_breaking": any(g["is_breaking"] for g in group),
+                "is_breaking": has_verified_breaking,
                 "source_count": len(sources),
                 "sources": sources[:4],
                 "published_at": group[0]["published_at"],
@@ -373,10 +401,21 @@ def cluster_trending_topics(articles: List[Dict[str, Any]], max_clusters: int = 
                     "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz.",
                 ],
                 "ai_synthesized": False,
+                "_sort_tier": max_tier,
             })
-        if len(clusters) >= max_clusters:
-            break
-    return clusters
+    clusters.sort(
+        key=lambda c: (
+            1 if c["source_count"] >= 2 else 0,
+            1 if c["is_breaking"] else 0,
+            c.get("_sort_tier", 1),
+            c.get("published_at", ""),
+        ),
+        reverse=True,
+    )
+    trimmed = clusters[:max_clusters]
+    for c in trimmed:
+        c.pop("_sort_tier", None)
+    return trimmed
 
 
 def synthesize_clusters_with_gemini(
@@ -574,7 +613,11 @@ def generate_economy_feed(output_dir: Optional[Path] = None) -> Dict[str, Any]:
         c.pop("raw_headlines", None)
 
     breaking_unique = _dedupe_stories(
-        [a for a in all_articles if a["is_breaking"]],
+        [
+            a
+            for a in all_articles
+            if a["is_breaking"] and int(a.get("source_tier", 1)) >= 2
+        ],
         min_shared=2,
     )[:5]
     notification_candidates = []

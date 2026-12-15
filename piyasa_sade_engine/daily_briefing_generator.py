@@ -87,11 +87,24 @@ def _fetch_agenda_headlines() -> List[str]:
     return headlines[:18]
 
 
+def _fmt_tr_num(val: Optional[float], decimals: int = 2) -> str:
+    if val is None:
+        return "-"
+    try:
+        num = float(val)
+    except (TypeError, ValueError):
+        return "-"
+    raw = f"{num:,.{decimals}f}"
+    return raw.replace(",", "_").replace(".", ",").replace("_", ".")
+
+
 def _fmt_pct(val: Optional[float]) -> str:
     if val is None:
         return "-"
-    sign = "+" if val >= 0 else "-"
-    return f"{sign}%{abs(val):.2f}"
+    num = float(val)
+    sign = "+" if num > 0 else ("-" if num < 0 else "")
+    formatted = f"{abs(num):.2f}".replace(".", ",")
+    return f"{sign}%{formatted}"
 
 
 def _build_fallback_briefings(
@@ -114,12 +127,20 @@ def _build_fallback_briefings(
     top_l = (p1.get("losers") or [])[:3]
 
     xu100_str = (
-        f"BIST 100 {xu100.get('price')} ({_fmt_pct(xu100.get('change_percent'))})"
+        f"BIST 100 {_fmt_tr_num(xu100.get('price'))} ({_fmt_pct(xu100.get('change_percent'))})"
         if xu100
         else "BIST 100 verisi güncelleniyor"
     )
-    usd_str = f"Dolar/TL {usd.get('price')} ({_fmt_pct(usd.get('change_percent'))})" if usd else ""
-    gram_str = f"Gram Altın {gram.get('price')} TL ({_fmt_pct(gram.get('change_percent'))})" if gram else ""
+    usd_str = (
+        f"Dolar/TL {_fmt_tr_num(usd.get('price'))} ({_fmt_pct(usd.get('change_percent'))})"
+        if usd
+        else ""
+    )
+    gram_str = (
+        f"Gram Altın (Spot/Banka) {_fmt_tr_num(gram.get('price'))} TL ({_fmt_pct(gram.get('change_percent'))})"
+        if gram
+        else ""
+    )
 
     safe_headlines = [
         sanitize_headline(h) for h in headlines
@@ -276,7 +297,7 @@ def _call_gemini_briefings(
     )
 
     prompt = (
-        "Sen 'Piyasa Sade' finans uygulamasının kıdemli Türkçe piyasa editörüsün.\n"
+        "Sen 'Borsa Özeti' finans uygulamasının kıdemli Türkçe piyasa editörüsün.\n"
         "Aşağıdaki DOĞRULANMIŞ gerçek piyasa verileri ve güncel ekonomi/KAP haber başlıklarını kullanarak "
         "iki ayrı bülten üret:\n"
         "1) `morning` (Sabah & Gün İçi — Dünün Özeti + Bugünün Güncel Verileri): "
@@ -289,6 +310,7 @@ def _call_gemini_briefings(
         "KESİN KURALLAR:\n"
         "- SPK mevzuatına %100 uy: ASLA al/sat/tut tavsiyesi, hedef fiyat veya kesin getiri vaadi verme.\n"
         "- ASLA aşağıdaki verilerde olmayan bir sayı, hisse veya dava/karar uydurma.\n"
+        "- Tüm sayıları Türkçe formatta yaz: binlik nokta, ondalık virgül (ör. 10.896,56 ve +%0,08).\n"
         "- Dilin sade, anlaşılır, haber bülteni gibi net ve profesyonel olsun.\n"
         "- Yalnızca geçerli JSON döndür:\n"
         "{\n"

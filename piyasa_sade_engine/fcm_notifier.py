@@ -298,9 +298,11 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
                 state["last_evening_date"] = today_key
                 sent_count += 1
 
-    # 4) Her zaman: 4 saatten taze yüksek etkili veya son dakika flaş haber
+    # 4) Her zaman: 4 saatten taze, güvenilir (tier >= 2) yüksek etkili veya son dakika flaş haber
     last_breaking_id = str(state.get("last_breaking_id", ""))
     for art in economy.get("articles") or []:
+        if int(art.get("source_tier", 1)) < 2:
+            continue
         if art.get("impact_level") != "high" and not art.get("is_breaking"):
             continue
         art_id = str(art.get("id", "")).strip()
