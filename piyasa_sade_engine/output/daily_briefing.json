@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T21:00:46.568885+00:00",
-  "istanbul_time": "15.12.2026 00:00",
+  "generated_at": "2026-12-15T07:02:18.660315+00:00",
+  "istanbul_time": "15.12.2026 10:02",
   "date": "15.12.2026",
-  "market_status": "closed",
-  "active_mode": "evening",
+  "market_status": "open",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 474,
@@ -19,7 +19,7 @@
       "price": 10888.3,
       "previous_close": 10775.95,
       "change_percent": 1.04,
-      "as_of": "2026-12-14T21:00:44.911104+00:00"
+      "as_of": "2026-12-15T07:02:16.011218+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,39 +27,39 @@
       "price": 13708.68,
       "previous_close": 13591.05,
       "change_percent": 0.87,
-      "as_of": "2026-12-14T21:00:44.911104+00:00"
+      "as_of": "2026-12-15T07:02:16.011218+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.2246,
-      "previous_close": 51.152,
-      "change_percent": 0.14,
-      "as_of": "2026-12-14T21:00:44.911104+00:00"
+      "price": 51.2525,
+      "previous_close": 51.1911,
+      "change_percent": 0.12,
+      "as_of": "2026-12-15T07:02:16.011218+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0583,
-      "previous_close": 55.1619,
-      "change_percent": -0.19,
-      "as_of": "2026-12-14T21:00:44.911104+00:00"
+      "price": 55.0373,
+      "previous_close": 55.0249,
+      "change_percent": 0.02,
+      "as_of": "2026-12-15T07:02:16.011218+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3688.8,
-      "previous_close": 3743.7,
-      "change_percent": -1.47,
-      "as_of": "2026-12-14T21:00:44.911104+00:00"
+      "price": 3719.7,
+      "previous_close": 3689.6,
+      "change_percent": 0.82,
+      "as_of": "2026-12-15T07:02:16.011218+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6075.12,
-      "previous_close": 6156.8,
-      "change_percent": -1.33,
-      "as_of": "2026-12-14T21:00:44.911104+00:00"
+      "price": 6129.34,
+      "previous_close": 6072.46,
+      "change_percent": 0.94,
+      "as_of": "2026-12-15T07:02:16.011218+00:00"
     }
   },
   "morning": {
@@ -69,13 +69,13 @@
     "ready_at_tr": "09:30",
     "title": "☀️ Dünün Özeti & Bugünün Verileri • 15.12.2026",
     "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (15.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10888.3 (+%1.04). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.2246 (+%0.14) · Gram Altın 6075.12 TL (-%1.33).",
+    "notification_body": "Son kapanış: BIST 100 10888.3 (+%1.04). Bugünün güncel döviz ve altın verileri: Dolar/TL 51.2525 (+%0.12) · Gram Altın 6129.34 TL (+%0.94).",
     "bullets": [
       "Dünkü/son kapanış referansı: BIST 100 10888.3 (+%1.04).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.2246 (+%0.14) · Gram Altın 6075.12 TL (-%1.33).",
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51.2525 (+%0.12) · Gram Altın 6129.34 TL (+%0.94).",
       "Güncel seansta öne çıkan ilk hareketler: MMCAS (+%10.00), INFO (+%10.00), BANVT (+%10.00).",
-      "Bugünün sıcak gündemi: Selçuk Geçer’den Dolar ve Gram Altın İçin Dikkat Çeken Tahmin! Kur Şoku Uyarısı: Gram Altın 13 Bin TL’yi Görebilir.",
-      "İzlenen ikinci başlık: Borsa İstanbul'da yükseliş: BIST 100 günü kazançla kapattı."
+      "Bugünün sıcak gündemi: Fed'in faiz artırımları piyasaları korkuturken Morgan Stanley'den ters yönlü tahmin.",
+      "İzlenen ikinci başlık: Küresel piyasalar enflasyon ve durgunluk kıskacında."
     ],
     "ai_generated": false
   },
@@ -91,8 +91,8 @@
       "Bugünün kapanış tablosu: BIST 100 10888.3 (+%1.04); taranan 624 BIST hissesinden 474 hisse artıda, 130 hisse ekside kapattı.",
       "Günün öne çıkanları — Yükselenler: MMCAS (+%10.00), INFO (+%10.00) | Baskı görenler: EUHOL (-%10.00), ARMGD (-%8.42).",
       "Yarının kritik verisi: Fed FOMC Faiz Kararı (16.12.2026) — açılış ve gün içi fiyatlamalarda belirleyici olacak.",
-      "Yarına taşınan başlık: Fon krizinde 200 milyar TL ödendi: Yatırımcılar neden hâlâ eylem yapıyor?.",
-      "Yarına taşınan başlık: Fed yetkilisinden faiz artırımı mesajı: Sıkılaşma sürebilir."
+      "Yarına taşınan başlık: Küresel piyasalarda gözler ABD ÜFE verisinde: Enflasyon ve faiz endişeleri artıyor.",
+      "Yarına taşınan başlık: Son dakika: Altın ABD enflasyonu öncesi yükselişe geçti: 3.800 ve 3.550 dolar ihtimali."
     ],
     "ai_generated": false
   }
