@@ -191,7 +191,7 @@ SEO_CLICKBAIT_REGEX = re.compile(
     r"kaç tl oldu|kaç tl\?|ne kadar,|ne kadar oldu|ne kadar\?|"
     r"en çok kaybettiren hisseler|en çok kazandıran hisseler|"
     r"bugün altın fiyatları|yükseliş sürecek mi|yükselecek mi\?|"
-    r"neden düşüyor\?|neden yükseliyor\?|"
+    r"neden düşüyor\?|neden yükseliyor\?|tarih verildi|"
     r"günlük\s*%\d+[.,]\d+\s*(?:artışla|yükselişle|düşüşle|gerilemeyle))",
     re.IGNORECASE,
 )
