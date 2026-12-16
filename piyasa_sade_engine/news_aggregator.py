@@ -418,6 +418,13 @@ def cluster_trending_topics(articles: List[Dict[str, Any]], max_clusters: int = 
     return trimmed
 
 
+GEMINI_MODELS = (
+    "gemini-3.1-flash-lite",
+    "gemini-flash-lite-latest",
+    "gemini-2.5-flash",
+)
+
+
 def synthesize_clusters_with_gemini(
     clusters: List[Dict[str, Any]],
     api_key: Optional[str] = None,
@@ -426,10 +433,6 @@ def synthesize_clusters_with_gemini(
     if not key or not clusters:
         return clusters
 
-    endpoint = (
-        "https://generativelanguage.googleapis.com/v1beta/models/"
-        "gemini-2.5-flash:generateContent"
-    )
     for cluster in clusters:
         headlines_text = "\n".join(f"- {h}" for h in cluster["raw_headlines"])
         prompt = (
@@ -440,46 +443,52 @@ def synthesize_clusters_with_gemini(
             "\"bullets\": [\"Ne oldu (1 cümle)\", \"Piyasaya olası etkisi (1 cümle)\"]}\n\n"
             f"Başlıklar:\n{headlines_text}"
         )
-        try:
-            resp = requests.post(
-                endpoint,
-                headers={
-                    "Content-Type": "application/json",
-                    "x-goog-api-key": key,
-                },
-                json={
-                    "contents": [{"parts": [{"text": prompt}]}],
-                    "generationConfig": {
-                        "temperature": 0.2,
-                        "responseMimeType": "application/json",
+        for model in GEMINI_MODELS:
+            endpoint = (
+                "https://generativelanguage.googleapis.com/v1beta/models/"
+                f"{model}:generateContent"
+            )
+            try:
+                resp = requests.post(
+                    endpoint,
+                    headers={
+                        "Content-Type": "application/json",
+                        "x-goog-api-key": key,
                     },
-                },
-                timeout=15,
-            )
-            if resp.status_code != 200:
-                print(f"[WARN] Cluster Gemini HTTP {resp.status_code}")
+                    json={
+                        "contents": [{"parts": [{"text": prompt}]}],
+                        "generationConfig": {
+                            "temperature": 0.2,
+                            "responseMimeType": "application/json",
+                        },
+                    },
+                    timeout=18,
+                )
+                if resp.status_code != 200:
+                    print(f"[WARN] Cluster Gemini ({model}) HTTP {resp.status_code}")
+                    continue
+                data = resp.json()
+                text = (
+                    data.get("candidates", [{}])[0]
+                    .get("content", {})
+                    .get("parts", [{}])[0]
+                    .get("text", "")
+                )
+                parsed = json.loads(text)
+                if isinstance(parsed.get("headline"), str) and isinstance(parsed.get("bullets"), list):
+                    cand_headline = parsed["headline"].strip()
+                    cand_bullets = [str(b).strip() for b in parsed["bullets"][:3] if str(b).strip()]
+                    if cand_headline and cand_bullets and is_section_spk_compliant([cand_headline, *cand_bullets]):
+                        cluster["headline"] = cand_headline
+                        cluster["bullets"] = cand_bullets
+                        cluster["ai_synthesized"] = True
+                    else:
+                        violations = find_spk_violations(" ".join([cand_headline, *cand_bullets]))
+                        print(f"[WARN][SPK] Küme AI sentezi reddedildi ({cluster['id']}): {violations}")
+                    break
+            except Exception as exc:
+                print(f"[WARN] Cluster Gemini ({model}) error: {exc}")
                 continue
-            data = resp.json()
-            text = (
-                data.get("candidates", [{}])[0]
-                .get("content", {})
-                .get("parts", [{}])[0]
-                .get("text", "")
-            )
-            parsed = json.loads(text)
-            if isinstance(parsed.get("headline"), str) and isinstance(parsed.get("bullets"), list):
-                cand_headline = parsed["headline"].strip()
-                cand_bullets = [str(b).strip() for b in parsed["bullets"][:3] if str(b).strip()]
-                if cand_headline and cand_bullets and is_section_spk_compliant([cand_headline, *cand_bullets]):
-                    cluster["headline"] = cand_headline
-                    cluster["bullets"] = cand_bullets
-                    cluster["ai_synthesized"] = True
-                else:
-                    violations = find_spk_violations(" ".join([cand_headline, *cand_bullets]))
-                    print(f"[WARN][SPK] Küme AI sentezi reddedildi ({cluster['id']}): {violations}")
-        except Exception as exc:
-            print(f"[WARN] Cluster Gemini error: {exc}")
-            continue
     return clusters
 
 
@@ -522,7 +531,7 @@ def batch_summarize_articles_with_gemini(
             "Sadece geçerli JSON nesnesi döndür: {\"<id>\": \"2 cümlelik somut özet\"}\n\n"
             f"Haberler:\n{lines}"
         )
-        for model in ("gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"):
+        for model in GEMINI_MODELS:
             endpoint = (
                 "https://generativelanguage.googleapis.com/v1beta/models/"
                 f"{model}:generateContent"
