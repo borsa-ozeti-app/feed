@@ -2,10 +2,10 @@
 Borsa Özeti — Sunucu Taraflı Gerçek FCM Push Motoru ($0 Maliyet, GitHub Actions)
 
 Xiaomi HyperOS / Samsung Doze pil kısıtlamalarını aşarak kullanıcılara:
-1) 09:15–09:50 TR (BIST iş günleri): Sabah Bülteni (topic: borsa_morning)
-2) 10:10–10:50 TR (BIST iş günleri): BIST Açılış Nabzı — yüksek mi/düşük mü açtı (topic: borsa_open)
-3) 18:15–19:00 TR (BIST iş günleri): Akşam Kapanış Özeti (topic: borsa_evening)
-4) Her zaman (4 saatten taze high-impact haber): Flaş Ekonomi (topic: borsa_breaking)
+1) 08:45–10:35 TR (BIST iş günleri): Sabah Bülteni (topic: borsa_morning)
+2) 10:10–11:05 TR (BIST iş günleri): BIST Açılış Nabzı — yüksek mi/düşük mü açtı (topic: borsa_open)
+3) 18:15–19:50 TR (BIST iş günleri): Akşam Kapanış Özeti (topic: borsa_evening)
+4) Her zaman (4 saatten taze Tier-2 high-impact/flaş haber, olay bazlı tekilleştirmeli): Flaş Ekonomi (topic: borsa_breaking)
 
 Gereksinim: GitHub Actions Secret `FIREBASE_SERVICE_ACCOUNT_JSON` (Firebase Service Account JSON).
 Secret tanımlı değilse hata vermeden temiz biçimde çıkar.
@@ -240,7 +240,6 @@ def build_open_pulse_message(
 def _is_duplicate_story(
     title: str,
     recent_stories: list[dict[str, Any]],
-    today_key: str,
 ) -> str | None:
     """Son 24 saatte aynı olay farklı kaynaktan zaten FCM ile atıldıysa eşleşen başlığı döner."""
     toks = _title_tokens(title)
@@ -328,24 +327,35 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
         print(f"[FCM] Force test push complete: sent={sent_count}")
         return sent_count
 
-    # 1) 08:45 - 10:35 TR: Sabah Bülteni (sabah GitHub cron gecikmelerine tam dayanıklı)
+    # 1) 08:45 - 10:35 TR: Sabah Bülteni (sabah GitHub cron gecikmelerine tam dayanıklı + tarih doğrulamalı)
     if is_trading and (8 * 60 + 45) <= mins <= (10 * 60 + 35):
         morning = briefing.get("morning") or {}
+        expected_morning_id = f"morning-{today_key}"
+        actual_morning_id = str(morning.get("id") or "").strip()
         if state.get("last_morning_date") != today_key and morning.get("notification_body"):
-            ok = send_topic_push(
-                project_id=project_id,
-                access_token=access_token,
-                topic="borsa_morning",
-                title="☀️ Sabah Bülteni • Borsa Özeti",
-                body=str(morning["notification_body"]),
-                channel_id="piyasa_sade_briefing",
-                tab="home",
-                briefing_id=str(morning.get("id") or f"morning-{today_key}"),
-                now_utc=now_utc,
-            )
-            if ok:
-                state["last_morning_date"] = today_key
-                sent_count += 1
+            if actual_morning_id != expected_morning_id:
+                _append_audit(
+                    now_utc=now_utc,
+                    event="suppressed_stale_briefing",
+                    topic="borsa_morning",
+                    news_id=actual_morning_id,
+                    detail=f"expected={expected_morning_id}",
+                )
+            else:
+                ok = send_topic_push(
+                    project_id=project_id,
+                    access_token=access_token,
+                    topic="borsa_morning",
+                    title="☀️ Sabah Bülteni • Borsa Özeti",
+                    body=str(morning["notification_body"]),
+                    channel_id="piyasa_sade_briefing",
+                    tab="home",
+                    briefing_id=actual_morning_id,
+                    now_utc=now_utc,
+                )
+                if ok:
+                    state["last_morning_date"] = today_key
+                    sent_count += 1
 
     # 2) 10:10 - 11:05 TR: BIST 10:15 Açılış Nabzı
     if is_trading and (10 * 60 + 10) <= mins <= (11 * 60 + 5):
@@ -367,24 +377,35 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
                     state["last_open_date"] = today_key
                     sent_count += 1
 
-    # 3) 18:15 - 19:50 TR: Akşam Kapanış Özeti (cron gecikmelerine dayanıklı geniş pencere)
+    # 3) 18:15 - 19:50 TR: Akşam Kapanış Özeti (cron gecikmelerine dayanıklı geniş pencere + tarih doğrulamalı)
     if is_trading and (18 * 60 + 15) <= mins <= (19 * 60 + 50):
         evening = briefing.get("evening") or {}
+        expected_evening_id = f"evening-{today_key}"
+        actual_evening_id = str(evening.get("id") or "").strip()
         if state.get("last_evening_date") != today_key and evening.get("notification_body"):
-            ok = send_topic_push(
-                project_id=project_id,
-                access_token=access_token,
-                topic="borsa_evening",
-                title="🌇 Günün Özeti • BIST Kapanış",
-                body=str(evening["notification_body"]),
-                channel_id="piyasa_sade_briefing",
-                tab="home",
-                briefing_id=str(evening.get("id") or f"evening-{today_key}"),
-                now_utc=now_utc,
-            )
-            if ok:
-                state["last_evening_date"] = today_key
-                sent_count += 1
+            if actual_evening_id != expected_evening_id:
+                _append_audit(
+                    now_utc=now_utc,
+                    event="suppressed_stale_briefing",
+                    topic="borsa_evening",
+                    news_id=actual_evening_id,
+                    detail=f"expected={expected_evening_id}",
+                )
+            else:
+                ok = send_topic_push(
+                    project_id=project_id,
+                    access_token=access_token,
+                    topic="borsa_evening",
+                    title="🌇 Günün Özeti • BIST Kapanış",
+                    body=str(evening["notification_body"]),
+                    channel_id="piyasa_sade_briefing",
+                    tab="home",
+                    briefing_id=actual_evening_id,
+                    now_utc=now_utc,
+                )
+                if ok:
+                    state["last_evening_date"] = today_key
+                    sent_count += 1
 
     # 4) Her zaman: 4 saatten taze, güvenilir (tier >= 2) yüksek etkili veya son dakika flaş haber
     #    - ID + olay/başlık bazlı tekilleştirme (aynı olay farklı siteden 2-3 kez gitmez)
@@ -433,7 +454,7 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
         if not title_text:
             continue
 
-        dup_match = _is_duplicate_story(title_text, recent_stories, today_key)
+        dup_match = _is_duplicate_story(title_text, recent_stories)
         if dup_match is not None:
             _append_audit(
                 now_utc=now_utc,
@@ -480,12 +501,6 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
 
     if sent_count > 0 or state_dirty:
         _save_state(state)
-    if sent_count == 0:
-        _append_audit(
-            now_utc=now_utc,
-            event="run_idle",
-            detail=f"trading={is_trading} mins={mins} sent=0",
-        )
     print(f"[FCM] Dispatch complete: sent={sent_count}")
     return sent_count
 

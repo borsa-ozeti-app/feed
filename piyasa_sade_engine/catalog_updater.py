@@ -104,13 +104,22 @@ def update_catalog(
     if len(companies) < 200:
         raise RuntimeError(f"Refusing to publish tiny catalog ({len(companies)})")
 
+    new_hash = compute_content_hash(companies)
+    old_hash = str(doc.get("contentHash") or "")
+    if new_hash == old_hash and not added and output_path.exists():
+        print(
+            f"[catalog_updater] No changes ({len(companies)} companies, "
+            f"hash={new_hash[:12]}) — skipped write."
+        )
+        return doc
+
     now_utc = datetime.now(timezone.utc)
     doc["schemaVersion"] = 1
     doc["sourceUrl"] = "https://kap.org.tr/tr/bist-sirketler"
     doc["catalogVersion"] = now_utc.strftime("%Y-%m-%d")
     doc["fetchedAtUtc"] = now_utc.isoformat().replace("+00:00", "Z")
     doc["companyCount"] = len(companies)
-    doc["contentHash"] = compute_content_hash(companies)
+    doc["contentHash"] = new_hash
     doc["companies"] = companies
 
     atomic_write_json(data_path, doc)

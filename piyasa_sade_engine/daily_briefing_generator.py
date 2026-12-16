@@ -443,6 +443,8 @@ def generate_daily_briefing(output_dir: Path) -> Dict[str, Any]:
                     else:
                         violations = find_spk_violations(" ".join(all_texts))
                         print(f"[WARN][SPK] {key} AI bulteni reddedildi (sifir tolerans): {violations}")
+        else:
+            print("::warning::Gemini gunluk bulten uretilemedi; fallback bulteni kullanildi.")
 
     if trading_day and has_frozen_morning:
         morning = prev_morning

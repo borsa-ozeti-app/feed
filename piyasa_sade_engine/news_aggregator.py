@@ -30,14 +30,22 @@ except ImportError:
 
 USER_AGENT = "Mozilla/5.0 PiyasaSade/1.2"
 
-# Futbol, magazin ve alakasız gürültü kelimeleri (kesin eleme)
+# Futbol, magazin ve alakasız gürültü kelimeleri (tam kelime sınırı ile — "başkan"/"para transferi" etkilenmez!)
 BLOCKED_KEYWORDS = {
     "futbol", "süper lig", "galatasaray", "fenerbahçe", "beşiktaş", "trabzonspor",
-    "şampiyonlar ligi", "transfer", "maç sonucu", "teknik direktör", "hakem",
-    "magazin", "survivor", "dizi", "fragman", "oyuncu", "şarkıcı", "ünlü isim",
-    "boşandı", "evlendi", "aşk", "burç", "astroloji", "tarot", "reyting",
-    "masterchef", "müge anlı", "esra erol", "cinayet", "trafik kazası",
+    "şampiyonlar ligi", "transfer dönemi", "transfer bombası", "maç sonucu",
+    "teknik direktör", "hakem", "magazin", "survivor", "dizi", "fragman",
+    "oyuncu", "şarkıcı", "ünlü isim", "boşandı", "evlendi", "aşk", "burç",
+    "astroloji", "tarot", "reyting", "masterchef", "müge anlı", "esra erol",
+    "cinayet", "trafik kazası",
 }
+
+_NOISE_REGEX = re.compile(
+    r"(?<![a-zçğıöşü0-9])("
+    + "|".join(re.escape(w) for w in sorted(BLOCKED_KEYWORDS, key=len, reverse=True))
+    + r")(?![a-zçğıöşü0-9])",
+    re.IGNORECASE,
+)
 
 BLOCKED_SEO_SOURCES = {
     "manşet izmir", "canlı gaste", "canligaste", "son dakika izmir",
@@ -77,7 +85,8 @@ _AMBIGUOUS_TICKER_WORDS = {
     "EURO", "FED", "GUNDEM", "HEPS", "ISFIN", "KAP", "KASA", "LIDER", "NET",
     "OTTO", "OZAT", "PARA", "SEKTOR", "SMART", "SON", "SPK", "TCMB", "TUKAS",
     "UFUK", "USD", "EUR", "TRY", "YIL", "ABD", "ETF", "TL", "GSRAY", "FENER",
-    "BJKAS", "TSPOR",
+    "BJKAS", "TSPOR", "BIR", "IKI", "GUN", "KUR", "KAR", "SAT", "TUT", "UFE",
+    "DIS", "ICI", "CAN", "VAN", "YON", "YAP",
 }
 
 _BRAND_TICKER_ALIASES = {
@@ -124,7 +133,7 @@ def _load_known_tickers() -> set[str]:
             data = json.loads(catalog_file.read_text(encoding="utf-8"))
             for c in data.get("companies", []):
                 sym = str(c.get("symbol", "")).strip().upper()
-                if 4 <= len(sym) <= 6 and sym not in _AMBIGUOUS_TICKER_WORDS:
+                if 3 <= len(sym) <= 6 and sym not in _AMBIGUOUS_TICKER_WORDS:
                     tickers.add(sym)
         except Exception:
             pass
@@ -225,6 +234,12 @@ _ROUTINE_GOLD_FX_RE = re.compile(
     re.IGNORECASE,
 )
 
+_ROUTINE_INDEX_OPEN_CLOSE_RE = re.compile(
+    r"(?:güne\s+(?:yükselişle|düşüşle|yatay|artışla|kayıpla|pozitif|negatif)\s+başladı|"
+    r"(?:günü|gününü)\s+(?:yükselişle|düşüşle|yatay|artışla|kayıpla|ekside|artıda)\s+(?:tamamladı|kapattı))",
+    re.IGNORECASE,
+)
+
 _HIGH_AUTHORITY_EVENT_RE = re.compile(
     r"(rekor kırdı|tcmb|merkez bankası|faiz kararı|fed|enflasyon|spk|kap|devre kesici)",
     re.IGNORECASE,
@@ -236,7 +251,9 @@ def is_breaking_headline(title: str, source_tier: int = 2) -> bool:
         return False
     if not BREAKING_REGEX.search(title):
         return False
-    # Rutin günlük altın/döviz fiyat hareketleri rekor/merkez bankası kararı yoksa son dakika sayılmaz
+    # Rutin günlük altın/döviz veya rutin borsa açılış/kapanış başlıkları son dakika sayılmaz
+    if _ROUTINE_INDEX_OPEN_CLOSE_RE.search(title) and not _HIGH_AUTHORITY_EVENT_RE.search(title):
+        return False
     if _ROUTINE_GOLD_FX_RE.search(title) and not _HIGH_AUTHORITY_EVENT_RE.search(title):
         return False
     return True
@@ -283,8 +300,8 @@ STOPWORDS = {
 
 
 def is_noise(title: str, source: str) -> bool:
-    haystack = f"{title} {source}".lower()
-    return any(word in haystack for word in BLOCKED_KEYWORDS)
+    haystack = f"{title} {source}".replace("İ", "i").replace("I", "ı").lower()
+    return bool(_NOISE_REGEX.search(haystack))
 
 
 def clean_title_and_source(raw_title: str, explicit_source: str) -> tuple[str, str]:
@@ -305,7 +322,9 @@ def parse_pub_date(raw: str) -> str:
             dt = dt.replace(tzinfo=timezone.utc)
         return dt.astimezone(timezone.utc).isoformat()
     except Exception:
-        return datetime.now(timezone.utc).isoformat()
+        # Tarihsiz veya bozuk tarihli eski haberin "şimdi" gibi taze push sayılmasını engelle
+        from datetime import timedelta
+        return (datetime.now(timezone.utc) - timedelta(hours=48)).isoformat()
 
 
 def fetch_google_news_rss(category: str, query: str, timeout: int = 12) -> List[Dict[str, Any]]:
@@ -575,6 +594,9 @@ def batch_summarize_articles_with_gemini(
                     break
             except Exception:
                 continue
+    summarized_new = sum(1 for a in to_summarize if a.get("ai_summary"))
+    if to_summarize and summarized_new == 0:
+        print("::warning::Gemini haber ozeti uretilemedi (fallback modu — API anahtari/kota kontrol edin).")
     return articles
 
 
@@ -632,7 +654,7 @@ def generate_economy_feed(output_dir: Optional[Path] = None) -> Dict[str, Any]:
     notification_candidates = []
     for a in breaking_unique:
         short_head = _truncate_clean(a["title"], 95)
-        sig_tokens = sorted(_title_tokens(a["title"]))[:4]
+        sig_tokens = sorted(_title_tokens(a["title"]))[:8]
         notif_key = hashlib.sha1(" ".join(sig_tokens).encode("utf-8")).hexdigest()[:12] if sig_tokens else a["id"]
         notification_candidates.append({
             "id": a["id"],

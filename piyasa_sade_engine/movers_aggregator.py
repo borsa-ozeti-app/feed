@@ -251,7 +251,7 @@ def _fetch_index_snapshot(session: requests.Session) -> Dict[str, Dict[str, Any]
         if gram_prev > 0:
             out["GRAM_ALTIN"] = {
                 "symbol": "GRAM_ALTIN",
-                "name": "Gram Altın (TL)",
+                "name": "Gram Altın (Spot/Banka)",
                 "price": round(gram_now, 2),
                 "previous_close": round(gram_prev, 2),
                 "change_percent": round(((gram_now - gram_prev) / gram_prev) * 100.0, 2),

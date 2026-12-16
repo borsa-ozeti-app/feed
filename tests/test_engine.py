@@ -37,6 +37,7 @@ from piyasa_sade_engine.news_aggregator import (
     is_breaking_headline,
     is_noise,
     is_seo_clickbait_article,
+    parse_pub_date,
     sanitize_headline,
 )
 from piyasa_sade_engine.spk_guardrail import (
@@ -390,6 +391,68 @@ class EngineAuditTests(unittest.TestCase):
 
                 audit_text = (out_dir / "fcm_audit_log.jsonl").read_text(encoding="utf-8")
                 self.assertIn("suppressed_story_dup", audit_text)
+
+                # Stale yesterday morning briefing must NEVER be pushed as today's morning briefing
+                next_day_utc = datetime(2026, 12, 17, 6, 0, tzinfo=timezone.utc)  # 09:00 TR
+                count3 = fcm_notifier.run_fcm_dispatch(now_utc=next_day_utc)
+                self.assertEqual(count3, 0)
+                audit_text2 = (out_dir / "fcm_audit_log.jsonl").read_text(encoding="utf-8")
+                self.assertIn("suppressed_stale_briefing", audit_text2)
+
+    def test_is_noise_word_boundaries_routine_open_close_and_bad_pub_date(self):
+        # "aşk" MUST NOT block "başkan" / "başkent"; "para transferi" MUST NOT be blocked
+        self.assertFalse(is_noise("Merkez Bankası Başkanı faiz patikasını açıkladı", "Ekonomim"))
+        self.assertFalse(is_noise("Başkentte ekonomi zirvesi başladı", "AA"))
+        self.assertFalse(is_noise("Bankalarda para transferi hacmi rekor kırdı", "Foreks"))
+        self.assertTrue(is_noise("Ünlü oyuncunun yeni aşk hayatı gündemde", "Magazin"))
+        self.assertTrue(is_noise("Süper Lig transfer bombası patladı", "SporX"))
+
+        # Routine daily index open/close headlines must NOT be marked as breaking
+        self.assertFalse(is_breaking_headline("SON DAKİKA | Borsa çarşamba gününü düşüşle tamamladı", source_tier=2))
+        self.assertFalse(is_breaking_headline("SON DAKİKA | Borsa İstanbul güne yükselişle başladı!", source_tier=2))
+
+        # Malformed pubDate must NOT appear as "now"
+        parsed = datetime.fromisoformat(parse_pub_date("invalid-date"))
+        self.assertGreater((datetime.now(timezone.utc) - parsed).total_seconds(), 24 * 3600)
+
+        # 2028 official holiday must be recognized
+        self.assertTrue(is_bist_holiday(date(2028, 10, 29)))
+
+    def test_catalog_updater_skips_write_when_unchanged(self):
+        from unittest.mock import patch
+        from piyasa_sade_engine import catalog_updater
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+            data_p = tmp_dir / "bist_companies_v1.json"
+            out_p = tmp_dir / "bist_catalog.json"
+            companies = [
+                {
+                    "symbol": f"TST{i:03d}",
+                    "companyName": f"TEST {i}",
+                    "normalizedName": f"test {i}",
+                    "city": None,
+                    "sector": None,
+                    "dataSymbol": f"TST{i:03d}.IS",
+                }
+                for i in range(210)
+            ]
+            doc = {
+                "schemaVersion": 1,
+                "catalogVersion": "2026-12-01",
+                "fetchedAtUtc": "2026-12-01T00:00:00Z",
+                "companyCount": len(companies),
+                "contentHash": catalog_updater.compute_content_hash(companies),
+                "companies": companies,
+            }
+            raw = json.dumps(doc)
+            data_p.write_text(raw, encoding="utf-8")
+            out_p.write_text(raw, encoding="utf-8")
+
+            with patch.object(catalog_updater, "fetch_tradingview_bist_rows", return_value=[]):
+                res = catalog_updater.update_catalog(data_path=data_p, output_path=out_p)
+            self.assertEqual(res["fetchedAtUtc"], "2026-12-01T00:00:00Z")
+            self.assertEqual(data_p.read_text(encoding="utf-8"), raw)
 
 
 if __name__ == "__main__":

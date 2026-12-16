@@ -17,6 +17,8 @@ on:
       - "piyasa_sade_engine/*.py"
       - "tests/*.py"
       - ".github/workflows/economy_feed_cron.yml"
+  pull_request:
+    branches: [main]
 
 concurrency:
   group: piyasa-sade-feed-main
@@ -50,33 +52,31 @@ jobs:
         run: python -m unittest discover -s tests -v
 
       - name: Saf Ekonomi Haberlerini Topla ve AI Özetle (Atomik Korumalı)
+        if: github.event_name != 'pull_request'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python piyasa_sade_engine/news_aggregator.py
 
       - name: Tüm BIST (~625 Hisse) Yükselen & Düşenler Üret (Atomik Korumalı)
+        if: github.event_name != 'pull_request'
         continue-on-error: true
         run: python piyasa_sade_engine/movers_aggregator.py
 
       - name: BIST Şirket Kataloğunu (Yeni Halka Arzlar) Güncelle (OTA)
+        if: github.event_name != 'pull_request'
         continue-on-error: true
         run: python -m piyasa_sade_engine.catalog_updater
 
-      - name: AI Sabah Bülteni (09:30) ve Akşam Kapanış Özeti (18:25) Üret (Atomik Korumalı)
+      - name: AI Sabah Bülteni ve Akşam Kapanış Özeti Üret (Atomik Korumalı)
+        if: github.event_name != 'pull_request'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python piyasa_sade_engine/daily_briefing_generator.py
 
-      - name: Gerçek FCM Push Bildirimlerini Gönder (Sabah, 10:15 Açılış, Kapanış, Flaş)
-        continue-on-error: true
-        env:
-          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
-          FORCE_FCM_TEST: ${{ github.event.inputs.force_test_push }}
-        run: python -m piyasa_sade_engine.fcm_notifier
-
-      - name: Çıktı Makullük ve Bayatlık (Staleness) Kapısı
+      - name: Çıktı Makullük, Bayatlık (Staleness) ve AI Uyarı Kapısı (Push Öncesi!)
+        if: github.event_name != 'pull_request'
         run: |
           python -c "
           import json, sys
@@ -104,10 +104,26 @@ jobs:
               if age_hours > 18.0:
                   print(f'[ERROR] {fname} is stale ({age_hours:.1f}h > 18h)!')
                   failed = True
+              if fname == 'economy_feed.json':
+                  ai_n = sum(1 for a in data.get('articles', []) if a.get('ai_summary'))
+                  if ai_n == 0:
+                      print('::warning::economy_feed.json icinde 0/40 AI ozeti var (Gemini fallback).')
+              if fname == 'daily_briefing.json':
+                  if not (data.get('morning', {}).get('ai_generated') or data.get('evening', {}).get('ai_generated')):
+                      print('::warning::daily_briefing.json AI yerine fallback ile uretildi.')
           sys.exit(1 if failed else 0)
           "
 
+      - name: Gerçek FCM Push Bildirimlerini Gönder (Sabah, 10:15 Açılış, Kapanış, Flaş)
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        env:
+          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+          FORCE_FCM_TEST: ${{ github.event.inputs.force_test_push }}
+        run: python -m piyasa_sade_engine.fcm_notifier
+
       - name: Güncel JSON akışlarını repoya kaydet (jsDelivr & Raw CDN)
+        if: github.event_name != 'pull_request'
         run: |
           git config user.name "Piyasa Sade Bot"
           git config user.email "bot@piyasasade.app"
@@ -120,10 +136,12 @@ jobs:
             git push origin main
           fi
 
-      - name: GitHub Pages statik CDN paketi hazırla (sadece 3 JSON)
+      - name: GitHub Pages statik CDN paketi hazırla (4 JSON + yasal sayfalar)
+        if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
 
       - name: Doğrulanmış JSON dosyalarını ve yasal sayfaları Pages artifact olarak hazırla
+        if: github.event_name != 'pull_request'
         run: |
           mkdir -p _pages_dist
           cp piyasa_sade_engine/output/economy_feed.json _pages_dist/
@@ -134,11 +152,13 @@ jobs:
           cp docs/terms.html _pages_dist/
 
       - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _pages_dist
 
       - name: GitHub Pages CDN'e yayınla (1. deneme)
+        if: github.event_name != 'pull_request'
         id: deployment
         continue-on-error: true
         uses: actions/deploy-pages@v4
@@ -147,7 +167,7 @@ jobs:
           reporting_interval: 5
 
       - name: GitHub Pages CDN'e yayınla (geçici hata yedeği)
-        if: steps.deployment.outcome == 'failure'
+        if: github.event_name != 'pull_request' && steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
         with:
           error_count: 8

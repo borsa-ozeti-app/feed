@@ -11,7 +11,9 @@ from datetime import date, datetime, timedelta, timezone
 
 IST_TZ = timezone(timedelta(hours=3))
 
-# 2025 - 2027 Türkiye resmi BIST tam gün tatilleri (YYYY-MM-DD)
+# 2025 - 2028 Türkiye resmi BIST tam gün tatilleri (YYYY-MM-DD)
+MAX_CALENDAR_YEAR = 2028
+
 BIST_HOLIDAYS: set[str] = {
     # 2025
     "2025-01-01", "2025-03-31", "2025-04-01", "2025-04-23", "2025-05-01",
@@ -25,10 +27,16 @@ BIST_HOLIDAYS: set[str] = {
     "2027-01-01", "2027-03-09", "2027-03-10", "2027-03-11", "2027-04-23",
     "2027-05-01", "2027-05-17", "2027-05-18", "2027-05-19", "2027-07-15",
     "2027-08-30", "2027-10-29",
+    # 2028
+    "2028-01-01", "2028-02-26", "2028-02-27", "2028-02-28", "2028-04-23",
+    "2028-05-01", "2028-05-05", "2028-05-06", "2028-05-07", "2028-05-08",
+    "2028-05-19", "2028-07-15", "2028-08-30", "2028-10-29",
 }
 
 
 def is_bist_holiday(d: date) -> bool:
+    if d.year > MAX_CALENDAR_YEAR:
+        print(f"::warning::BIST tatil takvimi {d.year} yili icin guncellenmeli (max={MAX_CALENDAR_YEAR}).")
     return d.isoformat() in BIST_HOLIDAYS
 
 
