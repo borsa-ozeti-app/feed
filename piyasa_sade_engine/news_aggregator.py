@@ -42,7 +42,7 @@ BLOCKED_KEYWORDS = {
 BLOCKED_SEO_SOURCES = {
     "manşet izmir", "canlı gaste", "canligaste", "son dakika izmir",
     "haberler.com", "ege haber", "bursa hakimiyet", "antalya körfez",
-    "nirvana haber", "tr724", "bölgenin sesi",
+    "nirvana haber", "tr724", "bölgenin sesi", "howl.link", "howl",
 }
 
 TIER1_ECONOMY_SOURCES = (
@@ -522,7 +522,7 @@ def batch_summarize_articles_with_gemini(
             "Sadece geçerli JSON nesnesi döndür: {\"<id>\": \"2 cümlelik somut özet\"}\n\n"
             f"Haberler:\n{lines}"
         )
-        for model in ("gemini-2.5-flash", "gemini-2.0-flash"):
+        for model in ("gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"):
             endpoint = (
                 "https://generativelanguage.googleapis.com/v1beta/models/"
                 f"{model}:generateContent"

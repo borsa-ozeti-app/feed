@@ -138,6 +138,17 @@ jobs:
         with:
           path: _pages_dist
 
-      - name: GitHub Pages CDN'e yayınla
+      - name: GitHub Pages CDN'e yayınla (1. deneme)
         id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+        with:
+          error_count: 8
+          reporting_interval: 5
+
+      - name: GitHub Pages CDN'e yayınla (geçici hata yedeği)
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          error_count: 8
+          reporting_interval: 5

@@ -21,6 +21,7 @@ from typing import Any
 import requests
 
 from piyasa_sade_engine.bist_calendar import IST_TZ, is_bist_trading_day
+from piyasa_sade_engine.news_aggregator import _title_tokens
 
 OUT_DIR = Path(__file__).resolve().parent / "output"
 STATE_FILE = OUT_DIR / "fcm_state.json"
@@ -236,6 +237,26 @@ def build_open_pulse_message(
     return title, " • ".join(parts)
 
 
+def _is_duplicate_story(
+    title: str,
+    recent_stories: list[dict[str, Any]],
+    today_key: str,
+) -> str | None:
+    """Son 24 saatte aynı olay farklı kaynaktan zaten FCM ile atıldıysa eşleşen başlığı döner."""
+    toks = _title_tokens(title)
+    if not toks:
+        return None
+    for prev in recent_stories:
+        prev_tokens = set(prev.get("tokens") or [])
+        if not prev_tokens:
+            continue
+        shared = len(toks & prev_tokens)
+        min_len = min(len(toks), len(prev_tokens))
+        if shared >= 2 or (min_len >= 2 and (shared / min_len) >= 0.5):
+            return str(prev.get("title") or prev.get("id") or "prev_story")
+    return None
+
+
 def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
     raw_sa = os.environ.get("FIREBASE_SERVICE_ACCOUNT_JSON", "").strip()
     if not raw_sa:
@@ -307,8 +328,8 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
         print(f"[FCM] Force test push complete: sent={sent_count}")
         return sent_count
 
-    # 1) 09:05 - 10:15 TR: Sabah Bülteni (cron gecikmelerine dayanıklı geniş pencere)
-    if is_trading and (9 * 60 + 5) <= mins <= (10 * 60 + 15):
+    # 1) 08:45 - 10:35 TR: Sabah Bülteni (sabah GitHub cron gecikmelerine tam dayanıklı)
+    if is_trading and (8 * 60 + 45) <= mins <= (10 * 60 + 35):
         morning = briefing.get("morning") or {}
         if state.get("last_morning_date") != today_key and morning.get("notification_body"):
             ok = send_topic_push(
@@ -365,16 +386,33 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
                 state["last_evening_date"] = today_key
                 sent_count += 1
 
-    # 4) Her zaman: 4 saatten taze, güvenilir (tier >= 2) yüksek etkili veya son dakika flaş haberler (max 2 / run)
+    # 4) Her zaman: 4 saatten taze, güvenilir (tier >= 2) yüksek etkili veya son dakika flaş haber
+    #    - ID + olay/başlık bazlı tekilleştirme (aynı olay farklı siteden 2-3 kez gitmez)
+    #    - Spam önleme: her cron çalışmasında en fazla 1 flaş haber
     sent_ids_list = [str(x) for x in (state.get("sent_breaking_ids") or []) if str(x).strip()]
     last_breaking_id = str(state.get("last_breaking_id", "")).strip()
     if last_breaking_id and last_breaking_id not in sent_ids_list:
         sent_ids_list.append(last_breaking_id)
     sent_ids_set = set(sent_ids_list)
 
+    cutoff_24h = now_utc - timedelta(hours=24)
+    recent_stories: list[dict[str, Any]] = []
+    for st in state.get("sent_breaking_stories") or []:
+        if not isinstance(st, dict):
+            continue
+        ts_raw = str(st.get("ts_utc") or "")
+        try:
+            st_dt = datetime.fromisoformat(ts_raw.replace("Z", "+00:00"))
+            if st_dt >= cutoff_24h:
+                recent_stories.append(st)
+        except Exception:
+            if st.get("date") == today_key:
+                recent_stories.append(st)
+
+    state_dirty = False
     breaking_sent_this_run = 0
     for art in economy.get("articles") or []:
-        if breaking_sent_this_run >= 2:
+        if breaking_sent_this_run >= 1:
             break
         if int(art.get("source_tier", 1)) < 2:
             continue
@@ -394,6 +432,23 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
         title_text = str(art.get("title", "")).strip()
         if not title_text:
             continue
+
+        dup_match = _is_duplicate_story(title_text, recent_stories, today_key)
+        if dup_match is not None:
+            _append_audit(
+                now_utc=now_utc,
+                event="suppressed_story_dup",
+                topic="borsa_breaking",
+                title=title_text,
+                news_id=art_id,
+                detail=f"same_story_as={dup_match[:100]}",
+            )
+            sent_ids_list.append(art_id)
+            sent_ids_set.add(art_id)
+            state["sent_breaking_ids"] = sent_ids_list[-60:]
+            state_dirty = True
+            continue
+
         ok = send_topic_push(
             project_id=project_id,
             access_token=access_token,
@@ -408,14 +463,24 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
         if ok:
             sent_ids_list.append(art_id)
             sent_ids_set.add(art_id)
+            recent_stories.append(
+                {
+                    "id": art_id,
+                    "title": title_text[:120],
+                    "tokens": sorted(_title_tokens(title_text)),
+                    "date": today_key,
+                    "ts_utc": now_utc.isoformat(),
+                }
+            )
             state["last_breaking_id"] = art_id
-            state["sent_breaking_ids"] = sent_ids_list[-50:]
+            state["sent_breaking_ids"] = sent_ids_list[-60:]
+            state["sent_breaking_stories"] = recent_stories[-40:]
             sent_count += 1
             breaking_sent_this_run += 1
 
-    if sent_count > 0:
+    if sent_count > 0 or state_dirty:
         _save_state(state)
-    else:
+    if sent_count == 0:
         _append_audit(
             now_utc=now_utc,
             event="run_idle",

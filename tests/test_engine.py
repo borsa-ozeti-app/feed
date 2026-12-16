@@ -292,7 +292,8 @@ class EngineAuditTests(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as tmp:
             out_dir = Path(tmp)
-            now_utc = datetime(2026, 12, 16, 7, 5, tzinfo=timezone.utc)  # 10:05 TR (wider morning window!)
+            # 08:58 TR (05:58 UTC) — widened morning window (08:45-10:35 TR) must catch it!
+            now_utc = datetime(2026, 12, 16, 5, 58, tzinfo=timezone.utc)
             (out_dir / "daily_briefing.json").write_text(
                 json.dumps(
                     {
@@ -320,20 +321,29 @@ class EngineAuditTests(unittest.TestCase):
                                 "published_at": (now_utc - timedelta(minutes=10)).isoformat(),
                             },
                             {
-                                "id": "hi_1",
-                                "title": "TCMB faiz kararı açıklandı",
-                                "source": "Ekonomim",
+                                "id": "spk_1",
+                                "title": "SPK'dan serbest özel fonlara yüzde 10 ve yüzde 20 sınırı",
+                                "source": "Paratic Haber",
                                 "source_tier": 2,
                                 "is_breaking": True,
                                 "impact_level": "high",
                                 "published_at": (now_utc - timedelta(minutes=15)).isoformat(),
                             },
                             {
-                                "id": "hi_2",
-                                "title": "SPK bülteninde yeni halka arz onayı",
-                                "source": "Foreks",
+                                "id": "spk_2",
+                                "title": "SPK'dan fon piyasasında yeni düzenleme! Yüzde 10 ve yüzde 20 sınırı geldi",
+                                "source": "Bigpara",
                                 "source_tier": 2,
-                                "is_breaking": False,
+                                "is_breaking": True,
+                                "impact_level": "high",
+                                "published_at": (now_utc - timedelta(minutes=12)).isoformat(),
+                            },
+                            {
+                                "id": "tcmb_1",
+                                "title": "TCMB faiz kararı açıklandı: politika faizi sabit tutuldu",
+                                "source": "Ekonomim",
+                                "source_tier": 2,
+                                "is_breaking": True,
                                 "impact_level": "high",
                                 "published_at": (now_utc - timedelta(minutes=20)).isoformat(),
                             },
@@ -364,18 +374,22 @@ class EngineAuditTests(unittest.TestCase):
                 patch.object(fcm_notifier, "send_topic_push", side_effect=fake_send),
                 patch.dict(os.environ, {"FIREBASE_SERVICE_ACCOUNT_JSON": '{"project_id":"proj"}'}),
             ):
+                # Run 1: 1 morning (08:58 TR) + max 1 breaking (spk_1)
                 count1 = fcm_notifier.run_fcm_dispatch(now_utc=now_utc)
-                self.assertEqual(count1, 3)  # 1 morning (10:05 TR!) + 2 breaking (tier>=2 only)
+                self.assertEqual(count1, 2)
                 self.assertIn(("borsa_morning", "morning-2026-12-16"), sent_topics)
-                self.assertIn(("borsa_breaking", "hi_1"), sent_topics)
-                self.assertIn(("borsa_breaking", "hi_2"), sent_topics)
+                self.assertIn(("borsa_breaking", "spk_1"), sent_topics)
                 self.assertNotIn(("borsa_breaking", "low_tier"), sent_topics)
 
-                # Re-running must send 0 duplicates
-                count2 = fcm_notifier.run_fcm_dispatch(now_utc=now_utc + timedelta(minutes=1))
-                self.assertEqual(count2, 0)
-                audit_lines = (out_dir / "fcm_audit_log.jsonl").read_text(encoding="utf-8").splitlines()
-                self.assertGreaterEqual(len(audit_lines), 4)
+                # Run 2 (30 min later): spk_2 is SAME STORY as spk_1 -> MUST be suppressed!
+                # Instead tcmb_1 (distinct story) should be sent.
+                count2 = fcm_notifier.run_fcm_dispatch(now_utc=now_utc + timedelta(minutes=30))
+                self.assertEqual(count2, 1)
+                self.assertNotIn(("borsa_breaking", "spk_2"), sent_topics)
+                self.assertIn(("borsa_breaking", "tcmb_1"), sent_topics)
+
+                audit_text = (out_dir / "fcm_audit_log.jsonl").read_text(encoding="utf-8")
+                self.assertIn("suppressed_story_dup", audit_text)
 
 
 if __name__ == "__main__":
