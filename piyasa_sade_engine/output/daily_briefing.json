@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T13:43:34.462454+00:00",
-  "istanbul_time": "17.12.2026 16:43",
+  "generated_at": "2026-12-17T14:33:13.216759+00:00",
+  "istanbul_time": "17.12.2026 17:33",
   "date": "17.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 363,
-    "decliners": 224,
-    "unchanged": 37,
+    "advancers": 323,
+    "decliners": 267,
+    "unchanged": 34,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10942.05,
+      "price": 10904.35,
       "previous_close": 10707.79,
-      "change_percent": 2.19,
-      "as_of": "2026-12-17T13:43:29.234877+00:00"
+      "change_percent": 1.84,
+      "as_of": "2026-12-17T14:33:07.073209+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13776.64,
+      "price": 13725.78,
       "previous_close": 13458.2,
-      "change_percent": 2.37,
-      "as_of": "2026-12-17T13:43:29.234877+00:00"
+      "change_percent": 1.99,
+      "as_of": "2026-12-17T14:33:07.073209+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.3024,
+      "price": 51.304,
       "previous_close": 51.2907,
-      "change_percent": 0.02,
-      "as_of": "2026-12-17T13:43:29.234877+00:00"
+      "change_percent": 0.03,
+      "as_of": "2026-12-17T14:33:07.073209+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0523,
+      "price": 55.0349,
       "previous_close": 54.8111,
-      "change_percent": 0.44,
-      "as_of": "2026-12-17T13:43:29.234877+00:00"
+      "change_percent": 0.41,
+      "as_of": "2026-12-17T14:33:07.073209+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3704.7,
+      "price": 3690.7,
       "previous_close": 3638.8,
-      "change_percent": 1.81,
-      "as_of": "2026-12-17T13:43:29.234877+00:00"
+      "change_percent": 1.43,
+      "as_of": "2026-12-17T14:33:07.073209+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6110.57,
+      "price": 6087.67,
       "previous_close": 6000.51,
-      "change_percent": 1.83,
-      "as_of": "2026-12-17T13:43:29.234877+00:00"
+      "change_percent": 1.45,
+      "as_of": "2026-12-17T14:33:07.073209+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "17.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "BIST 100 endeksi günü %2,19 değer kazancıyla 10.942,05 puandan tamamladı.",
-    "notification_body": "Borsa İstanbul'da yükseliş ivmesi gün boyu sürdü; 363 hisse değer kazanırken, NETAS ve KUVVA endekste öne çıkan hisseler oldu.",
+    "title": "🌙 Borsa Kapanış Özeti: 17 Aralık 2026",
+    "headline": "BIST 100 endeksi günü %1,84 değer kazanarak 10.904,35 puandan tamamladı.",
+    "notification_body": "Borsa İstanbul'da alımlar güçlendi; 323 hisse değer kazanırken, piyasa genelinde pozitif bir kapanış gerçekleşti.",
     "bullets": [
-      "BIST 100 endeksi 10.942,05 puana yükselirken, BIST 30 endeksi %2,37 artışla 13.776,64 puana ulaştı.",
-      "Günü NETAS, KUVVA ve HATSN hisseleri tavan seviyelerine yakın kapatarak yükselişte başı çekerken, KARTN ve GUNDG en çok değer kaybedenler arasında yer aldı.",
-      "Gram Altın %1,83 yükselişle 6.110,57 TL'ye, Dolar/TL ise 51,30 seviyesine ulaştı.",
-      "Yarın piyasalar, Avro Bölgesi enflasyon verileri ve TCMB rezervlerindeki toparlanma sürecine dair gelişmeleri yakından takip edecek."
+      "BIST 100 endeksinde 323 hisse yükselirken, 267 hisse günü düşüşle kapattı; BIST 30 endeksi ise %1,99 artış kaydetti.",
+      "NETAS, KUVVA ve HATSN günü tavan fiyat seviyelerine yakın kapatarak en çok yükselenler listesinde öne çıktı.",
+      "KARTN ve GUNDG hisseleri ise günün en çok değer kaybedenleri arasında yer aldı.",
+      "Yarın piyasalar, açıklanacak enflasyon verileri ışığında memur maaş zammı hesaplamaları ve TCMB'nin sıkılaşma mesajlarına dair gelişmeleri takip edecek."
     ],
     "ai_generated": true
   }
