@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T07:24:29.272552+00:00",
-  "istanbul_time": "17.12.2026 10:24",
+  "generated_at": "2026-12-17T08:35:49.973266+00:00",
+  "istanbul_time": "17.12.2026 11:35",
   "date": "17.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 369,
-    "decliners": 177,
-    "unchanged": 78,
+    "advancers": 360,
+    "decliners": 202,
+    "unchanged": 62,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10785.68,
+      "price": 10823.52,
       "previous_close": 10707.79,
-      "change_percent": 0.73,
-      "as_of": "2026-12-17T07:24:24.177949+00:00"
+      "change_percent": 1.08,
+      "as_of": "2026-12-17T08:35:44.674906+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13560.2,
+      "price": 13609.15,
       "previous_close": 13458.2,
-      "change_percent": 0.76,
-      "as_of": "2026-12-17T07:24:24.177949+00:00"
+      "change_percent": 1.12,
+      "as_of": "2026-12-17T08:35:44.674906+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.3023,
+      "price": 51.3025,
       "previous_close": 51.2907,
       "change_percent": 0.02,
-      "as_of": "2026-12-17T07:24:24.177949+00:00"
+      "as_of": "2026-12-17T08:35:44.674906+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 54.9179,
+      "price": 55.0034,
       "previous_close": 54.8111,
-      "change_percent": 0.19,
-      "as_of": "2026-12-17T07:24:24.177949+00:00"
+      "change_percent": 0.35,
+      "as_of": "2026-12-17T08:35:44.674906+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3700.6,
+      "price": 3692.6,
       "previous_close": 3638.8,
-      "change_percent": 1.7,
-      "as_of": "2026-12-17T07:24:24.177949+00:00"
+      "change_percent": 1.48,
+      "as_of": "2026-12-17T08:35:44.674906+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6103.8,
+      "price": 6090.62,
       "previous_close": 6000.51,
-      "change_percent": 1.72,
-      "as_of": "2026-12-17T07:24:24.177949+00:00"
+      "change_percent": 1.5,
+      "as_of": "2026-12-17T08:35:44.674906+00:00"
     }
   },
   "morning": {
@@ -84,13 +84,13 @@
     "date": "17.12.2026",
     "ready_at_tr": "18:25",
     "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "BIST 100 endeksi günü %1,73 oranında değer kaybıyla tamamladı.",
-    "notification_body": "Bugün 369 hisse yükselirken 177 hisse değer kaybetti. NETAS ve KUVVA günün en çok yükselenleri arasında yer aldı.",
+    "headline": "Borsa İstanbul'da bugün 360 hisse değer kazanırken, endeks günü %1,73'lük bir geri çekilme ile tamamladı.",
+    "notification_body": "Günü 10.823,52 puandan kapatan BIST 100'de 202 hisse değer kaybetti. Yarın küresel merkez bankalarının faiz kararları piyasaların ana gündem maddesi olacak.",
     "bullets": [
-      "Borsa İstanbul'da iki hisse senedi için açığa satış ve kredili işlem yasağı kararı alındı.",
-      "SPK, TEB Portföy tarafından yönetilen yatırım fonlarının birleşmesine onay verdiğini duyurdu.",
-      "Yarın piyasalar, Fed üyesi Bowman'ın enflasyon beklentilerine dair açıklamaları ve 2027 memur zammı hesaplamalarını yakından takip edecek.",
-      "DeFi Development Corp.'un Seri C tercihli hisseler için açıkladığı nakit temettü kararı yatırımcıların gündemine taşındı."
+      "Günün en çok yükselen hisseleri arasında %10,0 artışla NETAS ve %9,99 ile KUVVA öne çıkarken, KARTN ve GUNDG en çok değer kaybedenler arasında yer aldı.",
+      "Borsa İstanbul'da iki hisse için açığa satış ve kredili işlem yasağı getirilirken, TEB Portföy'ün yatırım fonlarının birleşmesine SPK onayı verildi.",
+      "Yarın küresel piyasalarda üç büyük merkez bankasının faiz kararları ve Fed yetkililerinin 2027 enflasyon projeksiyonlarına dair açıklamaları izlenecek.",
+      "Yatırımcılar, DeFi Development Corp. tarafından açıklanan temettü kararı ve şirket bazlı KAP bildirimlerinin yarınki seansa etkilerini takip edecek."
     ],
     "ai_generated": true
   }
