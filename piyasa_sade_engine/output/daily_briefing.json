@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T12:22:41.036988+00:00",
-  "istanbul_time": "17.12.2026 15:22",
+  "generated_at": "2026-12-17T13:43:34.462454+00:00",
+  "istanbul_time": "17.12.2026 16:43",
   "date": "17.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 355,
-    "decliners": 223,
-    "unchanged": 46,
+    "advancers": 363,
+    "decliners": 224,
+    "unchanged": 37,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10923.97,
+      "price": 10942.05,
       "previous_close": 10707.79,
-      "change_percent": 2.02,
-      "as_of": "2026-12-17T12:22:36.120373+00:00"
+      "change_percent": 2.19,
+      "as_of": "2026-12-17T13:43:29.234877+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13755.84,
+      "price": 13776.64,
       "previous_close": 13458.2,
-      "change_percent": 2.21,
-      "as_of": "2026-12-17T12:22:36.120373+00:00"
+      "change_percent": 2.37,
+      "as_of": "2026-12-17T13:43:29.234877+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.2783,
+      "price": 51.3024,
       "previous_close": 51.2907,
-      "change_percent": -0.02,
-      "as_of": "2026-12-17T12:22:36.120373+00:00"
+      "change_percent": 0.02,
+      "as_of": "2026-12-17T13:43:29.234877+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0301,
+      "price": 55.0523,
       "previous_close": 54.8111,
-      "change_percent": 0.4,
-      "as_of": "2026-12-17T12:22:36.120373+00:00"
+      "change_percent": 0.44,
+      "as_of": "2026-12-17T13:43:29.234877+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3697.1,
+      "price": 3704.7,
       "previous_close": 3638.8,
-      "change_percent": 1.6,
-      "as_of": "2026-12-17T12:22:36.120373+00:00"
+      "change_percent": 1.81,
+      "as_of": "2026-12-17T13:43:29.234877+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6095.17,
+      "price": 6110.57,
       "previous_close": 6000.51,
-      "change_percent": 1.58,
-      "as_of": "2026-12-17T12:22:36.120373+00:00"
+      "change_percent": 1.83,
+      "as_of": "2026-12-17T13:43:29.234877+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "17.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Yükselişle Tamamlandı",
-    "headline": "BIST 100 endeksi günü yüzde 2,02 değer kazanarak 10.923,97 puan seviyesinden tamamladı.",
-    "notification_body": "Borsa İstanbul'da bugün 355 hisse değer kazanırken, piyasalar yarınki küresel veri akışına odaklandı.",
+    "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
+    "headline": "BIST 100 endeksi günü %2,19 değer kazancıyla 10.942,05 puandan tamamladı.",
+    "notification_body": "Borsa İstanbul'da yükseliş ivmesi gün boyu sürdü; 363 hisse değer kazanırken, NETAS ve KUVVA endekste öne çıkan hisseler oldu.",
     "bullets": [
-      "BIST 100 endeksinde yükseliş öncülüğünü NETAS, KUVVA ve HATSN gibi hisseler çekerken, KARTN ve GUNDG günü düşüşle kapattı.",
-      "Avro Bölgesi'nde enflasyonun kasım ayında yüzde 3,7'ye gerilemesi, yarınki küresel piyasa fiyatlamalarında yakından takip edilecek.",
-      "TCMB'nin reeskont ve avans faiz oranlarında indirime gitmesi, yarınki ekonomik ajandanın ana başlıkları arasında yer alıyor.",
-      "Yatırımcılar, 2027 memur maaş zammı hesaplamaları ve enflasyon farkına dair gelişmeleri izlemeye devam edecek."
+      "BIST 100 endeksi 10.942,05 puana yükselirken, BIST 30 endeksi %2,37 artışla 13.776,64 puana ulaştı.",
+      "Günü NETAS, KUVVA ve HATSN hisseleri tavan seviyelerine yakın kapatarak yükselişte başı çekerken, KARTN ve GUNDG en çok değer kaybedenler arasında yer aldı.",
+      "Gram Altın %1,83 yükselişle 6.110,57 TL'ye, Dolar/TL ise 51,30 seviyesine ulaştı.",
+      "Yarın piyasalar, Avro Bölgesi enflasyon verileri ve TCMB rezervlerindeki toparlanma sürecine dair gelişmeleri yakından takip edecek."
     ],
     "ai_generated": true
   }
