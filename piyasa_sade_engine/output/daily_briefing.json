@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T05:59:08.779564+00:00",
-  "istanbul_time": "17.12.2026 08:59",
+  "generated_at": "2026-12-17T07:24:29.272552+00:00",
+  "istanbul_time": "17.12.2026 10:24",
   "date": "17.12.2026",
-  "market_status": "pre_market",
+  "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 98,
-    "decliners": 516,
-    "unchanged": 10,
+    "advancers": 369,
+    "decliners": 177,
+    "unchanged": 78,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10707.79,
-      "previous_close": 10896.56,
-      "change_percent": -1.73,
-      "as_of": "2026-12-17T05:59:01.771446+00:00"
+      "price": 10785.68,
+      "previous_close": 10707.79,
+      "change_percent": 0.73,
+      "as_of": "2026-12-17T07:24:24.177949+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13458.2,
-      "previous_close": 13719.73,
-      "change_percent": -1.91,
-      "as_of": "2026-12-17T05:59:01.771446+00:00"
+      "price": 13560.2,
+      "previous_close": 13458.2,
+      "change_percent": 0.76,
+      "as_of": "2026-12-17T07:24:24.177949+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.3033,
+      "price": 51.3023,
       "previous_close": 51.2907,
       "change_percent": 0.02,
-      "as_of": "2026-12-17T05:59:01.771446+00:00"
+      "as_of": "2026-12-17T07:24:24.177949+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 54.8744,
+      "price": 54.9179,
       "previous_close": 54.8111,
-      "change_percent": 0.12,
-      "as_of": "2026-12-17T05:59:01.771446+00:00"
+      "change_percent": 0.19,
+      "as_of": "2026-12-17T07:24:24.177949+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3700.0,
+      "price": 3700.6,
       "previous_close": 3638.8,
-      "change_percent": 1.68,
-      "as_of": "2026-12-17T05:59:01.771446+00:00"
+      "change_percent": 1.7,
+      "as_of": "2026-12-17T07:24:24.177949+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6102.93,
+      "price": 6103.8,
       "previous_close": 6000.51,
-      "change_percent": 1.71,
-      "as_of": "2026-12-17T05:59:01.771446+00:00"
+      "change_percent": 1.72,
+      "as_of": "2026-12-17T07:24:24.177949+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "17.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Satış Baskısı Sürüyor",
-    "headline": "Borsa İstanbul'da satış ağırlıklı bir gün geride kalırken, 98 hisse yükseliş kaydetti.",
-    "notification_body": "BIST 100 günü %1,73 düşüşle tamamlarken, 516 hisse değer kaybetti. Yarın gözler memur zammı beklentileri ve şirketlerin KAP bildirimlerinde olacak.",
+    "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
+    "headline": "BIST 100 endeksi günü %1,73 oranında değer kaybıyla tamamladı.",
+    "notification_body": "Bugün 369 hisse yükselirken 177 hisse değer kaybetti. NETAS ve KUVVA günün en çok yükselenleri arasında yer aldı.",
     "bullets": [
-      "BIST 100 endeksi günü 10.707,79 puandan tamamlarken, toplam 624 hisse içerisinde 516'sı değer kaybetti.",
-      "Günün en çok yükselen hisseleri arasında BIGEN, HATSN ve INTEK yer alırken, UFUK ve KTLEV en çok düşenler listesinde öne çıktı.",
-      "Yarın piyasalar, 2027 Ocak ayı memur maaş zammı hesaplamaları ve enflasyon farkı beklentilerini fiyatlamaya devam edecek.",
-      "Yatırımcılar, SPK'nın yatırım fonu birleşme onayları ve şirketlerin açıkladığı temettü kararları ile yeni finansman hamlelerini izleyecek."
+      "Borsa İstanbul'da iki hisse senedi için açığa satış ve kredili işlem yasağı kararı alındı.",
+      "SPK, TEB Portföy tarafından yönetilen yatırım fonlarının birleşmesine onay verdiğini duyurdu.",
+      "Yarın piyasalar, Fed üyesi Bowman'ın enflasyon beklentilerine dair açıklamaları ve 2027 memur zammı hesaplamalarını yakından takip edecek.",
+      "DeFi Development Corp.'un Seri C tercihli hisseler için açıkladığı nakit temettü kararı yatırımcıların gündemine taşındı."
     ],
     "ai_generated": true
   }
