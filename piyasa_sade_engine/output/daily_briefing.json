@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T11:22:17.225362+00:00",
-  "istanbul_time": "17.12.2026 14:22",
+  "generated_at": "2026-12-17T12:22:41.036988+00:00",
+  "istanbul_time": "17.12.2026 15:22",
   "date": "17.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 380,
-    "decliners": 204,
-    "unchanged": 40,
+    "advancers": 355,
+    "decliners": 223,
+    "unchanged": 46,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10911.57,
+      "price": 10923.97,
       "previous_close": 10707.79,
-      "change_percent": 1.9,
-      "as_of": "2026-12-17T11:22:11.994576+00:00"
+      "change_percent": 2.02,
+      "as_of": "2026-12-17T12:22:36.120373+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13741.31,
+      "price": 13755.84,
       "previous_close": 13458.2,
-      "change_percent": 2.1,
-      "as_of": "2026-12-17T11:22:11.994576+00:00"
+      "change_percent": 2.21,
+      "as_of": "2026-12-17T12:22:36.120373+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.3027,
+      "price": 51.2783,
       "previous_close": 51.2907,
-      "change_percent": 0.02,
-      "as_of": "2026-12-17T11:22:11.994576+00:00"
+      "change_percent": -0.02,
+      "as_of": "2026-12-17T12:22:36.120373+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0274,
+      "price": 55.0301,
       "previous_close": 54.8111,
-      "change_percent": 0.39,
-      "as_of": "2026-12-17T11:22:11.994576+00:00"
+      "change_percent": 0.4,
+      "as_of": "2026-12-17T12:22:36.120373+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3695.3,
+      "price": 3697.1,
       "previous_close": 3638.8,
-      "change_percent": 1.55,
-      "as_of": "2026-12-17T11:22:11.994576+00:00"
+      "change_percent": 1.6,
+      "as_of": "2026-12-17T12:22:36.120373+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6095.1,
+      "price": 6095.17,
       "previous_close": 6000.51,
       "change_percent": 1.58,
-      "as_of": "2026-12-17T11:22:11.994576+00:00"
+      "as_of": "2026-12-17T12:22:36.120373+00:00"
     }
   },
   "morning": {
@@ -84,13 +84,13 @@
     "date": "17.12.2026",
     "ready_at_tr": "18:25",
     "title": "🌙 Borsa Kapanış Özeti: Yükselişle Tamamlandı",
-    "headline": "BIST 100 endeksi günü %1,90 değer kazanarak 10.911,57 puandan tamamladı.",
-    "notification_body": "Borsada 380 hisse değer kazanırken, NETAS ve KUVVA günü tavan fiyatla kapattı. Piyasalar yarınki kritik TCMB ve enflasyon odaklı gelişmelere odaklandı.",
+    "headline": "BIST 100 endeksi günü yüzde 2,02 değer kazanarak 10.923,97 puan seviyesinden tamamladı.",
+    "notification_body": "Borsa İstanbul'da bugün 355 hisse değer kazanırken, piyasalar yarınki küresel veri akışına odaklandı.",
     "bullets": [
-      "BIST 100 endeksinde 204 hisse düşüş kaydederken, 40 hisse günü yatay tamamladı.",
-      "TCMB'nin reeskont ve avans faiz oranlarını indirmesi ve enflasyonda gıda dışı gruplardaki olumlu görünüm piyasa tarafından takip edildi.",
-      "Yarın açıklanacak olan Aralık ayı yıllık tüketici enflasyonu beklentileri ve memur maaş zammı hesaplamaları yatırımcıların radarında olacak.",
-      "Kısa vadeli dış borç stokundaki %2'lik azalış verisi sonrası, piyasalar TCMB'nin para politikası mesajlarını fiyatlamaya devam edecek."
+      "BIST 100 endeksinde yükseliş öncülüğünü NETAS, KUVVA ve HATSN gibi hisseler çekerken, KARTN ve GUNDG günü düşüşle kapattı.",
+      "Avro Bölgesi'nde enflasyonun kasım ayında yüzde 3,7'ye gerilemesi, yarınki küresel piyasa fiyatlamalarında yakından takip edilecek.",
+      "TCMB'nin reeskont ve avans faiz oranlarında indirime gitmesi, yarınki ekonomik ajandanın ana başlıkları arasında yer alıyor.",
+      "Yatırımcılar, 2027 memur maaş zammı hesaplamaları ve enflasyon farkına dair gelişmeleri izlemeye devam edecek."
     ],
     "ai_generated": true
   }
