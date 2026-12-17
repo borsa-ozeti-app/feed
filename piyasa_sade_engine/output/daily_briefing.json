@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T09:31:42.348432+00:00",
-  "istanbul_time": "17.12.2026 12:31",
+  "generated_at": "2026-12-17T10:27:34.103097+00:00",
+  "istanbul_time": "17.12.2026 13:27",
   "date": "17.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 393,
-    "decliners": 169,
-    "unchanged": 62,
+    "advancers": 445,
+    "decliners": 144,
+    "unchanged": 35,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10853.31,
+      "price": 10915.19,
       "previous_close": 10707.79,
-      "change_percent": 1.36,
-      "as_of": "2026-12-17T09:31:34.034793+00:00"
+      "change_percent": 1.94,
+      "as_of": "2026-12-17T10:27:26.035370+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13650.03,
+      "price": 13737.3,
       "previous_close": 13458.2,
-      "change_percent": 1.43,
-      "as_of": "2026-12-17T09:31:34.034793+00:00"
+      "change_percent": 2.07,
+      "as_of": "2026-12-17T10:27:26.035370+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
@@ -35,31 +35,31 @@
       "price": 51.3024,
       "previous_close": 51.2907,
       "change_percent": 0.02,
-      "as_of": "2026-12-17T09:31:34.034793+00:00"
+      "as_of": "2026-12-17T10:27:26.035370+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0407,
+      "price": 55.0279,
       "previous_close": 54.8111,
-      "change_percent": 0.42,
-      "as_of": "2026-12-17T09:31:34.034793+00:00"
+      "change_percent": 0.4,
+      "as_of": "2026-12-17T10:27:26.035370+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3698.6,
+      "price": 3704.9,
       "previous_close": 3638.8,
-      "change_percent": 1.64,
-      "as_of": "2026-12-17T09:31:34.034793+00:00"
+      "change_percent": 1.82,
+      "as_of": "2026-12-17T10:27:26.035370+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6100.51,
+      "price": 6110.9,
       "previous_close": 6000.51,
-      "change_percent": 1.67,
-      "as_of": "2026-12-17T09:31:34.034793+00:00"
+      "change_percent": 1.84,
+      "as_of": "2026-12-17T10:27:26.035370+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "17.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Hareketli Kapanış",
-    "headline": "BIST 100 endeksi günü 393 hissenin yükselişiyle tamamlarken, piyasa genelinde alıcılı bir seyir izlendi.",
-    "notification_body": "BIST 100 endeksi %1,36 yükselişle kapandı. NETAS ve KUVVA gibi hisseler öne çıkarken, yarın merkez bankası kararları ve enflasyon verileri bekleniyor.",
+    "title": "🌙 Borsa İstanbul'da Gün Sonu Raporu",
+    "headline": "Borsa İstanbul, 445 hissenin değer kazandığı pozitif bir günü geride bıraktı.",
+    "notification_body": "BIST 100 endeksi günü %1,94 yükselişle tamamlarken, NETAS ve KUVVA günün en çok kazandıranları arasında yer aldı.",
     "bullets": [
-      "Günü 393 hisse yükselişle, 169 hisse düşüşle kapatırken, 62 hisse fiyatında değişim yaşanmadı.",
-      "NETAS, KUVVA ve HATSN günün en çok yükselen hisseleri arasında yer alırken, KARTN ve GUNDG değer kaybıyla öne çıktı.",
-      "Yarın için piyasalar, AYM'nin SPK yetkilerine dair iptal kararlarının yansımalarını ve memur zammı hesaplamalarına dair gelişmeleri izleyecek.",
-      "Yatırımcılar, TEB Portföy'ün fon birleşme onaylarını ve küresel ölçekte açıklanacak olan faiz kararlarının piyasa üzerindeki etkilerini takip etmeye devam edecek."
+      "Bugün 445 hisse yükselirken, 144 hisse değer kaybetti ve 35 hisse sabit kaldı.",
+      "NETAŞ, KUVVA, HATSN, PKART ve INTEK günü tavan seviyelerine yakın kapatarak dikkat çekti.",
+      "Yarın piyasalar, ECB ve BOE'nin açıklayacağı kritik faiz kararlarına odaklanacak.",
+      "Resmi Gazete'de yayımlanan AYM kararları ve Ocak 2027 memur zammı hesaplamaları gündemin ana maddeleri arasında yer alıyor."
     ],
     "ai_generated": true
   }
