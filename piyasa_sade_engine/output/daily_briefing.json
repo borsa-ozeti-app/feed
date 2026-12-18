@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T14:32:39.826218+00:00",
-  "istanbul_time": "18.12.2026 17:32",
+  "generated_at": "2026-12-18T15:26:01.765854+00:00",
+  "istanbul_time": "18.12.2026 18:25",
   "date": "18.12.2026",
-  "market_status": "open",
+  "market_status": "closed",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 267,
-    "decliners": 315,
-    "unchanged": 42,
+    "advancers": 260,
+    "decliners": 320,
+    "unchanged": 44,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10992.31,
+      "price": 11009.96,
       "previous_close": 10891.46,
-      "change_percent": 0.93,
-      "as_of": "2026-12-18T14:32:32.489369+00:00"
+      "change_percent": 1.09,
+      "as_of": "2026-12-18T15:25:56.135510+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13893.83,
+      "price": 13918.55,
       "previous_close": 13711.58,
-      "change_percent": 1.33,
-      "as_of": "2026-12-18T14:32:32.489369+00:00"
+      "change_percent": 1.51,
+      "as_of": "2026-12-18T15:25:56.135510+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4116,
+      "price": 51.4144,
       "previous_close": 51.361,
       "change_percent": 0.1,
-      "as_of": "2026-12-18T14:32:32.489369+00:00"
+      "as_of": "2026-12-18T15:25:56.135510+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 54.9863,
+      "price": 54.952,
       "previous_close": 55.1281,
-      "change_percent": -0.26,
-      "as_of": "2026-12-18T14:32:32.489369+00:00"
+      "change_percent": -0.32,
+      "as_of": "2026-12-18T15:25:56.135510+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3659.1,
+      "price": 3648.3,
       "previous_close": 3734.6,
-      "change_percent": -2.02,
-      "as_of": "2026-12-18T14:32:32.489369+00:00"
+      "change_percent": -2.31,
+      "as_of": "2026-12-18T15:25:56.135510+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6048.2,
+      "price": 6030.68,
       "previous_close": 6166.92,
-      "change_percent": -1.93,
-      "as_of": "2026-12-18T14:32:32.489369+00:00"
+      "change_percent": -2.21,
+      "as_of": "2026-12-18T15:25:56.135510+00:00"
     }
   },
   "morning": {
@@ -83,15 +83,16 @@
     "type": "evening",
     "date": "18.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Kapanış Özeti",
-    "headline": "Borsa İstanbul günü %0,93 değer kazanarak 10.992,31 puandan tamamlarken, 267 hisse yükselişle kapandı.",
-    "notification_body": "BIST 100 endeksi günü zirveye yakın bir seviyede tamamlarken, BALSU ve AKSUE gibi hisseler günün en çok kazandıranları arasında yer aldı.",
+    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 11.009,96 (+%1,09)",
+    "headline": "Bugün 260 yükselen / 320 düşenle kapandı — yarın izlenecek kritik başlıklar (18.12.2026)",
+    "notification_body": "BIST 100 11.009,96 (+%1,09). 624 ana BIST hissesinden 320 tanesi düşüşte, 260 tanesi yükselişte kapattı.",
     "bullets": [
-      "BIST 100 endeksi 10.992,31 puana yükselirken, toplam 624 hisse içerisinde 315 hisse günü düşüşle, 42 hisse ise yatay tamamladı.",
-      "BALSU, AKSUE ve BEYAZ hisseleri günü %10'a yakın yükselişlerle tamamlarken, PEKGY ve KARTN tarafında satış baskısı öne çıktı.",
-      "Yarın için piyasalar, TCMB'nin yıl sonu enflasyon beklentilerine dair açıklamalarını ve ECB yetkililerinin enflasyon risklerine yönelik değerlendirmelerini izleyecek.",
-      "Önümüzdeki hafta 21-25 Aralık tarihleri arasında temettü dağıtacak şirketler ve BİM Birleşik Mağazalar'ın temettü ödeme takvimi yatırımcıların takibinde olacak."
+      "Bugünün kapanış tablosu: BIST 100 11.009,96 (+%1,09); taranan 624 BIST hissesinden 260 hisse artıda, 320 hisse ekside kapattı.",
+      "Günün öne çıkanları — Yükselenler: BALSU (+%10,00), NETGL (+%9,97) | Baskı görenler: BIOEN (-%10,00), PEKGY (-%10,00).",
+      "Yarın ve yaklaşan takvim: TÜİK Aralık Enflasyonu (TÜFE) (17 gün kaldı, 04.01.2027) piyasanın ana odağında.",
+      "Yarına taşınan başlık: SON DAKİKA 18 ARALIK CUMA ALTIN FİYATLARI |.",
+      "Yarına taşınan başlık: Dönem borcu dilimleri ve kredi kartı azami faiz oranları güncellendi: İşte yeni sınırlar."
     ],
-    "ai_generated": true
+    "ai_generated": false
   }
 }
