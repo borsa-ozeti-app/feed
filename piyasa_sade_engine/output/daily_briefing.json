@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T20:57:53.845532+00:00",
-  "istanbul_time": "17.12.2026 23:57",
-  "date": "17.12.2026",
-  "market_status": "closed",
-  "active_mode": "evening",
+  "generated_at": "2026-12-18T05:58:14.445090+00:00",
+  "istanbul_time": "18.12.2026 08:58",
+  "date": "18.12.2026",
+  "market_status": "pre_market",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 299,
@@ -19,7 +19,7 @@
       "price": 10891.46,
       "previous_close": 10707.79,
       "change_percent": 1.72,
-      "as_of": "2026-12-17T20:57:52.389775+00:00"
+      "as_of": "2026-12-18T05:58:10.710352+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,70 +27,70 @@
       "price": 13711.58,
       "previous_close": 13458.2,
       "change_percent": 1.88,
-      "as_of": "2026-12-17T20:57:52.389775+00:00"
+      "as_of": "2026-12-18T05:58:10.710352+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.2968,
-      "previous_close": 51.2907,
-      "change_percent": 0.01,
-      "as_of": "2026-12-17T20:57:52.389775+00:00"
+      "price": 51.3933,
+      "previous_close": 51.361,
+      "change_percent": 0.06,
+      "as_of": "2026-12-18T05:58:10.710352+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.15,
-      "previous_close": 54.8111,
-      "change_percent": 0.62,
-      "as_of": "2026-12-17T20:57:52.389775+00:00"
+      "price": 55.2195,
+      "previous_close": 55.1281,
+      "change_percent": 0.17,
+      "as_of": "2026-12-18T05:58:10.710352+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3727.6,
-      "previous_close": 3638.8,
-      "change_percent": 2.44,
-      "as_of": "2026-12-17T20:57:52.389775+00:00"
+      "price": 3691.5,
+      "previous_close": 3734.6,
+      "change_percent": -1.15,
+      "as_of": "2026-12-18T05:58:10.710352+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6147.67,
-      "previous_close": 6000.51,
-      "change_percent": 2.45,
-      "as_of": "2026-12-17T20:57:52.389775+00:00"
+      "price": 6099.59,
+      "previous_close": 6166.92,
+      "change_percent": -1.09,
+      "as_of": "2026-12-18T05:58:10.710352+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-17",
+    "id": "morning-2026-12-18",
     "type": "morning",
-    "date": "17.12.2026",
+    "date": "18.12.2026",
     "ready_at_tr": "09:30",
-    "title": "☀️ Güne Başlarken: Piyasada Kritik Gelişmeler",
-    "headline": "Borsa İstanbul, dünkü işlemleri 10.896,56 puan seviyesinden tamamlayarak günü geride bıraktı.",
-    "notification_body": "BIST 100 güne 10.707,79 puandan başlarken, gram altın 6.102,93 TL seviyesine yükseldi. TCMB'nin yeni faiz kararı piyasaların odağında.",
+    "title": "☀️ Güne Bakış: Borsa İstanbul'da Yeni Gün",
+    "headline": "Borsa İstanbul, dünkü kapanışını 10.707,79 seviyesinden gerçekleştirerek haftanın son işlem günlerine güçlü bir giriş yaptı.",
+    "notification_body": "BIST 100 endeksi güne yükselişle başlarken, Dolar/TL 51,39 seviyelerinde dengeleniyor. Gram altın ise küresel fiyatlamalara paralel olarak 6.099,59 TL'den işlem görüyor.",
     "bullets": [
-      "BIST 100 endeksi güne %1,73 düşüşle 10.707,79 puandan, BIST 30 ise %1,91 kayıpla 13.458,20 puandan başladı.",
-      "Dolar/TL 51,3033 seviyesinden işlem görürken, gram altın %1,71 değer kazanarak 6.102,93 TL'ye ulaştı.",
-      "Resmi Gazete'de yayımlanan karara göre TCMB, reeskont ve avans faiz oranlarında değişikliğe gitti.",
-      "TCMB Başkanı Fatih Karahan'ın TBB yönetimiyle gerçekleştirdiği görüşme ve küresel piyasalardaki Fed faiz patikası yakından takip ediliyor."
+      "Dolar/TL 51,3933, Euro/TL ise 55,2195 seviyesinden güne başladı.",
+      "Gram altın, ons fiyatındaki geri çekilmenin etkisiyle 6.099,59 TL seviyesinde seyrediyor.",
+      "Japonya Merkez Bankası'nın 31 yılın zirvesine taşıdığı faiz kararı küresel piyasalarda yakından takip ediliyor.",
+      "TCMB'nin kredi kartı ve ihtiyaç kredisi borçlularına yönelik yeni düzenlemeleri piyasaların gündemindeki yerini koruyor."
     ],
     "ai_generated": true
   },
   "evening": {
-    "id": "evening-2026-12-17",
+    "id": "evening-2026-12-18",
     "type": "evening",
-    "date": "17.12.2026",
+    "date": "18.12.2026",
     "ready_at_tr": "18:25",
     "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "BIST 100 endeksi günü %1,72 değer kazancıyla 10.891,46 puandan tamamladı.",
-    "notification_body": "Borsa İstanbul'da 299 hisse değer kazanırken, 286 hisse günü düşüşle kapattı. Piyasalar yarın küresel merkez bankalarının kararlarını fiyatlamaya devam edecek.",
+    "headline": "Borsa İstanbul, günü 10.891,46 puan seviyesinden tamamlayarak %1,72 oranında değer kazandı.",
+    "notification_body": "Bugün 299 hisse değer kazanırken 286 hisse günü düşüşle kapattı; piyasa genelinde pozitif bir seyir hakimdi.",
     "bullets": [
-      "BIST 100 endeksi 10.891,46 puana yükselirken, BIST 30 endeksi %1,88 artış kaydetti.",
-      "Günün en çok yükselen hisseleri arasında %10,0 artışla EUHOL ve NETAS öne çıkarken, RUZYE %10,0 düşüşle negatif ayrıştı.",
-      "Avrupa Merkez Bankası'nın 25 baz puanlık faiz artışı ve İngiltere Merkez Bankası'nın sürpriz kararları yarınki küresel piyasa seyrini belirleyecek.",
-      "Yarın gündemde SPK onaylı fon birleşmeleri ve Türk Altın İşletmeleri'nin (TRALT) yeni GES anlaşmaları gibi önemli KAP gelişmeleri takip edilecek."
+      "EUHOL, NETAS ve KUVVA günü en çok yükselen hisseler arasında tamamlarken, RUZYE ve BINBN tarafında satış baskısı öne çıktı.",
+      "Borsa İstanbul'da 3 hisse senedi için kredili işlem ve açığa satış yasağı kararı uygulamaya alındı.",
+      "Yarın açıklanacak olan Aralık ayı enflasyon beklentileri ve TCMB'nin yayımladığı Para Politikası Kurulu toplantı özeti yatırımcıların odağında olacak.",
+      "Fed'in 2027 yılına yönelik faiz artışı sinyalleri ve küresel merkez bankalarının Şubat ayı projeksiyonları yeni haftanın ana gündem maddeleri arasında."
     ],
     "ai_generated": true
   }
