@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T13:40:02.544600+00:00",
-  "istanbul_time": "18.12.2026 16:39",
+  "generated_at": "2026-12-18T14:32:39.826218+00:00",
+  "istanbul_time": "18.12.2026 17:32",
   "date": "18.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 249,
-    "decliners": 341,
-    "unchanged": 34,
+    "advancers": 267,
+    "decliners": 315,
+    "unchanged": 42,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11003.11,
+      "price": 10992.31,
       "previous_close": 10891.46,
-      "change_percent": 1.03,
-      "as_of": "2026-12-18T13:39:57.796650+00:00"
+      "change_percent": 0.93,
+      "as_of": "2026-12-18T14:32:32.489369+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13891.31,
+      "price": 13893.83,
       "previous_close": 13711.58,
-      "change_percent": 1.31,
-      "as_of": "2026-12-18T13:39:57.796650+00:00"
+      "change_percent": 1.33,
+      "as_of": "2026-12-18T14:32:32.489369+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4125,
+      "price": 51.4116,
       "previous_close": 51.361,
       "change_percent": 0.1,
-      "as_of": "2026-12-18T13:39:57.796650+00:00"
+      "as_of": "2026-12-18T14:32:32.489369+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0363,
+      "price": 54.9863,
       "previous_close": 55.1281,
-      "change_percent": -0.17,
-      "as_of": "2026-12-18T13:39:57.796650+00:00"
+      "change_percent": -0.26,
+      "as_of": "2026-12-18T14:32:32.489369+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3668.4,
+      "price": 3659.1,
       "previous_close": 3734.6,
-      "change_percent": -1.77,
-      "as_of": "2026-12-18T13:39:57.796650+00:00"
+      "change_percent": -2.02,
+      "as_of": "2026-12-18T14:32:32.489369+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6063.68,
+      "price": 6048.2,
       "previous_close": 6166.92,
-      "change_percent": -1.67,
-      "as_of": "2026-12-18T13:39:57.796650+00:00"
+      "change_percent": -1.93,
+      "as_of": "2026-12-18T14:32:32.489369+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "18.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "BIST 100 endeksi günü %1,03'lük yükselişle 11.003,11 puandan tamamladı.",
-    "notification_body": "Bugün 249 hisse değer kazanırken 341 hisse düşüş kaydetti; piyasa genelinde temettü ödemeleri ve enflasyon beklentileri ön plandaydı.",
+    "title": "🌙 Borsa İstanbul'da Kapanış Özeti",
+    "headline": "Borsa İstanbul günü %0,93 değer kazanarak 10.992,31 puandan tamamlarken, 267 hisse yükselişle kapandı.",
+    "notification_body": "BIST 100 endeksi günü zirveye yakın bir seviyede tamamlarken, BALSU ve AKSUE gibi hisseler günün en çok kazandıranları arasında yer aldı.",
     "bullets": [
-      "Günü en çok yükselen hisseler arasında %9,96 ile AKSUE ve %9,95 ile BEYAZ öne çıkarken, PEKGY ve KARTN %10'luk düşüşle negatif ayrıştı.",
-      "TCMB'nin aralık ayı enflasyon beklentileri ve yıl sonu hedefleri, yatırımcıların yarınki ajandasında ilk sırada yer alıyor.",
-      "Avrupa Merkez Bankası (AMB) yetkililerinin enflasyon uyarıları ve ECB'nin 2027 rotasına ilişkin açıklamaları yarınki küresel piyasa hareketlerini şekillendirebilir.",
-      "BIMAS ve diğer şirketlerin temettü ödemelerine dair gelişmeler ile KAP üzerinden açıklanan birleşme ve geri alım trafiği yarın da takip edilecek başlıklar arasında."
+      "BIST 100 endeksi 10.992,31 puana yükselirken, toplam 624 hisse içerisinde 315 hisse günü düşüşle, 42 hisse ise yatay tamamladı.",
+      "BALSU, AKSUE ve BEYAZ hisseleri günü %10'a yakın yükselişlerle tamamlarken, PEKGY ve KARTN tarafında satış baskısı öne çıktı.",
+      "Yarın için piyasalar, TCMB'nin yıl sonu enflasyon beklentilerine dair açıklamalarını ve ECB yetkililerinin enflasyon risklerine yönelik değerlendirmelerini izleyecek.",
+      "Önümüzdeki hafta 21-25 Aralık tarihleri arasında temettü dağıtacak şirketler ve BİM Birleşik Mağazalar'ın temettü ödeme takvimi yatırımcıların takibinde olacak."
     ],
     "ai_generated": true
   }
