@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T08:33:13.441809+00:00",
-  "istanbul_time": "18.12.2026 11:33",
+  "generated_at": "2026-12-18T09:30:21.433699+00:00",
+  "istanbul_time": "18.12.2026 12:30",
   "date": "18.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 203,
-    "decliners": 362,
-    "unchanged": 59,
+    "advancers": 221,
+    "decliners": 333,
+    "unchanged": 70,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10902.22,
+      "price": 10920.59,
       "previous_close": 10891.46,
-      "change_percent": 0.1,
-      "as_of": "2026-12-18T08:33:06.701782+00:00"
+      "change_percent": 0.27,
+      "as_of": "2026-12-18T09:30:14.890402+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13731.08,
+      "price": 13757.97,
       "previous_close": 13711.58,
-      "change_percent": 0.14,
-      "as_of": "2026-12-18T08:33:06.701782+00:00"
+      "change_percent": 0.34,
+      "as_of": "2026-12-18T09:30:14.890402+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4063,
+      "price": 51.3946,
       "previous_close": 51.361,
-      "change_percent": 0.09,
-      "as_of": "2026-12-18T08:33:06.701782+00:00"
+      "change_percent": 0.07,
+      "as_of": "2026-12-18T09:30:14.890402+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1566,
+      "price": 55.1735,
       "previous_close": 55.1281,
-      "change_percent": 0.05,
-      "as_of": "2026-12-18T08:33:06.701782+00:00"
+      "change_percent": 0.08,
+      "as_of": "2026-12-18T09:30:14.890402+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3690.1,
+      "price": 3666.4,
       "previous_close": 3734.6,
-      "change_percent": -1.19,
-      "as_of": "2026-12-18T08:33:06.701782+00:00"
+      "change_percent": -1.83,
+      "as_of": "2026-12-18T09:30:14.890402+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6098.82,
+      "price": 6058.27,
       "previous_close": 6166.92,
-      "change_percent": -1.1,
-      "as_of": "2026-12-18T08:33:06.701782+00:00"
+      "change_percent": -1.76,
+      "as_of": "2026-12-18T09:30:14.890402+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "18.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "Borsa İstanbul'da bugün 203 hisse değer kazanırken, 362 hisse günü düşüşle tamamladı.",
-    "notification_body": "BIST 100 endeksi günü %0,1 yükselişle 10.902,22 puandan tamamlarken, MEGAP ve AKSUE günün öne çıkan yükselenleri oldu.",
+    "title": "🌙 Borsa İstanbul'da Gün Sonu Görünümü",
+    "headline": "Borsa İstanbul'da bugün 221 hisse değer kazanırken, 333 hisse günü düşüşle tamamladı.",
+    "notification_body": "BIST 100 günü 10.920,59 puandan tamamlarken, piyasa genelinde satış baskısı hissedildi. Yarın gözler enflasyon beklentileri ve merkez bankası takviminde olacak.",
     "bullets": [
-      "Bugün MEGAP, AKSUE ve ARMGD hisseleri en çok değer kazananlar arasında yer alırken; PEKGY, KARTN ve DURKN hisseleri %10'luk düşüşle günü tamamladı.",
-      "Yarın piyasalar, 2026 yılı Aralık ayı enflasyon beklentilerine ve TCMB'nin faiz indirimi için öne sürdüğü koşullara odaklanacak.",
-      "Borsa İstanbul'da temettü ödemelerini gerçekleştiren şirketlerin hissedar hesaplarına yansıyan nakit akışları takip edilecek.",
-      "ECB'nin 2027 rotasını belirleyecek olan enflasyon ve durgunluk endişeleri, yarınki küresel piyasa açılışlarında belirleyici olacak."
+      "Bugün piyasada 221 hisse yükseliş gösterirken, 333 hisse değer kaybetti; MEGAP ve AKSUE günü en çok yükselenler arasında kapattı.",
+      "PEKGY, KARTN ve DURKN hisseleri günü %10,0'luk düşüşle tamamlarken, toplam 624 hisse içerisinde hareketlilik gözlendi.",
+      "Yarın için piyasalar, TCMB Para Politikası Kurulu toplantı özeti ve Aralık ayı enflasyon beklentilerine dair verileri fiyatlamaya devam edecek.",
+      "Küresel tarafta ECB'nin 2027 rotası ve İngiltere Merkez Bankası'nın Şubat ayı sinyalleri, yarınki seansın yönü üzerinde belirleyici olabilir."
     ],
     "ai_generated": true
   }
