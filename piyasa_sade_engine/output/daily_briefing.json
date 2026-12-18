@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T11:22:42.818050+00:00",
-  "istanbul_time": "18.12.2026 14:22",
+  "generated_at": "2026-12-18T12:22:49.023359+00:00",
+  "istanbul_time": "18.12.2026 15:22",
   "date": "18.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 264,
-    "decliners": 307,
-    "unchanged": 53,
+    "advancers": 227,
+    "decliners": 366,
+    "unchanged": 31,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11009.8,
+      "price": 10982.64,
       "previous_close": 10891.46,
-      "change_percent": 1.09,
-      "as_of": "2026-12-18T11:22:36.741529+00:00"
+      "change_percent": 0.84,
+      "as_of": "2026-12-18T12:22:42.196094+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13891.11,
+      "price": 13855.44,
       "previous_close": 13711.58,
-      "change_percent": 1.31,
-      "as_of": "2026-12-18T11:22:36.741529+00:00"
+      "change_percent": 1.05,
+      "as_of": "2026-12-18T12:22:42.196094+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4129,
+      "price": 51.4041,
       "previous_close": 51.361,
-      "change_percent": 0.1,
-      "as_of": "2026-12-18T11:22:36.741529+00:00"
+      "change_percent": 0.08,
+      "as_of": "2026-12-18T12:22:42.196094+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1211,
+      "price": 55.1158,
       "previous_close": 55.1281,
-      "change_percent": -0.01,
-      "as_of": "2026-12-18T11:22:36.741529+00:00"
+      "change_percent": -0.02,
+      "as_of": "2026-12-18T12:22:42.196094+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3668.2,
+      "price": 3672.8,
       "previous_close": 3734.6,
-      "change_percent": -1.78,
-      "as_of": "2026-12-18T11:22:36.741529+00:00"
+      "change_percent": -1.65,
+      "as_of": "2026-12-18T12:22:42.196094+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6063.4,
+      "price": 6069.96,
       "previous_close": 6166.92,
-      "change_percent": -1.68,
-      "as_of": "2026-12-18T11:22:36.741529+00:00"
+      "change_percent": -1.57,
+      "as_of": "2026-12-18T12:22:42.196094+00:00"
     }
   },
   "morning": {
@@ -84,13 +84,13 @@
     "date": "18.12.2026",
     "ready_at_tr": "18:25",
     "title": "🌙 Borsa İstanbul'da Gün Sonu Görünümü",
-    "headline": "BIST 100 endeksi günü 264 hissenin yükselişiyle tamamlarken, piyasalarda gözler gelecek haftanın enflasyon verilerine çevrildi.",
-    "notification_body": "BIST 100 %1,09 değer kazancıyla 11.009,80 puandan kapandı. AKSUE ve BEYAZ günü en çok yükselenler arasında tamamlarken, PEKGY ve KARTN satış baskısı yaşadı.",
+    "headline": "BIST 100 endeksi günü 10.982,64 seviyesinden tamamlayarak %0,84 oranında değer kazandı.",
+    "notification_body": "Bugün 227 hisse yükselişle kapanırken, 366 hisse değer kaybetti. Piyasalar yarın açıklanacak enflasyon beklentilerine ve merkez bankası mesajlarına odaklanıyor.",
     "bullets": [
-      "Bugün piyasada 264 hisse değer kazanırken, 307 hisse günü düşüşle tamamladı.",
-      "AKSUE %9,96 ve BEYAZ %9,79 yükselişle günün öne çıkan hisseleri arasında yer aldı.",
-      "Yarın ve önümüzdeki hafta için piyasalar, TCMB'nin enflasyon beklentileri ve ECB'nin 2027 rotasına dair açıklamalarına odaklanacak.",
-      "Yatırımcılar, şirketlerin temettü ödemeleri ve yıl sonu enflasyon tahminlerine ilişkin güncel raporları takip etmeye devam edecek."
+      "BIST 30 endeksi %1,05 artışla 13.855,44 puana ulaşarak endeksteki yükselişi destekleyen ana motor oldu.",
+      "Günün en çok yükselen hisseleri arasında %9,96 ile AKSUE ve %9,95 ile BEYAZ öne çıkarken, PEKGY ve KARTN %10'luk düşüşlerle negatif ayrıştı.",
+      "TCMB'nin yıl sonu enflasyon beklentileri ve ECB yetkililerinin enflasyon uyarıları, yarınki piyasa fiyatlamaları için ana belirleyici olacak.",
+      "Yatırımcılar, şirketlerin temettü ödemeleri ve yeni dönem ihale sonuçlarına ilişkin KAP açıklamalarını önümüzdeki haftanın ilk işlem gününe taşıyor."
     ],
     "ai_generated": true
   }
