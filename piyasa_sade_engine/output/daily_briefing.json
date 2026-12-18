@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T05:58:14.445090+00:00",
-  "istanbul_time": "18.12.2026 08:58",
+  "generated_at": "2026-12-18T07:29:04.609059+00:00",
+  "istanbul_time": "18.12.2026 10:28",
   "date": "18.12.2026",
-  "market_status": "pre_market",
+  "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 299,
-    "decliners": 286,
-    "unchanged": 39,
+    "advancers": 273,
+    "decliners": 270,
+    "unchanged": 81,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10891.46,
-      "previous_close": 10707.79,
-      "change_percent": 1.72,
-      "as_of": "2026-12-18T05:58:10.710352+00:00"
+      "price": 10919.1,
+      "previous_close": 10891.46,
+      "change_percent": 0.25,
+      "as_of": "2026-12-18T07:28:39.543869+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13711.58,
-      "previous_close": 13458.2,
-      "change_percent": 1.88,
-      "as_of": "2026-12-18T05:58:10.710352+00:00"
+      "price": 13745.17,
+      "previous_close": 13711.58,
+      "change_percent": 0.24,
+      "as_of": "2026-12-18T07:28:39.543869+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.3933,
+      "price": 51.4146,
       "previous_close": 51.361,
-      "change_percent": 0.06,
-      "as_of": "2026-12-18T05:58:10.710352+00:00"
+      "change_percent": 0.1,
+      "as_of": "2026-12-18T07:28:39.543869+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2195,
+      "price": 55.1702,
       "previous_close": 55.1281,
-      "change_percent": 0.17,
-      "as_of": "2026-12-18T05:58:10.710352+00:00"
+      "change_percent": 0.08,
+      "as_of": "2026-12-18T07:28:39.543869+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3691.5,
+      "price": 3687.3,
       "previous_close": 3734.6,
-      "change_percent": -1.15,
-      "as_of": "2026-12-18T05:58:10.710352+00:00"
+      "change_percent": -1.27,
+      "as_of": "2026-12-18T07:28:39.543869+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6099.59,
+      "price": 6095.17,
       "previous_close": 6166.92,
-      "change_percent": -1.09,
-      "as_of": "2026-12-18T05:58:10.710352+00:00"
+      "change_percent": -1.16,
+      "as_of": "2026-12-18T07:28:39.543869+00:00"
     }
   },
   "morning": {
@@ -84,13 +84,13 @@
     "date": "18.12.2026",
     "ready_at_tr": "18:25",
     "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "Borsa İstanbul, günü 10.891,46 puan seviyesinden tamamlayarak %1,72 oranında değer kazandı.",
-    "notification_body": "Bugün 299 hisse değer kazanırken 286 hisse günü düşüşle kapattı; piyasa genelinde pozitif bir seyir hakimdi.",
+    "headline": "Borsa İstanbul, 273 hissenin değer kazandığı ve 270 hissenin değer kaybettiği dengeli bir seansı yükselişle tamamladı.",
+    "notification_body": "BIST 100 endeksi günü 10.919,10 puandan kapatırken, MEGAP ve NETAS günün en çok yükselen hisseleri arasında öne çıktı.",
     "bullets": [
-      "EUHOL, NETAS ve KUVVA günü en çok yükselen hisseler arasında tamamlarken, RUZYE ve BINBN tarafında satış baskısı öne çıktı.",
+      "MEGAP ve NETAS günü %10'a yakın yükselişle tamamlarken, PEKGY, KARTN ve GUNDG %10'luk düşüşle en çok değer kaybedenler oldu.",
       "Borsa İstanbul'da 3 hisse senedi için kredili işlem ve açığa satış yasağı kararı uygulamaya alındı.",
-      "Yarın açıklanacak olan Aralık ayı enflasyon beklentileri ve TCMB'nin yayımladığı Para Politikası Kurulu toplantı özeti yatırımcıların odağında olacak.",
-      "Fed'in 2027 yılına yönelik faiz artışı sinyalleri ve küresel merkez bankalarının Şubat ayı projeksiyonları yeni haftanın ana gündem maddeleri arasında."
+      "Fed'in 2027 yılına yönelik faiz artışı sinyalleri ve İngiltere Merkez Bankası'nın Şubat ayı mesajları yarınki küresel fiyatlamalar için belirleyici olacak.",
+      "Yatırımcılar, TCMB Para Politikası Kurulu toplantı özetlerini ve piyasalara etkilerini yarınki seans açılışında değerlendirmeye devam edecek."
     ],
     "ai_generated": true
   }
