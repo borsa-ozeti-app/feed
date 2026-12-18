@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T09:30:21.433699+00:00",
-  "istanbul_time": "18.12.2026 12:30",
+  "generated_at": "2026-12-18T10:27:04.511062+00:00",
+  "istanbul_time": "18.12.2026 13:27",
   "date": "18.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 221,
-    "decliners": 333,
-    "unchanged": 70,
+    "advancers": 233,
+    "decliners": 341,
+    "unchanged": 50,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10920.59,
+      "price": 10956.29,
       "previous_close": 10891.46,
-      "change_percent": 0.27,
-      "as_of": "2026-12-18T09:30:14.890402+00:00"
+      "change_percent": 0.6,
+      "as_of": "2026-12-18T10:26:57.891651+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13757.97,
+      "price": 13820.7,
       "previous_close": 13711.58,
-      "change_percent": 0.34,
-      "as_of": "2026-12-18T09:30:14.890402+00:00"
+      "change_percent": 0.8,
+      "as_of": "2026-12-18T10:26:57.891651+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.3946,
+      "price": 51.415,
       "previous_close": 51.361,
-      "change_percent": 0.07,
-      "as_of": "2026-12-18T09:30:14.890402+00:00"
+      "change_percent": 0.11,
+      "as_of": "2026-12-18T10:26:57.891651+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1735,
+      "price": 55.151,
       "previous_close": 55.1281,
-      "change_percent": 0.08,
-      "as_of": "2026-12-18T09:30:14.890402+00:00"
+      "change_percent": 0.04,
+      "as_of": "2026-12-18T10:26:57.891651+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3666.4,
+      "price": 3661.1,
       "previous_close": 3734.6,
-      "change_percent": -1.83,
-      "as_of": "2026-12-18T09:30:14.890402+00:00"
+      "change_percent": -1.97,
+      "as_of": "2026-12-18T10:26:57.891651+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6058.27,
+      "price": 6051.91,
       "previous_close": 6166.92,
-      "change_percent": -1.76,
-      "as_of": "2026-12-18T09:30:14.890402+00:00"
+      "change_percent": -1.87,
+      "as_of": "2026-12-18T10:26:57.891651+00:00"
     }
   },
   "morning": {
@@ -84,13 +84,13 @@
     "date": "18.12.2026",
     "ready_at_tr": "18:25",
     "title": "🌙 Borsa İstanbul'da Gün Sonu Görünümü",
-    "headline": "Borsa İstanbul'da bugün 221 hisse değer kazanırken, 333 hisse günü düşüşle tamamladı.",
-    "notification_body": "BIST 100 günü 10.920,59 puandan tamamlarken, piyasa genelinde satış baskısı hissedildi. Yarın gözler enflasyon beklentileri ve merkez bankası takviminde olacak.",
+    "headline": "BIST 100 endeksi günün ilk yarısını zirve seviyelerine yakın bir noktada tamamladı.",
+    "notification_body": "Bugün 233 hisse değer kazanırken 341 hisse düşüş kaydetti. Piyasalar yarın açıklanacak ekonomik veriler ve şirket temettü haberlerine odaklanmış durumda.",
     "bullets": [
-      "Bugün piyasada 221 hisse yükseliş gösterirken, 333 hisse değer kaybetti; MEGAP ve AKSUE günü en çok yükselenler arasında kapattı.",
-      "PEKGY, KARTN ve DURKN hisseleri günü %10,0'luk düşüşle tamamlarken, toplam 624 hisse içerisinde hareketlilik gözlendi.",
-      "Yarın için piyasalar, TCMB Para Politikası Kurulu toplantı özeti ve Aralık ayı enflasyon beklentilerine dair verileri fiyatlamaya devam edecek.",
-      "Küresel tarafta ECB'nin 2027 rotası ve İngiltere Merkez Bankası'nın Şubat ayı sinyalleri, yarınki seansın yönü üzerinde belirleyici olabilir."
+      "Günü 10.956,29 puandan tamamlayan endekste AKSUE, ARMGD ve MAGEN hisseleri en çok yükselenler arasında öne çıktı.",
+      "PEKGY, KARTN ve GUNDG hisseleri ise günün en çok değer kaybedenleri olarak kaydedildi.",
+      "Yarın piyasalar, TCMB'nin kredi kartı ve bankacılık düzenlemelerine ilişkin detayları ile 2026 yılı sonu enflasyon beklentilerini yakından izleyecek.",
+      "Yatırımcılar, Avrupa Merkez Bankası (AMB) yetkililerinin enflasyon uyarıları ve küresel çapta petrol fiyatlarındaki hareketliliğin 2027 rotasına etkilerini takip etmeye devam edecek."
     ],
     "ai_generated": true
   }
