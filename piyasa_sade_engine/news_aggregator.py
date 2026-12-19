@@ -236,7 +236,7 @@ _ROUTINE_GOLD_FX_RE = re.compile(
 
 _ROUTINE_INDEX_OPEN_CLOSE_RE = re.compile(
     r"(?:güne\s+(?:yükselişle|düşüşle|yatay|artışla|kayıpla|pozitif|negatif)\s+başladı|"
-    r"(?:günü|gününü)\s+(?:yükselişle|düşüşle|yatay|artışla|kayıpla|ekside|artıda)\s+(?:tamamladı|kapattı))",
+    r"(?:günü|gününü|haftayı)\s+(?:yükselişle|düşüşle|yatay|artışla|kayıpla|ekside|artıda)\s+(?:tamamladı|kapattı))",
     re.IGNORECASE,
 )
 

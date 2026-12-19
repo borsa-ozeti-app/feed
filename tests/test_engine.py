@@ -407,9 +407,34 @@ class EngineAuditTests(unittest.TestCase):
         self.assertTrue(is_noise("Ünlü oyuncunun yeni aşk hayatı gündemde", "Magazin"))
         self.assertTrue(is_noise("Süper Lig transfer bombası patladı", "SporX"))
 
-        # Routine daily index open/close headlines must NOT be marked as breaking
+        # Routine daily & weekly index open/close headlines must NOT be marked as breaking
         self.assertFalse(is_breaking_headline("SON DAKİKA | Borsa çarşamba gününü düşüşle tamamladı", source_tier=2))
+        self.assertFalse(is_breaking_headline("SON DAKİKA | Borsa haftayı yükselişle tamamladı", source_tier=2))
         self.assertFalse(is_breaking_headline("SON DAKİKA | Borsa İstanbul güne yükselişle başladı!", source_tier=2))
+
+        # Distinct central bank rate decisions must NOT be treated as duplicate stories
+        from piyasa_sade_engine.fcm_notifier import _is_duplicate_story
+        from piyasa_sade_engine.news_aggregator import _title_tokens
+
+        boe_story = [
+            {
+                "id": "boe1",
+                "title": "Sterlin, BoE'nin faiz kararı sonrası 20 ayın dibini gördü",
+                "tokens": sorted(_title_tokens("Sterlin, BoE'nin faiz kararı sonrası 20 ayın dibini gördü")),
+            }
+        ]
+        self.assertIsNone(_is_duplicate_story("Rusya Merkez Bankası'ndan faiz kararı", boe_story))
+        # Same central bank story from another outlet MUST still be caught as duplicate
+        tcmb_story = [
+            {
+                "id": "tcmb1",
+                "title": "TCMB, 2027 Para Politikası Metni'ni yayımladı",
+                "tokens": sorted(_title_tokens("TCMB, 2027 Para Politikası Metni'ni yayımladı")),
+            }
+        ]
+        self.assertIsNotNone(
+            _is_duplicate_story("TCMB 2027 PPK Takvimini Açıkladı: Para Politikası 8 Toplantı", tcmb_story)
+        )
 
         # Malformed pubDate must NOT appear as "now"
         parsed = datetime.fromisoformat(parse_pub_date("invalid-date"))

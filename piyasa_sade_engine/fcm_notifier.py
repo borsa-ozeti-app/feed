@@ -237,21 +237,59 @@ def build_open_pulse_message(
     return title, " • ".join(parts)
 
 
+_GENERIC_MACRO_TOKENS = {
+    "faiz", "kararı", "karar", "merkez", "bankası", "bankasının", "bankaları",
+    "oranı", "oranını", "açıklandı", "açıkladı", "yükseldi", "düştü", "geriledi",
+    "puan", "artış", "düşüş", "rekor", "seviye", "fiyat", "fiyatı",
+    "sonrası", "öncesi", "bekleniyor", "beklentisi", "gözler", "küresel",
+}
+
+_SHORT_ENTITY_TOKENS = {
+    "spk", "fed", "ecb", "boe", "kap", "aym", "ppk", "bist", "tcmb", "imf", "abd",
+}
+
+
+def _story_tokens(title: str) -> set[str]:
+    import re
+    base = set(_title_tokens(title))
+    for w in re.findall(r"[a-zçğıöşü0-9]{3,}", title.replace("İ", "i").replace("I", "ı").lower()):
+        if w in _SHORT_ENTITY_TOKENS:
+            base.add(w)
+    return base
+
+
 def _is_duplicate_story(
     title: str,
     recent_stories: list[dict[str, Any]],
 ) -> str | None:
-    """Son 24 saatte aynı olay farklı kaynaktan zaten FCM ile atıldıysa eşleşen başlığı döner."""
-    toks = _title_tokens(title)
+    """Son 24 saatte aynı olay farklı kaynaktan zaten FCM ile atıldıysa eşleşen başlığı döner.
+
+    Farklı merkez bankalarının (ör. BoE vs Rusya MB) sırf 'faiz kararı' ortak kelimesiyle
+    birbirini yanlış bastırmasını engellemek için ayırt edici (generic olmayan) kelime
+    örtüşmesini dikkate alır.
+    """
+    toks = _story_tokens(title)
     if not toks:
         return None
+    spec_toks = toks - _GENERIC_MACRO_TOKENS
     for prev in recent_stories:
+        prev_title = str(prev.get("title") or "")
         prev_tokens = set(prev.get("tokens") or [])
+        if prev_title:
+            prev_tokens |= _story_tokens(prev_title)
         if not prev_tokens:
             continue
-        shared = len(toks & prev_tokens)
-        min_len = min(len(toks), len(prev_tokens))
-        if shared >= 2 or (min_len >= 2 and (shared / min_len) >= 0.5):
+        shared_all = toks & prev_tokens
+        if len(shared_all) < 2:
+            continue
+        prev_spec = prev_tokens - _GENERIC_MACRO_TOKENS
+        shared_spec = spec_toks & prev_spec
+        min_spec = min(len(spec_toks), len(prev_spec))
+        if (
+            len(shared_spec) >= 2
+            or (len(shared_spec) >= 1 and len(shared_all) >= 3)
+            or (min_spec >= 2 and (len(shared_spec) / min_spec) >= 0.5)
+        ):
             return str(prev.get("title") or prev.get("id") or "prev_story")
     return None
 
@@ -488,7 +526,7 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
                 {
                     "id": art_id,
                     "title": title_text[:120],
-                    "tokens": sorted(_title_tokens(title_text)),
+                    "tokens": sorted(_story_tokens(title_text)),
                     "date": today_key,
                     "ts_utc": now_utc.isoformat(),
                 }
