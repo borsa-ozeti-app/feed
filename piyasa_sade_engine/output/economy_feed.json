@@ -1,31 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T10:50:29.393070+00:00",
+  "generated_at": "2026-12-19T11:50:10.886849+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
-    {
-      "id": "cluster-eb94791eab25",
-      "headline": "TCMB'den 2027 Para Politikası Takvimi ve Enflasyon Hedefi",
-      "category": "Makro & TCMB",
-      "is_breaking": false,
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDJmSzF2TWt2MUM5YzFWcjZ5T2VSZEVXQ2ZXZjk5bWlvbXFrNjlJdzM4Wmw5SzFHMC02S3BEb3ktdV8xX2ljRWF6c0c5WGp4THFYQ0dBWXZlbjNzQURnVzBjSWR1aWhtNkZqQUh1aTg0YXJrMk9BU2ZDQTJyOU05UURwSE9oV2NYdnNDcWcweUUxTVQ2VHhRdHlmb2RWUEl5d2VyTEVrZjIwMUtDNG1PYk1OOVBFYWM0?oc=5"
-        },
-        {
-          "name": "Paratic Haber",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc05NZHRhTFRES0lRbm4wNzduZ2pJbUdpVEtMaTlWMWRUNWVaTXN4c2ZhTUtfRk1lcGJad0otd3h0V1B4V29JMEhzM3ZJOGpiclpYMXVIcndkd1VYM1pDVHdKX0FHbzBnbWF5N0FyaTdpRUp4bG1NeERSamN5ckQ0U19jeTc3THVnNEE?oc=5"
-        }
-      ],
-      "published_at": "2026-12-19T10:04:45+00:00",
-      "bullets": [
-        "Türkiye Cumhuriyet Merkez Bankası, 2027 yılı için Para Politikası Kurulu toplantı takvimini 8 oturum olarak belirledi ve orta vadeli enflasyon hedefini yüzde 5 seviyesinde korudu.",
-        "Açıklanan takvim ve hedefler, piyasa katılımcılarının gelecek dönem para politikası beklentilerini şekillendirmeleri açısından bir referans noktası oluşturmaktadır."
-      ],
-      "ai_synthesized": true
-    },
     {
       "id": "cluster-08a139525f86",
       "headline": "Haftalık Yatırım Araçları ve Borsa Performansı",
@@ -50,6 +27,29 @@
       "ai_synthesized": true
     },
     {
+      "id": "cluster-cfbaa12612b1",
+      "headline": "BIST Endekslerinde 2027 İlk Çeyrek Değişiklikleri Açıklandı",
+      "category": "Borsa & KAP",
+      "is_breaking": false,
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Paratic Haber",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSDRJUkNsV05HSkZWbWVmTHVBOUo3b0VQVlJ4OGlzcDVuXzhBY00wZFNmaEdtUjhYemk0elYyRXNtZnczeUJtcUt2R3lIdDc5clVLUUdiVlhiUVY3YU1YcHV2eDlRSUNSU2FwSnZjR2pUVDlKZHM0ZHZFcXBvWHlreHdkeEdoTUF6SHJXbjhYRUxJQQ?oc=5"
+        },
+        {
+          "name": "Bloomberght",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRXQ4Q19RMEdzTDhjZlZjOFdDdkFLZnhJNXRRWUl4MC1GSzZYbjJHM2VHZVpBcXd6OXI3SThRQU9XUWVhTkNKNGpKV2NFQkJ3Zk9DbDBVekV2dVBKNEJ5SkwzRjhfOUMwSk9GSkRCa1FhZEQ3UE1RSHRUTjhNMEEteE1yZHBJWm4zTTJ4dVZNV1liY1B3Q0RUeS1lNEc?oc=5"
+        }
+      ],
+      "published_at": "2026-12-19T07:54:27+00:00",
+      "bullets": [
+        "Borsa İstanbul tarafından yapılan açıklamaya göre, 2027 yılının ilk çeyreğinde BIST 30 endeksine Halkbank dahil edilirken, Astor Enerji endeks dışı bırakıldı.",
+        "Söz konusu endeks değişikliklerinin, ilgili payların ağırlıklarına bağlı olarak endeks fonları ve kurumsal yatırımcıların portföy ayarlamaları üzerinde teknik etkiler yaratması beklenmektedir."
+      ],
+      "ai_synthesized": true
+    },
+    {
       "id": "cluster-c14a171332a0",
       "headline": "Borsa İstanbul'da Haftalık Kapanış 11 Bin Puanın Üzerinde Gerçekleşti",
       "category": "Borsa & KAP",
@@ -67,25 +67,44 @@
       ],
       "published_at": "2026-12-18T20:59:59+00:00",
       "bullets": [
-        "Borsa İstanbul BIST 100 endeksi, haftanın son işlem gününde yükseliş eğilimini sürdürerek 11 bin puan seviyesinin üzerinde haftayı tamamladı.",
-        "Endeksin kritik psikolojik eşiğin üzerinde kapanış yapması, piyasalardaki genel fiyatlama eğilimleri ve yatırımcı algısı açısından yakından takip ediliyor."
+        "Borsa İstanbul BIST 100 endeksi, haftanın son işlem gününü yükseliş eğilimiyle 11 bin puan seviyesinin üzerinde tamamladı.",
+        "Endeksin psikolojik sınır olarak görülen 11 bin puanın üzerinde tutunması, piyasalardaki genel fiyatlama eğilimleri ve teknik görünüm açısından yakından takip ediliyor."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-ee15bc08f86f",
+      "headline": "AYM'den Kripto Varlık Düzenlemelerine İlişkin İptal Kararı",
+      "category": "Gündem & X",
+      "is_breaking": false,
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Paratic Haber",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTnhqS2M1M2RuSmZWQ0ZqeDdLalVPbjZqX1NzdW9kSmpIYjVrcVFoT3hhSV9zWjBORTdSWXR4XzduOFJ0TldnWkVTeFVURTBUbGVrY3UxUHFWTlVNSzEwQnQ2S1dmNUQ0OWJHM2VtU3NKMi14V1M2SjUwOWczMmgzd3QxeWZCWDQ?oc=5"
+        },
+        {
+          "name": "Bitcoin Sistemi",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObTdiVG55NWk4Z1V5MHY3b3JZMmlMQ2huc0sxUUNIcVZSRVNHN0N3S1BJYTBnUVFjanU4c1B3Wl9hNkF2OFRTU1NSQUhjbW9IX1U5YzNhWTJhaFBNRmU3ZGlGd3d4UjBLbTViZjZZbGRTd28zbDViQTNiZG5pYVlJeWJ1eVJsWGtwN0pEY0ExZHRrcFhLbUtaLVlra0tadjItYTRkVXdON0dnTm9keGpMZTRSYkxGbXNpV1o1U2F2SUpDeEY4dWhB?oc=5"
+        }
+      ],
+      "published_at": "2026-12-17T06:03:03+00:00",
+      "bullets": [
+        "Anayasa Mahkemesi, Sermaye Piyasası Kurulu'nun kripto varlık piyasalarına yönelik bazı yetkilerini anayasaya aykırı bularak iptal etti.",
+        "Söz konusu kararın, kripto varlık ekosistemindeki yasal denetim süreçlerinin yeniden yapılandırılmasına ve piyasa düzenlemelerinde belirsizliklerin oluşmasına yol açabileceği değerlendiriliyor."
       ],
       "ai_synthesized": true
     },
     {
       "id": "cluster-9607b263b491",
-      "headline": "Küresel Merkez Bankalarının Politikaları ve Riskler Takip Ediliyor",
+      "headline": "Küresel Merkez Bankaları ve Jeopolitik Riskler Piyasaları Şekillendiriyor",
       "category": "Küresel",
       "is_breaking": false,
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         {
           "name": "CoinDesk",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVUpnLXhZX01RQXB5anlkeTRJZ29UVmlvR0lZcGhidDYtMzQ3N2dxZjZmYklZWlVpMW5IM0FkMklmR01ZQ2QyVnQ4OU9tcnpOejcyd1NaUWMtMWtNNEQtSFIwTHNUa0NFSU02T0VZWTRfektmZER6WkpEMl9ueG5DOUVWTnlVeGdpVGdObUpIbGRDVm1sam1ITWt2dWVYZHdzaUNZSWhoSHBWZmkwOEczQW5sWHA2RlVjdThib1BNR3h4RXVaa1ZublBYR2ZPdHdIalFoeXNLVQ?oc=5"
-        },
-        {
-          "name": "Paratic Haber",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaVhERnk0enMzb3Q4eTBGaU5JYnRNQWR3dmNZLVBZNlJMYWFURk9KQWR6d2RDVEQyUUlrWEI4enVDVkgyTXJkSFRreTVSSWxDWUlOZjkycnJBbzhpUFRkM0VSM2xlUEJweHhIWnJkdk8tY0ZiUWFKZzFVX2wyUWt0eUZKcHZWRzY4YTVN?oc=5"
         },
         {
           "name": "hibya.com",
@@ -94,49 +113,13 @@
       ],
       "published_at": "2026-12-18T12:30:06+00:00",
       "bullets": [
-        "Japonya ve Fed öncülüğündeki sıkılaşma adımları ile Rusya'nın faiz sinyalleri küresel piyasaların gündeminde yer alıyor.",
-        "Para politikasındaki olası değişimler ve jeopolitik unsurlar yatırımcılar tarafından yakından izlenmektedir."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-0bd475ee8807",
-      "headline": "BIST 100 Endeksinde 11 Bin Puan Seviyesi Takip Ediliyor",
-      "category": "Borsa & KAP",
-      "is_breaking": false,
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "Paratic Haber",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTZiNnhZUVo0ZjNIdXBxVmhnNWVwblg0VTIyS09taTUwb05fa2tQU2VWQ2NDd1NqZmZWaExaVjNUSXpIeGtHTEJtYTJGN3RFTW9OZl9uOVVISXdPV2gzd1RTWGxtSWRNRzRyTGdGZTlhY0JTRDl6NUh2U0QzTWtDT19xOEpJd0tx?oc=5"
-        },
-        {
-          "name": "Ekovitrin Haber",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWjA3RXdTeG16bHZUdmdJZkhXNUEwOFZ6cnBwSFNZai1rTFM5aHA3bEw3ckJpVXlXdUZIclNoeG5wYl9fQWxjMHlyY0hXRk5vVzBMLTJ1OXI0YXV2R0gweWtjLWlmZHVIQk5VeUk3cUpjQjhBeHA0UnB4cDFyeDE4SkpRWV9QNU1lYXVrSzY2ZnB3YjJkN0gwVExwSHJmbzA?oc=5"
-        }
-      ],
-      "published_at": "2026-12-18T12:22:49+00:00",
-      "bullets": [
-        "Borsa İstanbul BIST 100 endeksi, gün içerisinde 11 bin puan seviyesini aşarak yeni bir zirve denemesi gerçekleştirdi.",
-        "Teknik analiz beklentileri doğrultusunda 11 bin 194 puan hedefi öne çıkarken, piyasalarda ilgili seviyelerin korunup korunmayacağı izleniyor."
+        "Japonya Merkez Bankası ve Fed'in sıkılaşma adımları ile artan jeopolitik gerilimler, yatırımcıların risk algısını doğrudan etkiliyor.",
+        "Sıkı para politikalarının devam etmesi ve küresel belirsizlikler, Bitcoin ve altın gibi varlık sınıflarında volatiliteyi artırabilecek bir seyir izlenmesine neden olabilir."
       ],
       "ai_synthesized": true
     }
   ],
   "articles": [
-    {
-      "id": "eb94791eab25",
-      "title": "TCMB 2027 toplantı takvimini açıkladı: Para Politikası Kurulu 8 kez toplanacak",
-      "source": "CNN Türk",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDJmSzF2TWt2MUM5YzFWcjZ5T2VSZEVXQ2ZXZjk5bWlvbXFrNjlJdzM4Wmw5SzFHMC02S3BEb3ktdV8xX2ljRWF6c0c5WGp4THFYQ0dBWXZlbjNzQURnVzBjSWR1aWhtNkZqQUh1aTg0YXJrMk9BU2ZDQTJyOU05UURwSE9oV2NYdnNDcWcweUUxTVQ2VHhRdHlmb2RWUEl5d2VyTEVrZjIwMUtDNG1PYk1OOVBFYWM0?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-19T10:04:45+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Türkiye Cumhuriyet Merkez Bankası, 2027 yılı Para Politikası Kurulu toplantı takvimini duyurdu. Kurulun yıl içerisinde toplam 8 kez toplanması planlanıyor."
-    },
     {
       "id": "d8dd5fd84139",
       "title": "Küresel piyasalar Noel haftasına giriyor: Borsa İstanbul yükseldi, gözler yeni haftada",
@@ -162,6 +145,21 @@
       "impact_level": "normal",
       "related_tickers": [],
       "ai_summary": "Yatırım araçları haftalık bazda yüzde 2,17 oranında değer kazandı. Veriler haftanın en çok kazandıran varlıklarını listeliyor."
+    },
+    {
+      "id": "cfbaa12612b1",
+      "title": "Borsada 2027’nin ilk değişikliği: Halkbank BIST 30’a girdi, Astor çıktı",
+      "source": "Paratic Haber",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSDRJUkNsV05HSkZWbWVmTHVBOUo3b0VQVlJ4OGlzcDVuXzhBY00wZFNmaEdtUjhYemk0elYyRXNtZnczeUJtcUt2R3lIdDc5clVLUUdiVlhiUVY3YU1YcHV2eDlRSUNSU2FwSnZjR2pUVDlKZHM0ZHZFcXBvWHlreHdkeEdoTUF6SHJXbjhYRUxJQQ?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-19T07:54:27+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [
+        "ASTOR"
+      ],
+      "ai_summary": "Borsa İstanbul'da 2027 yılının ilk endeks değişikliği kapsamında Halkbank BIST 30 endeksine dahil edildi. Astor Enerji ise BIST 30 endeksinden çıkarıldı."
     },
     {
       "id": "253590ab7772",
@@ -242,19 +240,6 @@
       "ai_summary": "19 Aralık 2026 tarihinde gram altın 6 bin lira seviyesinin üzerinde işlem görüyor. Çeyrek altın fiyatı ise 10 bin liranın üzerinde seyrediyor."
     },
     {
-      "id": "65ed63710c48",
-      "title": "10 bin TL para transferine 9.64 TL masraf",
-      "source": "Sabah",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQi1FMVRBS2RnNlhPNWJlVVBENE1saVUweWpnbFVpWWRiaTJaUUJlZWdhRG1zVDdBNHR0UkZVVFgzWjNTNTFVX1FqajBWRVd5eUZYZU5mdXBCdGJuYjZxMTBibGVCNUFORTNicFoySGNOX1kyckFkTkJLa1VpSnB2OTZDdS1LNWgy0gGLAUFVX3lxTE9DUzZ6UkNuTjl1R2ZzaDkxZ3ZYLWROOE9sOWlKV042UzNpdm43eF9iVHFvWmUya3Z0a0JfcXpCWWN4c2NIMFJFTk1SN2U3SE9qUGtkSnpwdEdLNWR0OC1tcm1qS2VsckJ3NmtLdzFHVUxvTHhTYkQ0Q1dKekNSaGRjT1JMLVEzOEFPX0k?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-19T04:00:07+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "10 bin TL tutarındaki para transferi işlemleri için 9,64 TL masraf uygulanmaktadır. Bankacılık işlemlerindeki işlem ücretleri güncellendi."
-    },
-    {
       "id": "f8376e78ee3a",
       "title": "Borsa İstanbul’da dönemsel endeks değişiklikleri açıklandı",
       "source": "Borsa Gundem",
@@ -307,19 +292,6 @@
       "ai_summary": "BIST 100 endeksi haftayı yükselişle tamamlayarak 11 bin puan seviyesini aştı. Borsa İstanbul'daki haftalık fiyat hareketleri tamamlandı."
     },
     {
-      "id": "1ce328db295d",
-      "title": "TCMB’nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5",
-      "source": "Paratic Haber",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc05NZHRhTFRES0lRbm4wNzduZ2pJbUdpVEtMaTlWMWRUNWVaTXN4c2ZhTUtfRk1lcGJad0otd3h0V1B4V29JMEhzM3ZJOGpiclpYMXVIcndkd1VYM1pDVHdKX0FHbzBnbWF5N0FyaTdpRUp4bG1NeERSamN5ckQ0U19jeTc3THVnNEE?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-18T16:32:40+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Türkiye Cumhuriyet Merkez Bankası 2027 yılına ilişkin yol haritasını açıkladı. Banka, 2027 yılı için yüzde 5 enflasyon hedefini koruduğunu belirtti."
-    },
-    {
       "id": "9607b263b491",
       "title": "Bitcoin (BTC) ve altın için risk: Japonya Merkez Bankası ve Fed öncülüğündeki küresel sıkılaşma döngüsü",
       "source": "CoinDesk",
@@ -331,32 +303,6 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "Japonya Merkez Bankası ve Fed'in küresel sıkılaşma politikaları Bitcoin ve altın piyasalarını etkiliyor. Söz konusu merkez bankalarının faiz adımları varlık fiyatları üzerinde risk unsuru oluşturuyor."
-    },
-    {
-      "id": "0bd475ee8807",
-      "title": "BIST 100’de 11 bin 194 puan hedefi: Kritik seviyeler sıralandı",
-      "source": "Paratic Haber",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTZiNnhZUVo0ZjNIdXBxVmhnNWVwblg0VTIyS09taTUwb05fa2tQU2VWQ2NDd1NqZmZWaExaVjNUSXpIeGtHTEJtYTJGN3RFTW9OZl9uOVVISXdPV2gzd1RTWGxtSWRNRzRyTGdGZTlhY0JTRDl6NUh2U0QzTWtDT19xOEpJd0tx?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-18T12:22:49+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "BIST 100 endeksi için 11 bin 194 puan seviyesi teknik bir hedef olarak belirlendi. Piyasada takip edilmesi gereken kritik seviyeler sıralandı."
-    },
-    {
-      "id": "a19862085400",
-      "title": "Rusya Merkez Bankası’ndan faiz kararı: 2027 için artırım sinyali",
-      "source": "Paratic Haber",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaVhERnk0enMzb3Q4eTBGaU5JYnRNQWR3dmNZLVBZNlJMYWFURk9KQWR6d2RDVEQyUUlrWEI4enVDVkgyTXJkSFRreTVSSWxDWUlOZjkycnJBbzhpUFRkM0VSM2xlUEJweHhIWnJkdk8tY0ZiUWFKZzFVX2wyUWt0eUZKcHZWRzY4YTVN?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-18T11:44:27+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Rusya Merkez Bankası güncel faiz kararını açıkladı. Banka, 2027 yılına yönelik faiz artırımına gidilebileceğine dair sinyaller verdi."
     },
     {
       "id": "009420ea0068",
@@ -460,19 +406,6 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "Küresel piyasalar Avrupa Merkez Bankası ve İngiltere Merkez Bankası'nın açıklayacağı faiz kararlarına odaklandı. İki kurumun para politikası adımları yatırımcılar tarafından izleniyor."
-    },
-    {
-      "id": "3ba1194bbd44",
-      "title": "Faizi değiştirmeyen İngiltere'den Şubat sinyali",
-      "source": "Bloomberght",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGVJM0NRVE1Id01YUUhiYXBnVHFJMm4waWNlaDFaV01qcjNtbUFDalBLZmZNZi1pcUs0NFhWOE5aUjRJTFY2VG50Q2k3SG5fSklHVzg0Rjh4bkY2by1CakNHQVNJdEtja0lOS29hY2k5eG1jSzZVQ2RXZjQ2NWlTM3Vwd0RtNTZ3Sko2U3VB?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-17T12:02:01+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "İngiltere Merkez Bankası mevcut faiz oranlarında değişikliğe gitmedi. Banka, Şubat ayına ilişkin para politikası adımlarına dair beklentileri paylaştı."
     },
     {
       "id": "6654bb304b64",
