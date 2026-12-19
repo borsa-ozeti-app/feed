@@ -1,34 +1,61 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T18:13:09.496820+00:00",
+  "generated_at": "2026-12-19T18:59:04.615020+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
     {
-      "id": "cluster-e55f712c0d97",
-      "headline": "Küresel Piyasalar Veri Akışına Odaklandı",
-      "category": "Küresel",
+      "id": "cluster-b7eb62852d93",
+      "headline": "Altın Fiyatlarında Güncel Görünüm",
+      "category": "Altın & Döviz",
       "is_breaking": false,
       "source_count": 2,
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVXIzcW44bE9IVkNIcnFqdzZFSnJpXzgyRms2RUg5bXViS0NqYVFUcEIzbTRPZ2lIY3VXT25uZUpZSVM0ODJETEczVDRuMFBoTnlZcnNNZ2Y2bFBQb2FGb2tZclJqcmZ1Q2FiSmR6MlFSTFlIU19IOW95UUcybmVrdXZNdVhLQ3Nxcll1dlZ3RFhuN2JwdFlvdnNSb0xUek82NmVMUl9TYWc?oc=5"
+        },
+        {
+          "name": "Dünya Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHNzWWlrdXpZeHlrMWdKeHNwWEVnNHhZOUFIWXhtRThDbTBwLThWUlNuYm0wVXFiVnZXekFPdVhyR3k0bnlYcVV6NkhaNE9zbW1sQWN6ZER5aXdzREo4UDRXdnV2VUczc3lyYTI2eTZ4dGZ4UEhycGI4bkFVa2lFVE9RT0hlYWE1OHUyaF9CZlZSQ3plLVF5bGpqYWlFVlJpUWFONVB5YUhBX3l2cmh6cy1TX3dlYlYtRHlhaEM2VUhXaUZTZHVpSUt6a3NXQQ?oc=5"
+        }
+      ],
+      "published_at": "2026-12-19T17:11:31+00:00",
+      "bullets": [
+        "Gram altın fiyatları 5.800 TL ile 6.000 TL bandında dalgalı bir seyir izlerken, piyasalarda yıl sonu kapanışına yönelik beklentiler takip ediliyor.",
+        "Altın fiyatlarındaki bu hareketlilik, küresel ekonomik veriler ve yatırımcıların risk algısı doğrultusunda piyasalarda fiyatlama süreçlerini etkilemeye devam ediyor."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-e55f712c0d97",
+      "headline": "Küresel Piyasalar Noel Haftasında Veri Akışına Odaklandı",
+      "category": "Küresel",
+      "is_breaking": false,
+      "source_count": 3,
       "sources": [
         {
           "name": "EKOTÜRK",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZjNBVXdrVV93UGFNYzZOQzZra2J2aGVYY0hMSmFGZ1RMUVE5cmFaT1RUTXFlZEk4SjVjZ0x2djBpb3NkbXFzTW9KNWE4X2trTWxvNWF6SVA3cHV2aG5jZ2pldWJOc205M0xTeDlhbTBxQWd2bHV2Qktkdk56QjdBTmwzcENMSTUtVkhTZmd6YjNoaU5nb01EdUlCT29Xa3h5ZFpQZFRObTNOUUxhbVJpNkJB?oc=5"
         },
         {
-          "name": "hibya.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcmhjTGJtOVlOU3lLYV9YQkF4d3dqcnhhcGYzSThvMkI5RjdhMExGNmFvcGhsVzhEVTBFSkhvUnp1R003VGh2QnhwU0VRY3FuZXhlc1p2ZkktLXl6NGdYZGM3OXp0UExHVTNnRERReGFUa1J6aWF6VkIyVlhkaFRnVFE5T2RhaGRDSlJjZGR5V3NBT0NnQkdoU2hDNjhnVGN6eVhvbnpCYjhBcnNGVGVsblFVUVk4UQ?oc=5"
+          "name": "Habertürk",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDFQUU5ublp1ajFRUk5iXzdzN0ktcy16LU1mdkthS0lZM0c2Y3FObElVaG9uUmhpYUtxb3pSZE0xM3l2S29ucnNQeThya1B3aGdsSDNIRE5kQUdQazRhQnhFNTJJbUlGSEJ1TzA1Y2IxUDdSX2ZERVdnbHB3WmhFalNyN0RvZzNiSGc?oc=5"
+        },
+        {
+          "name": "TRT Haber",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSC16aVVqRU0wbDl4cE1pUnA5cG80TWIzRklJWlV1WmlidDNQRGZUbGtJOUhlVVZCdm5yOWhQa0hRYk42N0RvYkcwTG1iNnNTYzJJaE5BSHY2ZEV2cHIyQ0ttWVdNZHlsMnFNaWVEWFl4bWdxa3Q3d0dFaS1uSnMzckFkdFZua3NybDhhTnh1Z1c1WVNYcGZTdQ?oc=5"
         }
       ],
       "published_at": "2026-12-19T11:56:07+00:00",
       "bullets": [
-        "Küresel piyasalar, Noel haftasında ABD'den gelecek büyüme ve enflasyon verileri ile merkez bankalarının para politikalarına dair gelişmeleri takip ediyor.",
-        "Açıklanacak makroekonomik verilerin ve jeopolitik gelişmelerin, piyasalardaki fiyatlama eğilimleri üzerinde belirleyici olması bekleniyor."
+        "Küresel piyasalar Noel tatili dönemine girerken, yatırımcıların odağında ABD'den gelecek büyüme ve enflasyon verileri ile yapay zeka sektöründeki iyimserlik yer alıyor.",
+        "Açıklanacak makroekonomik verilerin piyasalardaki fiyatlamalar üzerinde belirleyici olması ve volatiliteyi etkilemesi bekleniyor."
       ],
       "ai_synthesized": true
     },
     {
       "id": "cluster-c97c8df2a10d",
-      "headline": "TCMB'nin 2027 Para Politikası ve Toplantı Takvimi Belirlendi",
+      "headline": "TCMB 2027 Para Politikası ve Toplantı Takvimi Belirlendi",
       "category": "Makro & TCMB",
       "is_breaking": false,
       "source_count": 3,
@@ -48,17 +75,17 @@
       ],
       "published_at": "2026-12-19T10:45:00+00:00",
       "bullets": [
-        "Türkiye Cumhuriyet Merkez Bankası, 2027 yılına ilişkin para politikası çerçevesini ve yıl içerisinde gerçekleştirilecek 8 Para Politikası Kurulu toplantısının takvimini kamuoyuyla paylaştı.",
-        "Açıklanan yol haritası ve yüzde 5 enflasyon hedefi, piyasa katılımcılarının gelecek dönem para politikası beklentilerini şekillendirmesi açısından önem arz etmektedir."
+        "Türkiye Cumhuriyet Merkez Bankası, 2027 yılı için enflasyon hedefini yüzde 5 olarak korurken, yıl içerisinde toplam 8 Para Politikası Kurulu toplantısı düzenleyeceğini duyurdu.",
+        "Açıklanan takvim ve hedefler, piyasa katılımcılarının gelecek dönem para politikası adımlarına yönelik beklentilerini şekillendirmesi açısından önem taşıyor."
       ],
       "ai_synthesized": true
     },
     {
       "id": "cluster-08a139525f86",
-      "headline": "Haftalık Yatırım Araçları ve Borsa Performansı",
+      "headline": "Küresel Piyasalarda Haftalık Performans ve Borsa İstanbul Görünümü",
       "category": "Borsa & KAP",
       "is_breaking": false,
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         {
           "name": "Sabah",
@@ -67,12 +94,16 @@
         {
           "name": "Borsa Gundem",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM0lfbkhSVmVMc1dUckt5WFhSc1ltZ0luWW1Ud3J1dmVtZHc0QXk2UjNLMHcySzdYNWVUQmdEOExnNDFSeVBLV1EtLVV4RnpELUhiMHhEckNjRDg4dEw0RXhTU1FXRkdkMHBVdzRObHp6cXpzaWJRb0gzZ0F2dVBaeWM3U1dlbXc?oc=5"
+        },
+        {
+          "name": "Para Analiz",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjAzNWVtMkc3cjl4NW5nVHRxNFlTeXlUd3Q4cmFnTlFkOUlOQmF3aW1SLVlGLWtCNERXanRyMngtRGZhS3lzekNfZ0pWVVFDZGNreE9mVGt4UEViM21PZkVUSk1kblFUVWRKZ2RCbzNURDM4NXZqeG5HMmhYSnN1MmF3TU1nbkY3M21yMXlLaGNhUEZqRWNZWEF3amNyVDdVQ0VGcFlqSmFqMjdHTlE?oc=5"
         }
       ],
       "published_at": "2026-12-19T08:04:22+00:00",
       "bullets": [
-        "Haftalık bazda yatırım araçları genelinde yüzde 2,17 oranında bir değer artışı gözlemlenirken, Borsa İstanbul'da hisse bazlı ayrışmalar yaşandı.",
-        "Piyasalardaki bu hareketlilik, yatırımcıların portföy çeşitlendirme stratejilerini ve varlık sınıfları arasındaki getiri farklarını yakından takip etmelerine neden oluyor."
+        "Hafta genelinde Borsa İstanbul'da hisse bazlı ayrışmalar gözlenirken, küresel piyasalarda yapay zeka odaklı teknoloji hisselerindeki yükseliş Nasdaq endeksini yukarı taşıdı.",
+        "Yatırımcılar, küresel teknoloji sektöründeki iyimserliğin yerel piyasalara yansımalarını ve Borsa İstanbul'daki hisse performanslarını yakından takip etmeye devam ediyor."
       ],
       "ai_synthesized": true
     },
@@ -95,30 +126,7 @@
       "published_at": "2026-12-19T07:54:27+00:00",
       "bullets": [
         "Borsa İstanbul tarafından yapılan duyuruya göre, 2027 yılının ilk çeyreğinde BIST 30 endeksine Halkbank dahil edilirken, Astor Enerji endeks dışı bırakıldı.",
-        "Söz konusu endeks değişiklikleri, ilgili hisselerin ağırlıklandığı fonlar ve endeks bazlı yatırım araçları üzerinde teknik düzeyde portföy ayarlamalarına yol açabilir."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-70a747b3d92d",
-      "headline": "Küresel Merkez Bankalarından Sıkılaşma Sinyalleri",
-      "category": "Makro & TCMB",
-      "is_breaking": false,
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "Bloomberght",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYnpZZC1JQjhZRE53cWtlMVdXRWxTUjZJa0tYWF9kR2RZSm02ckR6eTdJMUdBb0M5cDhzYzBEN3NDbGVJaHB3MzlKZXZGeW5nS05YVXlhUHJJNkhVdVA2dFZTcVVRcTFqRTFNQUQ2VjNKdUVEYWdkM3E0WEM3WkxGcmZGQmtyeFVqYWw5NjhUMERZazVvakx0TGVRLVFsZw?oc=5"
-        },
-        {
-          "name": "CoinDesk",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVUpnLXhZX01RQXB5anlkeTRJZ29UVmlvR0lZcGhidDYtMzQ3N2dxZjZmYklZWlVpMW5IM0FkMklmR01ZQ2QyVnQ4OU9tcnpOejcyd1NaUWMtMWtNNEQtSFIwTHNUa0NFSU02T0VZWTRfektmZER6WkpEMl9ueG5DOUVWTnlVeGdpVGdObUpIbGRDVm1sam1ITWt2dWVYZHdzaUNZSWhoSHBWZmkwOEczQW5sWHA2RlVjdThib1BNR3h4RXVaa1ZublBYR2ZPdHdIalFoeXNLVQ?oc=5"
-        }
-      ],
-      "published_at": "2026-12-18T14:18:34+00:00",
-      "bullets": [
-        "Rusya Merkez Bankası enflasyon risklerine dikkat çekerken, küresel ölçekte Fed ve Japonya Merkez Bankası öncülüğünde yeni bir sıkılaşma döngüsü fiyatlanmaya başladı.",
-        "Merkez bankalarının olası sıkı para politikası adımları, piyasalardaki likidite koşullarını etkileyerek riskli varlıklar ile değerli metallerin seyrinde belirleyici olabilir."
+        "Söz konusu endeks değişikliklerinin, ilgili hisselerin ağırlıklandığı fonlar ve endeks bazlı yatırım araçları üzerinde teknik bir hareketlilik yaratması beklenmektedir."
       ],
       "ai_synthesized": true
     }
@@ -136,6 +144,19 @@
       "impact_level": "medium",
       "related_tickers": [],
       "ai_summary": "Borsa İstanbul'da işlem gören 50 şirket, yeni iş ilişkileri ve yatırım kararlarına dair bildirimlerini Kamuyu Aydınlatma Platformu'nda paylaştı. Söz konusu şirketler, faaliyet alanlarına yönelik gerçekleştirdikleri operasyonel gelişmeleri yatırımcıların bilgisine sundu."
+    },
+    {
+      "id": "b7eb62852d93",
+      "title": "Gram Altın Dibi Gördü: 5800 TL! Altın 15 Yılın En Kötü Kapanışını Mı Yapacak?",
+      "source": "CNN Türk",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVXIzcW44bE9IVkNIcnFqdzZFSnJpXzgyRms2RUg5bXViS0NqYVFUcEIzbTRPZ2lIY3VXT25uZUpZSVM0ODJETEczVDRuMFBoTnlZcnNNZ2Y2bFBQb2FGb2tZclJqcmZ1Q2FiSmR6MlFSTFlIU19IOW95UUcybmVrdXZNdVhLQ3Nxcll1dlZ3RFhuN2JwdFlvdnNSb0xUek82NmVMUl9TYWc?oc=5",
+      "category": "Altın & Döviz",
+      "published_at": "2026-12-19T17:11:31+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Gram altın fiyatı 5800 TL seviyesine geriledi. Altın piyasası 15 yılın en düşük kapanış dönemine yaklaşıyor."
     },
     {
       "id": "461d883d5215",
@@ -164,17 +185,17 @@
       "ai_summary": "Küresel piyasalarda Noel haftası süreci yaşanıyor. Yatırımcılar ABD'den gelecek büyüme ve enflasyon verilerini takip ediyor."
     },
     {
-      "id": "2e85d195fc31",
-      "title": "Eski MASAK Başkan Yardımcısı Ramazan Başak: Hazine'den Pusula Holding'e 10 milyar lira kaynak aktarıldı",
-      "source": "Velev",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR2xOWjNXWEZ3ZmI5R0JtWlZrSDNncFFSbHlZOE85YmVHZUZYNXhPT2JsUTRZQkpWQWpkdjdSMl9qSFpFdlF4OGRvMEExcTEwWTUwR3JhXzNTQVJkTC1WdlBheFF1dkh4Y3B3WFJWdVJrV0dPcnU5LUlGZXNybkFxa3RiOW9OdUVNcFc4aC02LTZ1ZnREV1Y4MnB4dE1qbDFXMlZLeUUwam9wS25JSVJGVGszaFlQY1hyTnF3bW9NcU9qUERURGF3aA?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-19T10:50:41+00:00",
+      "id": "a1eb68b0e140",
+      "title": "Küresel piyasalar Noel haftasına giriyor",
+      "source": "Habertürk",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDFQUU5ublp1ajFRUk5iXzdzN0ktcy16LU1mdkthS0lZM0c2Y3FObElVaG9uUmhpYUtxb3pSZE0xM3l2S29ucnNQeThya1B3aGdsSDNIRE5kQUdQazRhQnhFNTJJbUlGSEJ1TzA1Y2IxUDdSX2ZERVdnbHB3WmhFalNyN0RvZzNiSGc?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-19T11:39:05+00:00",
       "is_breaking": false,
       "impact_level": "normal",
       "related_tickers": [],
-      "ai_summary": "Eski MASAK Başkan Yardımcısı Ramazan Başak, Hazine'den Pusula Holding'e 10 milyar lira kaynak aktarıldığını açıkladı. Konuyla ilgili iddialar kamuoyuna yansıdı."
+      "ai_summary": "Küresel piyasalar Noel tatili haftasına giriş yapıyor. İşlem hacimlerinde tatil dönemi etkileri gözlemleniyor."
     },
     {
       "id": "c97c8df2a10d",
@@ -324,6 +345,19 @@
       "ai_summary": "10 bin TL tutarındaki para transferi işlemleri için 9,64 TL masraf uygulanıyor. Bankacılık hizmet bedelleri güncel tarife üzerinden işliyor."
     },
     {
+      "id": "65245e084f5d",
+      "title": "Wall Street’te YZ coşkusu geri döndü: Nasdaq haftalık yüzde 5,8 prim yaptı",
+      "source": "Para Analiz",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjAzNWVtMkc3cjl4NW5nVHRxNFlTeXlUd3Q4cmFnTlFkOUlOQmF3aW1SLVlGLWtCNERXanRyMngtRGZhS3lzekNfZ0pWVVFDZGNreE9mVGt4UEViM21PZkVUSk1kblFUVWRKZ2RCbzNURDM4NXZqeG5HMmhYSnN1MmF3TU1nbkY3M21yMXlLaGNhUEZqRWNZWEF3amNyVDdVQ0VGcFlqSmFqMjdHTlE?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-18T23:47:00+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Wall Street piyasalarında yapay zeka odaklı hisselere yönelik ilgi arttı. Nasdaq endeksi haftalık bazda yüzde 5,8 oranında değer kazandı."
+    },
+    {
       "id": "f8376e78ee3a",
       "title": "Borsa İstanbul’da dönemsel endeks değişiklikleri açıklandı",
       "source": "Borsa Gundem",
@@ -335,32 +369,6 @@
       "impact_level": "medium",
       "related_tickers": [],
       "ai_summary": "Borsa İstanbul'da dönemsel endeks değişiklikleri duyuruldu. İlgili şirketlerin endeks kapsamındaki durumları güncellendi."
-    },
-    {
-      "id": "c14a171332a0",
-      "title": "Borsa İstanbul haftayı 11 bin puanın üzerinde tamamladı",
-      "source": "EKOTÜRK",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdW9TbHdtcnk1Q2ZVMWI0QWtnRF9nX05IaGtuNVZnUHV0LVU5Y00xQ2RBb0ZtN3FRb0JrVXlTZXgyUmJSRFZDZVpYUDRkTDV5R2JnWTFNeTRaNlM5aGJ6RE53UHBMSEFxUXFxRlJBdTE5TW9yUjlueEV3d05GdHI5R0ZFbFlIZWk1WEtNbTRR?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-18T20:59:59+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Borsa İstanbul haftalık kapanışını 11 bin puanın üzerinde gerçekleştirdi. Endeksin haftalık performansı verilerle kaydedildi."
-    },
-    {
-      "id": "c8abcc47bec2",
-      "title": "Doların küresel yükselişinde sekizinci hafta",
-      "source": "EKOTÜRK",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RM2dpX0RzYnF3Y3lCT0Q5SC1MNGJFWG95MnBLaEpYRkJsXzNiTEx4TnZHSjdZQlYzTWhWd0w3UEtqNDN3NmpQNVJzUWhlbXd6aVVNaWpmMUQ0QTBIdE9QRDhlQ3R4UGVrbG0yNkhEQkJLYXF1OVB4aDhLSGU3MDA?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-18T20:59:59+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Dolar küresel piyasalarda değer kazanmaya devam ediyor. Bu yükseliş eğilimi sekizinci haftasına girdi."
     },
     {
       "id": "676489c58b7d",
@@ -387,6 +395,32 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "TCMB, 2027 yılı para politikası çerçevesinde enflasyon hedefini yüzde 5 olarak belirledi. Kurum, fiyat istikrarına yönelik yol haritasını açıkladı."
+    },
+    {
+      "id": "76e6e9b63df1",
+      "title": "Borsa İstanbul haftayı yükselişle kapattı: BIST 100 yeniden 11 bin puanın üzerinde",
+      "source": "Dünya Gazetesi",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdFk1R1N0N2djcmt4cnV1bS04YUtCLTEzelgxN0pDel83d1BnMFA5WFZfM1BlRjRyVzBObjQzc01aaXFNcF94eXVnUmx1Y0w1VElzSkh1R29Dc2tvZGZMTjd2amE1N2RYZkN3WG9TSndUTUFicjFrTGZZT0hVLW44OWhGb2lYZmxDUkwyRXRmdEFFYmFsMnZVRjN2dU5UMFQ2S2czRFpIdGpGb1QwNlFxU0pCbEluS0l5V01RdDkwYnhSNkgxbmlIV25R?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-18T15:45:00+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul haftayı yükseliş eğilimiyle tamamladı. BIST 100 endeksi 11 bin puan seviyesinin üzerine çıktı."
+    },
+    {
+      "id": "7a428a977d6e",
+      "title": "SON DAKİKA | Borsa haftayı yükselişle tamamladı",
+      "source": "CNN Türk",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnA2R3pTZ3BobG5MbkI1Z21BNHFCWUN3N2NpOGtUNGFMR25RYml4U1REamJya1YybVdEZll0b1ZYTWxXYXZ1dmRyMDF1WnNndXZIZ1NfYjAyQXRsRElJVDZCRGVRNFItWEUwRmhEdFVrdDhaT1prTllNZjFaaklZZ1VzLVd4dHRkdGgySkZR?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-18T15:35:54+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul haftalık işlemleri yükselişle kapattı. Endeks değer kazanarak haftayı sonlandırdı."
     },
     {
       "id": "70a747b3d92d",
@@ -453,19 +487,6 @@
       "related_tickers": []
     },
     {
-      "id": "e2e7b16c6980",
-      "title": "Küresel piyasalarda merkez bankalarının faiz politikaları ve jeopolitik riskler izleniyor",
-      "source": "hibya.com",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcmhjTGJtOVlOU3lLYV9YQkF4d3dqcnhhcGYzSThvMkI5RjdhMExGNmFvcGhsVzhEVTBFSkhvUnp1R003VGh2QnhwU0VRY3FuZXhlc1p2ZkktLXl6NGdYZGM3OXp0UExHVTNnRERReGFUa1J6aWF6VkIyVlhkaFRnVFE5T2RhaGRDSlJjZGR5V3NBT0NnQkdoU2hDNjhnVGN6eVhvbnpCYjhBcnNGVGVsblFVUVk4UQ?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-18T07:25:10+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Küresel piyasalarda merkez bankalarının faiz kararları takip ediliyor. Jeopolitik riskler de piyasaların gündeminde yer alıyor."
-    },
-    {
       "id": "a47de01701a5",
       "title": "Borsa güne yükselişle başladı",
       "source": "TRT Haber",
@@ -479,6 +500,19 @@
       "ai_summary": "Borsa İstanbul güne yükselişle başladı. Endeks açılışta değer kazandı."
     },
     {
+      "id": "46b6e9bec806",
+      "title": "Küresel piyasalarda yapay zeka iyimserliği",
+      "source": "TRT Haber",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSC16aVVqRU0wbDl4cE1pUnA5cG80TWIzRklJWlV1WmlidDNQRGZUbGtJOUhlVVZCdm5yOWhQa0hRYk42N0RvYkcwTG1iNnNTYzJJaE5BSHY2ZEV2cHIyQ0ttWVdNZHlsMnFNaWVEWFl4bWdxa3Q3d0dFaS1uSnMzckFkdFZua3NybDhhTnh1Z1c1WVNYcGZTdQ?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-18T06:40:00+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Küresel piyasalarda yapay zeka teknolojilerine yönelik iyimser bir seyir izleniyor. Teknoloji sektörü hisseleri piyasa genelindeki beklentileri etkiliyor."
+    },
+    {
       "id": "cf00c856105e",
       "title": "PİYASA Analiz: Faiz artırımlarında ilk fire İngiltere'den: Fed'in 2027 hesabı değişebilir mi?",
       "source": "Para Analiz",
@@ -490,19 +524,6 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "İngiltere Merkez Bankası faiz artırım sürecinde değişikliğe gitti. Bu gelişme Fed'in gelecek dönem para politikası beklentilerini etkiliyor."
-    },
-    {
-      "id": "de3aea37f0b9",
-      "title": "Wall Street’te YZ coşkusu geri döndü: Nasdaq 100 yüzde 4,4 yükseldi",
-      "source": "Para Analiz",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa0sxRUs4RGtsQ1dYS0M1UHFiYVJhY3V0NVdHZTVLbFZDaDQ4UGxMdnFOWk1iU1ZiTG1PY1NqeldfR05KX0xoU2VPNjd5SDQzb2NZYlljWkowc1lCd2pMTkhwUm9memJzNm05RDJ1NE5oclhUUjI1NUs1MzNoTWdyMGJuV3lnUE41dkRJbTh0TEVBd25JanIxWi1kTkpQOXlRR0J1dw?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-18T05:48:06+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Wall Street piyasalarında yapay zeka odaklı teknoloji hisselerine yönelik talep artışı gözlendi. Nasdaq 100 endeksi, bu gelişmelerle birlikte günü yüzde 4,4 oranında değer kazanarak tamamladı."
     },
     {
       "id": "49ef5417cb15",
