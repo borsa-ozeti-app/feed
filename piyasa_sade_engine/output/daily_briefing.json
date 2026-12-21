@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T14:36:28.829235+00:00",
-  "istanbul_time": "21.12.2026 17:36",
+  "generated_at": "2026-12-21T15:32:43.978137+00:00",
+  "istanbul_time": "21.12.2026 18:32",
   "date": "21.12.2026",
-  "market_status": "open",
+  "market_status": "closed",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 267,
-    "decliners": 317,
-    "unchanged": 40,
+    "advancers": 271,
+    "decliners": 322,
+    "unchanged": 31,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11108.84,
+      "price": 11098.0,
       "previous_close": 11009.96,
-      "change_percent": 0.9,
-      "as_of": "2026-12-21T14:36:21.360942+00:00"
+      "change_percent": 0.8,
+      "as_of": "2026-12-21T15:32:25.587188+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14061.82,
+      "price": 14054.83,
       "previous_close": 13918.55,
-      "change_percent": 1.03,
-      "as_of": "2026-12-21T14:36:21.360942+00:00"
+      "change_percent": 0.98,
+      "as_of": "2026-12-21T15:32:25.587188+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.402,
+      "price": 51.4358,
       "previous_close": 51.365,
-      "change_percent": 0.07,
-      "as_of": "2026-12-21T14:36:21.360942+00:00"
+      "change_percent": 0.14,
+      "as_of": "2026-12-21T15:32:25.587188+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.113,
+      "price": 55.0921,
       "previous_close": 54.7906,
-      "change_percent": 0.59,
-      "as_of": "2026-12-21T14:36:21.360942+00:00"
+      "change_percent": 0.55,
+      "as_of": "2026-12-21T15:32:25.587188+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3639.9,
+      "price": 3636.1,
       "previous_close": 3677.9,
-      "change_percent": -1.03,
-      "as_of": "2026-12-21T14:36:21.360942+00:00"
+      "change_percent": -1.14,
+      "as_of": "2026-12-21T15:32:25.587188+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6015.34,
+      "price": 6013.02,
       "previous_close": 6073.77,
-      "change_percent": -0.96,
-      "as_of": "2026-12-21T14:36:21.360942+00:00"
+      "change_percent": -1.0,
+      "as_of": "2026-12-21T15:32:25.587188+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "21.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 11.108,84 (+%0,90)",
-    "headline": "Bugün 267 yükselen / 317 düşenle kapandı — yarın izlenecek kritik başlıklar (21.12.2026)",
-    "notification_body": "BIST 100 11.108,84 (+%0,90). 624 ana BIST hissesinden 317 tanesi düşüşte, 267 tanesi yükselişte kapattı.",
+    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 11.098,00 (+%0,80)",
+    "headline": "Bugün 271 yükselen / 322 düşenle kapandı — yarın izlenecek kritik başlıklar (21.12.2026)",
+    "notification_body": "BIST 100 11.098,00 (+%0,80). 624 ana BIST hissesinden 322 tanesi düşüşte, 271 tanesi yükselişte kapattı.",
     "bullets": [
-      "Bugünün kapanış tablosu: BIST 100 11.108,84 (+%0,90); taranan 624 BIST hissesinden 267 hisse artıda, 317 hisse ekside kapattı.",
-      "Günün öne çıkanları — Yükselenler: SVGYO (+%10,00), BANVT (+%9,99) | Baskı görenler: KARTN (-%10,00), ASTOR (-%9,99).",
+      "Bugünün kapanış tablosu: BIST 100 11.098,00 (+%0,80); taranan 624 BIST hissesinden 271 hisse artıda, 322 hisse ekside kapattı.",
+      "Günün öne çıkanları — Yükselenler: SVGYO (+%10,00), SANEL (+%10,00) | Baskı görenler: KARTN (-%10,00), BTCIM (-%10,00).",
       "Yarın ve yaklaşan takvim: TÜİK Aralık Enflasyonu (TÜFE) (14 gün kaldı, 04.01.2027) piyasanın ana odağında.",
-      "Yarına taşınan başlık: Uzman isimden altın analizi! \"Alım için erken\" diyerek dip seviyeyi açıkladı.",
+      "Yarına taşınan başlık: BIST 100 için 16 bin 100 puan hedefi: Kuveyt Türk açıkladı.",
       "Yarına taşınan başlık: Fitch ve S&P'den Türkiye için 2027 tahminleri! Enflasyon ve faiz beklentileri belli oldu."
     ],
     "ai_generated": false
