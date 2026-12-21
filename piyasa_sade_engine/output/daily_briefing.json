@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T07:47:55.508099+00:00",
-  "istanbul_time": "21.12.2026 10:47",
+  "generated_at": "2026-12-21T08:44:54.478919+00:00",
+  "istanbul_time": "21.12.2026 11:44",
   "date": "21.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 303,
-    "decliners": 253,
-    "unchanged": 68,
+    "advancers": 296,
+    "decliners": 277,
+    "unchanged": 51,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11083.72,
+      "price": 11099.95,
       "previous_close": 11009.96,
-      "change_percent": 0.67,
-      "as_of": "2026-12-21T07:47:50.291047+00:00"
+      "change_percent": 0.82,
+      "as_of": "2026-12-21T08:44:47.853602+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14018.22,
+      "price": 14052.31,
       "previous_close": 13918.55,
-      "change_percent": 0.72,
-      "as_of": "2026-12-21T07:47:50.291047+00:00"
+      "change_percent": 0.96,
+      "as_of": "2026-12-21T08:44:47.853602+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4396,
+      "price": 51.437,
       "previous_close": 51.365,
-      "change_percent": 0.15,
-      "as_of": "2026-12-21T07:47:50.291047+00:00"
+      "change_percent": 0.14,
+      "as_of": "2026-12-21T08:44:47.853602+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 54.9829,
+      "price": 54.9473,
       "previous_close": 54.7906,
-      "change_percent": 0.35,
-      "as_of": "2026-12-21T07:47:50.291047+00:00"
+      "change_percent": 0.29,
+      "as_of": "2026-12-21T08:44:47.853602+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3671.0,
+      "price": 3660.6,
       "previous_close": 3677.9,
-      "change_percent": -0.19,
-      "as_of": "2026-12-21T07:47:50.291047+00:00"
+      "change_percent": -0.47,
+      "as_of": "2026-12-21T08:44:47.853602+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6071.18,
+      "price": 6053.67,
       "previous_close": 6073.77,
-      "change_percent": -0.04,
-      "as_of": "2026-12-21T07:47:50.291047+00:00"
+      "change_percent": -0.33,
+      "as_of": "2026-12-21T08:44:47.853602+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "21.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "BIST 100 endeksi günü 11.083,72 puanla tamamlarken, piyasa genelinde 303 hisse değer kazandı.",
-    "notification_body": "Borsa İstanbul'da hareketli bir gün geride kalırken, gözler yarınki ekonomik takvime ve ABD enflasyon verilerine çevrildi.",
+    "title": "🌙 Akşam Özeti: Piyasa Kapanışı",
+    "headline": "Borsa İstanbul'da bugün 296 hisse değer kazanırken 277 hisse satıcılı kapandı.",
+    "notification_body": "Günün kapanış verileri ve yarının beklentileri bültende.",
     "bullets": [
-      "Bugün 253 hisse değer kaybederken, 68 hisse fiyatında değişim yaşanmadı; ANELE ve AKSUE günün en çok yükselenleri arasında öne çıktı.",
-      "KARTN ve ASTOR hisseleri gün sonunda en çok değer kaybedenler listesinde yer aldı.",
-      "Yarın piyasalar, Fed baskısı altında açıklanacak olan kritik ABD enflasyon verilerine ve küresel piyasalardaki Noel haftası hareketliliğine odaklanacak.",
-      "Cevdet Yılmaz'ın SPK Kanunu'ndaki değişiklik ve fon tasfiyelerine yönelik açıklamaları, yarınki seansın ana gündem maddeleri arasında yer almayı sürdürüyor."
+      "BIST 30 endeksi günü yüzde 0,96 artışla 14.052,31 puandan tamamladı.",
+      "Günlük bazda ANELE, AKSUE ve SMRTG en çok yükselen ilk üç hisse oldu.",
+      "KARTN, ASTOR ve BIGEN hisseleri günün en çok düşenleri arasında yer aldı.",
+      "Yarın küresel cephede Fed'in izleyeceği politikalar ve makroekonomik veri takvimi izlenecek."
     ],
     "ai_generated": true
   }
