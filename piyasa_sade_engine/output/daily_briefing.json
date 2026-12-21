@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T06:17:11.475563+00:00",
-  "istanbul_time": "21.12.2026 09:16",
+  "generated_at": "2026-12-21T07:47:55.508099+00:00",
+  "istanbul_time": "21.12.2026 10:47",
   "date": "21.12.2026",
-  "market_status": "pre_market",
+  "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 260,
-    "decliners": 320,
-    "unchanged": 44,
+    "advancers": 303,
+    "decliners": 253,
+    "unchanged": 68,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11009.96,
-      "previous_close": 10891.46,
-      "change_percent": 1.09,
-      "as_of": "2026-12-21T06:16:48.159452+00:00"
+      "price": 11083.72,
+      "previous_close": 11009.96,
+      "change_percent": 0.67,
+      "as_of": "2026-12-21T07:47:50.291047+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13918.55,
-      "previous_close": 13711.58,
-      "change_percent": 1.51,
-      "as_of": "2026-12-21T06:16:48.159452+00:00"
+      "price": 14018.22,
+      "previous_close": 13918.55,
+      "change_percent": 0.72,
+      "as_of": "2026-12-21T07:47:50.291047+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4283,
+      "price": 51.4396,
       "previous_close": 51.365,
-      "change_percent": 0.12,
-      "as_of": "2026-12-21T06:16:48.159452+00:00"
+      "change_percent": 0.15,
+      "as_of": "2026-12-21T07:47:50.291047+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 54.9839,
+      "price": 54.9829,
       "previous_close": 54.7906,
       "change_percent": 0.35,
-      "as_of": "2026-12-21T06:16:48.159452+00:00"
+      "as_of": "2026-12-21T07:47:50.291047+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3672.5,
+      "price": 3671.0,
       "previous_close": 3677.9,
-      "change_percent": -0.15,
-      "as_of": "2026-12-21T06:16:48.159452+00:00"
+      "change_percent": -0.19,
+      "as_of": "2026-12-21T07:47:50.291047+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6072.33,
+      "price": 6071.18,
       "previous_close": 6073.77,
-      "change_percent": -0.02,
-      "as_of": "2026-12-21T06:16:48.159452+00:00"
+      "change_percent": -0.04,
+      "as_of": "2026-12-21T07:47:50.291047+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "21.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Gün Sonu Özeti: Borsa İstanbul",
-    "headline": "Borsa İstanbul'da bugün 260 hisse değer kazanırken, 320 hisse günü düşüşle tamamladı.",
-    "notification_body": "Piyasa genişliği negatif tarafta ağırlık kazanırken, BALSU ve NETGL gibi hisseler günün öne çıkan yükselenleri arasında yer aldı.",
+    "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
+    "headline": "BIST 100 endeksi günü 11.083,72 puanla tamamlarken, piyasa genelinde 303 hisse değer kazandı.",
+    "notification_body": "Borsa İstanbul'da hareketli bir gün geride kalırken, gözler yarınki ekonomik takvime ve ABD enflasyon verilerine çevrildi.",
     "bullets": [
-      "BALSU, NETGL, DGNMO, TARKM ve AKSUE günü %10'a yakın yükselişlerle tamamlarken, BIOEN ve PEKGY dahil 5 hisse %10 değer kaybetti.",
-      "Yarın piyasalar, Noel haftasının düşük risk iştahı ve küresel çapta açıklanacak olan ABD enflasyon verilerine odaklanacak.",
-      "Borsa İstanbul'da temettü takvimi yoğun; 21-25 Aralık haftasında 6 şirketin kâr payı dağıtımı ve Aygaz'ın temettü teklifi yatırımcıların gündeminde olacak.",
-      "2027 yılı bütçe projeksiyonları ve TCMB'nin APİ portföy büyüklüğüne ilişkin güncel veriler, yarınki seansın makroekonomik çerçevesini belirleyecek."
+      "Bugün 253 hisse değer kaybederken, 68 hisse fiyatında değişim yaşanmadı; ANELE ve AKSUE günün en çok yükselenleri arasında öne çıktı.",
+      "KARTN ve ASTOR hisseleri gün sonunda en çok değer kaybedenler listesinde yer aldı.",
+      "Yarın piyasalar, Fed baskısı altında açıklanacak olan kritik ABD enflasyon verilerine ve küresel piyasalardaki Noel haftası hareketliliğine odaklanacak.",
+      "Cevdet Yılmaz'ın SPK Kanunu'ndaki değişiklik ve fon tasfiyelerine yönelik açıklamaları, yarınki seansın ana gündem maddeleri arasında yer almayı sürdürüyor."
     ],
     "ai_generated": true
   }
