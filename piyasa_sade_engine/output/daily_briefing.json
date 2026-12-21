@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T12:35:15.071654+00:00",
-  "istanbul_time": "21.12.2026 15:35",
+  "generated_at": "2026-12-21T13:47:19.453865+00:00",
+  "istanbul_time": "21.12.2026 16:47",
   "date": "21.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 319,
-    "decliners": 259,
-    "unchanged": 46,
+    "advancers": 315,
+    "decliners": 268,
+    "unchanged": 41,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11114.04,
+      "price": 11109.0,
       "previous_close": 11009.96,
-      "change_percent": 0.95,
-      "as_of": "2026-12-21T12:35:10.521816+00:00"
+      "change_percent": 0.9,
+      "as_of": "2026-12-21T13:47:13.939882+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14064.89,
+      "price": 14060.22,
       "previous_close": 13918.55,
-      "change_percent": 1.05,
-      "as_of": "2026-12-21T12:35:10.521816+00:00"
+      "change_percent": 1.02,
+      "as_of": "2026-12-21T13:47:13.939882+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4377,
+      "price": 51.4347,
       "previous_close": 51.365,
       "change_percent": 0.14,
-      "as_of": "2026-12-21T12:35:10.521816+00:00"
+      "as_of": "2026-12-21T13:47:13.939882+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1264,
+      "price": 55.0872,
       "previous_close": 54.7906,
-      "change_percent": 0.61,
-      "as_of": "2026-12-21T12:35:10.521816+00:00"
+      "change_percent": 0.54,
+      "as_of": "2026-12-21T13:47:13.939882+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3656.9,
+      "price": 3654.0,
       "previous_close": 3677.9,
-      "change_percent": -0.57,
-      "as_of": "2026-12-21T12:35:10.521816+00:00"
+      "change_percent": -0.65,
+      "as_of": "2026-12-21T13:47:13.939882+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6047.64,
+      "price": 6042.49,
       "previous_close": 6073.77,
-      "change_percent": -0.43,
-      "as_of": "2026-12-21T12:35:10.521816+00:00"
+      "change_percent": -0.52,
+      "as_of": "2026-12-21T13:47:13.939882+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "21.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Günün Ardından",
-    "headline": "BIST 100 endeksi günü %0,95 yükselişle 11.114,04 puandan tamamladı.",
-    "notification_body": "Bugün 319 hisse değer kazanırken 259 hisse düşüş yaşadı. Yarın temettü takvimi ve şirketlerin vergi uyuşmazlıklarına dair KAP açıklamaları izlenecek.",
+    "title": "🌙 Borsa Kapanış Özeti: Gün Sonu Raporu",
+    "headline": "BIST 100 endeksi günü %0,90 yükselişle 11.109,00 puandan tamamladı.",
+    "notification_body": "Bugün 315 hisse değer kazanırken 268 hisse düşüş yaşadı. Astor'un Borsa İstanbul'a yaptığı başvuru ve temettü takvimi öne çıkan başlıklar oldu.",
     "bullets": [
-      "BIST 100 endeksi 11.114,04 puana yükselirken, BIST 30 endeksi %1,05 değer kazancıyla 14.064,89 puanda kapandı.",
-      "SVGYO, BANVT ve SKYLP günün en çok yükselen hisseleri arasında yer alırken, KARTN ve ASTOR tarafında sert satışlar görüldü.",
-      "Yarın yatırımcılar, 5 şirketin temettü ödemelerini ve Aygaz'ın 1,02 milyar TL'lik temettü teklifine ilişkin genel kurul sürecini takip edecek.",
-      "Borsa şirketlerindeki vergi uyuşmazlıkları ve fon tasfiyelerine ilişkin KAP bildirimleri, yarınki seansın önemli gündem başlıkları arasında yer alıyor."
+      "BIST 100 endeksi 11.109,00 puana ulaşırken, BIST 30 endeksi %1,02 artışla 14.060,22 puandan kapandı.",
+      "SVGYO, BANVT ve ARDYZ günün en çok yükselen hisseleri arasında yer alırken, KARTN ve ASTOR en çok değer kaybedenler oldu.",
+      "Yarın için 21-25 Aralık temettü takvimi kapsamında ödeme yapacak 5 şirketin performansı ve Aygaz'ın temettü teklifi izlenecek.",
+      "Yatırımcılar, yaklaşan ABD enflasyon verileri öncesinde küresel piyasalardaki faiz endişelerini ve TCMB rezervlerine ilişkin beklentileri takip etmeye devam edecek."
     ],
     "ai_generated": true
   }
