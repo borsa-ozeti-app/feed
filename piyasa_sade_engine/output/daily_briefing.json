@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T10:38:32.794080+00:00",
-  "istanbul_time": "21.12.2026 13:38",
+  "generated_at": "2026-12-21T11:32:21.486937+00:00",
+  "istanbul_time": "21.12.2026 14:32",
   "date": "21.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 373,
-    "decliners": 212,
-    "unchanged": 39,
+    "advancers": 362,
+    "decliners": 219,
+    "unchanged": 43,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11142.27,
+      "price": 11149.98,
       "previous_close": 11009.96,
-      "change_percent": 1.2,
-      "as_of": "2026-12-21T10:38:26.372853+00:00"
+      "change_percent": 1.27,
+      "as_of": "2026-12-21T11:32:15.342324+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14101.48,
+      "price": 14114.63,
       "previous_close": 13918.55,
-      "change_percent": 1.31,
-      "as_of": "2026-12-21T10:38:26.372853+00:00"
+      "change_percent": 1.41,
+      "as_of": "2026-12-21T11:32:15.342324+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4376,
+      "price": 51.4392,
       "previous_close": 51.365,
       "change_percent": 0.14,
-      "as_of": "2026-12-21T10:38:26.372853+00:00"
+      "as_of": "2026-12-21T11:32:15.342324+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.085,
+      "price": 55.1245,
       "previous_close": 54.7906,
-      "change_percent": 0.54,
-      "as_of": "2026-12-21T10:38:26.372853+00:00"
+      "change_percent": 0.61,
+      "as_of": "2026-12-21T11:32:15.342324+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3664.3,
+      "price": 3662.1,
       "previous_close": 3677.9,
-      "change_percent": -0.37,
-      "as_of": "2026-12-21T10:38:26.372853+00:00"
+      "change_percent": -0.43,
+      "as_of": "2026-12-21T11:32:15.342324+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6059.86,
+      "price": 6056.41,
       "previous_close": 6073.77,
-      "change_percent": -0.23,
-      "as_of": "2026-12-21T10:38:26.372853+00:00"
+      "change_percent": -0.29,
+      "as_of": "2026-12-21T11:32:15.342324+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "21.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "BIST 100 endeksi günü 373 hissenin yükselişiyle tamamladı.",
-    "notification_body": "BIST 100 endeksi günü %1,20 yükselişle 11.142,27 puandan kapattı. 373 hisse değer kazanırken 212 hisse günü düşüşle tamamladı.",
+    "title": "🌙 Gün Sonu Özeti: Borsa İstanbul'da Hareketli Kapanış",
+    "headline": "BIST 100 endeksi günü %1,27 değer kazancıyla 11.149,98 puandan tamamlarken, toplam 362 hisse yükselişle kapandı.",
+    "notification_body": "Borsada 362 hisse değer kazanırken, SVGYO ve BANVT gibi hisseler öne çıktı. Yarın piyasalar 2027 enflasyon tahminleri ve temettü takvimine odaklanacak.",
     "bullets": [
-      "BIST 30 endeksi %1,31 artışla 14.101,48 puana ulaşırken, piyasa genelinde 373 hisse yükseldi, 212 hisse ise değer kaybetti.",
-      "SVGYO, TKNKA ve DURKN günü en çok yükselen hisseler arasında tamamlarken, KARTN ve ATSYH tarafında satış baskısı öne çıktı.",
-      "Yarın piyasalar, 2027 yılına yönelik S&P ve Fitch tahminleri ile Allianz'ın enflasyon beklentilerini fiyatlamaya devam edecek.",
-      "Haftanın devamında 5 şirketin temettü dağıtım takvimi ve şirketlerin vergi uyuşmazlıklarına dair KAP bildirimleri yatırımcıların radarında olacak."
+      "Bugün 219 hisse değer kaybederken, 43 hisse fiyatında değişim yaşanmadı; KARTN ve ASTOR günü en çok düşenler arasında tamamladı.",
+      "Yarın için piyasaların odağında Allianz ve uluslararası kredi derecelendirme kuruluşlarının 2027 yılı enflasyon ve faiz beklentileri yer alıyor.",
+      "Hafta genelinde 5 farklı şirketin temettü dağıtımı gerçekleştirecek olması, yatırımcıların temettü takvimini yakından izlemesini gerektiriyor.",
+      "Bir borsa şirketinin KAP üzerinden duyurduğu 74 milyon TL'lik vergi uyuşmazlığına ilişkin gelişmeler, yarınki seansın önemli başlıklarından biri olacak."
     ],
     "ai_generated": true
   }
