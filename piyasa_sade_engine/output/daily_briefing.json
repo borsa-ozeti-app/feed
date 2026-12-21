@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T21:11:47.067008+00:00",
-  "istanbul_time": "21.12.2026 00:11",
+  "generated_at": "2026-12-21T06:17:11.475563+00:00",
+  "istanbul_time": "21.12.2026 09:16",
   "date": "21.12.2026",
-  "market_status": "closed",
-  "active_mode": "evening",
+  "market_status": "pre_market",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 260,
@@ -19,7 +19,7 @@
       "price": 11009.96,
       "previous_close": 10891.46,
       "change_percent": 1.09,
-      "as_of": "2026-12-20T21:11:39.949684+00:00"
+      "as_of": "2026-12-21T06:16:48.159452+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,39 +27,39 @@
       "price": 13918.55,
       "previous_close": 13711.58,
       "change_percent": 1.51,
-      "as_of": "2026-12-20T21:11:39.949684+00:00"
+      "as_of": "2026-12-21T06:16:48.159452+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4005,
-      "previous_close": 51.361,
-      "change_percent": 0.08,
-      "as_of": "2026-12-20T21:11:39.949684+00:00"
+      "price": 51.4283,
+      "previous_close": 51.365,
+      "change_percent": 0.12,
+      "as_of": "2026-12-21T06:16:48.159452+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 54.8646,
-      "previous_close": 55.1281,
-      "change_percent": -0.48,
-      "as_of": "2026-12-20T21:11:39.949684+00:00"
+      "price": 54.9839,
+      "previous_close": 54.7906,
+      "change_percent": 0.35,
+      "as_of": "2026-12-21T06:16:48.159452+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3677.9,
+      "price": 3672.5,
       "previous_close": 3677.9,
-      "change_percent": 0.0,
-      "as_of": "2026-12-20T21:11:39.949684+00:00"
+      "change_percent": -0.15,
+      "as_of": "2026-12-21T06:16:48.159452+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6077.97,
-      "previous_close": 6073.3,
-      "change_percent": 0.08,
-      "as_of": "2026-12-20T21:11:39.949684+00:00"
+      "price": 6072.33,
+      "previous_close": 6073.77,
+      "change_percent": -0.02,
+      "as_of": "2026-12-21T06:16:48.159452+00:00"
     }
   },
   "morning": {
@@ -67,14 +67,14 @@
     "type": "morning",
     "date": "21.12.2026",
     "ready_at_tr": "09:30",
-    "title": "☀️ Güne Başlarken: BIST 100'de Pozitif Seyir",
-    "headline": "Borsa İstanbul, haftanın son işlem gününü 10.891,46 puan seviyesinden yükselişle tamamladı.",
-    "notification_body": "BIST 100 endeksi güne güçlü bir ivmeyle başlarken, Dolar/TL 51,40 seviyelerinde işlem görüyor. Gram altın ise 6.077,97 TL ile yatay-pozitif seyrini koruyor.",
+    "title": "☀️ Borsa İstanbul'da Yeni Güne Bakış",
+    "headline": "Borsa İstanbul, dünkü 10.891,46 puanlık kapanışın ardından güne pozitif bir ivmeyle başlangıç yaptı.",
+    "notification_body": "BIST 100 endeksi %1,09 artışla 11.009,96 seviyesinde. Dolar/TL 51,42, Gram Altın ise 6.072,33 TL seviyelerinden işlem görüyor.",
     "bullets": [
-      "Dolar/TL 51,4005 seviyesinde, Euro/TL ise 54,8646 düzeyinde fiyatlanıyor.",
-      "Gram altın 6.077,97 TL seviyesinden işlem görürken, ons altın 3.677,90 dolarda dengelendi.",
-      "TCMB'nin 2027 yol haritası ve reeskont faiz oranlarına ilişkin açıklamaları piyasaların odağında yer alıyor.",
-      "Emekli maaşlarına yönelik iyileştirme çalışmaları ve 2027 yılı memur zam oranları gündemin ana başlıkları arasında."
+      "BIST 100 endeksi 11.009,96 puana yükselirken, BIST 30 endeksi %1,51 değer kazancıyla 13.918,55 puana ulaştı.",
+      "Dolar/TL 51,4283, Euro/TL ise 54,9839 seviyelerinde dengelenmeye çalışıyor.",
+      "Ons Altın 3.672,5 dolar seviyesinde seyrederek ABD PCE enflasyon verisi öncesi temkinli duruşunu koruyor.",
+      "Piyasalar, Cevdet Yılmaz'ın 2027 bütçesi ve emekli maaşlarına yönelik açıklamaları ile TCMB'nin yeni dönem yol haritasını yakından takip ediyor."
     ],
     "ai_generated": true
   },
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "21.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Kapanış Özeti",
-    "headline": "BIST 100 endeksi günü %1,09 değer kazancıyla 11.009,96 puandan tamamladı.",
-    "notification_body": "Bugün 260 hisse değer kazanırken 320 hisse günü düşüşle kapattı. BIST 30 endeksi ise %1,51'lik performansla endeksi yukarı taşıdı.",
+    "title": "🌙 Gün Sonu Özeti: Borsa İstanbul",
+    "headline": "Borsa İstanbul'da bugün 260 hisse değer kazanırken, 320 hisse günü düşüşle tamamladı.",
+    "notification_body": "Piyasa genişliği negatif tarafta ağırlık kazanırken, BALSU ve NETGL gibi hisseler günün öne çıkan yükselenleri arasında yer aldı.",
     "bullets": [
-      "BALSU, NETGL, DGNMO, TARKM ve AKSUE günü tavan fiyatla kapatarak en çok yükselenler listesinde öne çıktı.",
-      "BIOEN, PEKGY, KARTN, DURKN ve GUNDG hisseleri ise %10'luk düşüşle günün en çok değer kaybedenleri oldu.",
-      "Borsa İstanbul'da 21-25 Aralık haftasında 6 şirketin temettü dağıtacak olması yatırımcıların takibinde olacak.",
-      "Yarın başlayacak yeni haftada, Borsa İstanbul'un 61 hisseye yönelik tedbir kararları ve şirketlerin KAP bildirimleri yakından izlenecek."
+      "BALSU, NETGL, DGNMO, TARKM ve AKSUE günü %10'a yakın yükselişlerle tamamlarken, BIOEN ve PEKGY dahil 5 hisse %10 değer kaybetti.",
+      "Yarın piyasalar, Noel haftasının düşük risk iştahı ve küresel çapta açıklanacak olan ABD enflasyon verilerine odaklanacak.",
+      "Borsa İstanbul'da temettü takvimi yoğun; 21-25 Aralık haftasında 6 şirketin kâr payı dağıtımı ve Aygaz'ın temettü teklifi yatırımcıların gündeminde olacak.",
+      "2027 yılı bütçe projeksiyonları ve TCMB'nin APİ portföy büyüklüğüne ilişkin güncel veriler, yarınki seansın makroekonomik çerçevesini belirleyecek."
     ],
     "ai_generated": true
   }
