@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T13:47:19.453865+00:00",
-  "istanbul_time": "21.12.2026 16:47",
+  "generated_at": "2026-12-21T14:36:28.829235+00:00",
+  "istanbul_time": "21.12.2026 17:36",
   "date": "21.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 315,
-    "decliners": 268,
-    "unchanged": 41,
+    "advancers": 267,
+    "decliners": 317,
+    "unchanged": 40,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11109.0,
+      "price": 11108.84,
       "previous_close": 11009.96,
       "change_percent": 0.9,
-      "as_of": "2026-12-21T13:47:13.939882+00:00"
+      "as_of": "2026-12-21T14:36:21.360942+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14060.22,
+      "price": 14061.82,
       "previous_close": 13918.55,
-      "change_percent": 1.02,
-      "as_of": "2026-12-21T13:47:13.939882+00:00"
+      "change_percent": 1.03,
+      "as_of": "2026-12-21T14:36:21.360942+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4347,
+      "price": 51.402,
       "previous_close": 51.365,
-      "change_percent": 0.14,
-      "as_of": "2026-12-21T13:47:13.939882+00:00"
+      "change_percent": 0.07,
+      "as_of": "2026-12-21T14:36:21.360942+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0872,
+      "price": 55.113,
       "previous_close": 54.7906,
-      "change_percent": 0.54,
-      "as_of": "2026-12-21T13:47:13.939882+00:00"
+      "change_percent": 0.59,
+      "as_of": "2026-12-21T14:36:21.360942+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3654.0,
+      "price": 3639.9,
       "previous_close": 3677.9,
-      "change_percent": -0.65,
-      "as_of": "2026-12-21T13:47:13.939882+00:00"
+      "change_percent": -1.03,
+      "as_of": "2026-12-21T14:36:21.360942+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6042.49,
+      "price": 6015.34,
       "previous_close": 6073.77,
-      "change_percent": -0.52,
-      "as_of": "2026-12-21T13:47:13.939882+00:00"
+      "change_percent": -0.96,
+      "as_of": "2026-12-21T14:36:21.360942+00:00"
     }
   },
   "morning": {
@@ -83,15 +83,16 @@
     "type": "evening",
     "date": "21.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Gün Sonu Raporu",
-    "headline": "BIST 100 endeksi günü %0,90 yükselişle 11.109,00 puandan tamamladı.",
-    "notification_body": "Bugün 315 hisse değer kazanırken 268 hisse düşüş yaşadı. Astor'un Borsa İstanbul'a yaptığı başvuru ve temettü takvimi öne çıkan başlıklar oldu.",
+    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 11.108,84 (+%0,90)",
+    "headline": "Bugün 267 yükselen / 317 düşenle kapandı — yarın izlenecek kritik başlıklar (21.12.2026)",
+    "notification_body": "BIST 100 11.108,84 (+%0,90). 624 ana BIST hissesinden 317 tanesi düşüşte, 267 tanesi yükselişte kapattı.",
     "bullets": [
-      "BIST 100 endeksi 11.109,00 puana ulaşırken, BIST 30 endeksi %1,02 artışla 14.060,22 puandan kapandı.",
-      "SVGYO, BANVT ve ARDYZ günün en çok yükselen hisseleri arasında yer alırken, KARTN ve ASTOR en çok değer kaybedenler oldu.",
-      "Yarın için 21-25 Aralık temettü takvimi kapsamında ödeme yapacak 5 şirketin performansı ve Aygaz'ın temettü teklifi izlenecek.",
-      "Yatırımcılar, yaklaşan ABD enflasyon verileri öncesinde küresel piyasalardaki faiz endişelerini ve TCMB rezervlerine ilişkin beklentileri takip etmeye devam edecek."
+      "Bugünün kapanış tablosu: BIST 100 11.108,84 (+%0,90); taranan 624 BIST hissesinden 267 hisse artıda, 317 hisse ekside kapattı.",
+      "Günün öne çıkanları — Yükselenler: SVGYO (+%10,00), BANVT (+%9,99) | Baskı görenler: KARTN (-%10,00), ASTOR (-%9,99).",
+      "Yarın ve yaklaşan takvim: TÜİK Aralık Enflasyonu (TÜFE) (14 gün kaldı, 04.01.2027) piyasanın ana odağında.",
+      "Yarına taşınan başlık: Uzman isimden altın analizi! \"Alım için erken\" diyerek dip seviyeyi açıkladı.",
+      "Yarına taşınan başlık: Fitch ve S&P'den Türkiye için 2027 tahminleri! Enflasyon ve faiz beklentileri belli oldu."
     ],
-    "ai_generated": true
+    "ai_generated": false
   }
 }
