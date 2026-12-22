@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T08:38:42.571121+00:00",
-  "istanbul_time": "22.12.2026 11:38",
+  "generated_at": "2026-12-22T09:35:39.792691+00:00",
+  "istanbul_time": "22.12.2026 12:35",
   "date": "22.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 133,
-    "decliners": 442,
-    "unchanged": 49,
+    "advancers": 109,
+    "decliners": 469,
+    "unchanged": 46,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11004.99,
+      "price": 11003.51,
       "previous_close": 11098.0,
-      "change_percent": -0.84,
-      "as_of": "2026-12-22T08:38:37.341973+00:00"
+      "change_percent": -0.85,
+      "as_of": "2026-12-22T09:35:34.226807+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13931.42,
+      "price": 13937.83,
       "previous_close": 14054.83,
-      "change_percent": -0.88,
-      "as_of": "2026-12-22T08:38:37.341973+00:00"
+      "change_percent": -0.83,
+      "as_of": "2026-12-22T09:35:34.226807+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4646,
+      "price": 51.4648,
       "previous_close": 51.4497,
       "change_percent": 0.03,
-      "as_of": "2026-12-22T08:38:37.341973+00:00"
+      "as_of": "2026-12-22T09:35:34.226807+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1248,
+      "price": 55.1431,
       "previous_close": 55.081,
-      "change_percent": 0.08,
-      "as_of": "2026-12-22T08:38:37.341973+00:00"
+      "change_percent": 0.11,
+      "as_of": "2026-12-22T09:35:34.226807+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3614.4,
+      "price": 3610.1,
       "previous_close": 3635.9,
-      "change_percent": -0.59,
-      "as_of": "2026-12-22T08:38:37.341973+00:00"
+      "change_percent": -0.71,
+      "as_of": "2026-12-22T09:35:34.226807+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5980.48,
+      "price": 5973.39,
       "previous_close": 6014.31,
-      "change_percent": -0.56,
-      "as_of": "2026-12-22T08:38:37.341973+00:00"
+      "change_percent": -0.68,
+      "as_of": "2026-12-22T09:35:34.226807+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "22.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: 133 Yükselen, 442 Düşen",
-    "headline": "Borsa İstanbul'da satış ağırlıklı bir gün geride kalırken, toplam 624 hisse içerisinde 442 şirket günü düşüşle tamamladı.",
-    "notification_body": "BIST 100 endeksi günü %0,84 değer kaybıyla 11.004,99 puandan kapattı. Yatırımcılar yarınki TCMB enflasyon beklentileri ve küresel merkez bankası sinyallerine odaklandı.",
+    "title": "🌙 Borsa İstanbul'da Satıcılı Kapanış",
+    "headline": "Borsa İstanbul'da bugün 109 hisse değer kazanırken 469 hisse günü düşüşle tamamladı.",
+    "notification_body": "BIST 100 endeksi günü %0,85 kayıpla 11.003,51 puandan kapattı. BVSAN ve POLHO yükselişle öne çıkarken, GUNDG ve KARTN en çok değer kaybedenler arasında yer aldı.",
     "bullets": [
-      "BVSAN, POLHO ve RTALB günü en çok yükselen hisseler arasında tamamlarken; GUNDG, KARTN ve BARMA en çok değer kaybedenler oldu.",
-      "Yarın açıklanacak TCMB Aralık ayı enflasyon beklentileri ve piyasa anket sonuçları, yerel piyasaların ana yön tayin edicisi olacak.",
-      "Borsa İstanbul'da dört şirketin toplam 7,4 milyar dolarlık borçlanma aracı ihracı ve bedelsiz sermaye artırımı başvuruları yakından takip ediliyor.",
-      "Yatırımcılar, AMB'nin 2027 yılına yönelik faiz artışı sinyallerini ve küresel enflasyonist baskıların piyasalara etkisini izlemeye devam edecek."
+      "BVSAN, POLHO, ANGEN, RTALB ve HURGZ günü en çok yükselen hisseler olarak tamamlarken; GUNDG, KARTN, ASTOR, BARMA ve HATEK en çok düşenler oldu.",
+      "Yarın piyasalar, ABD enflasyon verileri ve küresel merkez bankalarının 2027 yılına yönelik faiz politikası sinyallerini yakından izleyecek.",
+      "Aygaz'ın açıkladığı 4,65 TL'lik temettü ödemesi ve şirketlerin borçlanma başvuruları yarınki seansın gündem maddeleri arasında bulunuyor.",
+      "Yatırımcılar, jeopolitik risklerin küresel piyasalar üzerindeki etkisini ve TCMB'nin enflasyon beklentilerine dair güncel raporlarını takip etmeye devam edecek."
     ],
     "ai_generated": true
   }
