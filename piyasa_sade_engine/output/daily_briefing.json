@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T09:35:39.792691+00:00",
-  "istanbul_time": "22.12.2026 12:35",
+  "generated_at": "2026-12-22T10:31:28.538996+00:00",
+  "istanbul_time": "22.12.2026 13:31",
   "date": "22.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 109,
-    "decliners": 469,
-    "unchanged": 46,
+    "advancers": 97,
+    "decliners": 495,
+    "unchanged": 32,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11003.51,
+      "price": 10987.78,
       "previous_close": 11098.0,
-      "change_percent": -0.85,
-      "as_of": "2026-12-22T09:35:34.226807+00:00"
+      "change_percent": -0.99,
+      "as_of": "2026-12-22T10:31:22.138168+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13937.83,
+      "price": 13923.31,
       "previous_close": 14054.83,
-      "change_percent": -0.83,
-      "as_of": "2026-12-22T09:35:34.226807+00:00"
+      "change_percent": -0.94,
+      "as_of": "2026-12-22T10:31:22.138168+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4648,
+      "price": 51.4623,
       "previous_close": 51.4497,
-      "change_percent": 0.03,
-      "as_of": "2026-12-22T09:35:34.226807+00:00"
+      "change_percent": 0.02,
+      "as_of": "2026-12-22T10:31:22.138168+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1431,
+      "price": 55.1002,
       "previous_close": 55.081,
-      "change_percent": 0.11,
-      "as_of": "2026-12-22T09:35:34.226807+00:00"
+      "change_percent": 0.03,
+      "as_of": "2026-12-22T10:31:22.138168+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3610.1,
+      "price": 3598.9,
       "previous_close": 3635.9,
-      "change_percent": -0.71,
-      "as_of": "2026-12-22T09:35:34.226807+00:00"
+      "change_percent": -1.02,
+      "as_of": "2026-12-22T10:31:22.138168+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5973.39,
+      "price": 5954.56,
       "previous_close": 6014.31,
-      "change_percent": -0.68,
-      "as_of": "2026-12-22T09:35:34.226807+00:00"
+      "change_percent": -0.99,
+      "as_of": "2026-12-22T10:31:22.138168+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "22.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Satıcılı Kapanış",
-    "headline": "Borsa İstanbul'da bugün 109 hisse değer kazanırken 469 hisse günü düşüşle tamamladı.",
-    "notification_body": "BIST 100 endeksi günü %0,85 kayıpla 11.003,51 puandan kapattı. BVSAN ve POLHO yükselişle öne çıkarken, GUNDG ve KARTN en çok değer kaybedenler arasında yer aldı.",
+    "title": "🌙 Borsa Kapanış Özeti: Satıcılı Seyir Hakim",
+    "headline": "Borsa İstanbul'da bugün 97 hisse değer kazanırken, 495 hisse günü düşüşle tamamladı.",
+    "notification_body": "BIST 100 endeksi %0,99 düşüşle 10.987,78 puana geriledi. BVSAN, ANGEN ve RTALB günün en çok yükselenleri arasında öne çıktı.",
     "bullets": [
-      "BVSAN, POLHO, ANGEN, RTALB ve HURGZ günü en çok yükselen hisseler olarak tamamlarken; GUNDG, KARTN, ASTOR, BARMA ve HATEK en çok düşenler oldu.",
-      "Yarın piyasalar, ABD enflasyon verileri ve küresel merkez bankalarının 2027 yılına yönelik faiz politikası sinyallerini yakından izleyecek.",
-      "Aygaz'ın açıkladığı 4,65 TL'lik temettü ödemesi ve şirketlerin borçlanma başvuruları yarınki seansın gündem maddeleri arasında bulunuyor.",
-      "Yatırımcılar, jeopolitik risklerin küresel piyasalar üzerindeki etkisini ve TCMB'nin enflasyon beklentilerine dair güncel raporlarını takip etmeye devam edecek."
+      "GÜNDG, KARTN ve ASTOR hisseleri, gün sonunda en çok değer kaybedenler listesinin başında yer aldı.",
+      "Yarın piyasalar, S&P ve Fitch'in 2027 yılına yönelik enflasyon ve faiz projeksiyonlarını yakından takip edecek.",
+      "Pusula yöneticisinin Pasifik Holding'e yönelik iddiaları ve SPK'nın geçmiş denetim raporlarına dair tartışmalar gündemin sıcak başlıkları arasında.",
+      "Yatırımcılar, 2026 yılının son temettü ödemeleri ve şirketlerin borçlanma başvurularına ilişkin KAP bildirimlerini izlemeye devam edecek."
     ],
     "ai_generated": true
   }
