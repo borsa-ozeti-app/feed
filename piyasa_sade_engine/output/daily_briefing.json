@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T11:26:29.646388+00:00",
-  "istanbul_time": "22.12.2026 14:26",
+  "generated_at": "2026-12-22T12:28:43.870599+00:00",
+  "istanbul_time": "22.12.2026 15:28",
   "date": "22.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 95,
-    "decliners": 496,
-    "unchanged": 33,
+    "advancers": 84,
+    "decliners": 510,
+    "unchanged": 30,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11011.23,
+      "price": 11007.46,
       "previous_close": 11098.0,
-      "change_percent": -0.78,
-      "as_of": "2026-12-22T11:26:23.618935+00:00"
+      "change_percent": -0.82,
+      "as_of": "2026-12-22T12:28:38.348403+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13951.58,
+      "price": 13950.48,
       "previous_close": 14054.83,
-      "change_percent": -0.73,
-      "as_of": "2026-12-22T11:26:23.618935+00:00"
+      "change_percent": -0.74,
+      "as_of": "2026-12-22T12:28:38.348403+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4629,
+      "price": 51.4646,
       "previous_close": 51.4497,
       "change_percent": 0.03,
-      "as_of": "2026-12-22T11:26:23.618935+00:00"
+      "as_of": "2026-12-22T12:28:38.348403+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0821,
+      "price": 55.1142,
       "previous_close": 55.081,
-      "change_percent": 0.0,
-      "as_of": "2026-12-22T11:26:23.618935+00:00"
+      "change_percent": 0.06,
+      "as_of": "2026-12-22T12:28:38.348403+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3607.2,
+      "price": 3605.7,
       "previous_close": 3635.9,
-      "change_percent": -0.79,
-      "as_of": "2026-12-22T11:26:23.618935+00:00"
+      "change_percent": -0.83,
+      "as_of": "2026-12-22T12:28:38.348403+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5968.37,
+      "price": 5966.08,
       "previous_close": 6014.31,
-      "change_percent": -0.76,
-      "as_of": "2026-12-22T11:26:23.618935+00:00"
+      "change_percent": -0.8,
+      "as_of": "2026-12-22T12:28:38.348403+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "22.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Satıcılı Seyir Hakim",
-    "headline": "Borsa İstanbul'da bugün 95 hisse değer kazanırken, 496 hisse günü düşüşle tamamladı.",
-    "notification_body": "BIST 100 endeksi günü %0,78 değer kaybıyla 11.011,23 puandan kapattı. BVSAN ve POLHO yükselişle ayrışırken, TEHOL ve GUNDG en çok değer kaybeden hisseler oldu.",
+    "title": "🌙 Borsa Kapanış Özeti: Günün Analizi",
+    "headline": "BIST 100 endeksi günü %0,82 değer kaybıyla 11.007,46 puandan tamamladı.",
+    "notification_body": "Bugün 84 hisse değer kazanırken 510 hisse günü düşüşle kapattı. Gram altın 5.966,08 TL seviyesine geriledi.",
     "bullets": [
-      "BIST 30 endeksi günü %0,73 düşüşle 13.951,58 puandan tamamlarken, piyasa genelinde satış ağırlıklı bir seyir izlendi.",
-      "BVSAN, POLHO ve ANGEN günün en çok yükselen hisseleri olarak dikkat çekerken, TEHOL ve GUNDG taban seviyelerine yakın kapandı.",
-      "Yarın piyasalar, ABD enflasyon verisi öncesi küresel risk iştahını ve TCMB'nin enflasyon beklentilerine dair güncel raporlarını yakından takip edecek.",
-      "Borsa İstanbul'da işlem sırası kapatılan şirketlere dair KAP açıklamaları ve 2027 yılına yönelik model portföy güncellemeleri yatırımcıların radarında olmaya devam edecek."
+      "BVSAN, POLHO ve ANGEN günün en çok yükselen hisseleri arasında öne çıktı.",
+      "GÜNDG, KARTN ve ASTOR ise günün en çok değer kaybeden hisseleri oldu.",
+      "Borsa İstanbul'un bir hisseyi geçici olarak işleme kapatma kararı ve 4 şirketin SPK borçlanma başvuruları yakından izleniyor.",
+      "Yarın için AMB'nin faiz artış sinyalleri, ABD enflasyon verisi öncesi küresel hareketlilik ve TCMB'nin finansal hizmetler güven endeksi verileri takip edilecek."
     ],
     "ai_generated": true
   }
