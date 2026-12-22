@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T14:34:44.407006+00:00",
-  "istanbul_time": "22.12.2026 17:34",
+  "generated_at": "2026-12-22T15:32:31.361060+00:00",
+  "istanbul_time": "22.12.2026 18:31",
   "date": "22.12.2026",
-  "market_status": "open",
+  "market_status": "closed",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 63,
-    "decliners": 544,
-    "unchanged": 17,
+    "advancers": 64,
+    "decliners": 549,
+    "unchanged": 11,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10935.22,
+      "price": 10929.59,
       "previous_close": 11098.0,
-      "change_percent": -1.47,
-      "as_of": "2026-12-22T14:34:37.588279+00:00"
+      "change_percent": -1.52,
+      "as_of": "2026-12-22T15:31:50.512630+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13865.82,
+      "price": 13855.29,
       "previous_close": 14054.83,
-      "change_percent": -1.34,
-      "as_of": "2026-12-22T14:34:37.588279+00:00"
+      "change_percent": -1.42,
+      "as_of": "2026-12-22T15:31:50.512630+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4595,
+      "price": 51.4621,
       "previous_close": 51.4497,
       "change_percent": 0.02,
-      "as_of": "2026-12-22T14:34:37.588279+00:00"
+      "as_of": "2026-12-22T15:31:50.512630+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1504,
+      "price": 55.1164,
       "previous_close": 55.081,
-      "change_percent": 0.13,
-      "as_of": "2026-12-22T14:34:37.588279+00:00"
+      "change_percent": 0.06,
+      "as_of": "2026-12-22T15:31:50.512630+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3607.3,
+      "price": 3627.1,
       "previous_close": 3635.9,
-      "change_percent": -0.79,
-      "as_of": "2026-12-22T14:34:37.588279+00:00"
+      "change_percent": -0.24,
+      "as_of": "2026-12-22T15:31:50.512630+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5968.14,
+      "price": 6001.2,
       "previous_close": 6014.31,
-      "change_percent": -0.77,
-      "as_of": "2026-12-22T14:34:37.588279+00:00"
+      "change_percent": -0.22,
+      "as_of": "2026-12-22T15:31:50.512630+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "22.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Satıcılı Seyir Hakim",
-    "headline": "Borsa İstanbul'da bugün 63 hisse değer kazanırken 544 hisse günü düşüşle tamamladı, BIST 100 endeksi günü %1,47 kayıpla 10.935,22 puandan kapattı.",
-    "notification_body": "BIST 100 endeksi günü 10.935,22 puandan tamamlarken, BVSAN ve POLHO günün en çok yükselenleri arasında yer aldı. Yarın gözler ABD enflasyon verisinde.",
+    "title": "🌙 Borsa Kapanış Özeti: Satış Baskısıyla Tamamlandı",
+    "headline": "Borsa İstanbul günü düşüşle tamamlarken BIST 100 endeksi 11.000 puanın altına geriledi.",
+    "notification_body": "BIST 100 endeksi günü %1,52 düşüşle 10.929,59 puandan kapattı; 64 hisse yükseldi, 549 hisse düştü.",
     "bullets": [
-      "BVSAN, POLHO, ANGEN, RTALB ve HURGZ günü tavan seviyelerine yakın kapatarak endeksten pozitif ayrışan hisseler oldu.",
-      "OZATD, KGYO ve DSTKF gibi hisseler %10,0'luk değer kaybıyla günün en çok düşenleri listesinde başı çekti.",
-      "Yarın saat 16.30'da açıklanacak ABD enflasyon verileri, küresel altın fiyatları ve dolar endeksi üzerinde belirleyici rol oynayacak.",
-      "Bakan Şimşek'in 2027 enflasyon hedefleri ve AMB'nin faiz artış sinyalleri, yarınki piyasa açılışında takip edilecek temel makroekonomik başlıklar olacak."
+      "BIST 100 endeksi günü %1,52 kayıpla 10.929,59 puandan tamamlarken, BIST 30 endeksi %1,42 düşüşle 13.855,29 puana geriledi.",
+      "Piyasa genelinde 64 hisse değer kazanırken 549 hisse değer kaybetti, 11 hisse ise değişmedi.",
+      "Günlük en çok yükselenler arasında BVSAN (%10,0) ve POLHO (%9,99) öne çıkarken; ODINE (-%10,0) ve PRZMA (-%10,0) en çok düşenler arasında yer aldı.",
+      "Yarının beklentileri arasında ABD enflasyon verileri, merkez bankası politikaları ve şirketlerin borçlanma başvurularına ilişkin KAP açıklamaları takip ediliyor."
     ],
     "ai_generated": true
   }
