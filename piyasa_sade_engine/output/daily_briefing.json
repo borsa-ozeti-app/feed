@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T21:24:55.650444+00:00",
-  "istanbul_time": "22.12.2026 00:24",
+  "generated_at": "2026-12-22T06:05:46.469250+00:00",
+  "istanbul_time": "22.12.2026 09:05",
   "date": "22.12.2026",
-  "market_status": "closed",
-  "active_mode": "evening",
+  "market_status": "pre_market",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 271,
@@ -19,7 +19,7 @@
       "price": 11098.0,
       "previous_close": 11009.96,
       "change_percent": 0.8,
-      "as_of": "2026-12-21T21:24:50.987234+00:00"
+      "as_of": "2026-12-22T06:05:40.085974+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,39 +27,39 @@
       "price": 14054.83,
       "previous_close": 13918.55,
       "change_percent": 0.98,
-      "as_of": "2026-12-21T21:24:50.987234+00:00"
+      "as_of": "2026-12-22T06:05:40.085974+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4365,
-      "previous_close": 51.365,
-      "change_percent": 0.14,
-      "as_of": "2026-12-21T21:24:50.987234+00:00"
+      "price": 51.4599,
+      "previous_close": 51.4497,
+      "change_percent": 0.02,
+      "as_of": "2026-12-22T06:05:40.085974+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0561,
-      "previous_close": 54.7906,
-      "change_percent": 0.48,
-      "as_of": "2026-12-21T21:24:50.987234+00:00"
+      "price": 55.0274,
+      "previous_close": 55.081,
+      "change_percent": -0.1,
+      "as_of": "2026-12-22T06:05:40.085974+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3636.0,
-      "previous_close": 3677.9,
-      "change_percent": -1.14,
-      "as_of": "2026-12-21T21:24:50.987234+00:00"
+      "price": 3618.9,
+      "previous_close": 3635.9,
+      "change_percent": -0.47,
+      "as_of": "2026-12-22T06:05:40.085974+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6012.93,
-      "previous_close": 6073.77,
-      "change_percent": -1.0,
-      "as_of": "2026-12-21T21:24:50.987234+00:00"
+      "price": 5987.38,
+      "previous_close": 6014.31,
+      "change_percent": -0.45,
+      "as_of": "2026-12-22T06:05:40.085974+00:00"
     }
   },
   "morning": {
@@ -67,14 +67,14 @@
     "type": "morning",
     "date": "22.12.2026",
     "ready_at_tr": "09:30",
-    "title": "☀️ Güne Başlarken: Piyasalarda Son Durum",
-    "headline": "Borsa İstanbul haftaya 11.009,96 puanlık kapanışın ardından pozitif bir ivmeyle başlangıç yapmaya hazırlanıyor.",
-    "notification_body": "Dolar/TL 51,43 seviyesinde işlem görürken, gram altın 6.012,93 TL'ye geriledi. BIST 100'ün güne nasıl başlayacağı yatırımcıların odağında.",
+    "title": "☀️ Borsa İstanbul'da Yeni Güne Bakış",
+    "headline": "Borsa İstanbul, dün günü 11.009,96 seviyesinden tamamlayarak pozitif bir kapanış gerçekleştirdi.",
+    "notification_body": "BIST 100 endeksi güne yükselişle başlarken, gram altın 6.000 TL sınırının altına geriledi. Piyasalar bugün TCMB enflasyon beklentilerini ve küresel verileri takip ediyor.",
     "bullets": [
-      "Dolar/TL 51,4365, Euro/TL ise 55,0561 seviyesinden güne başlıyor.",
-      "Ons altın 3.636,00 dolar seviyesine çekilirken, gram altın 6.012,93 TL seviyesinde fiyatlanıyor.",
-      "Piyasalarda fon krizine ilişkin SPK denetim raporundaki kritik uyarılar ve görevden almalar yakından takip ediliyor.",
-      "Küresel tarafta ABD PCE verisi öncesi Nasdaq öncülüğündeki yükseliş eğilimi izleniyor."
+      "BIST 100 endeksi güne %0,80 artışla 11.098,00 puandan, BIST 30 ise %0,98 yükselişle 14.054,83 puandan başladı.",
+      "Dolar/TL 51,4599 seviyesinden işlem görürken, gram altın 5.987,38 TL ile 6.000 TL psikolojik sınırının altında seyrediyor.",
+      "TCMB Aralık 2026 enflasyon beklenti anketi sonuçları ve piyasaların odaklandığı ABD enflasyon verileri günün en önemli gündem maddeleri arasında.",
+      "Vergi borçlarına 72 ay vade imkanı ve 10 milyon TL'ye kadar teminatsız yapılandırma düzenlemesi ekonomi gündeminin öne çıkan başlıkları arasında yer alıyor."
     ],
     "ai_generated": true
   },
@@ -84,13 +84,13 @@
     "date": "22.12.2026",
     "ready_at_tr": "18:25",
     "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "BIST 100 endeksi günü %0,80 değer kazanarak 11.098,00 puandan tamamladı.",
-    "notification_body": "Bugün 271 hisse değer kazanırken 322 hisse düşüş kaydetti. SVGYO ve SANEL tavan fiyatla öne çıkan hisseler oldu.",
+    "headline": "Borsa İstanbul günü alıcılı bir seyirle tamamlarken, toplam 624 hisse içerisinde 271'i değer kazandı.",
+    "notification_body": "BIST 100 günü yükselişle kapatırken, piyasalarda dört hisse için alınan tedbir kararları ve şirketlerin bedelsiz sermaye artırımları öne çıktı.",
     "bullets": [
-      "BIST 30 endeksi günü %0,98 artışla 14.054,83 puandan kapattı.",
-      "SVGYO, SANEL, BANVT, OZYSR ve SKYLP günün en çok yükselen hisseleri arasında yer aldı.",
-      "KARTN, BTCIM, ASTOR, GZNMI ve KAPLM ise günün en çok değer kaybeden hisseleri oldu.",
-      "Yarın için S&P ve Fitch'in 2027 Türkiye projeksiyonları, TCMB enflasyon beklenti anketi sonuçları ve şirketlerin bedelsiz/temettü kararları takip edilecek."
+      "Günü 271 hisse yükselişle, 322 hisse düşüşle ve 31 hisse yatay seyirle tamamladı; SVGYO ve SANEL tavan fiyatla günü zirvede kapattı.",
+      "Borsa İstanbul'da dört hisse için alınan tedbir kararları ve şirketlerin 7,4 milyar dolarlık ihraç ile %270 bedelsiz sermaye artırım haberleri yatırımcıların odağındaydı.",
+      "Yarın piyasalar, TCMB rezervlerindeki değişim beklentilerini ve İngiltere'den gelecek ekonomik veriler ile ABD tüketici güven endeksini yakından izleyecek.",
+      "2027 yılına yönelik enflasyon tahminleri ve küresel piyasalardaki faiz-büyüme dengesine dair analizler, yarınki seansın ana gündem maddeleri olmaya devam edecek."
     ],
     "ai_generated": true
   }
