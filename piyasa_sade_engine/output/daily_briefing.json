@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T10:31:28.538996+00:00",
-  "istanbul_time": "22.12.2026 13:31",
+  "generated_at": "2026-12-22T11:26:29.646388+00:00",
+  "istanbul_time": "22.12.2026 14:26",
   "date": "22.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 97,
-    "decliners": 495,
-    "unchanged": 32,
+    "advancers": 95,
+    "decliners": 496,
+    "unchanged": 33,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10987.78,
+      "price": 11011.23,
       "previous_close": 11098.0,
-      "change_percent": -0.99,
-      "as_of": "2026-12-22T10:31:22.138168+00:00"
+      "change_percent": -0.78,
+      "as_of": "2026-12-22T11:26:23.618935+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13923.31,
+      "price": 13951.58,
       "previous_close": 14054.83,
-      "change_percent": -0.94,
-      "as_of": "2026-12-22T10:31:22.138168+00:00"
+      "change_percent": -0.73,
+      "as_of": "2026-12-22T11:26:23.618935+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4623,
+      "price": 51.4629,
       "previous_close": 51.4497,
-      "change_percent": 0.02,
-      "as_of": "2026-12-22T10:31:22.138168+00:00"
+      "change_percent": 0.03,
+      "as_of": "2026-12-22T11:26:23.618935+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1002,
+      "price": 55.0821,
       "previous_close": 55.081,
-      "change_percent": 0.03,
-      "as_of": "2026-12-22T10:31:22.138168+00:00"
+      "change_percent": 0.0,
+      "as_of": "2026-12-22T11:26:23.618935+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3598.9,
+      "price": 3607.2,
       "previous_close": 3635.9,
-      "change_percent": -1.02,
-      "as_of": "2026-12-22T10:31:22.138168+00:00"
+      "change_percent": -0.79,
+      "as_of": "2026-12-22T11:26:23.618935+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5954.56,
+      "price": 5968.37,
       "previous_close": 6014.31,
-      "change_percent": -0.99,
-      "as_of": "2026-12-22T10:31:22.138168+00:00"
+      "change_percent": -0.76,
+      "as_of": "2026-12-22T11:26:23.618935+00:00"
     }
   },
   "morning": {
@@ -84,13 +84,13 @@
     "date": "22.12.2026",
     "ready_at_tr": "18:25",
     "title": "🌙 Borsa Kapanış Özeti: Satıcılı Seyir Hakim",
-    "headline": "Borsa İstanbul'da bugün 97 hisse değer kazanırken, 495 hisse günü düşüşle tamamladı.",
-    "notification_body": "BIST 100 endeksi %0,99 düşüşle 10.987,78 puana geriledi. BVSAN, ANGEN ve RTALB günün en çok yükselenleri arasında öne çıktı.",
+    "headline": "Borsa İstanbul'da bugün 95 hisse değer kazanırken, 496 hisse günü düşüşle tamamladı.",
+    "notification_body": "BIST 100 endeksi günü %0,78 değer kaybıyla 11.011,23 puandan kapattı. BVSAN ve POLHO yükselişle ayrışırken, TEHOL ve GUNDG en çok değer kaybeden hisseler oldu.",
     "bullets": [
-      "GÜNDG, KARTN ve ASTOR hisseleri, gün sonunda en çok değer kaybedenler listesinin başında yer aldı.",
-      "Yarın piyasalar, S&P ve Fitch'in 2027 yılına yönelik enflasyon ve faiz projeksiyonlarını yakından takip edecek.",
-      "Pusula yöneticisinin Pasifik Holding'e yönelik iddiaları ve SPK'nın geçmiş denetim raporlarına dair tartışmalar gündemin sıcak başlıkları arasında.",
-      "Yatırımcılar, 2026 yılının son temettü ödemeleri ve şirketlerin borçlanma başvurularına ilişkin KAP bildirimlerini izlemeye devam edecek."
+      "BIST 30 endeksi günü %0,73 düşüşle 13.951,58 puandan tamamlarken, piyasa genelinde satış ağırlıklı bir seyir izlendi.",
+      "BVSAN, POLHO ve ANGEN günün en çok yükselen hisseleri olarak dikkat çekerken, TEHOL ve GUNDG taban seviyelerine yakın kapandı.",
+      "Yarın piyasalar, ABD enflasyon verisi öncesi küresel risk iştahını ve TCMB'nin enflasyon beklentilerine dair güncel raporlarını yakından takip edecek.",
+      "Borsa İstanbul'da işlem sırası kapatılan şirketlere dair KAP açıklamaları ve 2027 yılına yönelik model portföy güncellemeleri yatırımcıların radarında olmaya devam edecek."
     ],
     "ai_generated": true
   }
