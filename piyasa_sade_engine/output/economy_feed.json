@@ -1,14 +1,37 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T13:46:27.178267+00:00",
+  "generated_at": "2026-12-22T14:34:36.924901+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
     {
-      "id": "cluster-e3bdd2463168",
-      "headline": "AMB Yetkililerinden Enflasyon ve Faiz Mesajı",
-      "category": "Makro & TCMB",
+      "id": "cluster-93095f2a04d6",
+      "headline": "Borsa İstanbul'da 2026 Beklentileri ve Güncel Durum",
+      "category": "Borsa & KAP",
       "is_breaking": false,
       "source_count": 2,
+      "sources": [
+        {
+          "name": "Paratic Haber",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOREU0RjFIYXE1SUZwNUlJYXF1TGU0ZWlPSlpNS3NFUTg1eVBBa240Q25xSFd1TnpmYmdKekxrR3VIVXd3bnVTM19Ga3JqMmpqZWQ2blhHUWFnY2tWeVhPYUtSME95NUl0Ny1USnpZbU5PUk1UZmEwVE1NckU2RnBYa0x3dm1nSkR2UFJF?oc=5"
+        },
+        {
+          "name": "Manşet Haber",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTk9RdERaVWNWZXFzQmhVSmlIZEoxbkpVMV9jaWNlU180NmNaNlUwZUNkeURldmo0Q0FyVWxWQWRxcFYtZFBYUjJfOEQzYTRXajJhR2dRajFGRWZyZm9qbldCS0pFSF9aWmhjeGNEWDNFbVlybUFodlRBZVExY3hwaWRQRjA?oc=5"
+        }
+      ],
+      "published_at": "2026-12-22T12:31:47+00:00",
+      "bullets": [
+        "Piyasa analisti Taylan, Borsa İstanbul'un 2026 yılı sonu için endeks hedeflerine yönelik öngörülerini paylaştı.",
+        "Analist tahminleri, yatırımcıların piyasa beklentilerini şekillendiren bir veri noktası olarak takip edilirken, endeksin güncel seyri üzerindeki etkileri izlenmeye devam ediyor."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-e3bdd2463168",
+      "headline": "Avrupa Merkez Bankası'ndan Enflasyon ve Faiz Mesajı",
+      "category": "Makro & TCMB",
+      "is_breaking": false,
+      "source_count": 3,
       "sources": [
         {
           "name": "Paratic Haber",
@@ -17,18 +40,22 @@
         {
           "name": "Ekonomim",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMlZhRXRJUTZQQ2tMUE5ZQjlsazFOVEFUWFhhRjBWeFVGTXJrQU13Q2g3WEsxMURMbUdDbmZ4M2xxSE4zMXJ2QTctbGJPa1ZjRFRVcC1HcjZfaVpJMU5Vbk1ucmNNMHZzYmN3Um1Xc1ZjY2xXUy1Hakw1dW5CX0taN0N5SkJDSU9kWTZva0tQMnJENTlNcWhiajRLNXJhb0dTTlUxejFudmJ1TWg2ekswTVZ0dE1QUVRkcFpiZVM0YzlfVGs?oc=5"
+        },
+        {
+          "name": "Foreks.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFZhbHRpQnl6YkNKSXY0YVRROEcwRFZla0FBQWlYVkhXY05HYkc5THlkYjJ0RkIzZDNQbzI3V1E1dFlXcFVHVGZaVVZ6eDBVQlNVeGRXdXpLcm1LclFlWVdESGt0NjVCR3dySTlvSEtiUVBSX2JmU2JuRkF4bURfc1Y3QnA5dmJiY2NJbkV4NnFaVXhWdWZqbWVRNjExWjdLaHVVajY2TUJPa2xraHU3X1lpV0lWakRNcy1Qa25VWQ?oc=5"
         }
       ],
       "published_at": "2026-12-22T12:03:08+00:00",
       "bullets": [
-        "Avrupa Merkez Bankası yetkilileri, devam eden enflasyon riskleri nedeniyle gelecekte yeni faiz artışlarının gündeme gelebileceğini belirtti.",
-        "Açıklamalar piyasalarda para politikasının bir süre daha sıkı kalabileceği beklentilerini destekledi."
+        "Avrupa Merkez Bankası yetkilileri, enflasyonist risklerin sürdüğünü belirterek faiz artış sürecinin henüz tamamlanmamış olabileceğine dair sinyaller verdi.",
+        "Söz konusu açıklamalar, Euro Bölgesi'ndeki para politikası beklentileri üzerinde belirsizlik yaratarak piyasalarda fiyatlamaların yeniden gözden geçirilmesine neden olabilir."
       ],
       "ai_synthesized": true
     },
     {
       "id": "cluster-9030c9ed9d76",
-      "headline": "Fon Soruşturmasında Yeni İddialar ve Suçlamalar",
+      "headline": "Fon Soruşturmasında Yeni İddialar",
       "category": "Gündem & X",
       "is_breaking": false,
       "source_count": 2,
@@ -44,25 +71,21 @@
       ],
       "published_at": "2026-12-22T11:13:52+00:00",
       "bullets": [
-        "Devam eden fon soruşturması kapsamında tutuklu bulunan isimler, bazı holdingler ve siyasi bağlantılı kişiler hakkında yeni ve ağır suçlamalarda bulundu.",
-        "Hukuki süreçlerin ve iddiaların seyrinin, ilgili şirketlerin kurumsal itibarı ile sektörel gelişmeler üzerinde belirsizlikler yaratabileceği değerlendirilmektedir."
+        "Fon soruşturması kapsamında tutuklu bulunan Muhammed Yarız, Pasifik Holding ve bir milletvekili yakını hakkında ciddi iddialarda bulundu.",
+        "Söz konusu iddiaların şirketlerin kurumsal itibarı ve ilgili payların piyasa algısı üzerinde değişkenlik yaratabileceği değerlendirilmektedir."
       ],
       "ai_synthesized": true
     },
     {
       "id": "cluster-757dbd0915cf",
-      "headline": "Aralık Ayı Ekonomik Güven Verileri ve Borsa Gelişmeleri",
+      "headline": "Aralık Ayı Güven Endeksleri Açıklandı",
       "category": "Makro & TCMB",
       "is_breaking": false,
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         {
           "name": "Ekonomist",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUS1PczNyZzMxQ0prLUVWRTROT2hDTWVLN1p3QmN4RjlRbUhneWZSNWtjOHRncWdWX19YYUs4SGF4ekFlaXE0Vjc0VURzMVhJeTVlaThlWk02RldrMU1fY2hiaVE2WXU2dkNOQzUyUGt0eEtuSTRZSkN1T0NsMG1Ra0x3TV83a0Q5Q1VxVWdmOGJqREdLUlJiN1dLVU5JU3hrb1ZrYXpZWGoyc1E3eEM1X2U1eWo4LVdXWUVfTnhvbw?oc=5"
-        },
-        {
-          "name": "Manşet Haber",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTk9RdERaVWNWZXFzQmhVSmlIZEoxbkpVMV9jaWNlU180NmNaNlUwZUNkeURldmo0Q0FyVWxWQWRxcFYtZFBYUjJfOEQzYTRXajJhR2dRajFGRWZyZm9qbldCS0pFSF9aWmhjeGNEWDNFbVlybUFodlRBZVExY3hwaWRQRjA?oc=5"
         },
         {
           "name": "A Para",
@@ -71,35 +94,8 @@
       ],
       "published_at": "2026-12-22T08:34:25+00:00",
       "bullets": [
-        "Türkiye Cumhuriyet Merkez Bankası verilerine göre Finansal Hizmetler Güven Endeksi Aralık ayında düşüş kaydetti ve tüketici güven endeksi sonuçları açıklandı.",
-        "Açıklanan veriler ve BIST 100 endeksinin seyri, yatırımcılar tarafından ekonomik aktivitenin yönü açısından takip edilmektedir."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-9684f595eba5",
-      "headline": "Yatırım Kurumlarından Altın ve Borsa İçin 2027 Öngörüleri",
-      "category": "Altın & Döviz",
-      "is_breaking": false,
-      "source_count": 3,
-      "sources": [
-        {
-          "name": "Cumhuriyet",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0FQTV9sZ2ZiT0lRY0RleW9COC1FaU1XOVJBeHUzd2FhSnRJTGZoNnYzUzNkNWdCUUNyNUpFZUliZVZKWmdpRTlPWWNpRk5XVVNXRnlLZV9QY1NGUVRxTG1JWW5fWWFCZTlUVzZGeWxQeXducmtzYTlIeWdGTklsUThtZVBOMl9wNlVzX1A3VkhtSDE5a0NCZFNoME1oMmxQWWJ6STVkOVRnT1RjWEdKYk41WWs1VExKY0xn?oc=5"
-        },
-        {
-          "name": "Paratic Haber",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOEpaTW1LUjBuZndfYlZLTFRjMDQ3NUFkZkExRm8wZ2R6OVBtNHZLZW5aejhod3g3cG1SY3Rzd2ZCbDd6VGllT0xocVhMZ3B6LUdPaGRXN25nc3lMd3JNN0RaaE9tS0NRRjFfZG8tMFNrYzJBY1phbTFWSkVnY2YzWVQ5UlVteG5vSzVQRHZHVGt1eW51TXFUdDF3?oc=5"
-        },
-        {
-          "name": "Notbir",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0hMZkpMRkI5UFVlbFcxUE5KZmI2aWw4OWpMRVhMTEdsOC1ZQTBlYXdqYi1pVjdnTzF1Q3k2ZzUxRVNrZVdYMm8zT1NGekxaVkhkbG16R003Q0paMmNTcWp5TkkzNC1BOGstam1TVHloaUttMWR3MkJRVk5EeV9sVDROR2d6SkNxN3Z3Z1lsUUljWHhnTEJJZVJCNDNtSEVKdVN3T2pIRU10X0M5ZXJZYThud3NrRW8wX0JHOTB5Yk5OVXp1XzBGa3R6aw?oc=5"
-        }
-      ],
-      "published_at": "2026-12-22T08:08:00+00:00",
-      "bullets": [
-        "Uluslararası yatırım bankaları altın piyasasına yönelik 2027 tahminlerini paylaşırken, Borsa İstanbul için de uzun vadeli artış beklentileri dile getirildi.",
-        "Söz konusu analiz ve beklentiler, yatırımcıların geleceğe yönelik stratejilerini şekillendirmede piyasa genelinde takip edilen veriler arasında yer alıyor."
+        "Türkiye Cumhuriyet Merkez Bankası verilerine göre Finansal Hizmetler Güven Endeksi Aralık ayında düşüş kaydetti.",
+        "Açıklanan güven endeksi verileri, ekonomik faaliyetlerin seyri açısından piyasalarca izlenmekte olup, dönemsel eğilimlerin takibine katkı sağlamaktadır."
       ],
       "ai_synthesized": true
     },
@@ -126,24 +122,37 @@
       "published_at": "2026-12-22T08:07:01+00:00",
       "bullets": [
         "Küresel piyasalar, yüksek faiz ortamının etkileri, ABD PCE enflasyon verileri ve merkez bankalarının para politikası kararları ile şekillenirken jeopolitik riskler 2026 yılı için temel belirleyici haline geldi.",
-        "Söz konusu makroekonomik veriler ve jeopolitik gelişmelerin, yatırımcı iştahı ve küresel varlık fiyatları üzerinde oynaklığı artırıcı bir etki yaratması beklenmektedir."
+        "Söz konusu makroekonomik veriler ve jeopolitik gelişmeler, yatırımcıların risk iştahı üzerinde belirleyici bir rol oynayarak piyasalardaki oynaklık seviyelerini etkileyebilir."
       ],
       "ai_synthesized": true
     }
   ],
   "articles": [
     {
-      "id": "0501a92a0b92",
-      "title": "Yılın son faiz oranları belli oldu: İşte banka banka 1 milyon TL konut kredisinin 10 yıllık geri ödemesi",
-      "source": "Gazete Pencere",
+      "id": "d1783248e840",
+      "title": "Bloomberg: Fon skandalı nedeniyle bazı bürokratlara hisse senedi yasağı gündemde",
+      "source": "Diken",
       "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZmdPczVfT1FmWDdJOTJYNXBRd0ltNHdKTzNsaUQ3aHRpN25qdlROXzhPNnlOZ2ZBNUFWbXBrYzl1UDF6TkpsZFBXTW9hUm1XYk1zdVBMUElFdnRQMENHcDhWTTY1bFJLb3hOekVOVDBOU01ac19JQlAtREZBa0FHalVwU3hqMy1Ta1l5VkZiZnFsSGFSQXBaZFp6MG5PWGdEQUE4d3d6YUdGdmRTYm1uLURpUC1DSl9HQkhBTjhNQ3ZPS19FbWJaMzJhRFhjdUhaZnVwaWFMX3JlMWlFWTJWajB1WQ?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-22T13:02:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNVBzUlo2cXotR0t6ZVIzblZLLVpaTjNtRG1DQ3Q0cU9kUUtSdW8xRWEyZHJBQkJVcy1Ma18waHg4bmVUaGlxR2RfQnFxTlVjMTBzSFBlQVpKSzk5Wmh3MTdHSHczbFNsU3dIU1FHVTA1SzNJaU9HNGZYcFRsbW9hSlJSSkFXX0pYa01zekIxS0dSaXd4Y196elQwbGNSanY4UHRmQWNNWW4?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-22T14:27:28+00:00",
       "is_breaking": false,
       "impact_level": "normal",
       "related_tickers": [],
-      "ai_summary": "Bankaların 1 milyon TL tutarındaki 10 yıl vadeli konut kredisi faiz oranları güncellendi. İlgili bankaların güncel geri ödeme planları kamuoyu ile paylaşıldı."
+      "ai_summary": "Bloomberg, fon skandalı gerekçesiyle bazı bürokratlara hisse senedi alım satım yasağı getirilmesinin gündemde olduğunu bildirdi. Düzenleme önerisi, kamu görevlilerinin sermaye piyasası işlemlerine yönelik kısıtlamaları kapsıyor."
+    },
+    {
+      "id": "93095f2a04d6",
+      "title": "Borsa 2026’yı kaç puanda tamamlayacak? Taylan tahminini açıkladı",
+      "source": "Paratic Haber",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOREU0RjFIYXE1SUZwNUlJYXF1TGU0ZWlPSlpNS3NFUTg1eVBBa240Q25xSFd1TnpmYmdKekxrR3VIVXd3bnVTM19Ga3JqMmpqZWQ2blhHUWFnY2tWeVhPYUtSME95NUl0Ny1USnpZbU5PUk1UZmEwVE1NckU2RnBYa0x3dm1nSkR2UFJF?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-22T12:31:47+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Taylan, Borsa İstanbul'un 2026 yılı sonu kapanışına ilişkin endeks tahminini paylaştı. Analist, borsa endeksinin gelecekteki olası seviyelerine dair beklentilerini açıkladı."
     },
     {
       "id": "e3bdd2463168",
@@ -263,19 +272,6 @@
       "ai_summary": "Türkiye Cumhuriyet Merkez Bankası, Finansal Hizmetler Güven Endeksi'nin Aralık ayında azaldığını duyurdu. Veri, finansal hizmetler sektöründeki güven düzeyindeki değişimi ortaya koyuyor."
     },
     {
-      "id": "e16f6ca502d8",
-      "title": "BIST 100 için 16.300 hedefi: Tacirler Yatırım model portföyünü güncelledi",
-      "source": "Paratic Haber",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzVRTm5CcWg0dXlnTnViZEZZaWhjZzFLU24yem5icnZVb2gyc3JRNGg1enZqMUZNc29OSTRNVDBxZ0JuT2I3VGduajdHdmdFd3RUbkM2NXBGTFJoSTdnc2dROWFLUWlYYTFKUUJGSXRqZWRLX3dDOWFVUDY4a0x4QW1iWTJzSHFELXlBaUY2UG9oUVdqNHhOeA?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-22T08:33:38+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Tacirler Yatırım, model portföyünde güncelleme yaptı. Kurum, BIST 100 endeksi için 16.300 seviyesini hedef olarak belirledi."
-    },
-    {
       "id": "4b31416b911f",
       "title": "AMB'den 2027 için yeni faiz artışı sinyali: Enflasyon riski devam ediyor",
       "source": "Ekonomim",
@@ -287,19 +283,6 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "Avrupa Merkez Bankası, 2027 yılına yönelik yeni faiz artışı sinyali verdi. Enflasyon riskinin devam etmesi nedeniyle para politikasına ilişkin beklentiler güncellendi."
-    },
-    {
-      "id": "9684f595eba5",
-      "title": "Yatırım bankalarından altın tahmini: 2027 yılında fiyatlar ne kadar olacak?",
-      "source": "Cumhuriyet",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0FQTV9sZ2ZiT0lRY0RleW9COC1FaU1XOVJBeHUzd2FhSnRJTGZoNnYzUzNkNWdCUUNyNUpFZUliZVZKWmdpRTlPWWNpRk5XVVNXRnlLZV9QY1NGUVRxTG1JWW5fWWFCZTlUVzZGeWxQeXducmtzYTlIeWdGTklsUThtZVBOMl9wNlVzX1A3VkhtSDE5a0NCZFNoME1oMmxQWWJ6STVkOVRnT1RjWEdKYk41WWs1VExKY0xn?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-22T08:08:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Yatırım bankaları 2027 yılına ilişkin altın fiyat tahminlerini açıkladı. Kurumlar, değerli metalin gelecekteki olası fiyat seviyelerine dair projeksiyonlarını paylaştı."
     },
     {
       "id": "e4c8d0924c15",
@@ -365,6 +348,19 @@
       "impact_level": "medium",
       "related_tickers": [],
       "ai_summary": "BIST 100 endeksi 22 Aralık 2026 tarihinde işlem görmeye devam ediyor. Borsa İstanbul'daki güncel endeks puanı verileri kaydedildi."
+    },
+    {
+      "id": "484976560d76",
+      "title": "ECBKazaks: Yeni faiz artışları gerekebilir",
+      "source": "Foreks.com",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFZhbHRpQnl6YkNKSXY0YVRROEcwRFZla0FBQWlYVkhXY05HYkc5THlkYjJ0RkIzZDNQbzI3V1E1dFlXcFVHVGZaVVZ6eDBVQlNVeGRXdXpLcm1LclFlWVdESGt0NjVCR3dySTlvSEtiUVBSX2JmU2JuRkF4bURfc1Y3QnA5dmJiY2NJbkV4NnFaVXhWdWZqbWVRNjExWjdLaHVVajY2TUJPa2xraHU3X1lpV0lWakRNcy1Qa25VWQ?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-22T06:46:45+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "ECB üyesi Kazaks, enflasyonla mücadele kapsamında yeni faiz artışlarının gerekli olabileceğini belirtti. Açıklama, Avrupa Merkez Bankası'nın para politikası duruşuna dair beklentileri içeriyor."
     },
     {
       "id": "a241a3ddf10e",
@@ -564,19 +560,6 @@
       "ai_summary": "Tüketici Güven Endeksi verileri açıklandı. Ekonomik göstergeler kapsamında tüketicilerin mevcut güven düzeyi kamuoyuyla paylaşıldı."
     },
     {
-      "id": "2f4b6c51454c",
-      "title": "Fon tasfiyelerinde 7 şirkette ara ödemeler yapıldı",
-      "source": "Van Olay",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03alRMcWNtODl5WTNQMjBjTDZFa3c3RXFjMHl3ck0yaGFfaDkyOFVyTWsxMVlmekVsS1JibTNuVDJYcUFnWjFUNVdVYVZvZHRIYWRxRUNEcW1YbUwzeWg2QTJHemt5cnhFRVJkZ1M3UG1VNVZ5VWwya2c1Q2VEU1E?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-21T08:06:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Fon tasfiye süreçleri kapsamında yedi şirkette ara ödeme işlemleri gerçekleştirildi. Tasfiye takvimi doğrultusunda hak sahiplerine yönelik ödemeler yapıldı."
-    },
-    {
       "id": "19c508ac65cf",
       "title": "Meclis'te konuştu: Cevdet Yılmaz'dan emekli maaşı ve SPK teklifi açıklaması",
       "source": "BirGün Gazetesi",
@@ -653,6 +636,19 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "Küresel piyasalar Noel haftasına düşük risk iştahıyla giriş yaptı. Yapay zeka gelişmeleri, Fed politikaları ve petrol fiyatları gündemin ana maddelerini oluşturuyor."
+    },
+    {
+      "id": "58178e32a11d",
+      "title": "Fon tasfiyelerinde ara ödemeler tamamlandı! Cevdet Yılmaz'dan fon piyasaları açıklaması",
+      "source": "Kocaeli Şehir Gazetesi",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNG5Fd1Fyd0FtSFRJV1EzZ0kxTXUyVzE2ZWx1SjUzaUU4REpiZnlVazBvTnZScnV5YjFEVlEyclFHWkh6N0t5VzU1ZUdmalFnOWNIS0Z0WGpBTWhwVzIyN2JoQVJHZ0FFMzVFT3JOSWRIQk5NQXF4ckdsMzBsREtuVEVicm02LV94MUtBNUxjSEgtU1RKNG5RLWd6bHNvYmPSAaQBQVVfeXFMTXRqWG9uOTNDa0pxSUV3VnNzVTV3dENsUW15NnQyNGw0SDZpbVFXRkZORTY2ckhTbUNGVHMySjU5VlR6bC04V0k5Y3NrdE5VdUpxSi1wTFduTkNoVS1QbnY3X3lIZ2cyT2Nxd0YtSXRwWmxVWVh0QV9NamgtQWJ0RzdKVlJBcXBPbHpTZGpieGdXbW4yM2dOUDRjcFRFVUUwSEp6dDA?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-20T21:31:00+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Fon tasfiyeleri sürecindeki ara ödemelerin tamamlandığı duyuruldu. Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, fon piyasalarının güncel durumuna ilişkin değerlendirmelerde bulundu."
     }
   ],
   "notification_candidates": []
