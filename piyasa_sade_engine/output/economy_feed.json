@@ -1,31 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T17:30:13.004094+00:00",
+  "generated_at": "2026-12-22T18:25:10.559113+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
-    {
-      "id": "cluster-944fe4cb82d3",
-      "headline": "Borsa İstanbul 2027 Takvimi ve Piyasa Beklentileri",
-      "category": "Borsa & KAP",
-      "is_breaking": false,
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "Finans Hattı",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQVTQzcTIxWUdKVTJrZjRnRTNkVU9xZFJuR2N1ZGRNcmxvTDRrYXNObjlOejhXWjFsN0Z6MkVCQUk4NDRaaUtTZGU0bFlKUVNXOWk0T0Y0VkNoZF8xVmlJSWhDSnEyZTBRWmJGWFpFWWxtNkRuQ3pJdmNmb01oWGs?oc=5"
-        },
-        {
-          "name": "Paratic Haber",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOEpaTW1LUjBuZndfYlZLTFRjMDQ3NUFkZkExRm8wZ2R6OVBtNHZLZW5aejhod3g3cG1SY3Rzd2ZCbDd6VGllT0xocVhMZ3B6LUdPaGRXN25nc3lMd3JNN0RaaE9tS0NRRjFfZG8tMFNrYzJBY1phbTFWSkVnY2YzWVQ5UlVteG5vSzVQRHZHVGt1eW51TXFUdDF3?oc=5"
-        }
-      ],
-      "published_at": "2026-12-22T15:55:28+00:00",
-      "bullets": [
-        "Borsa İstanbul, 2027 yılına ait resmi tatil takvimini ve uygulanacak işlem esaslarını yatırımcıların bilgisine sundu.",
-        "Piyasa analistleri 2027 yılı için BIST 100 endeksinde yükseliş beklentilerini paylaşırken, bu tahminlerin piyasa koşullarına bağlı değişkenlik gösterebileceği değerlendiriliyor."
-      ],
-      "ai_synthesized": true
-    },
     {
       "id": "cluster-469ad385928b",
       "headline": "Altın Fiyatlarında Geri Çekilme ve Piyasa Görünümü",
@@ -53,7 +30,7 @@
       "published_at": "2026-12-22T15:17:06+00:00",
       "bullets": [
         "Küresel piyasalarda ons altının 3.600 dolar seviyesinin altına gerilemesiyle birlikte, yurt içinde gram altın 6.000 TL sınırının altına indi.",
-        "BIST 100 endeksindeki %0,82'lik düşüş ve döviz kurlarındaki seyir, yatırımcıların piyasa hareketliliğini yakından takip etmesine neden oluyor."
+        "BIST 100 endeksindeki %0,82'lik düşüş ve döviz kurlarındaki hareketlilik, değerli metallerdeki fiyat değişimlerinin piyasa genelindeki yansımaları olarak izleniyor."
       ],
       "ai_synthesized": true
     },
@@ -75,8 +52,8 @@
       ],
       "published_at": "2026-12-22T12:03:08+00:00",
       "bullets": [
-        "Avrupa Merkez Bankası yetkilileri, enflasyon risklerinin devam etmesi nedeniyle gelecekte yeni faiz artışlarının gündeme gelebileceğini belirtti.",
-        "Bu durum, piyasalarda para politikasının beklenenden daha uzun süre sıkı kalabileceği yönündeki fiyatlamaları etkileyebilir."
+        "Avrupa Merkez Bankası yetkilileri, enflasyon risklerinin sürdüğünü belirterek faiz artış döngüsünün henüz tamamlanmamış olabileceğine dair sinyaller verdi.",
+        "Söz konusu açıklamalar, piyasalarda para politikasına ilişkin beklentilerin yeniden şekillenmesine ve Euro varlıklarında oynaklığın artmasına neden olabilir."
       ],
       "ai_synthesized": true
     },
@@ -98,14 +75,14 @@
       ],
       "published_at": "2026-12-22T11:13:52+00:00",
       "bullets": [
-        "Devam eden fon soruşturması kapsamında tutuklu bulunan yöneticiler tarafından Pasifik Holding ve bazı isimler hedef alınarak ciddi suçlamalarda bulunuldu.",
-        "Hukuki süreçlerin ilerleyişi ve şirketlerin isimlerinin anılması, ilgili sektörlerdeki kurumsal algı ve piyasa hareketliliği açısından yakından takip ediliyor."
+        "Fon soruşturması kapsamında tutuklu bulunan Muhammed Yarız, Pasifik Holding ve bazı isimler hakkında ciddi iddialarda bulundu.",
+        "Söz konusu iddiaların ilgili şirketlerin piyasa algısı ve kurumsal süreçleri üzerinde belirsizlik yaratabileceği değerlendiriliyor."
       ],
       "ai_synthesized": true
     },
     {
       "id": "cluster-757dbd0915cf",
-      "headline": "Reel Kesim ve Finansal Hizmetler Güven Endekslerinde Düşüş",
+      "headline": "Aralık Ayı Güven Endekslerinde Gerileme",
       "category": "Makro & TCMB",
       "is_breaking": false,
       "source_count": 2,
@@ -121,38 +98,76 @@
       ],
       "published_at": "2026-12-22T08:34:25+00:00",
       "bullets": [
-        "TCMB verilerine göre Aralık ayında hem Finansal Hizmetler Güven Endeksi hem de Reel Kesim Güven Endeksi bir önceki aya kıyasla gerileme kaydetti.",
-        "Söz konusu veriler, iş dünyasının ekonomik beklentilerindeki temkinli duruşun sürdüğüne işaret ederek piyasalarda genel ekonomik aktiviteye dair izleme sürecini ön plana çıkarabilir."
+        "Türkiye Cumhuriyet Merkez Bankası verilerine göre, Aralık ayında Finansal Hizmetler Güven Endeksi ile Reel Kesim Güven Endeksi düşüş kaydetti.",
+        "İlgili veriler ekonomik aktivitedeki mevcut eğilimlerin izlenmesi açısından takip edilmekte olup, makro ekonomik değerlendirmelerde veri bazlı olarak dikkate alınmaktadır."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-74043925c1f5",
+      "headline": "Borsa İstanbul'da Güncel Görünüm ve Uzun Vadeli Beklentiler",
+      "category": "Borsa & KAP",
+      "is_breaking": false,
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "KARAR",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWVseW5NUkpMNS1uOXREYWlNRDY5aDE5SlpZYmRKWTFja2Q1SzRKQW54OXZHc3dwdkc1Rlg4aC00LWxySURDN2VxR3lYdGxDNnBmVWpsSV9EWTl6T3Z0aHQxY0kxZjlnRVlnd0NEX0JNZUx5VmM4akFhMjhZeDRjQ0xCdnRTQ0dPMlNtbHpONXdoY0V6UEQtdWFkSW9PUXJRTlhOcElIY0FYb0lRUEtqUmlUOGt2STg?oc=5"
+        },
+        {
+          "name": "Paratic Haber",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOEpaTW1LUjBuZndfYlZLTFRjMDQ3NUFkZkExRm8wZ2R6OVBtNHZLZW5aejhod3g3cG1SY3Rzd2ZCbDd6VGllT0xocVhMZ3B6LUdPaGRXN25nc3lMd3JNN0RaaE9tS0NRRjFfZG8tMFNrYzJBY1phbTFWSkVnY2YzWVQ5UlVteG5vSzVQRHZHVGt1eW51TXFUdDF3?oc=5"
+        }
+      ],
+      "published_at": "2026-12-22T08:29:00+00:00",
+      "bullets": [
+        "Borsa İstanbul BIST 100 endeksi güne 11.081,45 puan seviyesinden düşüşle başlangıç yaptı.",
+        "Analistler, 2027 yılına yönelik projeksiyonlarda endeksin mevcut seviyelerine kıyasla yükseliş potansiyeli taşıyabileceğine dair beklentilerini paylaşıyor."
       ],
       "ai_synthesized": true
     }
   ],
   "articles": [
     {
-      "id": "da765c3f8587",
-      "title": "Borsa İstanbul’da gün sonu: Tavan ve tabanda bekleyen lotlar",
-      "source": "Borsa Gundem",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSi1QVTRBM3Q1OEpqZmg4RFkzOUNCSnVxUXlYbU1rb0ZyS3NLdDNSOS0xOGdVTlFPZ0dWNU1nLXJ3c1VfTk5MZmZCOEE0VnBicndGWm5McF8xWHc2M2Y1RmxOdDR1Zi0zM0tndmt1VXZNeFBFbWhtWTdXblEtRTlwSmFrNzhnU1ZyU0hrOWNaUnBJOGVrT1E?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-22T16:29:00+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Borsa İstanbul'da gün sonu itibarıyla tavan ve taban fiyat seviyelerinde bekleyen lot miktarları kaydedildi. İşlem gören hisselerin emir defterlerindeki güncel bekleyen emir verileri paylaşıldı."
-    },
-    {
-      "id": "944fe4cb82d3",
-      "title": "Borsa İstanbul 2027 Tatil Takvimi Ve İşlem Esasları Açıklandı",
+      "id": "5996a26323a1",
+      "title": "Astor Enerji (ASTOR) Endeks Başvurusu Borsa İstanbul Tarafından Reddedildi",
       "source": "Finans Hattı",
       "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQVTQzcTIxWUdKVTJrZjRnRTNkVU9xZFJuR2N1ZGRNcmxvTDRrYXNObjlOejhXWjFsN0Z6MkVCQUk4NDRaaUtTZGU0bFlKUVNXOWk0T0Y0VkNoZF8xVmlJSWhDSnEyZTBRWmJGWFpFWWxtNkRuQ3pJdmNmb01oWGs?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUThFTFRpbWJYanJwbmFvY1N0d2pKaGlTVlNTYUlXWjEzSUJKdnNfUmRidk5xaktQMWdFb3FReW9nWlI3empfVmRpTTRLbVVPQWlrdFlpc0d3VXhBQ1czM1YzSkJsQWVFa2lBbUhXQkZnWjJlNExTNjBmZ1hMWUpOYmh4X1czT3dsRGpSWTZZWDNmbHRwUGRYUHdDSjZjQQ?oc=5",
       "category": "Borsa & KAP",
-      "published_at": "2026-12-22T15:55:28+00:00",
+      "published_at": "2026-12-22T17:25:22+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [
+        "ASTOR"
+      ],
+      "ai_summary": "Borsa İstanbul, Astor Enerji'nin endeks başvurusu talebini reddetti. Şirket paylarının endekse dahil edilme süreci olumsuz sonuçlandı."
+    },
+    {
+      "id": "cce85da87dbc",
+      "title": "Borsa İstanbul, Nurol Varlık Kiralama'nın dört kira sertifikasını Gözaltı Pazarı'na aldı",
+      "source": "Foreks.com",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWHg2QlVHc0hrTFlOUE1GNFBVM010QTY2VjZ4WVUyVXJBZWFZVEtuRHZHdkQzMF9lTGdyR0tOd1RyZ0J3TXpoNjBDd2F2eGdCTGRYMGxIVTB1T2haSUlkWUtXQ19NMVhxNlZoZHJuYXhCLVNEUndZbV9fTkRNYWU2QUFwZlVESnRid0dlVElkdGhHX0M5RElFU3pZc21IWi10X3ZIVVpjdGJyakU1Ny1sYWpxLWtwd0RQeGNVaDhtUGZQSlJDSnhiZS1ZWUpydmZ2ZDc0YkQ3MTBUUW9qRDB6d2MxNFNTMVRzRzBXQTVodHFUXy10Rm1YTEhiNnE?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-22T16:01:16+00:00",
       "is_breaking": false,
       "impact_level": "medium",
       "related_tickers": [],
-      "ai_summary": "Borsa İstanbul'un 2027 yılına ait resmi tatil takvimi ve işlem esasları kamuoyuna duyuruldu. İlgili takvim, yıl içerisindeki çalışma günlerini ve işlem kurallarını kapsamaktadır."
+      "ai_summary": "Borsa İstanbul, Nurol Varlık Kiralama'ya ait dört adet kira sertifikasını Gözaltı Pazarı'na dahil etti. İlgili menkul kıymetlerin işlem gördüğü pazar değişikliği yapıldı."
+    },
+    {
+      "id": "90a5e56a048b",
+      "title": "Borsa İstanbul'dan Neo Menkul Değerler ve Freedom Bank için üye kodu değişikliği",
+      "source": "Foreks.com",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQzU5NjA3TmhnRFlwdzZ0clV1NElFMEhOVTJCbmtZUHJvbEpUNzU3eWpOUEF1dnhURWtCaURLRkhFNk44MXFTd0RJODVqYUxXT3FlUGNNczVDTUszZ2dzb05yc0x3WHl3bDhOcTBSdGdQeTA4bGxjbmZreEgzLWM2dUI1MmxKN2pTRVNDLWRRYmFuVm9ldDFlNHpZdHBjWmFxYWZuNExfVG9BdnBUUHZuQ2tRSEZQZXR0cGM3eHZhNmpQcmpFMjZTai1wdnFQalZyMFVSMVphV0w3YXRsSDRNMjhvbGRLWDJINEVLN2I3eExxeTQ?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-22T15:38:08+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul, Neo Menkul Değerler ve Freedom Bank'ın üye kodlarında değişikliğe gitti. Kurumların sistem üzerindeki tanımlayıcı kodları güncellendi."
     },
     {
       "id": "179a82011c12",
@@ -322,19 +337,6 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "Türkiye Cumhuriyet Merkez Bankası (TCMB), Aralık ayına ilişkin Finansal Hizmetler Güven Endeksi verilerini açıkladı. Endeks değerinde bir önceki aya göre gerileme yaşandı."
-    },
-    {
-      "id": "e16f6ca502d8",
-      "title": "BIST 100 için 16.300 hedefi: Tacirler Yatırım model portföyünü güncelledi",
-      "source": "Paratic Haber",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzVRTm5CcWg0dXlnTnViZEZZaWhjZzFLU24yem5icnZVb2gyc3JRNGg1enZqMUZNc29OSTRNVDBxZ0JuT2I3VGduajdHdmdFd3RUbkM2NXBGTFJoSTdnc2dROWFLUWlYYTFKUUJGSXRqZWRLX3dDOWFVUDY4a0x4QW1iWTJzSHFELXlBaUY2UG9oUVdqNHhOeA?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-22T08:33:38+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Tacirler Yatırım, model portföyünde değişikliğe gitti. Kurum, BIST 100 endeksi için 16.300 seviyesini beklenti olarak paylaştı."
     },
     {
       "id": "74043925c1f5",
@@ -521,19 +523,6 @@
       "ai_summary": "Tera Yatırım ile ilgili yedi ay önce hazırlanan uyarı raporunun ardından ilgili SPK dairesi başkanının görevden alındığı bildirildi. Söz konusu idari değişiklik kurum içi süreçler kapsamında gerçekleşti."
     },
     {
-      "id": "d4cc1e2aa1fb",
-      "title": "İtalyan sanayicilerden ekonomi uyarısı: Büyüme durma noktasında",
-      "source": "Foreks.com",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcGdzZUxWR2hPVXJFdUtJOVM3ajZwZE9vR3pzT1lIMlNYT29sM0FCNElIbzkwRHA0cWNHelA0Z05oSmRWNEZ3aVZ4R2UtQlJ3MjQ3Mk5La2NhTEtld3FFT1VPUGhXazhhamNaeWxGUnluZTJFSVN4MnVoakZjUlFoR09vQ0psTG9mQ184Yzk4QUhZbGh3N2NTMUFRN1Zhb0d6clltNnlRM0N4MWRxRWgtQXVMUmlUcTE3OUZsUnd5T3BCZUtxVm9WTEtKZE5OQkhJaFZWbDRDa3pMdHM?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-21T12:42:31+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "İtalyan sanayiciler, ülke ekonomisindeki büyümenin durma noktasına geldiğine dair uyarıda bulundu. Sanayi sektöründeki yavaşlama ekonomik göstergelerle dile getirildi."
-    },
-    {
       "id": "c0858328792f",
       "title": "COP31 sonrası Yeşil Ekonomi Konferansı: \"Doğanın tahribatı lisanslandırıldı\"",
       "source": "Bianet",
@@ -558,6 +547,19 @@
       "impact_level": "normal",
       "related_tickers": [],
       "ai_summary": "Bankaların 1 milyon TL tutarındaki mevduat için sunduğu 32 günlük faiz getirisi oranları hesaplandı. Güncel kazanç tabloları banka bazlı olarak listelendi."
+    },
+    {
+      "id": "66249ada9796",
+      "title": "Sakurai: Japonya'da faiz temmuza kadar yüzde 2'ye çıkabilir",
+      "source": "Foreks.com",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPamhvOUdVN0N0WkpOYVREdTZkSFFJQ29QVlJwTTg0WkF0RV95MGdBYThBTTJMQlNzUG80Y0pHMkZKWFA2N1MtRWxRU0R1aWIzMFkyeG10ZndHMW9Ka3daazNTblVpMk5SbjdzUmVaR3RObTlsU2hyMHhFT294N0piYV9INWVSYUNaZlRDckNoUXlrOVVxTGxENG1LR0VSU2tsX0xiczJTODhMN2tjbkt6Q0NmQkpwWmlzaC1USUhDbFlVZmo5MWpvV291R2NJYlc2SHZSbGlB?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-21T09:24:43+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Japonya Merkez Bankası eski üyesi Sakurai, ülkede faiz oranlarının temmuz ayına kadar yüzde 2 seviyesine ulaşabileceğini belirtti. Japonya ekonomisindeki para politikası beklentilerine yönelik projeksiyon paylaşıldı."
     },
     {
       "id": "ee6e5f235a72",
