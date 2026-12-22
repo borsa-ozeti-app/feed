@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T06:05:46.469250+00:00",
-  "istanbul_time": "22.12.2026 09:05",
+  "generated_at": "2026-12-22T07:33:27.220032+00:00",
+  "istanbul_time": "22.12.2026 10:33",
   "date": "22.12.2026",
-  "market_status": "pre_market",
+  "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 271,
-    "decliners": 322,
-    "unchanged": 31,
+    "advancers": 141,
+    "decliners": 421,
+    "unchanged": 62,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11098.0,
-      "previous_close": 11009.96,
-      "change_percent": 0.8,
-      "as_of": "2026-12-22T06:05:40.085974+00:00"
+      "price": 11045.92,
+      "previous_close": 11098.0,
+      "change_percent": -0.47,
+      "as_of": "2026-12-22T07:33:22.387538+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14054.83,
-      "previous_close": 13918.55,
-      "change_percent": 0.98,
-      "as_of": "2026-12-22T06:05:40.085974+00:00"
+      "price": 13978.35,
+      "previous_close": 14054.83,
+      "change_percent": -0.54,
+      "as_of": "2026-12-22T07:33:22.387538+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4599,
+      "price": 51.4662,
       "previous_close": 51.4497,
-      "change_percent": 0.02,
-      "as_of": "2026-12-22T06:05:40.085974+00:00"
+      "change_percent": 0.03,
+      "as_of": "2026-12-22T07:33:22.387538+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0274,
+      "price": 55.0247,
       "previous_close": 55.081,
       "change_percent": -0.1,
-      "as_of": "2026-12-22T06:05:40.085974+00:00"
+      "as_of": "2026-12-22T07:33:22.387538+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3618.9,
+      "price": 3617.3,
       "previous_close": 3635.9,
-      "change_percent": -0.47,
-      "as_of": "2026-12-22T06:05:40.085974+00:00"
+      "change_percent": -0.51,
+      "as_of": "2026-12-22T07:33:22.387538+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5987.38,
+      "price": 5985.46,
       "previous_close": 6014.31,
-      "change_percent": -0.45,
-      "as_of": "2026-12-22T06:05:40.085974+00:00"
+      "change_percent": -0.48,
+      "as_of": "2026-12-22T07:33:22.387538+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "22.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "Borsa İstanbul günü alıcılı bir seyirle tamamlarken, toplam 624 hisse içerisinde 271'i değer kazandı.",
-    "notification_body": "BIST 100 günü yükselişle kapatırken, piyasalarda dört hisse için alınan tedbir kararları ve şirketlerin bedelsiz sermaye artırımları öne çıktı.",
+    "title": "🌙 Gün Sonu: Borsa'da Satış Ağırlıklı Seyir",
+    "headline": "Borsa İstanbul'da bugün 141 hisse değer kazanırken, 421 hisse günü düşüşle tamamladı.",
+    "notification_body": "BIST 100 günü 11.045,92 puandan kapatırken, piyasalar yarın açıklanacak kritik veriler ve şirketlerin borçlanma başvurularına odaklandı.",
     "bullets": [
-      "Günü 271 hisse yükselişle, 322 hisse düşüşle ve 31 hisse yatay seyirle tamamladı; SVGYO ve SANEL tavan fiyatla günü zirvede kapattı.",
-      "Borsa İstanbul'da dört hisse için alınan tedbir kararları ve şirketlerin 7,4 milyar dolarlık ihraç ile %270 bedelsiz sermaye artırım haberleri yatırımcıların odağındaydı.",
-      "Yarın piyasalar, TCMB rezervlerindeki değişim beklentilerini ve İngiltere'den gelecek ekonomik veriler ile ABD tüketici güven endeksini yakından izleyecek.",
-      "2027 yılına yönelik enflasyon tahminleri ve küresel piyasalardaki faiz-büyüme dengesine dair analizler, yarınki seansın ana gündem maddeleri olmaya devam edecek."
+      "BVSAN, TDGYO ve ANGEN günü %10 civarı yükselişle tamamlarken, GUNDG ve KARTN en çok değer kaybeden hisseler arasında yer aldı.",
+      "Yarın piyasalar, TCMB'nin Aralık ayı enflasyon beklenti anket sonuçları ve ABD'den gelecek enflasyon verileriyle yön bulacak.",
+      "Borsa İstanbul'da dört şirketin toplam 7,4 milyar dolarlık ihraç ve bedelsiz sermaye artırımı başvuruları yarının önemli gündem maddeleri arasında.",
+      "Aygaz'ın açıkladığı 4,65 TL'lik temettü kararı ve TBMM'de kabul edilen 2027 bütçesi sonrası ekonomi yönetiminin enflasyon mesajları yakından takip edilecek."
     ],
     "ai_generated": true
   }
