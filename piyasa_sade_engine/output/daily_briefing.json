@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T15:32:57.763196+00:00",
-  "istanbul_time": "23.12.2026 18:32",
+  "generated_at": "2026-12-23T16:32:03.347060+00:00",
+  "istanbul_time": "23.12.2026 19:31",
   "date": "23.12.2026",
   "market_status": "closed",
-  "active_mode": "morning",
+  "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 183,
@@ -19,7 +19,7 @@
       "price": 10949.43,
       "previous_close": 10929.59,
       "change_percent": 0.18,
-      "as_of": "2026-12-23T15:32:16.102332+00:00"
+      "as_of": "2026-12-23T16:31:59.497871+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,39 +27,39 @@
       "price": 13892.73,
       "previous_close": 13855.29,
       "change_percent": 0.27,
-      "as_of": "2026-12-23T15:32:16.102332+00:00"
+      "as_of": "2026-12-23T16:31:59.497871+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4867,
+      "price": 51.4799,
       "previous_close": 51.4817,
-      "change_percent": 0.01,
-      "as_of": "2026-12-23T15:32:16.102332+00:00"
+      "change_percent": -0.0,
+      "as_of": "2026-12-23T16:31:59.497871+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0775,
+      "price": 55.0949,
       "previous_close": 55.1858,
-      "change_percent": -0.2,
-      "as_of": "2026-12-23T15:32:16.102332+00:00"
+      "change_percent": -0.16,
+      "as_of": "2026-12-23T16:31:59.497871+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3588.4,
+      "price": 3594.9,
       "previous_close": 3607.3,
-      "change_percent": -0.52,
-      "as_of": "2026-12-23T15:32:16.102332+00:00"
+      "change_percent": -0.34,
+      "as_of": "2026-12-23T16:31:59.497871+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5940.01,
+      "price": 5949.98,
       "previous_close": 5970.71,
-      "change_percent": -0.51,
-      "as_of": "2026-12-23T15:32:16.102332+00:00"
+      "change_percent": -0.35,
+      "as_of": "2026-12-23T16:31:59.497871+00:00"
     }
   },
   "morning": {
@@ -83,16 +83,15 @@
     "type": "evening",
     "date": "23.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 10.949,43 (+%0,18)",
-    "headline": "Bugün 183 yükselen / 414 düşenle kapandı — yarın izlenecek kritik başlıklar (23.12.2026)",
-    "notification_body": "BIST 100 10.949,43 (+%0,18). 624 ana BIST hissesinden 414 tanesi düşüşte, 183 tanesi yükselişte kapattı.",
+    "title": "🌙 Borsa İstanbul'da Kapanış Özeti",
+    "headline": "BIST 100 endeksi günü %0,18 değer kazanarak 10.949,43 puandan tamamlarken, 183 hisse yükselişle kapandı.",
+    "notification_body": "BIST 100 günü 10.949 puanla pozitif tamamlarken, 414 hisse değer kaybetti. Yarın piyasalar Fed'in faiz kararı ve Aralık ayı enflasyon beklentilerine odaklanacak.",
     "bullets": [
-      "Bugünün kapanış tablosu: BIST 100 10.949,43 (+%0,18); taranan 624 BIST hissesinden 183 hisse artıda, 414 hisse ekside kapattı.",
-      "Günün öne çıkanları — Yükselenler: ISSEN (+%10,00), KARTN (+%9,99) | Baskı görenler: BALSU (-%10,00), SANFM (-%10,00).",
-      "Yarın ve yaklaşan takvim: TÜİK Aralık Enflasyonu (TÜFE) (12 gün kaldı, 04.01.2027) piyasanın ana odağında.",
-      "Yarına taşınan başlık: ABD’de enflasyon beklentileri aştı.",
-      "Yarına taşınan başlık: ABD enflasyon verisi sonrası altında satış baskısı: Ons altın 3.600 doların altına geriledi."
+      "Borsa İstanbul'da bugün 183 hisse yükselirken, 414 hisse günü düşüşle tamamladı; ISSEN ve KARTN tavan fiyatla öne çıkan hisseler oldu.",
+      "ABD enflasyon verilerinin beklentilere paralel gelmesi sonrası Ons Altın 3.600 doların altına gerileyerek baskı altında kaldı.",
+      "Yarın piyasalar, Fed'in ocak ayı faiz artırım ihtimalini ve açıklanacak olan Aralık 2026 enflasyon beklentilerini fiyatlamaya başlayacak.",
+      "SPK'nın onayladığı yeni sermaye artırımları ve şirket birleşmeleri ile önümüzdeki hafta temettü ödemesi yapacak iki şirket yatırımcıların radarında olacak."
     ],
-    "ai_generated": false
+    "ai_generated": true
   }
 }

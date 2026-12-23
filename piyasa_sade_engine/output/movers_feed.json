@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T15:32:19.403020+00:00",
+  "generated_at": "2026-12-23T16:31:59.501170+00:00",
   "market_status": "closed",
-  "source": "BIST (TradingView + Yahoo Doğrulamalı)",
+  "source": "BIST (TradingView + Yahoo Doğrulamalı • Önbellek Korundu)",
   "universe": "Tüm BIST (624 hisse)",
   "scanned_count": 624,
   "breadth": {
@@ -18,7 +18,7 @@
       "price": 10949.43,
       "previous_close": 10929.59,
       "change_percent": 0.18,
-      "as_of": "2026-12-23T15:32:16.102332+00:00"
+      "as_of": "2026-12-23T16:31:59.497871+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -26,39 +26,39 @@
       "price": 13892.73,
       "previous_close": 13855.29,
       "change_percent": 0.27,
-      "as_of": "2026-12-23T15:32:16.102332+00:00"
+      "as_of": "2026-12-23T16:31:59.497871+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4867,
+      "price": 51.4799,
       "previous_close": 51.4817,
-      "change_percent": 0.01,
-      "as_of": "2026-12-23T15:32:16.102332+00:00"
+      "change_percent": -0.0,
+      "as_of": "2026-12-23T16:31:59.497871+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0775,
+      "price": 55.0949,
       "previous_close": 55.1858,
-      "change_percent": -0.2,
-      "as_of": "2026-12-23T15:32:16.102332+00:00"
+      "change_percent": -0.16,
+      "as_of": "2026-12-23T16:31:59.497871+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3588.4,
+      "price": 3594.9,
       "previous_close": 3607.3,
-      "change_percent": -0.52,
-      "as_of": "2026-12-23T15:32:16.102332+00:00"
+      "change_percent": -0.34,
+      "as_of": "2026-12-23T16:31:59.497871+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5940.01,
+      "price": 5949.98,
       "previous_close": 5970.71,
-      "change_percent": -0.51,
-      "as_of": "2026-12-23T15:32:16.102332+00:00"
+      "change_percent": -0.35,
+      "as_of": "2026-12-23T16:31:59.497871+00:00"
     }
   },
   "periods": {
@@ -79,7 +79,7 @@
           "change_percent": 10.0,
           "volume": 1054135.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "KARTN",
@@ -89,7 +89,7 @@
           "change_percent": 9.99,
           "volume": 8114441.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "ATSYH",
@@ -99,7 +99,7 @@
           "change_percent": 9.98,
           "volume": 11373.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "ANGEN",
@@ -109,7 +109,7 @@
           "change_percent": 9.97,
           "volume": 25860215.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "CUSAN",
@@ -119,7 +119,7 @@
           "change_percent": 9.96,
           "volume": 2268683.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "RAYSG",
@@ -129,7 +129,7 @@
           "change_percent": 9.95,
           "volume": 191979.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "POLHO",
@@ -139,7 +139,7 @@
           "change_percent": 9.94,
           "volume": 10164222.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "OTTO",
@@ -149,7 +149,7 @@
           "change_percent": 9.94,
           "volume": 326384.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "ADEL",
@@ -159,7 +159,7 @@
           "change_percent": 9.93,
           "volume": 2672675.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "DGNMO",
@@ -169,7 +169,7 @@
           "change_percent": 9.89,
           "volume": 2647850.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "RTALB",
@@ -179,7 +179,7 @@
           "change_percent": 9.76,
           "volume": 157164869.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "SVGYO",
@@ -189,7 +189,7 @@
           "change_percent": 9.66,
           "volume": 30402392.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "ISCTR",
@@ -199,7 +199,7 @@
           "change_percent": 8.73,
           "volume": 973831728.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "GOKNR",
@@ -209,7 +209,7 @@
           "change_percent": 8.29,
           "volume": 6505821.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "AAGYO",
@@ -219,7 +219,7 @@
           "change_percent": 7.45,
           "volume": 12960119.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         }
       ],
       "losers": [
@@ -231,7 +231,7 @@
           "change_percent": -10.0,
           "volume": 40703889.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "SANFM",
@@ -241,7 +241,7 @@
           "change_percent": -10.0,
           "volume": 8088186.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "PSDTC",
@@ -251,7 +251,7 @@
           "change_percent": -9.99,
           "volume": 323745.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "GUNDG",
@@ -261,7 +261,7 @@
           "change_percent": -9.99,
           "volume": 53951.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "NETGL",
@@ -271,7 +271,7 @@
           "change_percent": -9.98,
           "volume": 49166377.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "HRKET",
@@ -281,7 +281,7 @@
           "change_percent": -9.97,
           "volume": 18908266.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "IZFAS",
@@ -291,7 +291,7 @@
           "change_percent": -9.93,
           "volume": 10098640.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "EMKEL",
@@ -301,7 +301,7 @@
           "change_percent": -9.89,
           "volume": 6117839.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "CRDFA",
@@ -311,7 +311,7 @@
           "change_percent": -9.84,
           "volume": 3485851.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "HURGZ",
@@ -321,7 +321,7 @@
           "change_percent": -9.79,
           "volume": 20619104.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "REEDR",
@@ -331,7 +331,7 @@
           "change_percent": -9.79,
           "volume": 46558885.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "SANEL",
@@ -341,7 +341,7 @@
           "change_percent": -9.59,
           "volume": 298518.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "YAYLA",
@@ -351,7 +351,7 @@
           "change_percent": -9.58,
           "volume": 2125469.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "PASEU",
@@ -361,7 +361,7 @@
           "change_percent": -9.47,
           "volume": 16699936.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         },
         {
           "symbol": "ODINE",
@@ -371,7 +371,7 @@
           "change_percent": -9.47,
           "volume": 21193468.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.392414+00:00"
+          "updated_at": "2026-12-23T16:31:59.499127+00:00"
         }
       ]
     },
@@ -945,9 +945,9 @@
       "days": 30,
       "start_date": "20.11.2026",
       "end_date": "23.12.2026",
-      "scanned_count": 620,
+      "scanned_count": 623,
       "advancers": 83,
-      "decliners": 536,
+      "decliners": 539,
       "unchanged": 1,
       "gainers": [
         {
@@ -958,7 +958,7 @@
           "change_percent": 88.61,
           "volume": 3537927.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "POLHO",
@@ -968,7 +968,7 @@
           "change_percent": 71.64,
           "volume": 10164222.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "RTALB",
@@ -978,7 +978,7 @@
           "change_percent": 68.45,
           "volume": 157164869.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "NETGL",
@@ -988,7 +988,7 @@
           "change_percent": 59.5,
           "volume": 49166377.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "ANGEN",
@@ -998,7 +998,7 @@
           "change_percent": 49.74,
           "volume": 25860215.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "EFOR",
@@ -1008,7 +1008,7 @@
           "change_percent": 40.73,
           "volume": 21825086.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "MHRGY",
@@ -1018,7 +1018,7 @@
           "change_percent": 39.2,
           "volume": 15440346.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "KTLEV",
@@ -1028,7 +1028,7 @@
           "change_percent": 38.34,
           "volume": 697756450.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "KNFRT",
@@ -1038,7 +1038,7 @@
           "change_percent": 38.19,
           "volume": 1243188.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "RUZYE",
@@ -1048,7 +1048,7 @@
           "change_percent": 34.03,
           "volume": 9845200.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "MERKO",
@@ -1058,7 +1058,7 @@
           "change_percent": 30.68,
           "volume": 67120754.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "INTEK",
@@ -1068,7 +1068,7 @@
           "change_percent": 30.15,
           "volume": 2865.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "ARTMS",
@@ -1078,7 +1078,7 @@
           "change_percent": 30.02,
           "volume": 600447.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "KRONT",
@@ -1088,7 +1088,7 @@
           "change_percent": 23.6,
           "volume": 2840720.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "ALCAR",
@@ -1098,7 +1098,7 @@
           "change_percent": 22.57,
           "volume": 17661.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         }
       ],
       "losers": [
@@ -1110,7 +1110,7 @@
           "change_percent": -70.64,
           "volume": 53231798.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "TUCLK",
@@ -1120,7 +1120,7 @@
           "change_percent": -63.5,
           "volume": 1111646.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "ARMGD",
@@ -1130,7 +1130,7 @@
           "change_percent": -62.04,
           "volume": 1107890.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "UFUK",
@@ -1140,7 +1140,7 @@
           "change_percent": -59.21,
           "volume": 1443385.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "PRZMA",
@@ -1150,7 +1150,7 @@
           "change_percent": -58.92,
           "volume": 701368.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "MAGEN",
@@ -1160,7 +1160,7 @@
           "change_percent": -58.88,
           "volume": 78615204.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "SEKUR",
@@ -1170,7 +1170,7 @@
           "change_percent": -55.19,
           "volume": 185895.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "IEYHO",
@@ -1180,7 +1180,7 @@
           "change_percent": -54.52,
           "volume": 44494551.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "LYDHO",
@@ -1190,7 +1190,7 @@
           "change_percent": -51.22,
           "volume": 9088607.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "RALYH",
@@ -1200,7 +1200,7 @@
           "change_percent": -48.45,
           "volume": 3336286.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "ODINE",
@@ -1210,7 +1210,7 @@
           "change_percent": -48.27,
           "volume": 21193468.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "SOHOE",
@@ -1220,7 +1220,7 @@
           "change_percent": -48.09,
           "volume": 11505159.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "LIDER",
@@ -1230,7 +1230,7 @@
           "change_percent": -47.55,
           "volume": 11971923.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "SKYMD",
@@ -1240,7 +1240,7 @@
           "change_percent": -44.52,
           "volume": 3975654.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         },
         {
           "symbol": "KARCL",
@@ -1250,7 +1250,7 @@
           "change_percent": -43.71,
           "volume": 12262216.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T15:32:19.400343+00:00"
+          "updated_at": "2026-12-23T16:31:59.500188+00:00"
         }
       ]
     }
