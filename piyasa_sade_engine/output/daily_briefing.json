@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T13:45:49.400887+00:00",
-  "istanbul_time": "23.12.2026 16:45",
+  "generated_at": "2026-12-23T14:37:04.997601+00:00",
+  "istanbul_time": "23.12.2026 17:36",
   "date": "23.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 256,
-    "decliners": 323,
-    "unchanged": 45,
+    "advancers": 186,
+    "decliners": 402,
+    "unchanged": 36,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11005.97,
+      "price": 10959.61,
       "previous_close": 10929.59,
-      "change_percent": 0.7,
-      "as_of": "2026-12-23T13:45:37.380396+00:00"
+      "change_percent": 0.27,
+      "as_of": "2026-12-23T14:36:53.599706+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13962.04,
+      "price": 13902.08,
       "previous_close": 13855.29,
-      "change_percent": 0.77,
-      "as_of": "2026-12-23T13:45:37.380396+00:00"
+      "change_percent": 0.34,
+      "as_of": "2026-12-23T14:36:53.599706+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4871,
+      "price": 51.4863,
       "previous_close": 51.4817,
       "change_percent": 0.01,
-      "as_of": "2026-12-23T13:45:37.380396+00:00"
+      "as_of": "2026-12-23T14:36:53.599706+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1233,
+      "price": 55.0959,
       "previous_close": 55.1858,
-      "change_percent": -0.11,
-      "as_of": "2026-12-23T13:45:37.380396+00:00"
+      "change_percent": -0.16,
+      "as_of": "2026-12-23T14:36:53.599706+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3612.1,
+      "price": 3594.1,
       "previous_close": 3607.3,
-      "change_percent": 0.13,
-      "as_of": "2026-12-23T13:45:37.380396+00:00"
+      "change_percent": -0.37,
+      "as_of": "2026-12-23T14:36:53.599706+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5979.29,
+      "price": 5949.4,
       "previous_close": 5970.71,
-      "change_percent": 0.14,
-      "as_of": "2026-12-23T13:45:37.380396+00:00"
+      "change_percent": -0.36,
+      "as_of": "2026-12-23T14:36:53.599706+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "23.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Günü 11.000 Üzerinde Tamamladık",
-    "headline": "BIST 100 endeksi günü %0,70 değer kazanarak 11.005,97 puan seviyesinden tamamladı.",
-    "notification_body": "Borsada bugün 256 hisse değer kazanırken 323 hisse düşüş kaydetti. İSSEN ve ATSYH günü tavan serisiyle kapatan hisseler arasında öne çıktı.",
+    "title": "🌙 Borsa Kapanış Özeti: 11 Bin Sınırı ve Veri Takvimi",
+    "headline": "BIST 100 endeksi günü %0,27 değer kazanarak 10.959,61 puandan tamamlarken, 186 hisse yükselişle kapandı.",
+    "notification_body": "Borsa İstanbul'da bugün 402 hisse değer kaybederken, ISSEN ve KARTN gibi hisseler tavan fiyatla öne çıktı. Yarın gözler yeni ekonomi takviminde olacak.",
     "bullets": [
-      "BIST 100 endeksi 11.005,97 puana yükselirken, BIST 30 endeksi %0,77 artışla 13.962,04 puandan kapandı.",
-      "Günün en çok yükselenleri arasında %10,0 artışla İSSEN ve %9,98 ile ATSYH yer alırken, RALYH %10,0 düşüşle negatif ayrıştı.",
-      "Astor Enerji'nin Yıldız Pazar başvurusunun Borsa İstanbul tarafından reddedilmesi, yarınki seansın en çok konuşulan başlıklarından biri olacak.",
-      "Yarın piyasalar, açıklanan ABD enflasyon verilerinin küresel piyasalara yansımasını ve 2027 yılına yönelik 17 bin puan hedefi tartışmalarını takip edecek."
+      "Günü 10.959,61 puandan kapatan endekste, 11.000 puan seviyesinin üzerinde kalıcılık sağlanamadı.",
+      "SPK'nın bugün onayladığı yeni sermaye artırımları ve fon tasfiye kararları, yarın şirket bazlı hareketliliği etkileyebilir.",
+      "Yarın piyasalar, 2026 yılının son enflasyon beklentilerine ve yaklaşan temettü ödemelerine dair haber akışını fiyatlamaya devam edecek.",
+      "Avrupa'da enerji ve gıda enflasyonunun hanehalkı bütçeleri üzerindeki etkisi, küresel piyasa risk iştahı açısından takip edilecek."
     ],
     "ai_generated": true
   }
