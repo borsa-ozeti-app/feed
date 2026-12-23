@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T09:35:28.259525+00:00",
-  "istanbul_time": "23.12.2026 12:35",
+  "generated_at": "2026-12-23T10:33:13.818363+00:00",
+  "istanbul_time": "23.12.2026 13:33",
   "date": "23.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 219,
-    "decliners": 350,
-    "unchanged": 55,
+    "advancers": 210,
+    "decliners": 366,
+    "unchanged": 48,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10997.82,
+      "price": 11005.33,
       "previous_close": 10929.59,
-      "change_percent": 0.62,
-      "as_of": "2026-12-23T09:35:23.259714+00:00"
+      "change_percent": 0.69,
+      "as_of": "2026-12-23T10:33:04.541425+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13942.43,
+      "price": 13958.71,
       "previous_close": 13855.29,
-      "change_percent": 0.63,
-      "as_of": "2026-12-23T09:35:23.259714+00:00"
+      "change_percent": 0.75,
+      "as_of": "2026-12-23T10:33:04.541425+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4875,
+      "price": 51.4852,
       "previous_close": 51.4817,
       "change_percent": 0.01,
-      "as_of": "2026-12-23T09:35:23.259714+00:00"
+      "as_of": "2026-12-23T10:33:04.541425+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1906,
+      "price": 55.1936,
       "previous_close": 55.1858,
       "change_percent": 0.01,
-      "as_of": "2026-12-23T09:35:23.259714+00:00"
+      "as_of": "2026-12-23T10:33:04.541425+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3618.2,
+      "price": 3621.2,
       "previous_close": 3607.3,
-      "change_percent": 0.3,
-      "as_of": "2026-12-23T09:35:23.259714+00:00"
+      "change_percent": 0.39,
+      "as_of": "2026-12-23T10:33:04.541425+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5989.43,
+      "price": 5994.13,
       "previous_close": 5970.71,
-      "change_percent": 0.31,
-      "as_of": "2026-12-23T09:35:23.259714+00:00"
+      "change_percent": 0.39,
+      "as_of": "2026-12-23T10:33:04.541425+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "23.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Gün Sonu Görünümü",
-    "headline": "BIST 100 endeksi günü 10.997,82 puandan tamamlarken, piyasa genelinde 219 hisse değer kazandı, 350 hisse ise düşüş kaydetti.",
-    "notification_body": "Borsa İstanbul'da bugün 219 hisse yükselirken, 350 hisse günü negatif kapattı. İŞBİR Sentetik ve Kartonsan öne çıkan yükselenler arasında yer aldı.",
+    "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
+    "headline": "Borsa İstanbul'da bugün 210 hisse değer kazanırken 366 hisse günü düşüşle tamamladı.",
+    "notification_body": "BIST 100 endeksi günü 11.005,33 puandan tamamlarken, Astor Enerji ve MİA Teknoloji'nin Borsa İstanbul başvurularına dair kararlar piyasada öne çıktı.",
     "bullets": [
-      "Günün en çok yükselen hisseleri arasında %10,0 artışla İŞBİR Sentetik (ISSEN) ve %9,99 ile Kartonsan (KARTN) dikkat çekti.",
-      "GÜNDG, DSTKF ve OZATD hisseleri günün en çok değer kaybedenleri arasında yer aldı.",
-      "Borsa İstanbul'un Astor Enerji ve MİA Teknoloji'nin pazar başvurularını reddetmesi, KAP gündeminin öne çıkan başlıkları oldu.",
-      "Yarın piyasalar, ABD'den gelecek büyüme verileri ve şirketlerin temettü düzeltmeleri ile yeni KAP duyurularını takip edecek."
+      "Günü 210 yükselen ve 366 düşen hisse ile kapatan piyasada, İŞBİR Sentetik ve Ray Sigorta en çok değer kazananlar arasında yer aldı.",
+      "Astor Enerji ve MİA Teknoloji'nin Borsa İstanbul'a yönelik başvurularının reddedilmesi, günün en çok konuşulan kurumsal gelişmeleri oldu.",
+      "TCMB'nin açıkladığı sektörel enflasyon beklentileri ve hanehalkı enflasyon algısı, yarınki piyasa fiyatlamalarında etkili olacak.",
+      "Yarın yatırımcılar, SPK'nın onayladığı yeni bedelli sermaye artırımları ve temettü düzeltmesi yapılacak hisselerle ilgili gelişmeleri izleyecek."
     ],
     "ai_generated": true
   }
