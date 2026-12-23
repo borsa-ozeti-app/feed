@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T07:33:12.274466+00:00",
-  "istanbul_time": "23.12.2026 10:33",
+  "generated_at": "2026-12-23T08:38:56.097721+00:00",
+  "istanbul_time": "23.12.2026 11:38",
   "date": "23.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 235,
-    "decliners": 323,
-    "unchanged": 66,
+    "advancers": 195,
+    "decliners": 369,
+    "unchanged": 60,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10971.05,
+      "price": 10982.65,
       "previous_close": 10929.59,
-      "change_percent": 0.38,
-      "as_of": "2026-12-23T07:33:06.675036+00:00"
+      "change_percent": 0.49,
+      "as_of": "2026-12-23T08:38:50.559562+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13905.51,
+      "price": 13923.58,
       "previous_close": 13855.29,
-      "change_percent": 0.36,
-      "as_of": "2026-12-23T07:33:06.675036+00:00"
+      "change_percent": 0.49,
+      "as_of": "2026-12-23T08:38:50.559562+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.49,
+      "price": 51.4889,
       "previous_close": 51.4817,
-      "change_percent": 0.02,
-      "as_of": "2026-12-23T07:33:06.675036+00:00"
+      "change_percent": 0.01,
+      "as_of": "2026-12-23T08:38:50.559562+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1637,
+      "price": 55.1301,
       "previous_close": 55.1858,
-      "change_percent": -0.04,
-      "as_of": "2026-12-23T07:33:06.675036+00:00"
+      "change_percent": -0.1,
+      "as_of": "2026-12-23T08:38:50.559562+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3614.6,
+      "price": 3618.9,
       "previous_close": 3607.3,
-      "change_percent": 0.2,
-      "as_of": "2026-12-23T07:33:06.675036+00:00"
+      "change_percent": 0.32,
+      "as_of": "2026-12-23T08:38:50.559562+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5983.76,
+      "price": 5990.75,
       "previous_close": 5970.71,
-      "change_percent": 0.22,
-      "as_of": "2026-12-23T07:33:06.675036+00:00"
+      "change_percent": 0.34,
+      "as_of": "2026-12-23T08:38:50.559562+00:00"
     }
   },
   "morning": {
@@ -84,13 +84,13 @@
     "date": "23.12.2026",
     "ready_at_tr": "18:25",
     "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "Borsa İstanbul'da bugün 235 hisse değer kazanırken 323 hisse günü düşüşle tamamladı.",
-    "notification_body": "BIST 100 endeksi günü 10.971,05 puandan tamamlarken, ISSEN ve JANTS hisseleri günün en çok yükselenleri arasında yer aldı.",
+    "headline": "BIST 100 endeksi günü 10.982,65 puan seviyesinde tamamlarken, piyasa genelinde 195 hisse değer kazandı, 369 hisse ise değer kaybetti.",
+    "notification_body": "Günü 195 yükselen ve 369 düşen hisse ile kapatan Borsa İstanbul'da, ISSEN ve RAYSG öne çıkan hisseler oldu. Yarın gözler ABD enflasyon verilerinde.",
     "bullets": [
-      "Günün en çok yükselen hisseleri arasında %10,0 artışla ISSEN ve %9,94 yükselişle JANTS öne çıkarken, GUNDG ve ASTOR en çok değer kaybedenler oldu.",
-      "Yarın piyasalar, küresel ölçekte açıklanacak ekonomik verilerin yanı sıra yerel tarafta asgari ücret zammının enflasyon üzerindeki etkilerine dair tartışmaları izleyecek.",
-      "Borsa İstanbul'da bugün temettü düzeltmesi yapılan 3 hisse yatırımcıların takibindeydi; yarın için şirket haber akışları ve KAP bildirimleri izlenmeye devam edecek.",
-      "Yatırımcılar, ABD enflasyon verisi öncesinde Asya para birimlerindeki sakin seyri ve altın piyasasındaki yıl sonu fiyat hareketlerini yakından takip ediyor."
+      "ISSEN, RAYSG ve KARTN günün en çok yükselen hisseleri arasında yer alırken; GUNDG ve DSTKF en çok değer kaybedenler oldu.",
+      "Astor Enerji ve MİA Teknoloji'nin Yıldız Pazar başvurularının Borsa İstanbul tarafından reddedilmesi, şirket haberleri gündeminde öne çıktı.",
+      "Yarın küresel piyasalarda ABD'nin açıklayacağı kritik enflasyon ve büyüme verileri, yatırımcıların radarında olacak.",
+      "Piyasa katılımcıları, vatandaş ile piyasa arasındaki 19 puanlık enflasyon beklentisi farkının makroekonomik yansımalarını izlemeye devam edecek."
     ],
     "ai_generated": true
   }
