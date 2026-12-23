@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T10:33:13.818363+00:00",
-  "istanbul_time": "23.12.2026 13:33",
+  "generated_at": "2026-12-23T11:27:20.896967+00:00",
+  "istanbul_time": "23.12.2026 14:27",
   "date": "23.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 210,
-    "decliners": 366,
-    "unchanged": 48,
+    "advancers": 200,
+    "decliners": 377,
+    "unchanged": 47,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11005.33,
+      "price": 10998.76,
       "previous_close": 10929.59,
-      "change_percent": 0.69,
-      "as_of": "2026-12-23T10:33:04.541425+00:00"
+      "change_percent": 0.63,
+      "as_of": "2026-12-23T11:27:12.703504+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13958.71,
+      "price": 13952.04,
       "previous_close": 13855.29,
-      "change_percent": 0.75,
-      "as_of": "2026-12-23T10:33:04.541425+00:00"
+      "change_percent": 0.7,
+      "as_of": "2026-12-23T11:27:12.703504+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4852,
+      "price": 51.4894,
       "previous_close": 51.4817,
       "change_percent": 0.01,
-      "as_of": "2026-12-23T10:33:04.541425+00:00"
+      "as_of": "2026-12-23T11:27:12.703504+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1936,
+      "price": 55.1497,
       "previous_close": 55.1858,
-      "change_percent": 0.01,
-      "as_of": "2026-12-23T10:33:04.541425+00:00"
+      "change_percent": -0.07,
+      "as_of": "2026-12-23T11:27:12.703504+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3621.2,
+      "price": 3623.6,
       "previous_close": 3607.3,
-      "change_percent": 0.39,
-      "as_of": "2026-12-23T10:33:04.541425+00:00"
+      "change_percent": 0.45,
+      "as_of": "2026-12-23T11:27:12.703504+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5994.13,
+      "price": 5998.59,
       "previous_close": 5970.71,
-      "change_percent": 0.39,
-      "as_of": "2026-12-23T10:33:04.541425+00:00"
+      "change_percent": 0.47,
+      "as_of": "2026-12-23T11:27:12.703504+00:00"
     }
   },
   "morning": {
@@ -84,13 +84,13 @@
     "date": "23.12.2026",
     "ready_at_tr": "18:25",
     "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "Borsa İstanbul'da bugün 210 hisse değer kazanırken 366 hisse günü düşüşle tamamladı.",
-    "notification_body": "BIST 100 endeksi günü 11.005,33 puandan tamamlarken, Astor Enerji ve MİA Teknoloji'nin Borsa İstanbul başvurularına dair kararlar piyasada öne çıktı.",
+    "headline": "BIST 100 endeksi günü %0,63'lük yükselişle 10.998,76 puandan tamamladı.",
+    "notification_body": "Bugün 200 hisse değer kazanırken 377 hisse günü düşüşle kapattı; piyasada satış baskısı hissedildi.",
     "bullets": [
-      "Günü 210 yükselen ve 366 düşen hisse ile kapatan piyasada, İŞBİR Sentetik ve Ray Sigorta en çok değer kazananlar arasında yer aldı.",
-      "Astor Enerji ve MİA Teknoloji'nin Borsa İstanbul'a yönelik başvurularının reddedilmesi, günün en çok konuşulan kurumsal gelişmeleri oldu.",
-      "TCMB'nin açıkladığı sektörel enflasyon beklentileri ve hanehalkı enflasyon algısı, yarınki piyasa fiyatlamalarında etkili olacak.",
-      "Yarın yatırımcılar, SPK'nın onayladığı yeni bedelli sermaye artırımları ve temettü düzeltmesi yapılacak hisselerle ilgili gelişmeleri izleyecek."
+      "ISSEN, ATSYH ve RAYSG günü en çok yükselen hisseler arasında tamamlarken, RALYH ve GUNDG tarafında sert satışlar görüldü.",
+      "Borsa İstanbul, Astor Enerji ve MİA Teknoloji'nin Yıldız Pazar başvurularını reddederek piyasa disiplini mesajı verdi.",
+      "Yarın piyasalar, ABD'den gelecek büyüme ve PCE verileri ile küresel enflasyon etkilerini fiyatlamaya devam edecek.",
+      "Petrol fiyatlarındaki 90 dolar üzerindeki seyir ve 2027 yılına dair finans sektörü enflasyon tahminleri yarının ana gündem maddeleri olacak."
     ],
     "ai_generated": true
   }
