@@ -1,588 +1,552 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T06:04:53.513306+00:00",
-  "market_status": "pre_market",
-  "source": "BIST (TradingView + Yahoo Doğrulamalı • Önbellek Korundu)",
+  "generated_at": "2026-12-23T07:33:08.650673+00:00",
+  "market_status": "open",
+  "source": "BIST (TradingView + Yahoo Doğrulamalı)",
   "universe": "Tüm BIST (624 hisse)",
   "scanned_count": 624,
   "breadth": {
-    "advancers": 64,
-    "decliners": 549,
-    "unchanged": 11,
+    "advancers": 235,
+    "decliners": 323,
+    "unchanged": 66,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10929.59,
-      "previous_close": 11098.0,
-      "change_percent": -1.52,
-      "as_of": "2026-12-23T06:04:53.509958+00:00"
+      "price": 10971.05,
+      "previous_close": 10929.59,
+      "change_percent": 0.38,
+      "as_of": "2026-12-23T07:33:06.675036+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13855.29,
-      "previous_close": 14054.83,
-      "change_percent": -1.42,
-      "as_of": "2026-12-23T06:04:53.509958+00:00"
+      "price": 13905.51,
+      "previous_close": 13855.29,
+      "change_percent": 0.36,
+      "as_of": "2026-12-23T07:33:06.675036+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4869,
+      "price": 51.49,
       "previous_close": 51.4817,
-      "change_percent": 0.01,
-      "as_of": "2026-12-23T06:04:53.509958+00:00"
+      "change_percent": 0.02,
+      "as_of": "2026-12-23T07:33:06.675036+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1087,
+      "price": 55.1637,
       "previous_close": 55.1858,
-      "change_percent": -0.14,
-      "as_of": "2026-12-23T06:04:53.509958+00:00"
+      "change_percent": -0.04,
+      "as_of": "2026-12-23T07:33:06.675036+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3611.1,
+      "price": 3614.6,
       "previous_close": 3607.3,
-      "change_percent": 0.11,
-      "as_of": "2026-12-23T06:04:53.509958+00:00"
+      "change_percent": 0.2,
+      "as_of": "2026-12-23T07:33:06.675036+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5977.61,
+      "price": 5983.76,
       "previous_close": 5970.71,
-      "change_percent": 0.12,
-      "as_of": "2026-12-23T06:04:53.509958+00:00"
+      "change_percent": 0.22,
+      "as_of": "2026-12-23T07:33:06.675036+00:00"
     }
   },
   "periods": {
     "1": {
       "days": 1,
-      "start_date": "21.12.2026",
-      "end_date": "22.12.2026",
+      "start_date": "22.12.2026",
+      "end_date": "23.12.2026",
       "scanned_count": 624,
-      "advancers": 64,
-      "decliners": 549,
-      "unchanged": 11,
+      "advancers": 235,
+      "decliners": 323,
+      "unchanged": 66,
       "gainers": [
         {
-          "symbol": "BVSAN",
-          "name": "BÜLBÜLOĞLU VİNÇ SANAYİ VE TİCARET A.Ş.",
-          "price": 56.65,
-          "previous_close": 51.5,
+          "symbol": "ISSEN",
+          "name": "İŞBİR SENTETİK DOKUMA SANAYİ A.Ş.",
+          "price": 4.07,
+          "previous_close": 3.7,
           "change_percent": 10.0,
-          "volume": 429423.0,
+          "volume": 499545.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
         },
         {
-          "symbol": "POLHO",
-          "name": "POLİSAN HOLDİNG A.Ş.",
-          "price": 20.92,
-          "previous_close": 19.02,
-          "change_percent": 9.99,
-          "volume": 9044587.0,
+          "symbol": "JANTS",
+          "name": "JANTSA JANT SANAYİ VE TİCARET A.Ş.",
+          "price": 10.4,
+          "previous_close": 9.46,
+          "change_percent": 9.94,
+          "volume": 634242.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
         },
         {
-          "symbol": "ANGEN",
-          "name": "ANATOLİA TANI VE BİYOTEKNOLOJİ ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME SANAYİ VE TİCARET A.Ş.",
-          "price": 7.72,
-          "previous_close": 7.02,
-          "change_percent": 9.97,
-          "volume": 13087634.0,
+          "symbol": "KSTUR",
+          "name": "KUŞTUR KUŞADASI TURİZM ENDÜSTRİSİ A.Ş.",
+          "price": 1402.0,
+          "previous_close": 1301.0,
+          "change_percent": 7.76,
+          "volume": 44.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "PNLSN",
+          "name": "PANELSAN ÇATI CEPHE SİSTEMLERİ SANAYİ VE TİCARET A.Ş.",
+          "price": 30.32,
+          "previous_close": 28.32,
+          "change_percent": 7.06,
+          "volume": 432067.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
         },
         {
           "symbol": "RTALB",
           "name": "RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.",
-          "price": 2.87,
-          "previous_close": 2.61,
-          "change_percent": 9.96,
-          "volume": 107349846.0,
+          "price": 3.07,
+          "previous_close": 2.87,
+          "change_percent": 6.97,
+          "volume": 48119399.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
         },
         {
-          "symbol": "NETGL",
-          "name": "NET GLOBAL ENDUSTRIYEL YATIRIMLAR A.S.",
-          "price": 21.44,
-          "previous_close": 19.5,
-          "change_percent": 9.95,
-          "volume": 37084569.0,
+          "symbol": "NUGYO",
+          "name": "NUROL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+          "price": 5.8,
+          "previous_close": 5.43,
+          "change_percent": 6.81,
+          "volume": 3179291.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
         },
         {
-          "symbol": "TKNKA",
-          "name": "TEKNİKA PLAST TEKNİK KALIP PLASTİK SANAYİ VE TİCARET A.Ş.",
-          "price": 32.96,
-          "previous_close": 29.98,
-          "change_percent": 9.94,
-          "volume": 7893407.0,
+          "symbol": "ISCTR",
+          "name": "TÜRKİYE İŞ BANKASI A.Ş.",
+          "price": 11.95,
+          "previous_close": 11.23,
+          "change_percent": 6.41,
+          "volume": 208831590.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "AKFIS",
-          "name": "AKFEN İNŞAAT TURİZM VE TİCARET A.Ş.",
-          "price": 14.5,
-          "previous_close": 13.19,
-          "change_percent": 9.93,
-          "volume": 15217488.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "HURGZ",
-          "name": "HÜRRİYET GAZETECİLİK VE MATBAACILIK A.Ş.",
-          "price": 3.88,
-          "previous_close": 3.53,
-          "change_percent": 9.92,
-          "volume": 24908715.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "BALSU",
-          "name": "BALSU GIDA SANAYİ VE TİCARET A.Ş.",
-          "price": 7.6,
-          "previous_close": 7.1,
-          "change_percent": 7.04,
-          "volume": 42954104.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "ALVES",
-          "name": "ALVES KABLO SANAYİ VE TİCARET A.Ş.",
-          "price": 0.31,
-          "previous_close": 0.29,
-          "change_percent": 6.9,
-          "volume": 6962110.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "ETILR",
-          "name": "ETİLER GIDA VE TİCARİ YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
-          "price": 6.04,
-          "previous_close": 5.7,
-          "change_percent": 5.96,
-          "volume": 6888836.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "OZYSR",
-          "name": "ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş.",
-          "price": 17.5,
-          "previous_close": 16.52,
-          "change_percent": 5.93,
-          "volume": 6236686.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "EKOS",
-          "name": "EKOS TEKNOLOJİ VE ELEKTRİK A.Ş.",
-          "price": 2.45,
-          "previous_close": 2.32,
-          "change_percent": 5.6,
-          "volume": 16710105.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "TDGYO",
-          "name": "TREND GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-          "price": 5.29,
-          "previous_close": 5.01,
-          "change_percent": 5.59,
-          "volume": 1189089.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "FLAP",
-          "name": "FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş.",
-          "price": 2.95,
-          "previous_close": 2.8,
-          "change_percent": 5.36,
-          "volume": 21296843.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        }
-      ],
-      "losers": [
-        {
-          "symbol": "ODINE",
-          "name": "ODİNE SOLUTİONS TEKNOLOJİ TİCARET VE SANAYİ A.Ş.",
-          "price": 42.86,
-          "previous_close": 47.62,
-          "change_percent": -10.0,
-          "volume": 28513642.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "OZATD",
-          "name": "ÖZATA DENİZCİLİK SANAYİ VE TİCARET A.Ş.",
-          "price": 93.15,
-          "previous_close": 103.5,
-          "change_percent": -10.0,
-          "volume": 847667.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "PRZMA",
-          "name": "PRİZMA PRES MATBAACILIK YAYINCILIK SANAYİ VE TİCARET A.Ş.",
-          "price": 4.23,
-          "previous_close": 4.7,
-          "change_percent": -10.0,
-          "volume": 408359.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "KGYO",
-          "name": "KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-          "price": 4.95,
-          "previous_close": 5.5,
-          "change_percent": -10.0,
-          "volume": 20916625.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "DSTKF",
-          "name": "DESTEK FİNANS FAKTORİNG A.Ş.",
-          "price": 106.2,
-          "previous_close": 118.0,
-          "change_percent": -10.0,
-          "volume": 305316.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "TEHOL",
-          "name": "TERA YATIRIM TEKNOLOJİ HOLDİNG A.Ş.",
-          "price": 2.07,
-          "previous_close": 2.3,
-          "change_percent": -10.0,
-          "volume": 48532762.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "CEMZY",
-          "name": "CEM ZEYTİN A.Ş.",
-          "price": 6.3,
-          "previous_close": 7.0,
-          "change_percent": -10.0,
-          "volume": 4026540.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "GUNDG",
-          "name": "GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ VE DIŞ TİCARET A.Ş.",
-          "price": 36.62,
-          "previous_close": 40.68,
-          "change_percent": -9.98,
-          "volume": 90428.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
-        },
-        {
-          "symbol": "HEDEF",
-          "name": "HEDEF HOLDİNG A.Ş.",
-          "price": 4.69,
-          "previous_close": 5.21,
-          "change_percent": -9.98,
-          "volume": 392647400.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
         },
         {
           "symbol": "KARCL",
           "name": "KARDEMİR ÇELİK SANAYİ A.Ş.",
-          "price": 34.16,
-          "previous_close": 37.94,
-          "change_percent": -9.96,
-          "volume": 17410999.0,
+          "price": 36.22,
+          "previous_close": 34.16,
+          "change_percent": 6.03,
+          "volume": 1175386.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
         },
         {
-          "symbol": "KARTN",
-          "name": "KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.",
-          "price": 51.05,
-          "previous_close": 56.7,
-          "change_percent": -9.96,
-          "volume": 1442731.0,
+          "symbol": "ANGEN",
+          "name": "ANATOLİA TANI VE BİYOTEKNOLOJİ ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME SANAYİ VE TİCARET A.Ş.",
+          "price": 8.18,
+          "previous_close": 7.72,
+          "change_percent": 5.96,
+          "volume": 5735453.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
         },
         {
-          "symbol": "IEYHO",
-          "name": "IŞIKLAR ENERJİ VE YAPI HOLDİNG A.Ş.",
-          "price": 6.88,
-          "previous_close": 7.64,
-          "change_percent": -9.95,
-          "volume": 32883443.0,
+          "symbol": "AKSGY",
+          "name": "AKİŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+          "price": 7.58,
+          "previous_close": 7.25,
+          "change_percent": 4.55,
+          "volume": 1096434.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
         },
         {
-          "symbol": "HATEK",
-          "name": "HATEKS HATAY TEKSTİL İŞLETMELERİ A.Ş.",
-          "price": 5.34,
-          "previous_close": 5.93,
-          "change_percent": -9.95,
-          "volume": 687311.0,
+          "symbol": "VBTYZ",
+          "name": "VBT YAZILIM A.Ş.",
+          "price": 16.44,
+          "previous_close": 15.76,
+          "change_percent": 4.31,
+          "volume": 555294.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "ETILR",
+          "name": "ETİLER GIDA VE TİCARİ YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
+          "price": 6.3,
+          "previous_close": 6.04,
+          "change_percent": 4.3,
+          "volume": 442238.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "EKOS",
+          "name": "EKOS TEKNOLOJİ VE ELEKTRİK A.Ş.",
+          "price": 2.55,
+          "previous_close": 2.45,
+          "change_percent": 4.08,
+          "volume": 2085404.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "CVKMD",
+          "name": "CVK MADEN İŞLETMELERİ SANAYİ VE TİCARET A.Ş.",
+          "price": 9.82,
+          "previous_close": 9.44,
+          "change_percent": 4.03,
+          "volume": 6299921.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "QNBTR",
+          "name": "QNB BANK A.Ş.",
+          "price": 130.0,
+          "previous_close": 125.0,
+          "change_percent": 4.0,
+          "volume": 485.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "GUNDG",
+          "name": "GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ VE DIŞ TİCARET A.Ş.",
+          "price": 32.96,
+          "previous_close": 36.62,
+          "change_percent": -9.99,
+          "volume": 14979.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
         },
         {
           "symbol": "ASTOR",
           "name": "ASTOR ENERJİ A.Ş.",
-          "price": 131.4,
-          "previous_close": 145.9,
-          "change_percent": -9.94,
-          "volume": 46157506.0,
+          "price": 118.3,
+          "previous_close": 131.4,
+          "change_percent": -9.97,
+          "volume": 8863193.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
         },
         {
-          "symbol": "DURDO",
-          "name": "DURAN DOĞAN BASIM VE AMBALAJ SANAYİ A.Ş.",
-          "price": 3.73,
-          "previous_close": 4.14,
-          "change_percent": -9.9,
-          "volume": 7795993.0,
+          "symbol": "DSTKF",
+          "name": "DESTEK FİNANS FAKTORİNG A.Ş.",
+          "price": 97.0,
+          "previous_close": 106.2,
+          "change_percent": -8.66,
+          "volume": 115723.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.511168+00:00"
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "PRZMA",
+          "name": "PRİZMA PRES MATBAACILIK YAYINCILIK SANAYİ VE TİCARET A.Ş.",
+          "price": 3.87,
+          "previous_close": 4.23,
+          "change_percent": -8.51,
+          "volume": 189376.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "HURGZ",
+          "name": "HÜRRİYET GAZETECİLİK VE MATBAACILIK A.Ş.",
+          "price": 3.56,
+          "previous_close": 3.88,
+          "change_percent": -8.25,
+          "volume": 1687492.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "ANELE",
+          "name": "ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş.",
+          "price": 11.0,
+          "previous_close": 11.95,
+          "change_percent": -7.95,
+          "volume": 328859.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "OZATD",
+          "name": "ÖZATA DENİZCİLİK SANAYİ VE TİCARET A.Ş.",
+          "price": 86.0,
+          "previous_close": 93.15,
+          "change_percent": -7.68,
+          "volume": 372275.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "MANAS",
+          "name": "MANAS ENERJİ YÖNETİMİ SANAYİ VE TİCARET A.Ş.",
+          "price": 4.34,
+          "previous_close": 4.7,
+          "change_percent": -7.66,
+          "volume": 1593532.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "YAPRK",
+          "name": "YAPRAK SÜT VE BESİ ÇİFTLİKLERİ SANAYİ VE TİCARET A.Ş.",
+          "price": 5.23,
+          "previous_close": 5.66,
+          "change_percent": -7.6,
+          "volume": 680283.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "GATEG",
+          "name": "GATE GROUP TEKNOLOJİ MEDYA VE SİBER GÜVENLİK HİZMETLERİ A.Ş.",
+          "price": 68.6,
+          "previous_close": 74.0,
+          "change_percent": -7.3,
+          "volume": 2550.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "MAGEN",
+          "name": "MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.",
+          "price": 1.72,
+          "previous_close": 1.85,
+          "change_percent": -7.03,
+          "volume": 13582444.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "BIGEN",
+          "name": "BİRLEŞİM GRUP ENERJİ YATIRIMLARI A.Ş.",
+          "price": 27.5,
+          "previous_close": 29.56,
+          "change_percent": -6.97,
+          "volume": 691136.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "IEYHO",
+          "name": "IŞIKLAR ENERJİ VE YAPI HOLDİNG A.Ş.",
+          "price": 6.42,
+          "previous_close": 6.88,
+          "change_percent": -6.69,
+          "volume": 1527853.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "KGYO",
+          "name": "KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+          "price": 4.62,
+          "previous_close": 4.95,
+          "change_percent": -6.67,
+          "volume": 4996400.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
+        },
+        {
+          "symbol": "SKYLP",
+          "name": "SKYALP FİNANSAL TEKNOLOJİLER VE DANIŞMANLIK A.Ş.",
+          "price": 44.8,
+          "previous_close": 48.0,
+          "change_percent": -6.67,
+          "volume": 39434.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.636212+00:00"
         }
       ]
     },
     "10": {
       "days": 10,
       "start_date": "11.12.2026",
-      "end_date": "22.12.2026",
-      "scanned_count": 621,
-      "advancers": 151,
-      "decliners": 465,
-      "unchanged": 5,
+      "end_date": "23.12.2026",
+      "scanned_count": 603,
+      "advancers": 154,
+      "decliners": 447,
+      "unchanged": 2,
       "gainers": [
-        {
-          "symbol": "RTALB",
-          "name": "RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.",
-          "price": 2.87,
-          "previous_close": 1.92,
-          "change_percent": 49.48,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
         {
           "symbol": "NETGL",
           "name": "NET GLOBAL ENDUSTRIYEL YATIRIMLAR A.S.",
-          "price": 21.44,
+          "price": 20.72,
           "previous_close": 14.58,
-          "change_percent": 47.05,
+          "change_percent": 42.11,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "BALSU",
-          "name": "BALSU GIDA SANAYİ VE TİCARET A.Ş.",
-          "price": 7.6,
-          "previous_close": 5.42,
-          "change_percent": 40.22,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "MERKO",
           "name": "MERKO GIDA SANAYİ VE TİCARET A.Ş.",
-          "price": 1.1,
+          "price": 1.12,
           "previous_close": 0.8,
-          "change_percent": 37.5,
+          "change_percent": 40.0,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
-          "symbol": "ANGEN",
-          "name": "ANATOLİA TANI VE BİYOTEKNOLOJİ ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME SANAYİ VE TİCARET A.Ş.",
-          "price": 7.72,
-          "previous_close": 5.84,
-          "change_percent": 32.19,
+          "symbol": "BALSU",
+          "name": "BALSU GIDA SANAYİ VE TİCARET A.Ş.",
+          "price": 7.45,
+          "previous_close": 5.42,
+          "change_percent": 37.45,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "SANEL",
           "name": "SAN-EL MÜHENDİSLİK ELEKTRİK TAAHHÜT SANAYİ VE TİCARET A.Ş.",
-          "price": 33.36,
+          "price": 33.0,
           "previous_close": 25.32,
-          "change_percent": 31.75,
+          "change_percent": 30.33,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "HURGZ",
-          "name": "HÜRRİYET GAZETECİLİK VE MATBAACILIK A.Ş.",
-          "price": 3.88,
-          "previous_close": 3.06,
-          "change_percent": 26.8,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "KUVVA",
-          "name": "KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş.",
-          "price": 68.05,
-          "previous_close": 55.05,
-          "change_percent": 23.61,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "DOHOL",
           "name": "DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.",
-          "price": 17.96,
+          "price": 18.0,
           "previous_close": 14.63,
-          "change_percent": 22.76,
+          "change_percent": 23.03,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "FLAP",
           "name": "FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş.",
-          "price": 2.95,
+          "price": 2.93,
           "previous_close": 2.41,
-          "change_percent": 22.41,
+          "change_percent": 21.58,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "KUVVA",
+          "name": "KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş.",
+          "price": 66.0,
+          "previous_close": 55.05,
+          "change_percent": 19.89,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "SANFM",
           "name": "SANİFOAM ENDÜSTRİ VE TÜKETİM ÜRÜNLERİ SANAYİ TİCARET A.Ş.",
-          "price": 6.2,
+          "price": 6.04,
           "previous_close": 5.07,
-          "change_percent": 22.29,
+          "change_percent": 19.13,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
-          "symbol": "BIGEN",
-          "name": "BİRLEŞİM GRUP ENERJİ YATIRIMLARI A.Ş.",
-          "price": 29.56,
-          "previous_close": 24.48,
-          "change_percent": 20.75,
+          "symbol": "INTEK",
+          "name": "İNNOSA TEKNOLOJİ A.Ş.",
+          "price": 197.7,
+          "previous_close": 169.5,
+          "change_percent": 16.64,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "HURGZ",
+          "name": "HÜRRİYET GAZETECİLİK VE MATBAACILIK A.Ş.",
+          "price": 3.56,
+          "previous_close": 3.06,
+          "change_percent": 16.34,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "DGNMO",
+          "name": "DOĞANLAR MOBİLYA GRUBU İMALAT SANAYİ VE TİCARET A.Ş.",
+          "price": 5.45,
+          "previous_close": 4.7,
+          "change_percent": 15.96,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "EKOS",
+          "name": "EKOS TEKNOLOJİ VE ELEKTRİK A.Ş.",
+          "price": 2.55,
+          "previous_close": 2.21,
+          "change_percent": 15.38,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "TTRAK",
+          "name": "TÜRK TRAKTÖR VE ZİRAAT MAKİNELERİ A.Ş.",
+          "price": 344.75,
+          "previous_close": 300.75,
+          "change_percent": 14.63,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "SELEC",
           "name": "SELÇUK ECZA DEPOSU TİCARET VE SANAYİ A.Ş.",
-          "price": 110.5,
+          "price": 105.9,
           "previous_close": 92.45,
-          "change_percent": 19.52,
+          "change_percent": 14.55,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
-          "symbol": "OZYSR",
-          "name": "ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş.",
-          "price": 17.5,
-          "previous_close": 14.84,
-          "change_percent": 17.92,
+          "symbol": "RUZYE",
+          "name": "RUZY MADENCİLİK VE ENERJİ YATIRIMLARI SANAYİ VE TİCARET A.Ş.",
+          "price": 5.3,
+          "previous_close": 4.63,
+          "change_percent": 14.47,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "SKYLP",
-          "name": "SKYALP FİNANSAL TEKNOLOJİLER VE DANIŞMANLIK A.Ş.",
-          "price": 48.0,
-          "previous_close": 40.72,
-          "change_percent": 17.88,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         }
       ],
       "losers": [
         {
-          "symbol": "KARTN",
-          "name": "KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.",
-          "price": 51.05,
-          "previous_close": 93.6,
-          "change_percent": -45.46,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "GUNDG",
-          "name": "GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ VE DIŞ TİCARET A.Ş.",
-          "price": 36.62,
-          "previous_close": 64.9,
-          "change_percent": -43.57,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
           "symbol": "ODINE",
           "name": "ODİNE SOLUTİONS TEKNOLOJİ TİCARET VE SANAYİ A.Ş.",
-          "price": 42.86,
+          "price": 41.4,
           "previous_close": 74.0,
-          "change_percent": -42.08,
+          "change_percent": -44.05,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "MAGEN",
-          "name": "MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.",
-          "price": 1.85,
-          "previous_close": 3.02,
-          "change_percent": -38.74,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "FZLGY",
           "name": "FUZUL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-          "price": 5.26,
+          "price": 5.25,
           "previous_close": 8.48,
-          "change_percent": -37.97,
+          "change_percent": -38.09,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "KGYO",
-          "name": "KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-          "price": 4.95,
-          "previous_close": 7.32,
-          "change_percent": -32.38,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "UFUK",
           "name": "UFUK YATIRIM YÖNETİM VE GAYRİMENKUL A.Ş.",
-          "price": 70.55,
+          "price": 67.75,
           "previous_close": 98.5,
-          "change_percent": -28.38,
+          "change_percent": -31.22,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "DURKN",
@@ -591,666 +555,702 @@
           "previous_close": 6.03,
           "change_percent": -27.36,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
-          "symbol": "SEKUR",
-          "name": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.",
-          "price": 1.32,
-          "previous_close": 1.78,
-          "change_percent": -25.84,
+          "symbol": "GATEG",
+          "name": "GATE GROUP TEKNOLOJİ MEDYA VE SİBER GÜVENLİK HİZMETLERİ A.Ş.",
+          "price": 68.6,
+          "previous_close": 91.5,
+          "change_percent": -25.03,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "DITAS",
-          "name": "DİTAŞ BDY YEDEK PARÇA İMALAT VE TEKNİK A.Ş.",
-          "price": 4.4,
-          "previous_close": 5.8,
-          "change_percent": -24.14,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "IEYHO",
-          "name": "IŞIKLAR ENERJİ VE YAPI HOLDİNG A.Ş.",
-          "price": 6.88,
-          "previous_close": 9.05,
-          "change_percent": -23.98,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "LYDHO",
           "name": "LYDİA HOLDİNG A.Ş.",
-          "price": 9.15,
+          "price": 8.99,
           "previous_close": 11.93,
-          "change_percent": -23.3,
+          "change_percent": -24.64,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "KTLEV",
-          "name": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş.",
-          "price": 10.2,
-          "previous_close": 13.24,
-          "change_percent": -22.96,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "DMSAS",
           "name": "DEMİSAŞ DÖKÜM EMAYE MAMÜLLERİ SANAYİ A.Ş.",
-          "price": 4.77,
+          "price": 4.68,
           "previous_close": 6.19,
-          "change_percent": -22.94,
+          "change_percent": -24.39,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
-          "symbol": "LIDER",
-          "name": "LDR TURİZM A.Ş.",
-          "price": 4.59,
-          "previous_close": 5.94,
-          "change_percent": -22.73,
+          "symbol": "SEKUR",
+          "name": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.",
+          "price": 1.35,
+          "previous_close": 1.78,
+          "change_percent": -24.16,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "ENDAE",
+          "name": "ENDA ENERJİ HOLDİNG A.Ş.",
+          "price": 5.22,
+          "previous_close": 6.88,
+          "change_percent": -24.13,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "DITAS",
+          "name": "DİTAŞ BDY YEDEK PARÇA İMALAT VE TEKNİK A.Ş.",
+          "price": 4.42,
+          "previous_close": 5.8,
+          "change_percent": -23.79,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "KTLEV",
+          "name": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş.",
+          "price": 10.09,
+          "previous_close": 13.24,
+          "change_percent": -23.79,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "KAPLM",
+          "name": "KAPLAMİN AMBALAJ SANAYİ VE TİCARET A.Ş.",
+          "price": 73.0,
+          "previous_close": 94.9,
+          "change_percent": -23.08,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "SERNT",
+          "name": "SERANİT GRANİT SERAMİK SANAYİ VE TİCARET A.Ş.",
+          "price": 3.68,
+          "previous_close": 4.76,
+          "change_percent": -22.69,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "IHEVA",
+          "name": "İHLAS EV ALETLERİ İMALAT SANAYİ VE TİCARET A.Ş.",
+          "price": 1.4,
+          "previous_close": 1.81,
+          "change_percent": -22.65,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "ANELE",
+          "name": "ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş.",
+          "price": 11.0,
+          "previous_close": 14.17,
+          "change_percent": -22.37,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
         }
       ]
     },
     "20": {
       "days": 20,
-      "start_date": "02.12.2026",
-      "end_date": "22.12.2026",
-      "scanned_count": 620,
-      "advancers": 97,
-      "decliners": 519,
-      "unchanged": 4,
+      "start_date": "03.12.2026",
+      "end_date": "23.12.2026",
+      "scanned_count": 602,
+      "advancers": 110,
+      "decliners": 489,
+      "unchanged": 3,
       "gainers": [
         {
           "symbol": "NETGL",
           "name": "NET GLOBAL ENDUSTRIYEL YATIRIMLAR A.S.",
-          "price": 21.44,
-          "previous_close": 12.64,
-          "change_percent": 69.62,
+          "price": 20.72,
+          "previous_close": 12.6,
+          "change_percent": 64.44,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "RTALB",
-          "name": "RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.",
-          "price": 2.87,
-          "previous_close": 1.77,
-          "change_percent": 62.15,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "BIGEN",
-          "name": "BİRLEŞİM GRUP ENERJİ YATIRIMLARI A.Ş.",
-          "price": 29.56,
-          "previous_close": 18.77,
-          "change_percent": 57.49,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "INTEK",
           "name": "İNNOSA TEKNOLOJİ A.Ş.",
           "price": 197.7,
-          "previous_close": 136.8,
-          "change_percent": 44.52,
+          "previous_close": 135.0,
+          "change_percent": 46.44,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "KRONT",
           "name": "KRON TEKNOLOJİ A.Ş.",
-          "price": 19.71,
-          "previous_close": 13.9,
-          "change_percent": 41.8,
+          "price": 19.89,
+          "previous_close": 14.28,
+          "change_percent": 39.29,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "SELEC",
-          "name": "SELÇUK ECZA DEPOSU TİCARET VE SANAYİ A.Ş.",
-          "price": 110.5,
-          "previous_close": 79.25,
-          "change_percent": 39.43,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "ANGEN",
-          "name": "ANATOLİA TANI VE BİYOTEKNOLOJİ ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME SANAYİ VE TİCARET A.Ş.",
-          "price": 7.72,
-          "previous_close": 5.63,
-          "change_percent": 37.12,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "FLAP",
           "name": "FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş.",
-          "price": 2.95,
-          "previous_close": 2.18,
-          "change_percent": 35.32,
+          "price": 2.93,
+          "previous_close": 2.11,
+          "change_percent": 38.86,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "POLHO",
-          "name": "POLİSAN HOLDİNG A.Ş.",
-          "price": 20.92,
-          "previous_close": 15.48,
-          "change_percent": 35.14,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "KUVVA",
-          "name": "KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş.",
-          "price": 68.05,
-          "previous_close": 50.8,
-          "change_percent": 33.96,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "RUZYE",
-          "name": "RUZY MADENCİLİK VE ENERJİ YATIRIMLARI SANAYİ VE TİCARET A.Ş.",
-          "price": 5.23,
-          "previous_close": 3.95,
-          "change_percent": 32.41,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "SARAE",
-          "name": "ŞA-RA ENERJİ İNŞAAT TİCARET VE SANAYİ A.Ş.",
-          "price": 39.8,
-          "previous_close": 30.32,
-          "change_percent": 31.27,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "ANELE",
-          "name": "ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş.",
-          "price": 11.95,
-          "previous_close": 9.12,
-          "change_percent": 31.03,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "MERKO",
           "name": "MERKO GIDA SANAYİ VE TİCARET A.Ş.",
-          "price": 1.1,
-          "previous_close": 0.84,
-          "change_percent": 30.95,
+          "price": 1.12,
+          "previous_close": 0.83,
+          "change_percent": 34.94,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "SELEC",
+          "name": "SELÇUK ECZA DEPOSU TİCARET VE SANAYİ A.Ş.",
+          "price": 105.9,
+          "previous_close": 79.4,
+          "change_percent": 33.38,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "BIGEN",
+          "name": "BİRLEŞİM GRUP ENERJİ YATIRIMLARI A.Ş.",
+          "price": 27.5,
+          "previous_close": 20.64,
+          "change_percent": 33.24,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "KUVVA",
+          "name": "KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş.",
+          "price": 66.0,
+          "previous_close": 49.96,
+          "change_percent": 32.11,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "RUZYE",
+          "name": "RUZY MADENCİLİK VE ENERJİ YATIRIMLARI SANAYİ VE TİCARET A.Ş.",
+          "price": 5.3,
+          "previous_close": 4.08,
+          "change_percent": 29.9,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "SANEL",
+          "name": "SAN-EL MÜHENDİSLİK ELEKTRİK TAAHHÜT SANAYİ VE TİCARET A.Ş.",
+          "price": 33.0,
+          "previous_close": 25.62,
+          "change_percent": 28.81,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "DMRGD",
+          "name": "DMR UNLU MAMULLER ÜRETİM GIDA TOPTAN PERAKENDE İHRACAT A.Ş.",
+          "price": 7.65,
+          "previous_close": 6.0,
+          "change_percent": 27.5,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "BANVT",
           "name": "BANVİT BANDIRMA VİTAMİNLİ YEM SANAYİ A.Ş.",
-          "price": 130.0,
-          "previous_close": 100.6,
-          "change_percent": 29.22,
+          "price": 126.0,
+          "previous_close": 100.0,
+          "change_percent": 26.0,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "BALSU",
+          "name": "BALSU GIDA SANAYİ VE TİCARET A.Ş.",
+          "price": 7.45,
+          "previous_close": 5.97,
+          "change_percent": 24.79,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "ALCAR",
+          "name": "ALARKO CARRIER SANAYİ VE TİCARET A.Ş.",
+          "price": 672.0,
+          "previous_close": 544.0,
+          "change_percent": 23.53,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "SARAE",
+          "name": "ŞA-RA ENERJİ İNŞAAT TİCARET VE SANAYİ A.Ş.",
+          "price": 38.86,
+          "previous_close": 31.7,
+          "change_percent": 22.59,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
         }
       ],
       "losers": [
         {
-          "symbol": "GUNDG",
-          "name": "GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ VE DIŞ TİCARET A.Ş.",
-          "price": 36.62,
-          "previous_close": 89.4,
-          "change_percent": -59.04,
+          "symbol": "SEKUR",
+          "name": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.",
+          "price": 1.35,
+          "previous_close": 2.4,
+          "change_percent": -43.75,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "KARTN",
-          "name": "KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.",
-          "price": 51.05,
-          "previous_close": 98.0,
-          "change_percent": -47.91,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "TUCLK",
-          "name": "TUĞÇELİK ALÜMİNYUM VE METAL MAMÜLLERİ SANAYİ VE TİCARET A.Ş.",
-          "price": 0.76,
-          "previous_close": 1.38,
-          "change_percent": -44.93,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "ARMGD",
           "name": "ARMADA GIDA TİCARET SANAYİ A.Ş.",
-          "price": 41.36,
-          "previous_close": 74.0,
-          "change_percent": -44.11,
+          "price": 41.34,
+          "previous_close": 71.2,
+          "change_percent": -41.94,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
-          "symbol": "SEKUR",
-          "name": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.",
-          "price": 1.32,
-          "previous_close": 2.27,
-          "change_percent": -41.85,
+          "symbol": "ODINE",
+          "name": "ODİNE SOLUTİONS TEKNOLOJİ TİCARET VE SANAYİ A.Ş.",
+          "price": 41.4,
+          "previous_close": 68.6,
+          "change_percent": -39.65,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "SKYMD",
           "name": "SEKER YATIRIM MENKUL DEGERLER A.S.",
-          "price": 5.94,
-          "previous_close": 9.64,
-          "change_percent": -38.38,
+          "price": 5.86,
+          "previous_close": 9.62,
+          "change_percent": -39.09,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "TUCLK",
+          "name": "TUĞÇELİK ALÜMİNYUM VE METAL MAMÜLLERİ SANAYİ VE TİCARET A.Ş.",
+          "price": 0.78,
+          "previous_close": 1.25,
+          "change_percent": -37.6,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "GZNMI",
           "name": "GEZİNOMİ SEYAHAT TURİZM TİCARET A.Ş.",
-          "price": 15.69,
-          "previous_close": 25.42,
-          "change_percent": -38.28,
+          "price": 15.36,
+          "previous_close": 24.16,
+          "change_percent": -36.42,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "PEKGY",
-          "name": "PEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-          "price": 0.74,
-          "previous_close": 1.18,
-          "change_percent": -37.29,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "DURKN",
           "name": "DURUKAN ŞEKERLEME SANAYİ VE TİCARET A.Ş.",
           "price": 4.38,
-          "previous_close": 6.88,
-          "change_percent": -36.34,
+          "previous_close": 6.7,
+          "change_percent": -34.63,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "MAGEN",
-          "name": "MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.",
-          "price": 1.85,
-          "previous_close": 2.87,
-          "change_percent": -35.54,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "ODINE",
-          "name": "ODİNE SOLUTİONS TEKNOLOJİ TİCARET VE SANAYİ A.Ş.",
-          "price": 42.86,
-          "previous_close": 66.0,
-          "change_percent": -35.06,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "DURDO",
           "name": "DURAN DOĞAN BASIM VE AMBALAJ SANAYİ A.Ş.",
-          "price": 3.73,
-          "previous_close": 5.58,
-          "change_percent": -33.15,
+          "price": 3.59,
+          "previous_close": 5.44,
+          "change_percent": -34.01,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "CRDFA",
+          "name": "CREDITWEST FAKTORİNG A.Ş.",
+          "price": 4.73,
+          "previous_close": 6.89,
+          "change_percent": -31.35,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "ZERGY",
+          "name": "ZERAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+          "price": 2.8,
+          "previous_close": 4.05,
+          "change_percent": -30.86,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "UFUK",
+          "name": "UFUK YATIRIM YÖNETİM VE GAYRİMENKUL A.Ş.",
+          "price": 67.75,
+          "previous_close": 97.7,
+          "change_percent": -30.66,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "LYDHO",
+          "name": "LYDİA HOLDİNG A.Ş.",
+          "price": 8.99,
+          "previous_close": 12.85,
+          "change_percent": -30.04,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "symbol": "ENDAE",
+          "name": "ENDA ENERJİ HOLDİNG A.Ş.",
+          "price": 5.22,
+          "previous_close": 7.36,
+          "change_percent": -29.08,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "DITAS",
           "name": "DİTAŞ BDY YEDEK PARÇA İMALAT VE TEKNİK A.Ş.",
-          "price": 4.4,
-          "previous_close": 6.45,
-          "change_percent": -31.78,
+          "price": 4.42,
+          "previous_close": 6.23,
+          "change_percent": -29.05,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
-        },
-        {
-          "symbol": "IEYHO",
-          "name": "IŞIKLAR ENERJİ VE YAPI HOLDİNG A.Ş.",
-          "price": 6.88,
-          "previous_close": 9.98,
-          "change_percent": -31.06,
-          "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         },
         {
           "symbol": "CUSAN",
           "name": "ÇUHADAROĞLU METAL SANAYİ VE PAZARLAMA A.Ş.",
-          "price": 10.24,
-          "previous_close": 14.85,
-          "change_percent": -31.04,
+          "price": 10.36,
+          "previous_close": 14.5,
+          "change_percent": -28.55,
           "currency": "TRY",
-          "updated_at": "2026-12-22T06:30:00+00:00"
+          "updated_at": "2026-12-23T06:30:00+00:00"
         }
       ]
     },
     "30": {
       "days": 30,
       "start_date": "20.11.2026",
-      "end_date": "22.12.2026",
-      "scanned_count": 624,
-      "advancers": 83,
-      "decliners": 539,
-      "unchanged": 2,
+      "end_date": "23.12.2026",
+      "scanned_count": 603,
+      "advancers": 86,
+      "decliners": 517,
+      "unchanged": 0,
       "gainers": [
-        {
-          "symbol": "NETGL",
-          "name": "NET GLOBAL ENDUSTRIYEL YATIRIMLAR A.S.",
-          "price": 21.44,
-          "previous_close": 11.49,
-          "change_percent": 86.6,
-          "volume": 37084569.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
-        },
         {
           "symbol": "BIGEN",
           "name": "BİRLEŞİM GRUP ENERJİ YATIRIMLARI A.Ş.",
-          "price": 29.56,
-          "previous_close": 15.99,
-          "change_percent": 84.87,
-          "volume": 4509332.0,
+          "price": 27.5,
+          "previous_close": 14.4,
+          "change_percent": 90.97,
+          "volume": 691136.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
-          "symbol": "POLHO",
-          "name": "POLİSAN HOLDİNG A.Ş.",
-          "price": 20.92,
-          "previous_close": 12.65,
-          "change_percent": 65.38,
-          "volume": 9044587.0,
+          "symbol": "NETGL",
+          "name": "NET GLOBAL ENDUSTRIYEL YATIRIMLAR A.S.",
+          "price": 20.72,
+          "previous_close": 12.1,
+          "change_percent": 71.24,
+          "volume": 2907798.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
-        },
-        {
-          "symbol": "RTALB",
-          "name": "RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.",
-          "price": 2.87,
-          "previous_close": 1.88,
-          "change_percent": 52.66,
-          "volume": 107349846.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
           "symbol": "EFOR",
           "name": "EFOR YATIRIM SANAYİ TİCARET A.Ş.",
-          "price": 14.04,
-          "previous_close": 9.76,
-          "change_percent": 43.85,
-          "volume": 26647245.0,
+          "price": 13.91,
+          "previous_close": 9.65,
+          "change_percent": 44.15,
+          "volume": 1274256.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
           "symbol": "RUZYE",
           "name": "RUZY MADENCİLİK VE ENERJİ YATIRIMLARI SANAYİ VE TİCARET A.Ş.",
-          "price": 5.23,
-          "previous_close": 3.69,
-          "change_percent": 41.73,
-          "volume": 20140496.0,
+          "price": 5.3,
+          "previous_close": 3.82,
+          "change_percent": 38.74,
+          "volume": 1030301.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
           "symbol": "INTEK",
           "name": "İNNOSA TEKNOLOJİ A.Ş.",
           "price": 197.7,
-          "previous_close": 143.0,
-          "change_percent": 38.25,
-          "volume": 3573.0,
+          "previous_close": 144.6,
+          "change_percent": 36.72,
+          "volume": 809.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
           "symbol": "KTLEV",
           "name": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş.",
-          "price": 10.2,
-          "previous_close": 7.4,
-          "change_percent": 37.84,
-          "volume": 1119058860.0,
+          "price": 10.09,
+          "previous_close": 7.59,
+          "change_percent": 32.94,
+          "volume": 57721417.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
-        },
-        {
-          "symbol": "ANGEN",
-          "name": "ANATOLİA TANI VE BİYOTEKNOLOJİ ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME SANAYİ VE TİCARET A.Ş.",
-          "price": 7.72,
-          "previous_close": 5.62,
-          "change_percent": 37.37,
-          "volume": 13087634.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
-        },
-        {
-          "symbol": "KNFRT",
-          "name": "KONFRUT TARIM A.Ş.",
-          "price": 8.96,
-          "previous_close": 6.79,
-          "change_percent": 31.96,
-          "volume": 1155711.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
-        },
-        {
-          "symbol": "OZYSR",
-          "name": "ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş.",
-          "price": 17.5,
-          "previous_close": 13.34,
-          "change_percent": 31.18,
-          "volume": 6236686.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
           "symbol": "MHRGY",
           "name": "MHR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-          "price": 2.3,
-          "previous_close": 1.84,
-          "change_percent": 25.0,
-          "volume": 8018138.0,
+          "price": 2.33,
+          "previous_close": 1.76,
+          "change_percent": 32.39,
+          "volume": 531956.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
+        },
+        {
+          "symbol": "KNFRT",
+          "name": "KONFRUT TARIM A.Ş.",
+          "price": 8.78,
+          "previous_close": 6.73,
+          "change_percent": 30.46,
+          "volume": 24153.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
+        },
+        {
+          "symbol": "MERKO",
+          "name": "MERKO GIDA SANAYİ VE TİCARET A.Ş.",
+          "price": 1.12,
+          "previous_close": 0.88,
+          "change_percent": 27.27,
+          "volume": 7379924.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
           "symbol": "SANFM",
           "name": "SANİFOAM ENDÜSTRİ VE TÜKETİM ÜRÜNLERİ SANAYİ TİCARET A.Ş.",
-          "price": 6.2,
-          "previous_close": 4.98,
-          "change_percent": 24.5,
-          "volume": 2820938.0,
+          "price": 6.04,
+          "previous_close": 4.85,
+          "change_percent": 24.54,
+          "volume": 447617.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
-          "symbol": "BALSU",
-          "name": "BALSU GIDA SANAYİ VE TİCARET A.Ş.",
-          "price": 7.6,
-          "previous_close": 6.15,
-          "change_percent": 23.58,
-          "volume": 42954104.0,
+          "symbol": "ARTMS",
+          "name": "ARTEMİS HALI A.Ş.",
+          "price": 27.18,
+          "previous_close": 21.92,
+          "change_percent": 24.0,
+          "volume": 30652.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
           "symbol": "KRONT",
           "name": "KRON TEKNOLOJİ A.Ş.",
-          "price": 19.71,
-          "previous_close": 16.0,
-          "change_percent": 23.19,
-          "volume": 3257112.0,
+          "price": 19.89,
+          "previous_close": 16.1,
+          "change_percent": 23.54,
+          "volume": 185472.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
+        },
+        {
+          "symbol": "BALSU",
+          "name": "BALSU GIDA SANAYİ VE TİCARET A.Ş.",
+          "price": 7.45,
+          "previous_close": 6.08,
+          "change_percent": 22.53,
+          "volume": 3429739.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
+        },
+        {
+          "symbol": "BANVT",
+          "name": "BANVİT BANDIRMA VİTAMİNLİ YEM SANAYİ A.Ş.",
+          "price": 126.0,
+          "previous_close": 103.5,
+          "change_percent": 21.74,
+          "volume": 114301.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
+        },
+        {
+          "symbol": "ALCAR",
+          "name": "ALARKO CARRIER SANAYİ VE TİCARET A.Ş.",
+          "price": 672.0,
+          "previous_close": 560.5,
+          "change_percent": 19.89,
+          "volume": 1058.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         }
       ],
       "losers": [
         {
-          "symbol": "GUNDG",
-          "name": "GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ VE DIŞ TİCARET A.Ş.",
-          "price": 36.62,
-          "previous_close": 186.6,
-          "change_percent": -80.38,
-          "volume": 90428.0,
+          "symbol": "ARMGD",
+          "name": "ARMADA GIDA TİCARET SANAYİ A.Ş.",
+          "price": 41.34,
+          "previous_close": 109.0,
+          "change_percent": -62.07,
+          "volume": 99428.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
-        },
-        {
-          "symbol": "PEKGY",
-          "name": "PEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-          "price": 0.74,
-          "previous_close": 2.35,
-          "change_percent": -68.51,
-          "volume": 42678781.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
           "symbol": "TUCLK",
           "name": "TUĞÇELİK ALÜMİNYUM VE METAL MAMÜLLERİ SANAYİ VE TİCARET A.Ş.",
-          "price": 0.76,
-          "previous_close": 2.09,
-          "change_percent": -63.64,
-          "volume": 1317168.0,
+          "price": 0.78,
+          "previous_close": 2.0,
+          "change_percent": -61.0,
+          "volume": 49222.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
-        },
-        {
-          "symbol": "ARMGD",
-          "name": "ARMADA GIDA TİCARET SANAYİ A.Ş.",
-          "price": 41.36,
-          "previous_close": 110.8,
-          "change_percent": -62.67,
-          "volume": 2862171.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
-        },
-        {
-          "symbol": "MAGEN",
-          "name": "MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.",
-          "price": 1.85,
-          "previous_close": 4.62,
-          "change_percent": -59.96,
-          "volume": 56467206.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
           "symbol": "UFUK",
           "name": "UFUK YATIRIM YÖNETİM VE GAYRİMENKUL A.Ş.",
-          "price": 70.55,
-          "previous_close": 173.1,
-          "change_percent": -59.24,
-          "volume": 1337888.0,
+          "price": 67.75,
+          "previous_close": 170.0,
+          "change_percent": -60.15,
+          "volume": 108406.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
-        },
-        {
-          "symbol": "LYDHO",
-          "name": "LYDİA HOLDİNG A.Ş.",
-          "price": 9.15,
-          "previous_close": 22.0,
-          "change_percent": -58.41,
-          "volume": 7584842.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
-        },
-        {
-          "symbol": "PRZMA",
-          "name": "PRİZMA PRES MATBAACILIK YAYINCILIK SANAYİ VE TİCARET A.Ş.",
-          "price": 4.23,
-          "previous_close": 10.0,
-          "change_percent": -57.7,
-          "volume": 408359.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
           "symbol": "SEKUR",
           "name": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.",
-          "price": 1.32,
-          "previous_close": 3.05,
-          "change_percent": -56.72,
-          "volume": 718990.0,
+          "price": 1.35,
+          "previous_close": 3.08,
+          "change_percent": -56.17,
+          "volume": 1293.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
-          "symbol": "IEYHO",
-          "name": "IŞIKLAR ENERJİ VE YAPI HOLDİNG A.Ş.",
-          "price": 6.88,
-          "previous_close": 15.65,
-          "change_percent": -56.04,
-          "volume": 32883443.0,
+          "symbol": "LYDHO",
+          "name": "LYDİA HOLDİNG A.Ş.",
+          "price": 8.99,
+          "previous_close": 19.7,
+          "change_percent": -54.37,
+          "volume": 1149733.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
           "symbol": "SOHOE",
           "name": "SOHO GİYİM VE ENERJİ A.Ş.",
-          "price": 3.63,
-          "previous_close": 7.42,
-          "change_percent": -51.08,
-          "volume": 10567029.0,
+          "price": 3.58,
+          "previous_close": 7.05,
+          "change_percent": -49.22,
+          "volume": 955561.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
-        },
-        {
-          "symbol": "KARCL",
-          "name": "KARDEMİR ÇELİK SANAYİ A.Ş.",
-          "price": 34.16,
-          "previous_close": 69.55,
-          "change_percent": -50.88,
-          "volume": 17410999.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
-        },
-        {
-          "symbol": "ODINE",
-          "name": "ODİNE SOLUTİONS TEKNOLOJİ TİCARET VE SANAYİ A.Ş.",
-          "price": 42.86,
-          "previous_close": 83.0,
-          "change_percent": -48.36,
-          "volume": 28513642.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
-        },
-        {
-          "symbol": "KARTN",
-          "name": "KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.",
-          "price": 51.05,
-          "previous_close": 98.55,
-          "change_percent": -48.2,
-          "volume": 1442731.0,
-          "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         },
         {
           "symbol": "LIDER",
           "name": "LDR TURİZM A.Ş.",
-          "price": 4.59,
-          "previous_close": 8.54,
-          "change_percent": -46.25,
-          "volume": 38618495.0,
+          "price": 4.68,
+          "previous_close": 8.56,
+          "change_percent": -45.33,
+          "volume": 1633426.0,
           "currency": "TRY",
-          "updated_at": "2026-12-23T06:04:53.512289+00:00"
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
+        },
+        {
+          "symbol": "ODINE",
+          "name": "ODİNE SOLUTİONS TEKNOLOJİ TİCARET VE SANAYİ A.Ş.",
+          "price": 41.4,
+          "previous_close": 75.0,
+          "change_percent": -44.8,
+          "volume": 1759912.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
+        },
+        {
+          "symbol": "RALYH",
+          "name": "RAL YATIRIM HOLDİNG A.Ş.",
+          "price": 3.75,
+          "previous_close": 6.79,
+          "change_percent": -44.77,
+          "volume": 76453.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
+        },
+        {
+          "symbol": "SKYMD",
+          "name": "SEKER YATIRIM MENKUL DEGERLER A.S.",
+          "price": 5.86,
+          "previous_close": 10.22,
+          "change_percent": -42.66,
+          "volume": 1267243.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
+        },
+        {
+          "symbol": "ENDAE",
+          "name": "ENDA ENERJİ HOLDİNG A.Ş.",
+          "price": 5.22,
+          "previous_close": 9.09,
+          "change_percent": -42.57,
+          "volume": 1190301.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
+        },
+        {
+          "symbol": "DURKN",
+          "name": "DURUKAN ŞEKERLEME SANAYİ VE TİCARET A.Ş.",
+          "price": 4.38,
+          "previous_close": 7.58,
+          "change_percent": -42.22,
+          "volume": 361261.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
+        },
+        {
+          "symbol": "KARCL",
+          "name": "KARDEMİR ÇELİK SANAYİ A.Ş.",
+          "price": 36.22,
+          "previous_close": 62.5,
+          "change_percent": -42.05,
+          "volume": 1175386.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
+        },
+        {
+          "symbol": "BSOKE",
+          "name": "BATIÇİM ÇİMENTO SANAYİ A.Ş.",
+          "price": 4.4,
+          "previous_close": 7.56,
+          "change_percent": -41.8,
+          "volume": 808900.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
+        },
+        {
+          "symbol": "IDGYO",
+          "name": "İDEALİST GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+          "price": 2.3,
+          "previous_close": 3.91,
+          "change_percent": -41.18,
+          "volume": 5366.0,
+          "currency": "TRY",
+          "updated_at": "2026-12-23T07:33:08.647153+00:00"
         }
       ]
     }
