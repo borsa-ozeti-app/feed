@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T14:37:04.997601+00:00",
-  "istanbul_time": "23.12.2026 17:36",
+  "generated_at": "2026-12-23T15:32:57.763196+00:00",
+  "istanbul_time": "23.12.2026 18:32",
   "date": "23.12.2026",
-  "market_status": "open",
+  "market_status": "closed",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 186,
-    "decliners": 402,
-    "unchanged": 36,
+    "advancers": 183,
+    "decliners": 414,
+    "unchanged": 27,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10959.61,
+      "price": 10949.43,
       "previous_close": 10929.59,
-      "change_percent": 0.27,
-      "as_of": "2026-12-23T14:36:53.599706+00:00"
+      "change_percent": 0.18,
+      "as_of": "2026-12-23T15:32:16.102332+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13902.08,
+      "price": 13892.73,
       "previous_close": 13855.29,
-      "change_percent": 0.34,
-      "as_of": "2026-12-23T14:36:53.599706+00:00"
+      "change_percent": 0.27,
+      "as_of": "2026-12-23T15:32:16.102332+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4863,
+      "price": 51.4867,
       "previous_close": 51.4817,
       "change_percent": 0.01,
-      "as_of": "2026-12-23T14:36:53.599706+00:00"
+      "as_of": "2026-12-23T15:32:16.102332+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0959,
+      "price": 55.0775,
       "previous_close": 55.1858,
-      "change_percent": -0.16,
-      "as_of": "2026-12-23T14:36:53.599706+00:00"
+      "change_percent": -0.2,
+      "as_of": "2026-12-23T15:32:16.102332+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3594.1,
+      "price": 3588.4,
       "previous_close": 3607.3,
-      "change_percent": -0.37,
-      "as_of": "2026-12-23T14:36:53.599706+00:00"
+      "change_percent": -0.52,
+      "as_of": "2026-12-23T15:32:16.102332+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5949.4,
+      "price": 5940.01,
       "previous_close": 5970.71,
-      "change_percent": -0.36,
-      "as_of": "2026-12-23T14:36:53.599706+00:00"
+      "change_percent": -0.51,
+      "as_of": "2026-12-23T15:32:16.102332+00:00"
     }
   },
   "morning": {
@@ -83,15 +83,16 @@
     "type": "evening",
     "date": "23.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: 11 Bin Sınırı ve Veri Takvimi",
-    "headline": "BIST 100 endeksi günü %0,27 değer kazanarak 10.959,61 puandan tamamlarken, 186 hisse yükselişle kapandı.",
-    "notification_body": "Borsa İstanbul'da bugün 402 hisse değer kaybederken, ISSEN ve KARTN gibi hisseler tavan fiyatla öne çıktı. Yarın gözler yeni ekonomi takviminde olacak.",
+    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 10.949,43 (+%0,18)",
+    "headline": "Bugün 183 yükselen / 414 düşenle kapandı — yarın izlenecek kritik başlıklar (23.12.2026)",
+    "notification_body": "BIST 100 10.949,43 (+%0,18). 624 ana BIST hissesinden 414 tanesi düşüşte, 183 tanesi yükselişte kapattı.",
     "bullets": [
-      "Günü 10.959,61 puandan kapatan endekste, 11.000 puan seviyesinin üzerinde kalıcılık sağlanamadı.",
-      "SPK'nın bugün onayladığı yeni sermaye artırımları ve fon tasfiye kararları, yarın şirket bazlı hareketliliği etkileyebilir.",
-      "Yarın piyasalar, 2026 yılının son enflasyon beklentilerine ve yaklaşan temettü ödemelerine dair haber akışını fiyatlamaya devam edecek.",
-      "Avrupa'da enerji ve gıda enflasyonunun hanehalkı bütçeleri üzerindeki etkisi, küresel piyasa risk iştahı açısından takip edilecek."
+      "Bugünün kapanış tablosu: BIST 100 10.949,43 (+%0,18); taranan 624 BIST hissesinden 183 hisse artıda, 414 hisse ekside kapattı.",
+      "Günün öne çıkanları — Yükselenler: ISSEN (+%10,00), KARTN (+%9,99) | Baskı görenler: BALSU (-%10,00), SANFM (-%10,00).",
+      "Yarın ve yaklaşan takvim: TÜİK Aralık Enflasyonu (TÜFE) (12 gün kaldı, 04.01.2027) piyasanın ana odağında.",
+      "Yarına taşınan başlık: ABD’de enflasyon beklentileri aştı.",
+      "Yarına taşınan başlık: ABD enflasyon verisi sonrası altında satış baskısı: Ons altın 3.600 doların altına geriledi."
     ],
-    "ai_generated": true
+    "ai_generated": false
   }
 }
