@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T12:29:57.484192+00:00",
-  "istanbul_time": "24.12.2026 15:29",
+  "generated_at": "2026-12-24T13:46:02.384950+00:00",
+  "istanbul_time": "24.12.2026 16:45",
   "date": "24.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 556,
-    "decliners": 55,
-    "unchanged": 13,
+    "advancers": 547,
+    "decliners": 59,
+    "unchanged": 18,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11071.74,
+      "price": 11070.22,
       "previous_close": 10949.43,
-      "change_percent": 1.12,
-      "as_of": "2026-12-24T12:29:17.773953+00:00"
+      "change_percent": 1.1,
+      "as_of": "2026-12-24T13:45:48.295211+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14043.74,
+      "price": 14040.29,
       "previous_close": 13892.73,
-      "change_percent": 1.09,
-      "as_of": "2026-12-24T12:29:17.773953+00:00"
+      "change_percent": 1.06,
+      "as_of": "2026-12-24T13:45:48.295211+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.626,
+      "price": 51.6247,
       "previous_close": 51.427,
-      "change_percent": 0.39,
-      "as_of": "2026-12-24T12:29:17.773953+00:00"
+      "change_percent": 0.38,
+      "as_of": "2026-12-24T13:45:48.295211+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2389,
+      "price": 55.237,
       "previous_close": 55.1007,
       "change_percent": 0.25,
-      "as_of": "2026-12-24T12:29:17.773953+00:00"
+      "as_of": "2026-12-24T13:45:48.295211+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3654.9,
+      "price": 3659.5,
       "previous_close": 3618.6,
-      "change_percent": 1.0,
-      "as_of": "2026-12-24T12:29:17.773953+00:00"
+      "change_percent": 1.13,
+      "as_of": "2026-12-24T13:45:48.295211+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6066.46,
+      "price": 6073.94,
       "previous_close": 5983.05,
-      "change_percent": 1.39,
-      "as_of": "2026-12-24T12:29:17.773953+00:00"
+      "change_percent": 1.52,
+      "as_of": "2026-12-24T13:45:48.295211+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "24.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Günün Genişliği ve Kapanış",
-    "headline": "BIST 100 endeksi günü %1,12 artışla tamamlarken, 556 hisse değer kazandı.",
-    "notification_body": "Günün kapanışında 556 şirket yükselirken, yarın için TCMB rezervleri ve küresel beklentiler izleniyor.",
+    "title": "🌙 Borsa İstanbul'da Gün Sonu Raporu",
+    "headline": "Borsa İstanbul günü 547 hissenin değer kazandığı geniş katılımlı bir yükselişle 11.070,22 puandan tamamladı.",
+    "notification_body": "BIST 100 endeksi %1,10 artışla günü kapattı. SELEC, RALYH ve SERNT tavan fiyatla öne çıkan hisseler oldu.",
     "bullets": [
-      "BIST 100 endeksi günü 11.071,74 seviyesinden tamamlarken, BIST 30 endeksi 14.043,74 puana yükseldi.",
-      "Piyasa genelinde 556 hisse değer kazanırken, 55 hisse geriledi, 13 hisse ise yatay kaldı.",
-      "Günün en çok yükselen hisseleri arasında SELEC, RALYH, SERNT, VEYAS ve ONCSM yer aldı.",
-      "Yarın TCMB rezervlerindeki değişimler, asgari ücret gelişmeleri ve 2027 dönemi faiz beklentileri takip edilecek başlıklar arasında bulunuyor."
+      "BIST 100 endeksi %1,10 yükselişle 11.070,22 puana ulaşırken, 547 hisse değer kazandı, 59 hisse ise günü düşüşle kapattı.",
+      "SELEC, RALYH, SERNT, VEYAS ve ONCSM hisseleri tavan fiyatla günün en çok yükselenleri arasında yer aldı.",
+      "KAP bildirimlerine göre Simit Sarayı grubunda 102 milyon TL'lik şirket devri ve SPK'nın yeni onayladığı milyarlık ihraçlar piyasanın ana gündem maddeleri oldu.",
+      "Yarın için yatırımcılar, 2027 yılı Fed faiz artış beklentileri ve yaklaşan temettü ödemeleri ile ilgili şirket açıklamalarını yakından takip edecek."
     ],
     "ai_generated": true
   }
