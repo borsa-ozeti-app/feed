@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T10:38:48.539081+00:00",
-  "istanbul_time": "24.12.2026 13:38",
+  "generated_at": "2026-12-24T11:30:23.211219+00:00",
+  "istanbul_time": "24.12.2026 14:30",
   "date": "24.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 569,
-    "decliners": 38,
-    "unchanged": 17,
+    "advancers": 558,
+    "decliners": 54,
+    "unchanged": 12,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11100.77,
+      "price": 11063.62,
       "previous_close": 10949.43,
-      "change_percent": 1.38,
-      "as_of": "2026-12-24T10:38:42.761198+00:00"
+      "change_percent": 1.04,
+      "as_of": "2026-12-24T11:30:17.884751+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14080.12,
+      "price": 14032.92,
       "previous_close": 13892.73,
-      "change_percent": 1.35,
-      "as_of": "2026-12-24T10:38:42.761198+00:00"
+      "change_percent": 1.01,
+      "as_of": "2026-12-24T11:30:17.884751+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6227,
+      "price": 51.6228,
       "previous_close": 51.427,
       "change_percent": 0.38,
-      "as_of": "2026-12-24T10:38:42.761198+00:00"
+      "as_of": "2026-12-24T11:30:17.884751+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2046,
+      "price": 55.1971,
       "previous_close": 55.1007,
-      "change_percent": 0.19,
-      "as_of": "2026-12-24T10:38:42.761198+00:00"
+      "change_percent": 0.17,
+      "as_of": "2026-12-24T11:30:17.884751+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3664.0,
+      "price": 3661.0,
       "previous_close": 3618.6,
-      "change_percent": 1.25,
-      "as_of": "2026-12-24T10:38:42.761198+00:00"
+      "change_percent": 1.17,
+      "as_of": "2026-12-24T11:30:17.884751+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6081.17,
+      "price": 6076.2,
       "previous_close": 5983.05,
-      "change_percent": 1.64,
-      "as_of": "2026-12-24T10:38:42.761198+00:00"
+      "change_percent": 1.56,
+      "as_of": "2026-12-24T11:30:17.884751+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "24.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Güçlü Kapanış",
-    "headline": "Borsa İstanbul, gün boyu süren alıcılı seyriyle 569 hissenin değer kazandığı pozitif bir kapanış gerçekleştirdi.",
-    "notification_body": "BIST 100 endeksi günü %1,38 artışla 11.100,77 puandan tamamladı. RALYH ve SERNT hisseleri tavan fiyatla öne çıkanlar arasında yer aldı.",
+    "title": "🌙 Borsa İstanbul'da Geniş Katılımlı Yükseliş",
+    "headline": "Borsa İstanbul'da bugün 558 hisse değer kazanırken, tüm sektör endekslerinin yükselişiyle piyasa genelinde güçlü bir kapanış gerçekleşti.",
+    "notification_body": "BIST 100 günü 11.063,62 puandan tamamlarken, SELEC, RALYH ve SERNT hisseleri tavan fiyatla öne çıktı. Yarın gözler 2027 ekonomik beklentilerine çevriliyor.",
     "bullets": [
-      "BIST 100 endeksi günü 11.100,77 puandan kapatırken, toplam 624 hisse içerisinde 569'u değer kazandı, 38'i ise değer kaybetti.",
-      "RALYH, SERNT, ONCSM, KARTN ve ECILC hisseleri günün en çok yükselenleri olarak dikkat çekti.",
-      "Yarın için piyasalar, 2027 asgari ücret düzenlemeleri ve QNB'nin Türkiye'ye yönelik enflasyon ile büyüme tahminlerini yakından izleyecek.",
-      "Önümüzdeki hafta gerçekleşecek temettü ödemeleri ve Yapı Kredi'nin sigorta/bireysel emeklilik ihale süreci yatırımcıların gündeminde yer alacak."
+      "BIST 100 endeksi günü %1,04 yükselişle 11.063,62 puandan tamamladı; toplam 624 hisseden 558'i günü artıda kapattı.",
+      "SELEC, RALYH ve SERNT hisseleri %10,00'luk yükselişle günün en çok kazandıranları arasında yer aldı.",
+      "Yarın piyasalar, QNB'nin 2027 Türkiye enflasyon, faiz ve büyüme tahminlerine ilişkin raporunu ve gelecek hafta gerçekleşecek temettü ödemelerini izleyecek.",
+      "Yatırımcılar, Merkez Bankası'nın Ocak ayı faiz toplantısı takvimini ve Yapı Kredi'nin sigorta/bireysel emeklilik ihale sürecine dair gelişmeleri takip etmeye devam edecek."
     ],
     "ai_generated": true
   }
