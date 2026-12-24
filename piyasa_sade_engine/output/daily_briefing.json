@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T08:40:41.917129+00:00",
-  "istanbul_time": "24.12.2026 11:40",
+  "generated_at": "2026-12-24T09:36:15.032853+00:00",
+  "istanbul_time": "24.12.2026 12:36",
   "date": "24.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 551,
-    "decliners": 54,
+    "advancers": 561,
+    "decliners": 44,
     "unchanged": 19,
     "total": 624
   },
@@ -16,50 +16,50 @@
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11106.92,
+      "price": 11110.9,
       "previous_close": 10949.43,
-      "change_percent": 1.44,
-      "as_of": "2026-12-24T08:40:37.177905+00:00"
+      "change_percent": 1.47,
+      "as_of": "2026-12-24T09:36:08.601527+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14094.63,
+      "price": 14096.95,
       "previous_close": 13892.73,
-      "change_percent": 1.45,
-      "as_of": "2026-12-24T08:40:37.177905+00:00"
+      "change_percent": 1.47,
+      "as_of": "2026-12-24T09:36:08.601527+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6112,
+      "price": 51.5977,
       "previous_close": 51.427,
-      "change_percent": 0.36,
-      "as_of": "2026-12-24T08:40:37.177905+00:00"
+      "change_percent": 0.33,
+      "as_of": "2026-12-24T09:36:08.601527+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1521,
+      "price": 55.1453,
       "previous_close": 55.1007,
-      "change_percent": 0.09,
-      "as_of": "2026-12-24T08:40:37.177905+00:00"
+      "change_percent": 0.08,
+      "as_of": "2026-12-24T09:36:08.601527+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3672.0,
+      "price": 3673.6,
       "previous_close": 3618.6,
-      "change_percent": 1.48,
-      "as_of": "2026-12-24T08:40:37.177905+00:00"
+      "change_percent": 1.52,
+      "as_of": "2026-12-24T09:36:08.601527+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6093.09,
+      "price": 6094.15,
       "previous_close": 5983.05,
-      "change_percent": 1.84,
-      "as_of": "2026-12-24T08:40:37.177905+00:00"
+      "change_percent": 1.86,
+      "as_of": "2026-12-24T09:36:08.601527+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "24.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Yükseliş Eğilimi Korundu",
-    "headline": "Borsa İstanbul, gün boyu süren alıcılı seyriyle 551 hissenin değer kazandığı pozitif bir kapanış gerçekleştirdi.",
-    "notification_body": "BIST 100 endeksi günü 11.106,92 puandan tamamlarken, LKMNH ve ANGEN gibi hisseler günün en çok yükselenleri arasında öne çıktı.",
+    "title": "🌙 Borsa İstanbul'da Yükselişle Kapanış",
+    "headline": "Borsa İstanbul, gün boyu süren alıcılı seyriyle 561 hissenin değer kazandığı pozitif bir kapanış gerçekleştirdi.",
+    "notification_body": "BIST 100 günü 11.110,90 puandan tamamlarken, SERNT ve ONCSM gibi hisseler tavan fiyatlara yakın performans sergiledi.",
     "bullets": [
-      "Piyasa genişliği verilerine göre 551 hisse yükselirken, 54 hisse değer kaybetti ve 19 hisse sabit kaldı.",
-      "LKMNH, ANGEN ve DGNMO günü %9,8'in üzerinde yükselişle tamamlarken, GUNDG ve KENT hisseleri satış baskısıyla günü negatif kapattı.",
-      "Batı Ege GYO'nun temettü ödemesi ve SPK'nın fon tasfiye kararları, şirket bazlı hareketlilikte yatırımcıların takip ettiği başlıklar oldu.",
-      "Yarın için piyasalar, Fed'in faiz kararına dair sinyallerin yanı sıra 2027 asgari ücret beklentileri ve sanayi verilerine odaklanacak."
+      "BIST 100 endeksi günü %1,47 artışla tamamlarken, 561 hisse yükseldi, 44 hisse ise değer kaybetti.",
+      "SERNT, ONCSM, ECILC, RAYSG ve INTEM günün en çok yükselen hisseleri olarak öne çıktı.",
+      "Yarın piyasalar, 2027 yılı asgari ücret beklentileri ve QNB'nin Türkiye için açıkladığı büyüme tahminlerine odaklanacak.",
+      "SPK'nın fon dönüşüm ve tasfiye kararları ile şirketlerin temettü ödeme takvimleri yatırımcıların gündeminde kalmaya devam ediyor."
     ],
     "ai_generated": true
   }
