@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T06:07:50.633245+00:00",
-  "istanbul_time": "24.12.2026 09:07",
+  "generated_at": "2026-12-24T07:32:53.523197+00:00",
+  "istanbul_time": "24.12.2026 10:32",
   "date": "24.12.2026",
-  "market_status": "pre_market",
+  "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 183,
-    "decliners": 414,
-    "unchanged": 27,
+    "advancers": 550,
+    "decliners": 55,
+    "unchanged": 19,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10949.43,
-      "previous_close": 10929.59,
-      "change_percent": 0.18,
-      "as_of": "2026-12-24T06:07:11.486956+00:00"
+      "price": 11084.47,
+      "previous_close": 10949.43,
+      "change_percent": 1.23,
+      "as_of": "2026-12-24T07:32:46.369908+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13892.73,
-      "previous_close": 13855.29,
-      "change_percent": 0.27,
-      "as_of": "2026-12-24T06:07:11.486956+00:00"
+      "price": 14065.92,
+      "previous_close": 13892.73,
+      "change_percent": 1.25,
+      "as_of": "2026-12-24T07:32:46.369908+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6232,
+      "price": 51.6189,
       "previous_close": 51.427,
-      "change_percent": 0.38,
-      "as_of": "2026-12-24T06:07:11.486956+00:00"
+      "change_percent": 0.37,
+      "as_of": "2026-12-24T07:32:46.369908+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1952,
+      "price": 55.199,
       "previous_close": 55.1007,
-      "change_percent": 0.17,
-      "as_of": "2026-12-24T06:07:11.486956+00:00"
+      "change_percent": 0.18,
+      "as_of": "2026-12-24T07:32:46.369908+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3662.3,
+      "price": 3669.0,
       "previous_close": 3618.6,
-      "change_percent": 1.21,
-      "as_of": "2026-12-24T06:07:11.486956+00:00"
+      "change_percent": 1.39,
+      "as_of": "2026-12-24T07:32:46.369908+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6078.41,
+      "price": 6089.02,
       "previous_close": 5983.05,
-      "change_percent": 1.59,
-      "as_of": "2026-12-24T06:07:11.486956+00:00"
+      "change_percent": 1.77,
+      "as_of": "2026-12-24T07:32:46.369908+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "24.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Akşam Özeti: Borsa Sınırlı Yükselişle Kapandı",
-    "headline": "Borsa İstanbul günü sınırlı bir yükselişle tamamlarken, 183 hisse değer kazandı.",
-    "notification_body": "Borsa İstanbul sınırlı yükselişle kapandı. Yarına döviz, faiz ve temettü gündemi taşınıyor.",
+    "title": "🌙 Borsa İstanbul'da Gün Sonu Görünümü",
+    "headline": "Borsa İstanbul'da 550 hisse değer kazanırken, endeks günü 11.084,47 seviyesinden tamamladı.",
+    "notification_body": "BIST 100 endeksi günü %1,23 yükselişle kapattı. 550 hisse değer kazanırken, 55 hisse günü düşüşle tamamladı.",
     "bullets": [
-      "Borsa İstanbul günü sınırlı yükselişle tamamlarken piyasa genelinde 183 hisse yükseldi, 414 hisse geriledi ve 27 hisse yatay kaldı.",
-      "Günün en çok yükselen hisseleri arasında %10,0 artışla ISSEN ve %9,99 ile KARTN öne çıktı.",
-      "Yarın için 500 bin TL'nin 32 günlük faiz getirisi ve banka oranları yatırımcıların radarında bulunuyor.",
-      "Batı Ege GYO'nun gerçekleştirdiği nakit temettü ödemesi ile önümüzdeki hafta temettü dağıtacak şirketlerin duyuruları takip ediliyor."
+      "Günün en çok yükselen hisseleri arasında %10,0 artışla POLHO ve %9,89 ile ANGEN öne çıkarken, GUNDG %5,34 düşüşle en çok değer kaybedenler arasında yer aldı.",
+      "Yarın için gözler, Fed'in faiz kararı öncesi açıklanan Kasım 2026 enflasyon verilerinin piyasa üzerindeki etkilerine ve 2027 asgari ücret düzenlemelerine çevrildi.",
+      "Batı Ege GYO'nun temettü ödemesi ve Yapı Kredi'nin sigorta/bireysel emeklilik ihale kararı gibi şirket bazlı gelişmeler yakından takip edilecek.",
+      "SPK'nın fon dönüşüm ve tasfiye onayları ile önümüzdeki hafta temettü ödemesi yapacak şirketlerin duyuruları, yatırımcıların gündemindeki diğer önemli başlıklar."
     ],
     "ai_generated": true
   }
