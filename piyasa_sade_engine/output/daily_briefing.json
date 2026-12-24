@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T13:46:02.384950+00:00",
-  "istanbul_time": "24.12.2026 16:45",
+  "generated_at": "2026-12-24T14:33:40.295443+00:00",
+  "istanbul_time": "24.12.2026 17:33",
   "date": "24.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 547,
+    "advancers": 554,
     "decliners": 59,
-    "unchanged": 18,
+    "unchanged": 11,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11070.22,
+      "price": 11077.97,
       "previous_close": 10949.43,
-      "change_percent": 1.1,
-      "as_of": "2026-12-24T13:45:48.295211+00:00"
+      "change_percent": 1.17,
+      "as_of": "2026-12-24T14:33:32.492380+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14040.29,
+      "price": 14049.33,
       "previous_close": 13892.73,
-      "change_percent": 1.06,
-      "as_of": "2026-12-24T13:45:48.295211+00:00"
+      "change_percent": 1.13,
+      "as_of": "2026-12-24T14:33:32.492380+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6247,
+      "price": 51.6228,
       "previous_close": 51.427,
       "change_percent": 0.38,
-      "as_of": "2026-12-24T13:45:48.295211+00:00"
+      "as_of": "2026-12-24T14:33:32.492380+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.237,
+      "price": 55.3122,
       "previous_close": 55.1007,
-      "change_percent": 0.25,
-      "as_of": "2026-12-24T13:45:48.295211+00:00"
+      "change_percent": 0.38,
+      "as_of": "2026-12-24T14:33:32.492380+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3659.5,
+      "price": 3652.6,
       "previous_close": 3618.6,
-      "change_percent": 1.13,
-      "as_of": "2026-12-24T13:45:48.295211+00:00"
+      "change_percent": 0.94,
+      "as_of": "2026-12-24T14:33:32.492380+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6073.94,
+      "price": 6062.26,
       "previous_close": 5983.05,
-      "change_percent": 1.52,
-      "as_of": "2026-12-24T13:45:48.295211+00:00"
+      "change_percent": 1.32,
+      "as_of": "2026-12-24T14:33:32.492380+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "24.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Gün Sonu Raporu",
-    "headline": "Borsa İstanbul günü 547 hissenin değer kazandığı geniş katılımlı bir yükselişle 11.070,22 puandan tamamladı.",
-    "notification_body": "BIST 100 endeksi %1,10 artışla günü kapattı. SELEC, RALYH ve SERNT tavan fiyatla öne çıkan hisseler oldu.",
+    "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
+    "headline": "Borsa İstanbul günü 554 hissenin değer kazandığı geniş katılımlı bir yükselişle tamamladı.",
+    "notification_body": "BIST 100 endeksi günü %1,17 artışla 11.077,97 puandan kapattı. Yarın temettü kaynaklı fiyat düzeltmeleri ve şirket haberleri takip edilecek.",
     "bullets": [
-      "BIST 100 endeksi %1,10 yükselişle 11.070,22 puana ulaşırken, 547 hisse değer kazandı, 59 hisse ise günü düşüşle kapattı.",
-      "SELEC, RALYH, SERNT, VEYAS ve ONCSM hisseleri tavan fiyatla günün en çok yükselenleri arasında yer aldı.",
-      "KAP bildirimlerine göre Simit Sarayı grubunda 102 milyon TL'lik şirket devri ve SPK'nın yeni onayladığı milyarlık ihraçlar piyasanın ana gündem maddeleri oldu.",
-      "Yarın için yatırımcılar, 2027 yılı Fed faiz artış beklentileri ve yaklaşan temettü ödemeleri ile ilgili şirket açıklamalarını yakından takip edecek."
+      "BIST 100 endeksi günü 11.077,97 puandan tamamlarken, toplam 624 hisse içerisinde 554 tanesi günü yükselişle kapattı.",
+      "KTLEV, SELEC, RALYH, SERNT ve CRFSA payları bugün %10'a yakın yükselişle endekste öne çıkan isimler oldu.",
+      "Yarın piyasalarda üç farklı hissede temettü ödemeleri kaynaklı fiyat düzeltmeleri gerçekleşecek.",
+      "Simit Sarayı grubunun KAP'a bildirdiği 102 milyon TL'lik şirket devri ve QNB'nin 2027 Türkiye projeksiyonları yatırımcıların radarında kalmaya devam ediyor."
     ],
     "ai_generated": true
   }
