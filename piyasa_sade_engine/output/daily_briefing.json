@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T14:33:40.295443+00:00",
-  "istanbul_time": "24.12.2026 17:33",
+  "generated_at": "2026-12-24T15:31:24.797466+00:00",
+  "istanbul_time": "24.12.2026 18:31",
   "date": "24.12.2026",
-  "market_status": "open",
+  "market_status": "closed",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 554,
-    "decliners": 59,
-    "unchanged": 11,
+    "advancers": 558,
+    "decliners": 53,
+    "unchanged": 13,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11077.97,
+      "price": 11094.44,
       "previous_close": 10949.43,
-      "change_percent": 1.17,
-      "as_of": "2026-12-24T14:33:32.492380+00:00"
+      "change_percent": 1.32,
+      "as_of": "2026-12-24T15:31:19.028750+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14049.33,
+      "price": 14071.11,
       "previous_close": 13892.73,
-      "change_percent": 1.13,
-      "as_of": "2026-12-24T14:33:32.492380+00:00"
+      "change_percent": 1.28,
+      "as_of": "2026-12-24T15:31:19.028750+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6228,
+      "price": 51.6222,
       "previous_close": 51.427,
       "change_percent": 0.38,
-      "as_of": "2026-12-24T14:33:32.492380+00:00"
+      "as_of": "2026-12-24T15:31:19.028750+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.3122,
+      "price": 55.3239,
       "previous_close": 55.1007,
-      "change_percent": 0.38,
-      "as_of": "2026-12-24T14:33:32.492380+00:00"
+      "change_percent": 0.41,
+      "as_of": "2026-12-24T15:31:19.028750+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3652.6,
+      "price": 3660.4,
       "previous_close": 3618.6,
-      "change_percent": 0.94,
-      "as_of": "2026-12-24T14:33:32.492380+00:00"
+      "change_percent": 1.16,
+      "as_of": "2026-12-24T15:31:19.028750+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6062.26,
+      "price": 6075.14,
       "previous_close": 5983.05,
-      "change_percent": 1.32,
-      "as_of": "2026-12-24T14:33:32.492380+00:00"
+      "change_percent": 1.54,
+      "as_of": "2026-12-24T15:31:19.028750+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "24.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "Borsa İstanbul günü 554 hissenin değer kazandığı geniş katılımlı bir yükselişle tamamladı.",
-    "notification_body": "BIST 100 endeksi günü %1,17 artışla 11.077,97 puandan kapattı. Yarın temettü kaynaklı fiyat düzeltmeleri ve şirket haberleri takip edilecek.",
+    "title": "🌙 Borsa Kapanış Özeti: Güçlü Yükseliş",
+    "headline": "BIST 100 endeksi günü %1,32 değer kazanarak 11.094,44 puan seviyesinden tamamladı.",
+    "notification_body": "Bugün 558 hisse değer kazanırken, ODINE, KTLEV, SELEC, RALYH ve SERNT tavan fiyatla günü kapattı. Yarın emekli zammı düzenlemeleri ve küresel veriler takip edilecek.",
     "bullets": [
-      "BIST 100 endeksi günü 11.077,97 puandan tamamlarken, toplam 624 hisse içerisinde 554 tanesi günü yükselişle kapattı.",
-      "KTLEV, SELEC, RALYH, SERNT ve CRFSA payları bugün %10'a yakın yükselişle endekste öne çıkan isimler oldu.",
-      "Yarın piyasalarda üç farklı hissede temettü ödemeleri kaynaklı fiyat düzeltmeleri gerçekleşecek.",
-      "Simit Sarayı grubunun KAP'a bildirdiği 102 milyon TL'lik şirket devri ve QNB'nin 2027 Türkiye projeksiyonları yatırımcıların radarında kalmaya devam ediyor."
+      "BIST 100 endeksi 11.094,44 puana yükselirken, BIST 30 endeksi de %1,28 artışla 14.071,11 puana ulaştı.",
+      "Günü %10,0 yükselişle tavan kapatan ODINE, KTLEV, SELEC, RALYH ve SERNT hisseleri piyasada öne çıktı.",
+      "BALAT, KERVN ve MERKO hisseleri günün en çok değer kaybedenleri arasında yer aldı.",
+      "Yarın iç piyasada SSK, Bağ-Kur ve memur emeklilerine yönelik zam düzenlemeleri, küresel tarafta ise ECB üyelerinin faiz mesajları yakından takip edilecek."
     ],
     "ai_generated": true
   }
