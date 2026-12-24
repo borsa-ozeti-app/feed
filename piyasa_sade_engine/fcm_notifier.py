@@ -249,13 +249,31 @@ _SHORT_ENTITY_TOKENS = {
 }
 
 
+_TR_SUFFIXES = (
+    "lerinde", "larında", "lerine", "larına", "lerden", "lardan",
+    "leri", "ları", "inde", "ında", "unde", "ünde", "inden", "ından",
+    "den", "dan", "ten", "tan", "ler", "lar", "nin", "nın", "nun", "nün",
+    "ini", "ını", "unu", "ünü", "si", "sı", "su", "sü",
+)
+
+
+def _tr_stem(token: str) -> str:
+    t = token.strip().lower()
+    if len(t) <= 4 or t in _SHORT_ENTITY_TOKENS or t in _GENERIC_MACRO_TOKENS:
+        return t
+    for suf in _TR_SUFFIXES:
+        if t.endswith(suf) and len(t) - len(suf) >= 4:
+            return t[: -len(suf)]
+    return t
+
+
 def _story_tokens(title: str) -> set[str]:
     import re
-    base = set(_title_tokens(title))
+    raw = set(_title_tokens(title))
     for w in re.findall(r"[a-zçğıöşü0-9]{3,}", title.replace("İ", "i").replace("I", "ı").lower()):
         if w in _SHORT_ENTITY_TOKENS:
-            base.add(w)
-    return base
+            raw.add(w)
+    return {_tr_stem(tok) for tok in raw}
 
 
 def _is_duplicate_story(
@@ -264,9 +282,9 @@ def _is_duplicate_story(
 ) -> str | None:
     """Son 24 saatte aynı olay farklı kaynaktan zaten FCM ile atıldıysa eşleşen başlığı döner.
 
-    Farklı merkez bankalarının (ör. BoE vs Rusya MB) sırf 'faiz kararı' ortak kelimesiyle
-    birbirini yanlış bastırmasını engellemek için ayırt edici (generic olmayan) kelime
-    örtüşmesini dikkate alır.
+    Türkçe ekleri (_tr_stem) normalize ederek 'rezervleri' / 'rezervlerinde' gibi aynı
+    olayın farklı başlıklarını yakalar; farklı merkez bankalarının (ör. BoE vs Rusya MB)
+    sırf 'faiz kararı' ortak kelimesiyle birbirini yanlış bastırmasını engeller.
     """
     toks = _story_tokens(title)
     if not toks:
@@ -274,7 +292,7 @@ def _is_duplicate_story(
     spec_toks = toks - _GENERIC_MACRO_TOKENS
     for prev in recent_stories:
         prev_title = str(prev.get("title") or "")
-        prev_tokens = set(prev.get("tokens") or [])
+        prev_tokens = {_tr_stem(str(x)) for x in (prev.get("tokens") or []) if str(x).strip()}
         if prev_title:
             prev_tokens |= _story_tokens(prev_title)
         if not prev_tokens:

@@ -436,6 +436,22 @@ class EngineAuditTests(unittest.TestCase):
             _is_duplicate_story("TCMB 2027 PPK Takvimini Açıkladı: Para Politikası 8 Toplantı", tcmb_story)
         )
 
+        # Turkish inflection stemming: 'rezervleri' vs 'rezervlerinde' MUST dedupe
+        reserves_story = [
+            {
+                "id": "res1",
+                "title": "TCMB rezervleri 1 milyar doların üzerinde azaldı",
+                "tokens": sorted(_title_tokens("TCMB rezervleri 1 milyar doların üzerinde azaldı")),
+            }
+        ]
+        self.assertIsNotNone(
+            _is_duplicate_story("TCMB rezervlerinde iki hafta sonra yine gerileme", reserves_story)
+        )
+        # Distinct TCMB topic MUST NOT collide
+        self.assertIsNone(
+            _is_duplicate_story("TCMB faiz kararını açıkladı", reserves_story)
+        )
+
         # Malformed pubDate must NOT appear as "now"
         parsed = datetime.fromisoformat(parse_pub_date("invalid-date"))
         self.assertGreater((datetime.now(timezone.utc) - parsed).total_seconds(), 24 * 3600)
