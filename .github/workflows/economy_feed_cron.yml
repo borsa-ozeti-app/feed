@@ -63,6 +63,11 @@ jobs:
         continue-on-error: true
         run: python piyasa_sade_engine/movers_aggregator.py
 
+      - name: Tüm BIST (~625 Hisse) Anomali Radar Üret (Atomik Korumalı)
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        run: python piyasa_sade_engine/anomaly_scanner.py
+
       - name: BIST Şirket Kataloğunu (Yeni Halka Arzlar) Güncelle (OTA)
         if: github.event_name != 'pull_request'
         continue-on-error: true
@@ -111,6 +116,21 @@ jobs:
               if fname == 'daily_briefing.json':
                   if not (data.get('morning', {}).get('ai_generated') or data.get('evening', {}).get('ai_generated')):
                       print('::warning::daily_briefing.json AI yerine fallback ile uretildi.')
+          anomaly_path = out / 'anomaly_feed.json'
+          if anomaly_path.exists():
+              try:
+                  from piyasa_sade_engine.anomaly_scanner import validate_anomaly_feed
+                  a_data = json.loads(anomaly_path.read_text(encoding='utf-8'))
+                  a_errs = validate_anomaly_feed(a_data)
+                  if a_errs:
+                      print(f'::warning::anomaly_feed.json validation warnings: {a_errs}')
+                  a_gen = datetime.fromisoformat(a_data['generated_at'].replace('Z', '+00:00'))
+                  a_age_h = (now - a_gen).total_seconds() / 3600.0
+                  print(f'[OK] anomaly_feed.json: age={a_age_h:.2f}h')
+                  if a_age_h > 18.0:
+                      print(f'::warning::anomaly_feed.json is stale ({a_age_h:.1f}h > 18h).')
+              except Exception as exc:
+                  print(f'::warning::anomaly_feed.json check skipped: {exc}')
           sys.exit(1 if failed else 0)
           "
 
@@ -130,6 +150,8 @@ jobs:
           git add piyasa_sade_engine/output/economy_feed.json piyasa_sade_engine/output/movers_feed.json piyasa_sade_engine/output/daily_briefing.json piyasa_sade_engine/output/bist_catalog.json piyasa_sade_engine/data/bist_companies_v1.json
           if [ -f piyasa_sade_engine/output/fcm_state.json ]; then git add piyasa_sade_engine/output/fcm_state.json; fi
           if [ -f piyasa_sade_engine/output/fcm_audit_log.jsonl ]; then git add piyasa_sade_engine/output/fcm_audit_log.jsonl; fi
+          if [ -f piyasa_sade_engine/output/anomaly_feed.json ]; then git add piyasa_sade_engine/output/anomaly_feed.json; fi
+          if [ -f piyasa_sade_engine/output/anomaly_state.json ]; then git add piyasa_sade_engine/output/anomaly_state.json; fi
           if ! git diff --staged --quiet; then
             git commit -m "chore(feed): update validated AI news, BIST 625 movers and daily briefings"
             git pull --rebase -X ours origin main
@@ -148,6 +170,7 @@ jobs:
           cp piyasa_sade_engine/output/movers_feed.json _pages_dist/
           cp piyasa_sade_engine/output/daily_briefing.json _pages_dist/
           cp piyasa_sade_engine/output/bist_catalog.json _pages_dist/
+          if [ -f piyasa_sade_engine/output/anomaly_feed.json ]; then cp piyasa_sade_engine/output/anomaly_feed.json _pages_dist/; fi
           cp docs/privacy.html _pages_dist/
           cp docs/terms.html _pages_dist/
 

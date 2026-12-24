@@ -555,6 +555,105 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
             sent_count += 1
             breaking_sent_this_run += 1
 
+    # 5) Opsiyonel yüksek güvenli Anomali Radar push (borsa_anomaly)
+    #    - Hafta sonu ve tatilde çalışmaz
+    #    - score >= 75 VE (rvol >= 1.5 VEYA is_unexplained == True)
+    #    - Sembol bazlı 24 saat bekleme (48 saatten eski kayıtlar temizlenir)
+    #    - Çalışma başına en fazla 1 anomali bildirimi
+    try:
+        anomaly_path = OUT_DIR / "anomaly_feed.json"
+        if anomaly_path.exists():
+            anomaly = json.loads(anomaly_path.read_text(encoding="utf-8"))
+            market_status = str(anomaly.get("market_status") or "").strip().lower()
+            if isinstance(anomaly, dict) and market_status not in ("weekend", "holiday"):
+                raw_alerts = state.get("sent_anomaly_alerts")
+                if not isinstance(raw_alerts, dict):
+                    raw_alerts = {}
+
+                cutoff_48h = now_utc - timedelta(hours=48)
+                cutoff_24h = now_utc - timedelta(hours=24)
+                pruned_alerts: dict[str, str] = {}
+                for sym_key, ts_val in raw_alerts.items():
+                    sym_norm = str(sym_key).strip().upper()
+                    if not sym_norm:
+                        continue
+                    try:
+                        ts_dt = datetime.fromisoformat(str(ts_val).replace("Z", "+00:00"))
+                        if ts_dt.tzinfo is None:
+                            ts_dt = ts_dt.replace(tzinfo=timezone.utc)
+                        if ts_dt >= cutoff_48h:
+                            pruned_alerts[sym_norm] = ts_dt.isoformat()
+                        else:
+                            state_dirty = True
+                    except Exception:
+                        state_dirty = True
+
+                candidates: list[tuple[int, float, dict[str, Any]]] = []
+                for item in anomaly.get("items") or []:
+                    if not isinstance(item, dict):
+                        continue
+                    sym = str(item.get("symbol") or "").strip().upper()
+                    if not sym:
+                        continue
+                    raw_score = item.get("score")
+                    if isinstance(raw_score, bool) or not isinstance(raw_score, (int, float)):
+                        continue
+                    score = int(round(raw_score))
+                    if score < 75:
+                        continue
+
+                    raw_rvol = item.get("rvol")
+                    rvol_val = (
+                        float(raw_rvol)
+                        if not isinstance(raw_rvol, bool) and isinstance(raw_rvol, (int, float))
+                        else None
+                    )
+                    is_unexplained = item.get("is_unexplained") is True
+                    if not ((rvol_val is not None and rvol_val >= 1.5) or is_unexplained):
+                        continue
+
+                    prev_ts_raw = pruned_alerts.get(sym)
+                    if prev_ts_raw:
+                        try:
+                            prev_dt = datetime.fromisoformat(prev_ts_raw.replace("Z", "+00:00"))
+                            if prev_dt >= cutoff_24h:
+                                continue
+                        except Exception:
+                            pass
+
+                    candidates.append((score, rvol_val or 0.0, item))
+
+                if candidates:
+                    candidates.sort(key=lambda row: (row[0], row[1]), reverse=True)
+                    best_score, _, best_item = candidates[0]
+                    best_sym = str(best_item.get("symbol") or "").strip().upper()
+                    evidences = [
+                        str(ev).strip()
+                        for ev in (best_item.get("evidences") or [])
+                        if str(ev).strip()
+                    ]
+                    body_text = evidences[0] if evidences else "Güçlü teknik anomali sinyali tespit edildi."
+                    ok = send_topic_push(
+                        project_id=project_id,
+                        access_token=access_token,
+                        topic="borsa_anomaly",
+                        title=f"⚡ Anomali Radar • {best_sym} • Skor {best_score}",
+                        body=body_text,
+                        channel_id="piyasa_sade_economy",
+                        tab="radar",
+                        news_id=f"anomaly_{best_sym}",
+                        now_utc=now_utc,
+                    )
+                    if ok:
+                        pruned_alerts[best_sym] = now_utc.isoformat()
+                        state["sent_anomaly_alerts"] = pruned_alerts
+                        sent_count += 1
+                        state_dirty = True
+                elif raw_alerts and len(pruned_alerts) != len(raw_alerts):
+                    state["sent_anomaly_alerts"] = pruned_alerts
+    except Exception as exc:
+        print(f"[FCM] Anomaly dispatch skipped: {exc}")
+
     if sent_count > 0 or state_dirty:
         _save_state(state)
     print(f"[FCM] Dispatch complete: sent={sent_count}")

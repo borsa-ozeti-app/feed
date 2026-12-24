@@ -495,6 +495,94 @@ class EngineAuditTests(unittest.TestCase):
             self.assertEqual(res["fetchedAtUtc"], "2026-12-01T00:00:00Z")
             self.assertEqual(data_p.read_text(encoding="utf-8"), raw)
 
+    def test_fcm_notifier_anomaly_gating_and_cooldown(self):
+        import os
+        from unittest.mock import patch
+        from piyasa_sade_engine import fcm_notifier
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_dir = Path(tmp)
+            # Weekday mid-session outside morning/open/evening briefing windows (13:00 TR = 10:00 UTC)
+            now_utc = datetime(2026, 12, 16, 10, 0, tzinfo=timezone.utc)
+            (out_dir / "daily_briefing.json").write_text(json.dumps({}), encoding="utf-8")
+            (out_dir / "movers_feed.json").write_text(json.dumps({}), encoding="utf-8")
+            (out_dir / "economy_feed.json").write_text(json.dumps({"articles": []}), encoding="utf-8")
+
+            def _write_anomaly(market_status: str = "open"):
+                (out_dir / "anomaly_feed.json").write_text(
+                    json.dumps(
+                        {
+                            "market_status": market_status,
+                            "items": [
+                                {
+                                    "symbol": "LOWSC",
+                                    "score": 74,
+                                    "rvol": 3.5,
+                                    "is_unexplained": True,
+                                    "evidences": ["Düşük skor"],
+                                },
+                                {
+                                    "symbol": "ILLIQ",
+                                    "score": 95,
+                                    "rvol": 1.1,
+                                    "is_unexplained": False,
+                                    "evidences": ["Düşük hacim, haberli"],
+                                },
+                                {
+                                    "symbol": "THYAO",
+                                    "score": 82,
+                                    "rvol": 2.4,
+                                    "is_unexplained": False,
+                                    "evidences": ["Hacim 20G ort. 2,4x üstünde"],
+                                },
+                                {
+                                    "symbol": "ASELS",
+                                    "score": 78,
+                                    "rvol": 1.2,
+                                    "is_unexplained": True,
+                                    "evidences": ["Habersiz güçlü teknik sinyal"],
+                                },
+                            ],
+                        }
+                    ),
+                    encoding="utf-8",
+                )
+
+            sent = []
+
+            def fake_send(**kwargs):
+                sent.append(kwargs)
+                return True
+
+            with (
+                patch.object(fcm_notifier, "OUT_DIR", out_dir),
+                patch.object(fcm_notifier, "STATE_FILE", out_dir / "fcm_state.json"),
+                patch.object(fcm_notifier, "AUDIT_FILE", out_dir / "fcm_audit_log.jsonl"),
+                patch.object(fcm_notifier, "_get_fcm_access_token", return_value=("proj", "tok")),
+                patch.object(fcm_notifier, "send_topic_push", side_effect=fake_send),
+                patch.dict(os.environ, {"FIREBASE_SERVICE_ACCOUNT_JSON": '{"project_id":"proj"}'}),
+            ):
+                # Weekend must be skipped
+                _write_anomaly("weekend")
+                self.assertEqual(fcm_notifier.run_fcm_dispatch(now_utc=now_utc), 0)
+                self.assertEqual(len(sent), 0)
+
+                # Open market: picks highest valid (THYAO, score=82, rvol=2.4), skips LOWSC & ILLIQ
+                _write_anomaly("open")
+                self.assertEqual(fcm_notifier.run_fcm_dispatch(now_utc=now_utc), 1)
+                self.assertEqual(sent[0]["topic"], "borsa_anomaly")
+                self.assertEqual(sent[0]["tab"], "radar")
+                self.assertEqual(sent[0]["channel_id"], "piyasa_sade_economy")
+                self.assertEqual(sent[0]["news_id"], "anomaly_THYAO")
+
+                # 12h later: THYAO is on 24h cooldown -> picks ASELS (is_unexplained=True allows rvol < 1.5)
+                self.assertEqual(fcm_notifier.run_fcm_dispatch(now_utc=now_utc + timedelta(hours=12)), 1)
+                self.assertEqual(sent[1]["news_id"], "anomaly_ASELS")
+
+                # 13h later: both THYAO & ASELS are on cooldown -> sends nothing (LOWSC & ILLIQ ignored)
+                self.assertEqual(fcm_notifier.run_fcm_dispatch(now_utc=now_utc + timedelta(hours=13)), 0)
+                self.assertEqual(len(sent), 2)
+
 
 if __name__ == "__main__":
     unittest.main()
