@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T21:21:36.874714+00:00",
-  "istanbul_time": "25.12.2026 00:21",
+  "generated_at": "2026-12-25T06:09:58.655558+00:00",
+  "istanbul_time": "25.12.2026 09:09",
   "date": "25.12.2026",
-  "market_status": "closed",
-  "active_mode": "evening",
+  "market_status": "pre_market",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 558,
@@ -19,7 +19,7 @@
       "price": 11094.44,
       "previous_close": 10949.43,
       "change_percent": 1.32,
-      "as_of": "2026-12-24T21:21:26.831091+00:00"
+      "as_of": "2026-12-25T06:09:16.175694+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,39 +27,39 @@
       "price": 14071.11,
       "previous_close": 13892.73,
       "change_percent": 1.28,
-      "as_of": "2026-12-24T21:21:26.831091+00:00"
+      "as_of": "2026-12-25T06:09:16.175694+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
       "price": 51.6115,
-      "previous_close": 51.427,
-      "change_percent": 0.36,
-      "as_of": "2026-12-24T21:21:26.831091+00:00"
+      "previous_close": 51.6091,
+      "change_percent": 0.0,
+      "as_of": "2026-12-25T06:09:16.175694+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2443,
-      "previous_close": 55.1007,
-      "change_percent": 0.26,
-      "as_of": "2026-12-24T21:21:26.831091+00:00"
+      "price": 55.2385,
+      "previous_close": 55.2546,
+      "change_percent": -0.03,
+      "as_of": "2026-12-25T06:09:16.175694+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
       "price": 3646.7,
-      "previous_close": 3618.6,
-      "change_percent": 0.78,
-      "as_of": "2026-12-24T21:21:26.831091+00:00"
+      "previous_close": 3646.7,
+      "change_percent": 0.0,
+      "as_of": "2026-12-25T06:09:16.175694+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
       "price": 6051.15,
-      "previous_close": 5983.05,
-      "change_percent": 1.14,
-      "as_of": "2026-12-24T21:21:26.831091+00:00"
+      "previous_close": 6050.86,
+      "change_percent": 0.0,
+      "as_of": "2026-12-25T06:09:16.175694+00:00"
     }
   },
   "morning": {
@@ -67,14 +67,14 @@
     "type": "morning",
     "date": "25.12.2026",
     "ready_at_tr": "09:30",
-    "title": "☀️ Güne Başlarken: Piyasalarda Son Durum",
-    "headline": "Borsa İstanbul, dün sergilediği güçlü performansla günü 10.949,43 seviyesinden tamamladı.",
-    "notification_body": "BIST 100 güne yükselişle başlarken, Dolar/TL 51,61 ve Gram Altın 6.051,15 TL seviyelerinde işlem görüyor. Piyasalar bugün TCMB rezerv verilerini yakından takip ediyor.",
+    "title": "☀️ Güne Başlarken: BIST 100 ve Altın Fiyatları",
+    "headline": "Borsa İstanbul 100 Endeksi önceki kapanışını 10.949,43 puandan tamamlarken, yeni güne alıcılı bir seyirle başladı.",
+    "notification_body": "BIST 100 endeksi 11.094,44 puandan açılırken, Dolar/TL 51,6115 ve Gram Altın 6.051,15 TL seviyesinden güne başladı.",
     "bullets": [
-      "Dolar/TL 51,6115 seviyesinden işlem görürken, Gram Altın %1,14 artışla 6.051,15 TL'ye ulaştı.",
-      "Borsa İstanbul'da bankacılık ve madencilik sektörü hisselerinin öncülüğünde pozitif bir açılış takip ediliyor.",
-      "Hazine ve Maliye Bakanı Mehmet Şimşek'in borsa ve fon yatırımcılarına yönelik mesajları ile SPK'nın atacağı adımlar gündemin merkezinde.",
-      "TCMB'nin toplam rezervlerindeki 1 milyar dolarlık gerileme ve 2027 enflasyon hedefleri piyasaların ana gündem maddeleri arasında."
+      "BIST 100 endeksi güne %1,32 değer kazancıyla 11.094,44 puandan başlarken, BIST 30 endeksi 14.071,11 seviyesinde işlem görüyor.",
+      "Döviz tarafında Dolar/TL 51,6115 seviyesinde yatay seyrederken, Euro/TL 55,2385 seviyesinden alıcı buluyor.",
+      "Gram Altın (Spot/Banka) 6.051,15 TL, Ons Altın ise 3.646,70 dolar seviyesinde yatay bir açılış gerçekleştirdi.",
+      "Bakan Şimşek'ten borsa ve fon yatırımcılarına yönelik önemli mesajlar gelirken, SPK'nın haftaya harekete geçeceği açıklandı."
     ],
     "ai_generated": true
   },
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "25.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Günün Analizi",
-    "headline": "Borsa İstanbul günü 11.094,44 puanla %1,32 değer kazanarak tamamladı.",
-    "notification_body": "558 hissenin yükseldiği günde BIST 100 günü artıda kapattı. Yarın temettü dağıtacak şirketlerin fiyat düzeltmeleri ve küresel faiz beklentileri izlenecek.",
+    "title": "🌙 Akşam Bülteni: Kapanış Raporu ve Yarın",
+    "headline": "Borsa İstanbul günü genel bir yükselişle tamamlarken, 558 hisse değer kazandı.",
+    "notification_body": "BIST 100 günü 11.094,44 puandan tamamlarken; ODINE, KTLEV, SELEC, RALYH ve SERNT en çok yükselen 5 hisse oldu.",
     "bullets": [
-      "BIST 100 endeksi günü 11.094,44 puandan kapatırken, 558 hisse değer kazandı, 53 hisse ise günü düşüşle tamamladı.",
-      "ODINE, KTLEV, SELEC, RALYH ve SERNT tavan fiyatla günün en çok yükselen hisseleri arasında yer aldı.",
-      "Simit Sarayı'nın KAP'a bildirdiği 102 milyon TL'lik şirket devri ve satış kararı piyasalarda dikkat çeken kurumsal gelişmelerden biri oldu.",
-      "Yarın borsada temettü dağıtacak 3 hissede fiyat düzeltmesi gerçekleşecek; ayrıca memur zammı ve aralık ayı enflasyon tahminleri takip edilecek."
+      "Bugünkü seans genelinde 558 hisse yükselirken, yalnızca 53 hisse değer kaybetti, 13 hisse ise yatay kaldı.",
+      "Günlük bazda en çok yükselen hisseler %10,0'ar artışla ODINE, KTLEV, SELEC, RALYH ve SERNT olarak sıralandı.",
+      "Gün sonunda en çok düşüş yaşayan hisseler arasında %5,35 gerilemeyle BALAT ve %5,25 düşüşle KERVN yer aldı.",
+      "Yarın için borsada temettü dağıtacak şirketlerin fiyat düzeltmeleri ve KAP'a bildirilen Simit Sarayı'nın 102 milyon TL'lik satış kararı takip ediliyor."
     ],
     "ai_generated": true
   }
