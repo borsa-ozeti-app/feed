@@ -1,49 +1,49 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T06:09:58.655558+00:00",
-  "istanbul_time": "25.12.2026 09:09",
+  "generated_at": "2026-12-25T07:32:57.243449+00:00",
+  "istanbul_time": "25.12.2026 10:32",
   "date": "25.12.2026",
-  "market_status": "pre_market",
+  "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 558,
-    "decliners": 53,
-    "unchanged": 13,
+    "advancers": 312,
+    "decliners": 246,
+    "unchanged": 66,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11094.44,
-      "previous_close": 10949.43,
-      "change_percent": 1.32,
-      "as_of": "2026-12-25T06:09:16.175694+00:00"
+      "price": 11113.39,
+      "previous_close": 11094.44,
+      "change_percent": 0.17,
+      "as_of": "2026-12-25T07:32:49.082113+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14071.11,
-      "previous_close": 13892.73,
-      "change_percent": 1.28,
-      "as_of": "2026-12-25T06:09:16.175694+00:00"
+      "price": 14092.06,
+      "previous_close": 14071.11,
+      "change_percent": 0.15,
+      "as_of": "2026-12-25T07:32:49.082113+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6115,
+      "price": 51.6045,
       "previous_close": 51.6091,
-      "change_percent": 0.0,
-      "as_of": "2026-12-25T06:09:16.175694+00:00"
+      "change_percent": -0.01,
+      "as_of": "2026-12-25T07:32:49.082113+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2385,
+      "price": 55.21,
       "previous_close": 55.2546,
-      "change_percent": -0.03,
-      "as_of": "2026-12-25T06:09:16.175694+00:00"
+      "change_percent": -0.08,
+      "as_of": "2026-12-25T07:32:49.082113+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
@@ -51,15 +51,15 @@
       "price": 3646.7,
       "previous_close": 3646.7,
       "change_percent": 0.0,
-      "as_of": "2026-12-25T06:09:16.175694+00:00"
+      "as_of": "2026-12-25T07:32:49.082113+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6051.15,
+      "price": 6050.32,
       "previous_close": 6050.86,
-      "change_percent": 0.0,
-      "as_of": "2026-12-25T06:09:16.175694+00:00"
+      "change_percent": -0.01,
+      "as_of": "2026-12-25T07:32:49.082113+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "25.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Akşam Bülteni: Kapanış Raporu ve Yarın",
-    "headline": "Borsa İstanbul günü genel bir yükselişle tamamlarken, 558 hisse değer kazandı.",
-    "notification_body": "BIST 100 günü 11.094,44 puandan tamamlarken; ODINE, KTLEV, SELEC, RALYH ve SERNT en çok yükselen 5 hisse oldu.",
+    "title": "🌙 Borsa Kapanış Özeti: Yükseliş Eğilimi Sürüyor",
+    "headline": "Borsa İstanbul günü 312 hissenin değer kazandığı pozitif bir kapanışla tamamladı.",
+    "notification_body": "BIST 100 endeksi günü 11.113,39 puandan tamamlarken, piyasada ANGEN ve GUNDG gibi hisseler ön plana çıktı. Yarın gözler enflasyon verileri ve yeni yıl beklentilerinde.",
     "bullets": [
-      "Bugünkü seans genelinde 558 hisse yükselirken, yalnızca 53 hisse değer kaybetti, 13 hisse ise yatay kaldı.",
-      "Günlük bazda en çok yükselen hisseler %10,0'ar artışla ODINE, KTLEV, SELEC, RALYH ve SERNT olarak sıralandı.",
-      "Gün sonunda en çok düşüş yaşayan hisseler arasında %5,35 gerilemeyle BALAT ve %5,25 düşüşle KERVN yer aldı.",
-      "Yarın için borsada temettü dağıtacak şirketlerin fiyat düzeltmeleri ve KAP'a bildirilen Simit Sarayı'nın 102 milyon TL'lik satış kararı takip ediliyor."
+      "BIST 100 endeksi günü %0,17 değer kazanarak 11.113,39 puandan kapattı; 312 hisse yükselirken 246 hisse değer kaybetti.",
+      "ANGEN, GUNDG ve KCAER günün en çok yükselen hisseleri arasında yer aldı.",
+      "Bakan Şimşek'in fon yatırımcılarına yönelik açıklamaları ve SPK'nın önümüzdeki hafta atacağı adımlar piyasada yakından takip ediliyor.",
+      "Yatırımcılar, Aralık ayı enflasyon verileri ve 2027 yılına dair küresel faiz/enflasyon projeksiyonlarına odaklanmış durumda."
     ],
     "ai_generated": true
   }
