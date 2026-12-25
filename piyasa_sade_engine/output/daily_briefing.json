@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T12:25:18.896317+00:00",
-  "istanbul_time": "25.12.2026 15:25",
+  "generated_at": "2026-12-25T13:41:14.830213+00:00",
+  "istanbul_time": "25.12.2026 16:40",
   "date": "25.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 303,
-    "decliners": 282,
+    "advancers": 321,
+    "decliners": 264,
     "unchanged": 39,
     "total": 624
   },
@@ -16,26 +16,26 @@
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11081.26,
+      "price": 11060.68,
       "previous_close": 11094.44,
-      "change_percent": -0.12,
-      "as_of": "2026-12-25T12:25:05.447886+00:00"
+      "change_percent": -0.3,
+      "as_of": "2026-12-25T13:40:31.657907+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14029.63,
+      "price": 13992.97,
       "previous_close": 14071.11,
-      "change_percent": -0.29,
-      "as_of": "2026-12-25T12:25:05.447886+00:00"
+      "change_percent": -0.56,
+      "as_of": "2026-12-25T13:40:31.657907+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6121,
+      "price": 51.6098,
       "previous_close": 51.6091,
-      "change_percent": 0.01,
-      "as_of": "2026-12-25T12:25:05.447886+00:00"
+      "change_percent": 0.0,
+      "as_of": "2026-12-25T13:40:31.657907+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
@@ -43,7 +43,7 @@
       "price": 55.2061,
       "previous_close": 55.2546,
       "change_percent": -0.09,
-      "as_of": "2026-12-25T12:25:05.447886+00:00"
+      "as_of": "2026-12-25T13:40:31.657907+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
@@ -51,15 +51,15 @@
       "price": 3646.7,
       "previous_close": 3646.7,
       "change_percent": 0.0,
-      "as_of": "2026-12-25T12:25:05.447886+00:00"
+      "as_of": "2026-12-25T13:40:31.657907+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6051.22,
+      "price": 6050.95,
       "previous_close": 6050.86,
-      "change_percent": 0.01,
-      "as_of": "2026-12-25T12:25:05.447886+00:00"
+      "change_percent": 0.0,
+      "as_of": "2026-12-25T13:40:31.657907+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "25.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Günün Ardından",
-    "headline": "BIST 100 endeksi günü 11.081,26 puan seviyesinden, %0,12'lik sınırlı bir düşüşle tamamladı.",
-    "notification_body": "Borsa İstanbul'da 303 hisse değer kazanırken 282 hisse günü düşüşle kapattı. Piyasa verileri ve yarının beklentileri için tıklayın.",
+    "title": "🌙 Akşam Kapanışı: Borsa ve Piyasalar Gün Özeti",
+    "headline": "BIST 100 endeksi günü yüzde 0,30 düşüşle 11.060,68 puan seviyesinden tamamladı.",
+    "notification_body": "Borsa İstanbul'da 321 hisse değer kazanırken 264 hisse geriledi. Yarının beklentileri ve günün detayları bültende.",
     "bullets": [
-      "Günün en çok yükselenleri arasında %9,99 artışla MEDTR ve GUNDG hisseleri öne çıkarken, BAHKM %10,0 düşüşle negatif ayrıştı.",
-      "Borsa İstanbul, Beyaz Mobilite'nin endeks kapsamına ilişkin değişiklikleri ve BORSK, GWIND, SRVGY için temettü düzeltmelerini duyurdu.",
-      "Yarın için piyasalar, 2027 yılına yönelik küresel enflasyon baskısı ve Fed'in Mart ayı faiz indirim senaryolarına odaklanacak.",
-      "Memur maaş zamlarını belirleyecek 5 aylık kesinleşen enflasyon verileri ve asgari ücret kararı, yeni haftanın ana gündem maddeleri arasında yer alıyor."
+      "BIST 100 endeksi günü yüzde 0,30 azalışla 11.060,68 puandan kapatırken, BIST 30 endeksi yüzde 0,56 değer kaybıyla 13.992,97 puana geriledi.",
+      "Piyasa geneline bakıldığında 321 şirket hissesi yükseliş kaydederken, 264 şirket hissesi günü düşüşle kapattı; 39 hisse ise yatay kaldı.",
+      "Günlük bazda en çok yükselen hisseler arasında yüzde 9,99 artışla MEDTR ve GUNDG öne çıkarken, BAHKM ve MERKO yüzde 10,0 düşüşle en çok gerileyenler oldu.",
+      "Yarın için piyasaların odağında TCMB gelişmeleri, enflasyon beklentileri takvimi ve açıklanacak makroekonomik veriler yer alıyor."
     ],
     "ai_generated": true
   }
