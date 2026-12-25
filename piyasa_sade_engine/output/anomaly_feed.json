@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T11:25:19.049438+00:00",
+  "generated_at": "2026-12-25T12:25:07.342852+00:00",
   "market_status": "open",
   "universe": "BIST",
   "scanned_count": 624,
@@ -10,8 +10,8 @@
   "data_note": "AKD, L2 emir defteri ve tick taraf kimliği ücretsiz veride yoktur; sadece OHLCV + haber/KAP çapraz kontrolü kullanılır.",
   "summary": {
     "strong_count": 3,
-    "attention_count": 11,
-    "watch_count": 40,
+    "attention_count": 10,
+    "watch_count": 42,
     "unexplained_count": 0
   },
   "items": [
@@ -22,8 +22,8 @@
       "change_1d": 9.97,
       "ret_10d": 75.68,
       "ret_20d": 85.53,
-      "vs_xu100_20d": 84.66,
-      "rvol": 0.45,
+      "vs_xu100_20d": 84.6,
+      "rvol": 0.46,
       "score": 81,
       "level": "strong",
       "is_unexplained": false,
@@ -38,7 +38,7 @@
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%84,7 pozitif ayrışma",
+        "BIST 100'e göre 20G +%84,6 pozitif ayrışma",
         "20G +%85,5 hızlı yükseliş (7 güçlü gün)",
         "+%10,0 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
@@ -50,12 +50,12 @@
     {
       "symbol": "POLHO",
       "name": "POLİSAN HOLDİNG A.Ş.",
-      "price": 22.66,
-      "change_1d": 2.72,
-      "ret_10d": 23.49,
-      "ret_20d": 72.98,
-      "vs_xu100_20d": 72.11,
-      "rvol": 0.62,
+      "price": 22.68,
+      "change_1d": 2.81,
+      "ret_10d": 23.6,
+      "ret_20d": 73.13,
+      "vs_xu100_20d": 72.19,
+      "rvol": 0.67,
       "score": 79,
       "level": "strong",
       "is_unexplained": false,
@@ -70,24 +70,24 @@
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%72,1 pozitif ayrışma",
-        "20G +%73,0 hızlı yükseliş (4 güçlü gün)",
+        "BIST 100'e göre 20G +%72,2 pozitif ayrışma",
+        "20G +%73,1 hızlı yükseliş (4 güçlü gün)",
         "+%7,7 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": "2026-12-24",
       "first_seen_price": 22.06,
-      "since_first_seen_pct": 2.72
+      "since_first_seen_pct": 2.81
     },
     {
       "symbol": "BIGEN",
       "name": "BİRLEŞİM GRUP ENERJİ YATIRIMLARI A.Ş.",
-      "price": 27.22,
-      "change_1d": -5.42,
-      "ret_10d": 11.19,
-      "ret_20d": 92.91,
-      "vs_xu100_20d": 92.04,
-      "rvol": 0.25,
+      "price": 27.28,
+      "change_1d": -5.21,
+      "ret_10d": 11.44,
+      "ret_20d": 93.34,
+      "vs_xu100_20d": 92.4,
+      "rvol": 0.27,
       "score": 79,
       "level": "strong",
       "is_unexplained": false,
@@ -102,24 +102,24 @@
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%92,0 pozitif ayrışma",
-        "20G +%92,9 hızlı yükseliş (4 güçlü gün)",
+        "BIST 100'e göre 20G +%92,4 pozitif ayrışma",
+        "20G +%93,3 hızlı yükseliş (4 güçlü gün)",
         "-%8,7 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": "2026-12-24",
       "first_seen_price": 28.78,
-      "since_first_seen_pct": -5.42
+      "since_first_seen_pct": -5.21
     },
     {
       "symbol": "NETGL",
       "name": "NET GLOBAL ENDUSTRIYEL YATIRIMLAR A.S.",
-      "price": 22.06,
-      "change_1d": 3.96,
-      "ret_10d": 51.3,
-      "ret_20d": 53.19,
-      "vs_xu100_20d": 52.32,
-      "rvol": 0.37,
+      "price": 22.16,
+      "change_1d": 4.43,
+      "ret_10d": 51.99,
+      "ret_20d": 53.89,
+      "vs_xu100_20d": 52.95,
+      "rvol": 0.46,
       "score": 73,
       "level": "attention",
       "is_unexplained": false,
@@ -134,13 +134,13 @@
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%52,3 pozitif ayrışma",
-        "20G +%53,2 hızlı yükseliş (6 güçlü gün)"
+        "BIST 100'e göre 20G +%53,0 pozitif ayrışma",
+        "20G +%53,9 hızlı yükseliş (6 güçlü gün)"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": "2026-12-24",
       "first_seen_price": 21.22,
-      "since_first_seen_pct": 3.96
+      "since_first_seen_pct": 4.43
     },
     {
       "symbol": "RTALB",
@@ -149,7 +149,7 @@
       "change_1d": 9.83,
       "ret_10d": 97.92,
       "ret_20d": 118.39,
-      "vs_xu100_20d": 117.52,
+      "vs_xu100_20d": 117.45,
       "rvol": 0.07,
       "score": 73,
       "level": "attention",
@@ -174,15 +174,15 @@
       "since_first_seen_pct": 9.83
     },
     {
-      "symbol": "KRONT",
-      "name": "KRON TEKNOLOJİ A.Ş.",
-      "price": 22.38,
-      "change_1d": 3.61,
-      "ret_10d": 20.78,
-      "ret_20d": 52.04,
-      "vs_xu100_20d": 51.17,
-      "rvol": 0.6,
-      "score": 72,
+      "symbol": "KTLEV",
+      "name": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş.",
+      "price": 11.92,
+      "change_1d": 3.2,
+      "ret_10d": -9.97,
+      "ret_20d": 48.81,
+      "vs_xu100_20d": 47.88,
+      "rvol": 0.9,
+      "score": 70,
       "level": "attention",
       "is_unexplained": false,
       "news_count_7d": 0,
@@ -191,18 +191,80 @@
         "rvol": 0,
         "pre_move": 0,
         "xu100_divergence": 100,
-        "parabolic": 96,
+        "parabolic": 91,
         "gap_reversal": 0,
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%51,2 pozitif ayrışma",
-        "20G +%52,0 hızlı yükseliş (3 güçlü gün)"
+        "BIST 100'e göre 20G +%47,9 pozitif ayrışma",
+        "20G +%48,8 hızlı yükseliş (2 güçlü gün)"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 11.55,
+      "since_first_seen_pct": 3.2
+    },
+    {
+      "symbol": "KRONT",
+      "name": "KRON TEKNOLOJİ A.Ş.",
+      "price": 22.0,
+      "change_1d": 1.85,
+      "ret_10d": 18.73,
+      "ret_20d": 49.46,
+      "vs_xu100_20d": 48.52,
+      "rvol": 0.72,
+      "score": 70,
+      "level": "attention",
+      "is_unexplained": false,
+      "news_count_7d": 0,
+      "active_engine_count": 5,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 100,
+        "parabolic": 92,
+        "gap_reversal": 0,
+        "unexplained_move": null
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%48,5 pozitif ayrışma",
+        "20G +%49,5 hızlı yükseliş (3 güçlü gün)"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": "2026-12-24",
       "first_seen_price": 21.6,
-      "since_first_seen_pct": 3.61
+      "since_first_seen_pct": 1.85
+    },
+    {
+      "symbol": "SELEC",
+      "name": "SELÇUK ECZA DEPOSU TİCARET VE SANAYİ A.Ş.",
+      "price": 121.9,
+      "change_1d": 6.56,
+      "ret_10d": 31.86,
+      "ret_20d": 37.12,
+      "vs_xu100_20d": 36.18,
+      "rvol": 0.26,
+      "score": 68,
+      "level": "attention",
+      "is_unexplained": false,
+      "news_count_7d": 0,
+      "active_engine_count": 5,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 86,
+        "parabolic": 100,
+        "gap_reversal": 0,
+        "unexplained_move": null
+      },
+      "evidences": [
+        "20G +%37,1 hızlı yükseliş (5 güçlü gün)",
+        "BIST 100'e göre 20G +%36,2 pozitif ayrışma"
+      ],
+      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 114.4,
+      "since_first_seen_pct": 6.56
     },
     {
       "symbol": "TRILC",
@@ -211,7 +273,7 @@
       "change_1d": 8.96,
       "ret_10d": 21.67,
       "ret_20d": 10.61,
-      "vs_xu100_20d": 9.73,
+      "vs_xu100_20d": 9.67,
       "rvol": 3.75,
       "score": 67,
       "level": "attention",
@@ -237,66 +299,36 @@
       "since_first_seen_pct": 0.0
     },
     {
-      "symbol": "KTLEV",
-      "name": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş.",
-      "price": 11.63,
-      "change_1d": 0.69,
-      "ret_10d": -12.16,
-      "ret_20d": 45.19,
-      "vs_xu100_20d": 44.32,
-      "rvol": 0.8,
-      "score": 65,
+      "symbol": "DEVA",
+      "name": "DEVA HOLDİNG A.Ş.",
+      "price": 78.75,
+      "change_1d": 6.2,
+      "ret_10d": 24.41,
+      "ret_20d": 16.49,
+      "vs_xu100_20d": 15.56,
+      "rvol": 9.91,
+      "score": 63,
       "level": "attention",
       "is_unexplained": false,
       "news_count_7d": 0,
       "active_engine_count": 5,
       "engine_scores": {
-        "rvol": 0,
+        "rvol": 100,
         "pre_move": 0,
-        "xu100_divergence": 94,
-        "parabolic": 85,
+        "xu100_divergence": 44,
+        "parabolic": 63,
         "gap_reversal": 0,
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%44,3 pozitif ayrışma",
-        "20G +%45,2 hızlı yükseliş (2 güçlü gün)"
+        "Hacim 20G ortalamanın 9,9 katına çıktı",
+        "10G +%24,4 aşırı hızlanma eğilimi",
+        "BIST 100'e göre 20G +%15,6 pozitif ayrışma"
       ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 11.55,
-      "since_first_seen_pct": 0.69
-    },
-    {
-      "symbol": "SELEC",
-      "name": "SELÇUK ECZA DEPOSU TİCARET VE SANAYİ A.Ş.",
-      "price": 119.8,
-      "change_1d": 4.72,
-      "ret_10d": 29.58,
-      "ret_20d": 34.76,
-      "vs_xu100_20d": 33.89,
-      "rvol": 0.24,
-      "score": 64,
-      "level": "attention",
-      "is_unexplained": false,
-      "news_count_7d": 0,
-      "active_engine_count": 5,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 84,
-        "parabolic": 91,
-        "gap_reversal": 0,
-        "unexplained_move": null
-      },
-      "evidences": [
-        "20G +%34,8 hızlı yükseliş (4 güçlü gün)",
-        "BIST 100'e göre 20G +%33,9 pozitif ayrışma"
-      ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 114.4,
-      "since_first_seen_pct": 4.72
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-25",
+      "first_seen_price": 77.0,
+      "since_first_seen_pct": 2.27
     },
     {
       "symbol": "SEKUR",
@@ -305,7 +337,7 @@
       "change_1d": 7.28,
       "ret_10d": -8.99,
       "ret_20d": -42.14,
-      "vs_xu100_20d": -43.01,
+      "vs_xu100_20d": -43.08,
       "rvol": 0.53,
       "score": 63,
       "level": "attention",
@@ -321,7 +353,7 @@
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G -%43,0 negatif ayrışma",
+        "BIST 100'e göre 20G -%43,1 negatif ayrışma",
         "+%7,9 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
@@ -330,47 +362,15 @@
       "since_first_seen_pct": 0.0
     },
     {
-      "symbol": "DEVA",
-      "name": "DEVA HOLDİNG A.Ş.",
-      "price": 77.85,
-      "change_1d": 4.99,
-      "ret_10d": 22.99,
-      "ret_20d": 15.16,
-      "vs_xu100_20d": 14.29,
-      "rvol": 8.1,
-      "score": 62,
-      "level": "attention",
-      "is_unexplained": false,
-      "news_count_7d": 0,
-      "active_engine_count": 5,
-      "engine_scores": {
-        "rvol": 100,
-        "pre_move": 0,
-        "xu100_divergence": 39,
-        "parabolic": 60,
-        "gap_reversal": 0,
-        "unexplained_move": null
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 8,1 katına çıktı",
-        "10G +%23,0 aşırı hızlanma eğilimi",
-        "BIST 100'e göre 20G +%14,3 pozitif ayrışma"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-25",
-      "first_seen_price": 77.0,
-      "since_first_seen_pct": 1.1
-    },
-    {
       "symbol": "VEYAS",
       "name": "TÜRKER VANGÖLÜ ENERJİ YATIRIM A.Ş.",
-      "price": 89.75,
-      "change_1d": -5.13,
-      "ret_10d": 25.88,
-      "ret_20d": 29.14,
-      "vs_xu100_20d": 28.26,
-      "rvol": 0.87,
-      "score": 62,
+      "price": 88.8,
+      "change_1d": -6.13,
+      "ret_10d": 24.54,
+      "ret_20d": 27.77,
+      "vs_xu100_20d": 26.83,
+      "rvol": 0.97,
+      "score": 61,
       "level": "attention",
       "is_unexplained": false,
       "news_count_7d": 0,
@@ -378,29 +378,29 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 78,
+        "xu100_divergence": 77,
         "parabolic": 91,
         "gap_reversal": 0,
         "unexplained_move": null
       },
       "evidences": [
-        "20G +%29,1 hızlı yükseliş (4 güçlü gün)",
-        "BIST 100'e göre 20G +%28,3 pozitif ayrışma"
+        "20G +%27,8 hızlı yükseliş (4 güçlü gün)",
+        "BIST 100'e göre 20G +%26,8 pozitif ayrışma"
       ],
       "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
       "first_seen_date": "2026-12-24",
       "first_seen_price": 94.6,
-      "since_first_seen_pct": -5.13
+      "since_first_seen_pct": -6.13
     },
     {
       "symbol": "RUZYE",
       "name": "RUZY MADENCİLİK VE ENERJİ YATIRIMLARI SANAYİ VE TİCARET A.Ş.",
-      "price": 5.0,
-      "change_1d": 0.4,
-      "ret_10d": 7.99,
-      "ret_20d": 39.66,
-      "vs_xu100_20d": 38.79,
-      "rvol": 0.52,
+      "price": 5.01,
+      "change_1d": 0.6,
+      "ret_10d": 8.21,
+      "ret_20d": 39.94,
+      "vs_xu100_20d": 39.01,
+      "rvol": 0.56,
       "score": 61,
       "level": "attention",
       "is_unexplained": false,
@@ -415,44 +415,76 @@
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%38,8 pozitif ayrışma",
-        "20G +%39,7 hızlı yükseliş (2 güçlü gün)"
+        "BIST 100'e göre 20G +%39,0 pozitif ayrışma",
+        "20G +%39,9 hızlı yükseliş (2 güçlü gün)"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": "2026-12-24",
       "first_seen_price": 4.98,
-      "since_first_seen_pct": 0.4
+      "since_first_seen_pct": 0.6
     },
     {
       "symbol": "MARTI",
       "name": "MARTI OTEL İŞLETMELERİ A.Ş.",
-      "price": 0.95,
-      "change_1d": 5.56,
-      "ret_10d": 6.74,
-      "ret_20d": -5.94,
-      "vs_xu100_20d": -6.81,
-      "rvol": 3.78,
-      "score": 60,
-      "level": "attention",
+      "price": 0.96,
+      "change_1d": 6.67,
+      "ret_10d": 7.87,
+      "ret_20d": -4.95,
+      "vs_xu100_20d": -5.89,
+      "rvol": 4.0,
+      "score": 58,
+      "level": "watch",
       "is_unexplained": false,
       "news_count_7d": 0,
       "active_engine_count": 5,
       "engine_scores": {
-        "rvol": 80,
+        "rvol": 82,
         "pre_move": 0,
         "xu100_divergence": 0,
         "parabolic": 0,
-        "gap_reversal": 85,
+        "gap_reversal": 78,
         "unexplained_move": null
       },
       "evidences": [
-        "+%7,8 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Hacim 20G ortalamanın 3,8 katına çıktı"
+        "Hacim 20G ortalamanın 4,0 katına çıktı",
+        "+%7,8 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
-      "alternative": "Seans açılışındaki likidite dengesizliği veya kâr realizasyonu olabilir.",
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
       "first_seen_date": "2026-12-25",
       "first_seen_price": 0.97,
-      "since_first_seen_pct": -2.06
+      "since_first_seen_pct": -1.03
+    },
+    {
+      "symbol": "KARTN",
+      "name": "KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.",
+      "price": 62.5,
+      "change_1d": 1.21,
+      "ret_10d": -33.23,
+      "ret_20d": -25.51,
+      "vs_xu100_20d": -26.44,
+      "rvol": 1.77,
+      "score": 58,
+      "level": "watch",
+      "is_unexplained": false,
+      "news_count_7d": 0,
+      "active_engine_count": 5,
+      "engine_scores": {
+        "rvol": 31,
+        "pre_move": 0,
+        "xu100_divergence": 76,
+        "parabolic": 0,
+        "gap_reversal": 75,
+        "unexplained_move": null
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%26,4 negatif ayrışma",
+        "-%10,0 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Hacim 20G ortalamanın 1,8 katına çıktı"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 61.75,
+      "since_first_seen_pct": 1.21
     },
     {
       "symbol": "PEKGY",
@@ -461,7 +493,7 @@
       "change_1d": -2.67,
       "ret_10d": -15.12,
       "ret_20d": -54.66,
-      "vs_xu100_20d": -55.53,
+      "vs_xu100_20d": -55.6,
       "rvol": 0.71,
       "score": 58,
       "level": "watch",
@@ -477,7 +509,7 @@
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G -%55,5 negatif ayrışma",
+        "BIST 100'e göre 20G -%55,6 negatif ayrışma",
         "+%5,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
@@ -492,8 +524,8 @@
       "change_1d": -4.18,
       "ret_10d": 15.6,
       "ret_20d": 36.22,
-      "vs_xu100_20d": 35.34,
-      "rvol": 0.44,
+      "vs_xu100_20d": 35.28,
+      "rvol": 0.5,
       "score": 58,
       "level": "watch",
       "is_unexplained": false,
@@ -517,77 +549,78 @@
       "since_first_seen_pct": -4.18
     },
     {
-      "symbol": "EUYO",
-      "name": "EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 2.37,
-      "change_1d": -5.2,
-      "ret_10d": -13.82,
-      "ret_20d": -20.2,
-      "vs_xu100_20d": -21.07,
-      "rvol": 5.78,
+      "symbol": "MRGYO",
+      "name": "MARTI GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 0.85,
+      "change_1d": 6.25,
+      "ret_10d": -0.0,
+      "ret_20d": -15.0,
+      "vs_xu100_20d": -15.94,
+      "rvol": 2.93,
       "score": 57,
       "level": "watch",
       "is_unexplained": false,
       "news_count_7d": 0,
       "active_engine_count": 5,
       "engine_scores": {
-        "rvol": 94,
+        "rvol": 65,
         "pre_move": 0,
-        "xu100_divergence": 62,
+        "xu100_divergence": 45,
         "parabolic": 0,
-        "gap_reversal": 0,
+        "gap_reversal": 79,
         "unexplained_move": null
       },
       "evidences": [
-        "Hacim 20G ortalamanın 5,8 katına çıktı",
-        "BIST 100'e göre 20G -%21,1 negatif ayrışma"
+        "+%6,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Hacim 20G ortalamanın 2,9 katına çıktı",
+        "BIST 100'e göre 20G -%15,9 negatif ayrışma"
       ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "alternative": "Seans açılışındaki likidite dengesizliği veya kâr realizasyonu olabilir.",
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
     },
     {
-      "symbol": "KARTN",
-      "name": "KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.",
-      "price": 63.45,
-      "change_1d": 2.75,
-      "ret_10d": -32.21,
-      "ret_20d": -24.37,
-      "vs_xu100_20d": -25.25,
-      "rvol": 1.65,
+      "symbol": "MAGEN",
+      "name": "MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.",
+      "price": 1.71,
+      "change_1d": -6.56,
+      "ret_10d": -43.38,
+      "ret_20d": -48.96,
+      "vs_xu100_20d": -49.89,
+      "rvol": 1.76,
       "score": 57,
       "level": "watch",
       "is_unexplained": false,
       "news_count_7d": 0,
       "active_engine_count": 5,
       "engine_scores": {
-        "rvol": 23,
+        "rvol": 30,
         "pre_move": 0,
-        "xu100_divergence": 75,
+        "xu100_divergence": 100,
         "parabolic": 0,
-        "gap_reversal": 75,
+        "gap_reversal": 49,
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G -%25,2 negatif ayrışma",
-        "-%10,0 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Hacim 20G ortalamanın 1,6 katına çıktı"
+        "BIST 100'e göre 20G -%49,9 negatif ayrışma",
+        "-%5,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Hacim 20G ortalamanın 1,8 katına çıktı"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": "2026-12-24",
-      "first_seen_price": 61.75,
-      "since_first_seen_pct": 2.75
+      "first_seen_price": 1.83,
+      "since_first_seen_pct": -6.56
     },
     {
       "symbol": "FLAP",
       "name": "FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş.",
-      "price": 2.8,
-      "change_1d": -2.78,
-      "ret_10d": 16.18,
-      "ret_20d": 32.7,
-      "vs_xu100_20d": 31.83,
-      "rvol": 0.37,
+      "price": 2.83,
+      "change_1d": -1.74,
+      "ret_10d": 17.43,
+      "ret_20d": 34.12,
+      "vs_xu100_20d": 33.19,
+      "rvol": 0.41,
       "score": 57,
       "level": "watch",
       "is_unexplained": false,
@@ -596,51 +629,19 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 82,
+        "xu100_divergence": 83,
         "parabolic": 73,
         "gap_reversal": 0,
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%31,8 pozitif ayrışma",
-        "20G +%32,7 hızlı yükseliş (3 güçlü gün)"
+        "BIST 100'e göre 20G +%33,2 pozitif ayrışma",
+        "20G +%34,1 hızlı yükseliş (3 güçlü gün)"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": "2026-12-24",
       "first_seen_price": 2.88,
-      "since_first_seen_pct": -2.78
-    },
-    {
-      "symbol": "MAGEN",
-      "name": "MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.",
-      "price": 1.77,
-      "change_1d": -3.28,
-      "ret_10d": -41.39,
-      "ret_20d": -47.16,
-      "vs_xu100_20d": -48.04,
-      "rvol": 1.61,
-      "score": 56,
-      "level": "watch",
-      "is_unexplained": false,
-      "news_count_7d": 0,
-      "active_engine_count": 5,
-      "engine_scores": {
-        "rvol": 20,
-        "pre_move": 0,
-        "xu100_divergence": 100,
-        "parabolic": 0,
-        "gap_reversal": 49,
-        "unexplained_move": null
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%48,0 negatif ayrışma",
-        "-%5,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Hacim 20G ortalamanın 1,6 katına çıktı"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 1.83,
-      "since_first_seen_pct": -3.28
+      "since_first_seen_pct": -1.74
     },
     {
       "symbol": "GUNDG",
@@ -649,7 +650,7 @@
       "change_1d": 9.99,
       "ret_10d": -38.58,
       "ret_20d": -67.46,
-      "vs_xu100_20d": -68.33,
+      "vs_xu100_20d": -68.4,
       "rvol": 0.68,
       "score": 56,
       "level": "watch",
@@ -665,7 +666,7 @@
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G -%68,3 negatif ayrışma",
+        "BIST 100'e göre 20G -%68,4 negatif ayrışma",
         "-%5,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
@@ -674,14 +675,14 @@
       "since_first_seen_pct": 9.99
     },
     {
-      "symbol": "DOHOL",
-      "name": "DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.",
-      "price": 18.73,
-      "change_1d": 2.07,
-      "ret_10d": 28.02,
-      "ret_20d": 25.28,
-      "vs_xu100_20d": 24.41,
-      "rvol": 0.3,
+      "symbol": "DMRGD",
+      "name": "DMR UNLU MAMULLER ÜRETİM GIDA TOPTAN PERAKENDE İHRACAT A.Ş.",
+      "price": 9.38,
+      "change_1d": -1.57,
+      "ret_10d": 26.59,
+      "ret_20d": 27.97,
+      "vs_xu100_20d": 27.03,
+      "rvol": 0.31,
       "score": 56,
       "level": "watch",
       "is_unexplained": false,
@@ -690,16 +691,47 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 73,
-        "parabolic": 80,
+        "xu100_divergence": 77,
+        "parabolic": 77,
         "gap_reversal": 0,
         "unexplained_move": null
       },
       "evidences": [
-        "20G +%25,3 hızlı yükseliş (2 güçlü gün)",
-        "BIST 100'e göre 20G +%24,4 pozitif ayrışma"
+        "BIST 100'e göre 20G +%27,0 pozitif ayrışma",
+        "20G +%28,0 hızlı yükseliş (2 güçlü gün)"
       ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 9.53,
+      "since_first_seen_pct": -1.57
+    },
+    {
+      "symbol": "EUYO",
+      "name": "EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 2.43,
+      "change_1d": -2.8,
+      "ret_10d": -11.64,
+      "ret_20d": -18.18,
+      "vs_xu100_20d": -19.12,
+      "rvol": 5.97,
+      "score": 55,
+      "level": "watch",
+      "is_unexplained": false,
+      "news_count_7d": 0,
+      "active_engine_count": 5,
+      "engine_scores": {
+        "rvol": 96,
+        "pre_move": 0,
+        "xu100_divergence": 55,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": null
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 6,0 katına çıktı",
+        "BIST 100'e göre 20G -%19,1 negatif ayrışma"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
@@ -707,12 +739,12 @@
     {
       "symbol": "DGNMO",
       "name": "DOĞANLAR MOBİLYA GRUBU İMALAT SANAYİ VE TİCARET A.Ş.",
-      "price": 6.52,
-      "change_1d": 0.77,
-      "ret_10d": 38.72,
-      "ret_20d": 6.02,
-      "vs_xu100_20d": 5.14,
-      "rvol": 0.46,
+      "price": 6.49,
+      "change_1d": 0.31,
+      "ret_10d": 38.09,
+      "ret_20d": 5.53,
+      "vs_xu100_20d": 4.59,
+      "rvol": 0.48,
       "score": 55,
       "level": "watch",
       "is_unexplained": false,
@@ -727,13 +759,13 @@
         "unexplained_move": null
       },
       "evidences": [
-        "10G +%38,7 aşırı hızlanma eğilimi",
+        "10G +%38,1 aşırı hızlanma eğilimi",
         "+%4,0 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
       "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
       "first_seen_date": "2026-12-25",
       "first_seen_price": 6.58,
-      "since_first_seen_pct": -0.91
+      "since_first_seen_pct": -1.37
     },
     {
       "symbol": "TUCLK",
@@ -742,7 +774,7 @@
       "change_1d": -1.33,
       "ret_10d": -14.94,
       "ret_20d": -56.21,
-      "vs_xu100_20d": -57.09,
+      "vs_xu100_20d": -57.15,
       "rvol": 0.26,
       "score": 55,
       "level": "watch",
@@ -758,7 +790,7 @@
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G -%57,1 negatif ayrışma",
+        "BIST 100'e göre 20G -%57,2 negatif ayrışma",
         "-%4,0 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
@@ -773,15 +805,15 @@
       "change_1d": 9.86,
       "ret_10d": 35.65,
       "ret_20d": 16.71,
-      "vs_xu100_20d": 15.84,
-      "rvol": 1.86,
+      "vs_xu100_20d": 15.77,
+      "rvol": 1.87,
       "score": 54,
       "level": "watch",
       "is_unexplained": false,
       "news_count_7d": 0,
       "active_engine_count": 5,
       "engine_scores": {
-        "rvol": 36,
+        "rvol": 37,
         "pre_move": 0,
         "xu100_divergence": 44,
         "parabolic": 95,
@@ -799,14 +831,14 @@
       "since_first_seen_pct": 9.86
     },
     {
-      "symbol": "DMRGD",
-      "name": "DMR UNLU MAMULLER ÜRETİM GIDA TOPTAN PERAKENDE İHRACAT A.Ş.",
-      "price": 9.21,
-      "change_1d": -3.36,
-      "ret_10d": 24.29,
-      "ret_20d": 25.65,
-      "vs_xu100_20d": 24.78,
-      "rvol": 0.3,
+      "symbol": "DOHOL",
+      "name": "DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.",
+      "price": 18.59,
+      "change_1d": 1.31,
+      "ret_10d": 27.07,
+      "ret_20d": 24.35,
+      "vs_xu100_20d": 23.41,
+      "rvol": 0.34,
       "score": 54,
       "level": "watch",
       "is_unexplained": false,
@@ -815,60 +847,29 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 74,
-        "parabolic": 73,
+        "xu100_divergence": 70,
+        "parabolic": 78,
         "gap_reversal": 0,
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%24,8 pozitif ayrışma",
-        "20G +%25,6 hızlı yükseliş (2 güçlü gün)"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 9.53,
-      "since_first_seen_pct": -3.36
-    },
-    {
-      "symbol": "MERKO",
-      "name": "MERKO GIDA SANAYİ VE TİCARET A.Ş.",
-      "price": 1.05,
-      "change_1d": -4.55,
-      "ret_10d": 31.25,
-      "ret_20d": 20.69,
-      "vs_xu100_20d": 19.82,
-      "rvol": 0.72,
-      "score": 53,
-      "level": "watch",
-      "is_unexplained": false,
-      "news_count_7d": 0,
-      "active_engine_count": 5,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 58,
-        "parabolic": 86,
-        "gap_reversal": 0,
-        "unexplained_move": null
-      },
-      "evidences": [
-        "10G +%31,2 aşırı hızlanma eğilimi",
-        "BIST 100'e göre 20G +%19,8 pozitif ayrışma"
+        "10G +%27,1 aşırı hızlanma eğilimi",
+        "BIST 100'e göre 20G +%23,4 pozitif ayrışma"
       ],
       "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 1.1,
-      "since_first_seen_pct": -4.55
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
     },
     {
       "symbol": "CRDFA",
       "name": "CREDITWEST FAKTORİNG A.Ş.",
-      "price": 4.35,
-      "change_1d": -3.33,
-      "ret_10d": -21.62,
-      "ret_20d": -38.99,
-      "vs_xu100_20d": -39.86,
-      "rvol": 0.29,
+      "price": 4.33,
+      "change_1d": -3.78,
+      "ret_10d": -21.98,
+      "ret_20d": -39.27,
+      "vs_xu100_20d": -40.21,
+      "rvol": 0.34,
       "score": 53,
       "level": "watch",
       "is_unexplained": false,
@@ -883,22 +884,22 @@
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G -%39,9 negatif ayrışma",
+        "BIST 100'e göre 20G -%40,2 negatif ayrışma",
         "-%5,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": "2026-12-24",
       "first_seen_price": 4.5,
-      "since_first_seen_pct": -3.33
+      "since_first_seen_pct": -3.78
     },
     {
       "symbol": "KNFRT",
       "name": "KONFRUT TARIM A.Ş.",
-      "price": 9.41,
-      "change_1d": -1.16,
-      "ret_10d": -2.99,
-      "ret_20d": 35.01,
-      "vs_xu100_20d": 34.14,
+      "price": 9.43,
+      "change_1d": -0.95,
+      "ret_10d": -2.78,
+      "ret_20d": 35.29,
+      "vs_xu100_20d": 34.36,
       "rvol": 0.19,
       "score": 53,
       "level": "watch",
@@ -914,44 +915,13 @@
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%34,1 pozitif ayrışma",
-        "20G +%35,0 hızlı yükseliş (1 güçlü gün)"
+        "BIST 100'e göre 20G +%34,4 pozitif ayrışma",
+        "20G +%35,3 hızlı yükseliş (1 güçlü gün)"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": "2026-12-24",
       "first_seen_price": 9.52,
-      "since_first_seen_pct": -1.16
-    },
-    {
-      "symbol": "KUVVA",
-      "name": "KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş.",
-      "price": 64.45,
-      "change_1d": -2.35,
-      "ret_10d": 17.08,
-      "ret_20d": 25.39,
-      "vs_xu100_20d": 24.52,
-      "rvol": 0.18,
-      "score": 53,
-      "level": "watch",
-      "is_unexplained": false,
-      "news_count_7d": 0,
-      "active_engine_count": 5,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 73,
-        "parabolic": 73,
-        "gap_reversal": 0,
-        "unexplained_move": null
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%24,5 pozitif ayrışma",
-        "20G +%25,4 hızlı yükseliş (3 güçlü gün)"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 66.0,
-      "since_first_seen_pct": -2.35
+      "since_first_seen_pct": -0.95
     },
     {
       "symbol": "KGYO",
@@ -960,8 +930,8 @@
       "change_1d": 3.75,
       "ret_10d": -28.28,
       "ret_20d": -27.69,
-      "vs_xu100_20d": -28.56,
-      "rvol": 0.35,
+      "vs_xu100_20d": -28.62,
+      "rvol": 0.38,
       "score": 52,
       "level": "watch",
       "is_unexplained": false,
@@ -985,15 +955,46 @@
       "since_first_seen_pct": 3.75
     },
     {
-      "symbol": "ARTMS",
-      "name": "ARTEMİS HALI A.Ş.",
-      "price": 28.14,
-      "change_1d": 1.3,
-      "ret_10d": 9.92,
-      "ret_20d": 28.96,
-      "vs_xu100_20d": 28.09,
-      "rvol": 0.39,
-      "score": 51,
+      "symbol": "ISSEN",
+      "name": "İŞBİR SENTETİK DOKUMA SANAYİ A.Ş.",
+      "price": 4.71,
+      "change_1d": 5.37,
+      "ret_10d": 19.85,
+      "ret_20d": 6.32,
+      "vs_xu100_20d": 5.38,
+      "rvol": 2.88,
+      "score": 50,
+      "level": "watch",
+      "is_unexplained": false,
+      "news_count_7d": 0,
+      "active_engine_count": 5,
+      "engine_scores": {
+        "rvol": 64,
+        "pre_move": 0,
+        "xu100_divergence": 0,
+        "parabolic": 73,
+        "gap_reversal": 0,
+        "unexplained_move": null
+      },
+      "evidences": [
+        "10G +%19,8 aşırı hızlanma eğilimi",
+        "Hacim 20G ortalamanın 2,9 katına çıktı"
+      ],
+      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 4.47,
+      "since_first_seen_pct": 5.37
+    },
+    {
+      "symbol": "LXGYO",
+      "name": "LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 6.13,
+      "change_1d": 3.03,
+      "ret_10d": 26.13,
+      "ret_20d": 24.85,
+      "vs_xu100_20d": 23.91,
+      "rvol": 1.06,
+      "score": 50,
       "level": "watch",
       "is_unexplained": false,
       "news_count_7d": 0,
@@ -1001,14 +1002,14 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 78,
-        "parabolic": 61,
+        "xu100_divergence": 71,
+        "parabolic": 66,
         "gap_reversal": 0,
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%28,1 pozitif ayrışma",
-        "20G +%29,0 hızlı yükseliş (2 güçlü gün)"
+        "BIST 100'e göre 20G +%23,9 pozitif ayrışma",
+        "10G +%26,1 aşırı hızlanma eğilimi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": null,
@@ -1022,8 +1023,8 @@
       "change_1d": 4.71,
       "ret_10d": 26.4,
       "ret_20d": 24.14,
-      "vs_xu100_20d": 23.27,
-      "rvol": 0.75,
+      "vs_xu100_20d": 23.2,
+      "rvol": 0.92,
       "score": 50,
       "level": "watch",
       "is_unexplained": false,
@@ -1038,7 +1039,7 @@
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%23,3 pozitif ayrışma",
+        "BIST 100'e göre 20G +%23,2 pozitif ayrışma",
         "10G +%26,4 aşırı hızlanma eğilimi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
@@ -1047,31 +1048,61 @@
       "since_first_seen_pct": null
     },
     {
-      "symbol": "MRGYO",
-      "name": "MARTI GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 0.86,
-      "change_1d": 7.5,
-      "ret_10d": 1.18,
-      "ret_20d": -14.0,
-      "vs_xu100_20d": -14.87,
-      "rvol": 2.84,
+      "symbol": "ARTMS",
+      "name": "ARTEMİS HALI A.Ş.",
+      "price": 28.04,
+      "change_1d": 0.94,
+      "ret_10d": 9.53,
+      "ret_20d": 28.51,
+      "vs_xu100_20d": 27.57,
+      "rvol": 0.64,
+      "score": 50,
+      "level": "watch",
+      "is_unexplained": false,
+      "news_count_7d": 0,
+      "active_engine_count": 5,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 78,
+        "parabolic": 60,
+        "gap_reversal": 0,
+        "unexplained_move": null
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%27,6 pozitif ayrışma",
+        "20G +%28,5 hızlı yükseliş (2 güçlü gün)"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
+      "symbol": "ECILC",
+      "name": "EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
+      "price": 48.26,
+      "change_1d": 8.3,
+      "ret_10d": 4.87,
+      "ret_20d": 5.65,
+      "vs_xu100_20d": 4.71,
+      "rvol": 4.98,
       "score": 49,
       "level": "watch",
       "is_unexplained": false,
       "news_count_7d": 0,
       "active_engine_count": 5,
       "engine_scores": {
-        "rvol": 63,
+        "rvol": 89,
         "pre_move": 0,
-        "xu100_divergence": 41,
-        "parabolic": 0,
-        "gap_reversal": 62,
+        "xu100_divergence": 0,
+        "parabolic": 45,
+        "gap_reversal": 0,
         "unexplained_move": null
       },
       "evidences": [
-        "Hacim 20G ortalamanın 2,8 katına çıktı",
-        "+%6,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "BIST 100'e göre 20G -%14,9 negatif ayrışma"
+        "Hacim 20G ortalamanın 5,0 katına çıktı",
+        "Son 10 seansta 2 adet sert yükseliş günü"
       ],
       "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
       "first_seen_date": null,
@@ -1079,45 +1110,46 @@
       "since_first_seen_pct": null
     },
     {
-      "symbol": "ISSEN",
-      "name": "İŞBİR SENTETİK DOKUMA SANAYİ A.Ş.",
-      "price": 4.73,
-      "change_1d": 5.82,
-      "ret_10d": 20.36,
-      "ret_20d": 6.77,
-      "vs_xu100_20d": 5.9,
-      "rvol": 2.74,
+      "symbol": "ORZAX",
+      "name": "ORZAKS İLAÇ VE KİMYA SANAYİ TİCARET A.Ş.",
+      "price": 73.8,
+      "change_1d": 8.45,
+      "ret_10d": 16.96,
+      "ret_20d": 12.76,
+      "vs_xu100_20d": 11.82,
+      "rvol": 2.88,
       "score": 49,
       "level": "watch",
       "is_unexplained": false,
       "news_count_7d": 0,
       "active_engine_count": 5,
       "engine_scores": {
-        "rvol": 61,
+        "rvol": 64,
         "pre_move": 0,
-        "xu100_divergence": 0,
-        "parabolic": 73,
+        "xu100_divergence": 31,
+        "parabolic": 63,
         "gap_reversal": 0,
         "unexplained_move": null
       },
       "evidences": [
-        "10G +%20,4 aşırı hızlanma eğilimi",
-        "Hacim 20G ortalamanın 2,7 katına çıktı"
+        "Hacim 20G ortalamanın 2,9 katına çıktı",
+        "Son 10 seansta 3 adet sert yükseliş günü",
+        "BIST 100'e göre 20G +%11,8 pozitif ayrışma"
       ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 4.47,
-      "since_first_seen_pct": 5.82
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
     },
     {
-      "symbol": "LXGYO",
-      "name": "LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 6.11,
-      "change_1d": 2.69,
-      "ret_10d": 25.72,
-      "ret_20d": 24.44,
-      "vs_xu100_20d": 23.57,
-      "rvol": 1.0,
+      "symbol": "KUVVA",
+      "name": "KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş.",
+      "price": 63.95,
+      "change_1d": -3.11,
+      "ret_10d": 16.17,
+      "ret_20d": 24.42,
+      "vs_xu100_20d": 23.48,
+      "rvol": 0.21,
       "score": 49,
       "level": "watch",
       "is_unexplained": false,
@@ -1127,18 +1159,49 @@
         "rvol": 0,
         "pre_move": 0,
         "xu100_divergence": 70,
-        "parabolic": 65,
+        "parabolic": 63,
         "gap_reversal": 0,
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%23,6 pozitif ayrışma",
-        "10G +%25,7 aşırı hızlanma eğilimi"
+        "BIST 100'e göre 20G +%23,5 pozitif ayrışma",
+        "Son 10 seansta 3 adet sert yükseliş günü"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 66.0,
+      "since_first_seen_pct": -3.11
+    },
+    {
+      "symbol": "MERKO",
+      "name": "MERKO GIDA SANAYİ VE TİCARET A.Ş.",
+      "price": 1.03,
+      "change_1d": -6.36,
+      "ret_10d": 28.75,
+      "ret_20d": 18.39,
+      "vs_xu100_20d": 17.45,
+      "rvol": 0.83,
+      "score": 48,
+      "level": "watch",
+      "is_unexplained": false,
+      "news_count_7d": 0,
+      "active_engine_count": 5,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 50,
+        "parabolic": 81,
+        "gap_reversal": 0,
+        "unexplained_move": null
+      },
+      "evidences": [
+        "10G +%28,7 aşırı hızlanma eğilimi",
+        "BIST 100'e göre 20G +%17,5 pozitif ayrışma"
+      ],
+      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 1.1,
+      "since_first_seen_pct": -6.36
     },
     {
       "symbol": "BARMA",
@@ -1147,7 +1210,7 @@
       "change_1d": -3.85,
       "ret_10d": -17.84,
       "ret_20d": -26.78,
-      "vs_xu100_20d": -27.65,
+      "vs_xu100_20d": -27.72,
       "rvol": 0.55,
       "score": 48,
       "level": "watch",
@@ -1172,35 +1235,36 @@
       "since_first_seen_pct": -3.85
     },
     {
-      "symbol": "ECILC",
-      "name": "EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
-      "price": 48.52,
-      "change_1d": 8.89,
-      "ret_10d": 5.43,
-      "ret_20d": 6.22,
-      "vs_xu100_20d": 5.35,
-      "rvol": 3.78,
-      "score": 46,
+      "symbol": "BANVT",
+      "name": "BANVİT BANDIRMA VİTAMİNLİ YEM SANAYİ A.Ş.",
+      "price": 119.8,
+      "change_1d": 1.01,
+      "ret_10d": 3.28,
+      "ret_20d": 19.8,
+      "vs_xu100_20d": 18.86,
+      "rvol": 0.87,
+      "score": 47,
       "level": "watch",
       "is_unexplained": false,
       "news_count_7d": 0,
       "active_engine_count": 5,
       "engine_scores": {
-        "rvol": 80,
+        "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 0,
-        "parabolic": 45,
-        "gap_reversal": 0,
+        "xu100_divergence": 55,
+        "parabolic": 63,
+        "gap_reversal": 49,
         "unexplained_move": null
       },
       "evidences": [
-        "Hacim 20G ortalamanın 3,8 katına çıktı",
-        "Son 10 seansta 2 adet sert yükseliş günü"
+        "Son 10 seansta 3 adet sert yükseliş günü",
+        "BIST 100'e göre 20G +%18,9 pozitif ayrışma",
+        "+%4,5 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
+      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 118.6,
+      "since_first_seen_pct": 1.01
     },
     {
       "symbol": "LKMNH",
@@ -1209,8 +1273,8 @@
       "change_1d": 9.93,
       "ret_10d": 16.38,
       "ret_20d": 2.37,
-      "vs_xu100_20d": 1.49,
-      "rvol": 3.71,
+      "vs_xu100_20d": 1.43,
+      "rvol": 3.72,
       "score": 46,
       "level": "watch",
       "is_unexplained": false,
@@ -1234,36 +1298,66 @@
       "since_first_seen_pct": null
     },
     {
-      "symbol": "ORZAX",
-      "name": "ORZAKS İLAÇ VE KİMYA SANAYİ TİCARET A.Ş.",
-      "price": 73.35,
-      "change_1d": 7.79,
-      "ret_10d": 16.24,
-      "ret_20d": 12.07,
-      "vs_xu100_20d": 11.2,
-      "rvol": 2.53,
+      "symbol": "KRVGD",
+      "name": "KERVAN GIDA SANAYİ VE TİCARET A.Ş.",
+      "price": 1.34,
+      "change_1d": 0.75,
+      "ret_10d": -10.07,
+      "ret_20d": -18.79,
+      "vs_xu100_20d": -19.73,
+      "rvol": 3.05,
       "score": 46,
       "level": "watch",
       "is_unexplained": false,
       "news_count_7d": 0,
       "active_engine_count": 5,
       "engine_scores": {
-        "rvol": 57,
+        "rvol": 68,
         "pre_move": 0,
-        "xu100_divergence": 29,
-        "parabolic": 63,
+        "xu100_divergence": 57,
+        "parabolic": 0,
         "gap_reversal": 0,
         "unexplained_move": null
       },
       "evidences": [
-        "Son 10 seansta 3 adet sert yükseliş günü",
-        "Hacim 20G ortalamanın 2,5 katına çıktı",
-        "BIST 100'e göre 20G +%11,2 pozitif ayrışma"
+        "Hacim 20G ortalamanın 3,1 katına çıktı",
+        "BIST 100'e göre 20G -%19,7 negatif ayrışma"
       ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 1.33,
+      "since_first_seen_pct": 0.75
+    },
+    {
+      "symbol": "DOGUB",
+      "name": "DOĞUSAN BORU SANAYİ VE TİCARET A.Ş.",
+      "price": 30.0,
+      "change_1d": -1.57,
+      "ret_10d": 3.81,
+      "ret_20d": -21.67,
+      "vs_xu100_20d": -22.61,
+      "rvol": 0.79,
+      "score": 46,
+      "level": "watch",
+      "is_unexplained": false,
+      "news_count_7d": 0,
+      "active_engine_count": 5,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 67,
+        "parabolic": 0,
+        "gap_reversal": 59,
+        "unexplained_move": null
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%22,6 negatif ayrışma",
+        "-%6,1 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 30.48,
+      "since_first_seen_pct": -1.57
     },
     {
       "symbol": "ATSYH",
@@ -1272,7 +1366,7 @@
       "change_1d": 0.07,
       "ret_10d": 12.56,
       "ret_20d": 8.52,
-      "vs_xu100_20d": 7.64,
+      "vs_xu100_20d": 7.58,
       "rvol": 0.28,
       "score": 46,
       "level": "watch",
@@ -1297,15 +1391,15 @@
       "since_first_seen_pct": 0.07
     },
     {
-      "symbol": "SKYLP",
-      "name": "SKYALP FİNANSAL TEKNOLOJİLER VE DANIŞMANLIK A.Ş.",
-      "price": 50.95,
-      "change_1d": 4.49,
-      "ret_10d": 25.12,
-      "ret_20d": 2.06,
-      "vs_xu100_20d": 1.19,
-      "rvol": 0.51,
-      "score": 45,
+      "symbol": "ASTOR",
+      "name": "ASTOR ENERJİ A.Ş.",
+      "price": 127.0,
+      "change_1d": -2.08,
+      "ret_10d": -18.22,
+      "ret_20d": -21.07,
+      "vs_xu100_20d": -22.01,
+      "rvol": 0.28,
+      "score": 46,
       "level": "watch",
       "is_unexplained": false,
       "news_count_7d": 0,
@@ -1313,51 +1407,19 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 0,
-        "parabolic": 74,
-        "gap_reversal": 48,
+        "xu100_divergence": 65,
+        "parabolic": 0,
+        "gap_reversal": 60,
         "unexplained_move": null
       },
       "evidences": [
-        "10G +%25,1 aşırı hızlanma eğilimi",
-        "-%3,6 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
+        "BIST 100'e göre 20G -%22,0 negatif ayrışma",
+        "-%7,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
-    },
-    {
-      "symbol": "BANVT",
-      "name": "BANVİT BANDIRMA VİTAMİNLİ YEM SANAYİ A.Ş.",
-      "price": 117.2,
-      "change_1d": -1.18,
-      "ret_10d": 1.03,
-      "ret_20d": 17.2,
-      "vs_xu100_20d": 16.33,
-      "rvol": 0.47,
-      "score": 45,
-      "level": "watch",
-      "is_unexplained": false,
-      "news_count_7d": 0,
-      "active_engine_count": 5,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 46,
-        "parabolic": 63,
-        "gap_reversal": 49,
-        "unexplained_move": null
-      },
-      "evidences": [
-        "Son 10 seansta 3 adet sert yükseliş günü",
-        "+%4,5 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "BIST 100'e göre 20G +%16,3 pozitif ayrışma"
-      ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 118.6,
-      "since_first_seen_pct": -1.18
     },
     {
       "symbol": "INTEK",
@@ -1366,7 +1428,7 @@
       "change_1d": -9.14,
       "ret_10d": -2.65,
       "ret_20d": 24.06,
-      "vs_xu100_20d": 23.19,
+      "vs_xu100_20d": 23.12,
       "rvol": 0.26,
       "score": 45,
       "level": "watch",
@@ -1382,7 +1444,7 @@
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%23,2 pozitif ayrışma",
+        "BIST 100'e göre 20G +%23,1 pozitif ayrışma",
         "Son 10 seansta 2 adet sert yükseliş günü",
         "-%3,6 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
@@ -1392,30 +1454,31 @@
       "since_first_seen_pct": -9.14
     },
     {
-      "symbol": "ASTOR",
-      "name": "ASTOR ENERJİ A.Ş.",
-      "price": 127.3,
-      "change_1d": -1.85,
-      "ret_10d": -18.03,
-      "ret_20d": -20.88,
-      "vs_xu100_20d": -21.75,
-      "rvol": 0.25,
-      "score": 45,
+      "symbol": "IZINV",
+      "name": "İZ YATIRIM HOLDİNG A.Ş.",
+      "price": 19.61,
+      "change_1d": 5.77,
+      "ret_10d": -10.94,
+      "ret_20d": -20.61,
+      "vs_xu100_20d": -21.55,
+      "rvol": 1.98,
+      "score": 44,
       "level": "watch",
       "is_unexplained": false,
       "news_count_7d": 0,
       "active_engine_count": 5,
       "engine_scores": {
-        "rvol": 0,
+        "rvol": 44,
         "pre_move": 0,
-        "xu100_divergence": 64,
+        "xu100_divergence": 63,
         "parabolic": 0,
-        "gap_reversal": 60,
+        "gap_reversal": 46,
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G -%21,8 negatif ayrışma",
-        "-%7,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
+        "BIST 100'e göre 20G -%21,5 negatif ayrışma",
+        "+%3,8 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Hacim 20G ortalamanın 2,0 katına çıktı"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": null,
@@ -1423,15 +1486,46 @@
       "since_first_seen_pct": null
     },
     {
+      "symbol": "BEGYO",
+      "name": "BATI EGE GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 2.66,
+      "change_1d": 2.31,
+      "ret_10d": 10.83,
+      "ret_20d": 3.5,
+      "vs_xu100_20d": 2.56,
+      "rvol": 2.48,
+      "score": 43,
+      "level": "watch",
+      "is_unexplained": false,
+      "news_count_7d": 0,
+      "active_engine_count": 5,
+      "engine_scores": {
+        "rvol": 56,
+        "pre_move": 0,
+        "xu100_divergence": 0,
+        "parabolic": 0,
+        "gap_reversal": 63,
+        "unexplained_move": null
+      },
+      "evidences": [
+        "+%5,8 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Hacim 20G ortalamanın 2,5 katına çıktı"
+      ],
+      "alternative": "Seans açılışındaki likidite dengesizliği veya kâr realizasyonu olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
       "symbol": "BYDNR",
       "name": "BAYDÖNER RESTORANLARI A.Ş.",
-      "price": 11.41,
-      "change_1d": -1.38,
-      "ret_10d": -17.85,
-      "ret_20d": -22.96,
-      "vs_xu100_20d": -23.83,
-      "rvol": 0.53,
-      "score": 44,
+      "price": 11.49,
+      "change_1d": -0.69,
+      "ret_10d": -17.28,
+      "ret_20d": -22.42,
+      "vs_xu100_20d": -23.36,
+      "rvol": 0.58,
+      "score": 43,
       "level": "watch",
       "is_unexplained": false,
       "news_count_7d": 0,
@@ -1439,13 +1533,13 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 71,
+        "xu100_divergence": 70,
         "parabolic": 0,
         "gap_reversal": 49,
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G -%23,8 negatif ayrışma",
+        "BIST 100'e göre 20G -%23,4 negatif ayrışma",
         "+%3,7 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
@@ -1456,13 +1550,13 @@
     {
       "symbol": "IMASM",
       "name": "İMAŞ MAKİNA SANAYİ A.Ş.",
-      "price": 1.53,
-      "change_1d": -1.29,
-      "ret_10d": 9.29,
-      "ret_20d": 14.18,
-      "vs_xu100_20d": 13.31,
-      "rvol": 0.32,
-      "score": 44,
+      "price": 1.52,
+      "change_1d": -1.94,
+      "ret_10d": 8.57,
+      "ret_20d": 13.43,
+      "vs_xu100_20d": 12.49,
+      "rvol": 0.35,
+      "score": 43,
       "level": "watch",
       "is_unexplained": false,
       "news_count_7d": 0,
@@ -1470,113 +1564,19 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 36,
+        "xu100_divergence": 33,
         "parabolic": 0,
         "gap_reversal": 84,
         "unexplained_move": null
       },
       "evidences": [
         "+%9,9 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "BIST 100'e göre 20G +%13,3 pozitif ayrışma"
+        "BIST 100'e göre 20G +%12,5 pozitif ayrışma"
       ],
       "alternative": "Seans açılışındaki likidite dengesizliği veya kâr realizasyonu olabilir.",
       "first_seen_date": "2026-12-24",
       "first_seen_price": 1.55,
-      "since_first_seen_pct": -1.29
-    },
-    {
-      "symbol": "KRVGD",
-      "name": "KERVAN GIDA SANAYİ VE TİCARET A.Ş.",
-      "price": 1.34,
-      "change_1d": 0.75,
-      "ret_10d": -10.07,
-      "ret_20d": -18.79,
-      "vs_xu100_20d": -19.66,
-      "rvol": 2.69,
-      "score": 43,
-      "level": "watch",
-      "is_unexplained": false,
-      "news_count_7d": 0,
-      "active_engine_count": 5,
-      "engine_scores": {
-        "rvol": 60,
-        "pre_move": 0,
-        "xu100_divergence": 57,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": null
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 2,7 katına çıktı",
-        "BIST 100'e göre 20G -%19,7 negatif ayrışma"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 1.33,
-      "since_first_seen_pct": 0.75
-    },
-    {
-      "symbol": "BEGYO",
-      "name": "BATI EGE GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 2.63,
-      "change_1d": 1.15,
-      "ret_10d": 9.58,
-      "ret_20d": 2.33,
-      "vs_xu100_20d": 1.46,
-      "rvol": 2.29,
-      "score": 42,
-      "level": "watch",
-      "is_unexplained": false,
-      "news_count_7d": 0,
-      "active_engine_count": 5,
-      "engine_scores": {
-        "rvol": 51,
-        "pre_move": 0,
-        "xu100_divergence": 0,
-        "parabolic": 0,
-        "gap_reversal": 63,
-        "unexplained_move": null
-      },
-      "evidences": [
-        "+%5,8 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Hacim 20G ortalamanın 2,3 katına çıktı"
-      ],
-      "alternative": "Seans açılışındaki likidite dengesizliği veya kâr realizasyonu olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
-      "symbol": "IZINV",
-      "name": "İZ YATIRIM HOLDİNG A.Ş.",
-      "price": 19.67,
-      "change_1d": 6.09,
-      "ret_10d": -10.67,
-      "ret_20d": -20.36,
-      "vs_xu100_20d": -21.24,
-      "rvol": 1.89,
-      "score": 42,
-      "level": "watch",
-      "is_unexplained": false,
-      "news_count_7d": 0,
-      "active_engine_count": 5,
-      "engine_scores": {
-        "rvol": 38,
-        "pre_move": 0,
-        "xu100_divergence": 62,
-        "parabolic": 0,
-        "gap_reversal": 45,
-        "unexplained_move": null
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%21,2 negatif ayrışma",
-        "+%3,8 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Hacim 20G ortalamanın 1,9 katına çıktı"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
+      "since_first_seen_pct": -1.94
     },
     {
       "symbol": "IDGYO",
@@ -1585,8 +1585,8 @@
       "change_1d": -9.83,
       "ret_10d": -8.66,
       "ret_20d": -23.83,
-      "vs_xu100_20d": -24.7,
-      "rvol": 0.88,
+      "vs_xu100_20d": -24.76,
+      "rvol": 0.89,
       "score": 42,
       "level": "watch",
       "is_unexplained": false,
@@ -1601,7 +1601,7 @@
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G -%24,7 negatif ayrışma",
+        "BIST 100'e göre 20G -%24,8 negatif ayrışma",
         "-%4,2 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
@@ -1610,14 +1610,14 @@
       "since_first_seen_pct": -9.83
     },
     {
-      "symbol": "DOGUB",
-      "name": "DOĞUSAN BORU SANAYİ VE TİCARET A.Ş.",
-      "price": 31.36,
-      "change_1d": 2.89,
-      "ret_10d": 8.51,
-      "ret_20d": -18.12,
-      "vs_xu100_20d": -18.99,
-      "rvol": 0.77,
+      "symbol": "TEHOL",
+      "name": "TERA YATIRIM TEKNOLOJİ HOLDİNG A.Ş.",
+      "price": 2.0,
+      "change_1d": -5.66,
+      "ret_10d": -6.54,
+      "ret_20d": -18.03,
+      "vs_xu100_20d": -18.97,
+      "rvol": 0.31,
       "score": 42,
       "level": "watch",
       "is_unexplained": false,
@@ -1637,18 +1637,18 @@
       ],
       "alternative": "Seans açılışındaki likidite dengesizliği veya kâr realizasyonu olabilir.",
       "first_seen_date": "2026-12-24",
-      "first_seen_price": 30.48,
-      "since_first_seen_pct": 2.89
+      "first_seen_price": 2.12,
+      "since_first_seen_pct": -5.66
     },
     {
-      "symbol": "TEHOL",
-      "name": "TERA YATIRIM TEKNOLOJİ HOLDİNG A.Ş.",
-      "price": 2.02,
-      "change_1d": -4.72,
-      "ret_10d": -5.61,
-      "ret_20d": -17.21,
-      "vs_xu100_20d": -18.09,
-      "rvol": 0.29,
+      "symbol": "HEDEF",
+      "name": "HEDEF HOLDİNG A.Ş.",
+      "price": 4.72,
+      "change_1d": -1.26,
+      "ret_10d": -17.48,
+      "ret_20d": 23.88,
+      "vs_xu100_20d": 22.95,
+      "rvol": 0.43,
       "score": 41,
       "level": "watch",
       "is_unexplained": false,
@@ -1657,29 +1657,29 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 52,
-        "parabolic": 0,
-        "gap_reversal": 59,
+        "xu100_divergence": 68,
+        "parabolic": 45,
+        "gap_reversal": 0,
         "unexplained_move": null
       },
       "evidences": [
-        "-%6,1 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "BIST 100'e göre 20G -%18,1 negatif ayrışma"
+        "BIST 100'e göre 20G +%22,9 pozitif ayrışma",
+        "Son 10 seansta 2 adet sert yükseliş günü"
       ],
-      "alternative": "Seans açılışındaki likidite dengesizliği veya kâr realizasyonu olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 2.12,
-      "since_first_seen_pct": -4.72
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
     },
     {
       "symbol": "ANELE",
       "name": "ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş.",
-      "price": 10.74,
-      "change_1d": -5.54,
-      "ret_10d": -24.21,
-      "ret_20d": 18.54,
-      "vs_xu100_20d": 17.67,
-      "rvol": 0.11,
+      "price": 10.81,
+      "change_1d": -4.93,
+      "ret_10d": -23.71,
+      "ret_20d": 19.32,
+      "vs_xu100_20d": 18.38,
+      "rvol": 0.12,
       "score": 41,
       "level": "watch",
       "is_unexplained": false,
@@ -1688,15 +1688,46 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 51,
+        "xu100_divergence": 53,
         "parabolic": 45,
         "gap_reversal": 49,
         "unexplained_move": null
       },
       "evidences": [
-        "BIST 100'e göre 20G +%17,7 pozitif ayrışma",
+        "BIST 100'e göre 20G +%18,4 pozitif ayrışma",
         "-%4,6 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
         "Son 10 seansta 2 adet sert yükseliş günü"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
+      "symbol": "DSTKF",
+      "name": "DESTEK FİNANS FAKTORİNG A.Ş.",
+      "price": 99.65,
+      "change_1d": -1.34,
+      "ret_10d": -18.72,
+      "ret_20d": 21.52,
+      "vs_xu100_20d": 20.59,
+      "rvol": 0.12,
+      "score": 40,
+      "level": "watch",
+      "is_unexplained": false,
+      "news_count_7d": 0,
+      "active_engine_count": 5,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 60,
+        "parabolic": 0,
+        "gap_reversal": 49,
+        "unexplained_move": null
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%20,6 pozitif ayrışma",
+        "-%5,6 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": null,
@@ -1710,54 +1741,55 @@
     "BIGEN": 79,
     "NETGL": 73,
     "RTALB": 73,
-    "KRONT": 72,
+    "KTLEV": 70,
+    "KRONT": 70,
+    "SELEC": 68,
     "TRILC": 67,
-    "KTLEV": 65,
-    "SELEC": 64,
+    "DEVA": 63,
     "SEKUR": 63,
-    "DEVA": 62,
-    "VEYAS": 62,
+    "VEYAS": 61,
     "RUZYE": 61,
-    "MARTI": 60,
+    "MARTI": 58,
+    "KARTN": 58,
     "PEKGY": 58,
     "MHRGY": 58,
-    "EUYO": 57,
-    "KARTN": 57,
+    "MRGYO": 57,
+    "MAGEN": 57,
     "FLAP": 57,
-    "MAGEN": 56,
     "GUNDG": 56,
-    "DOHOL": 56,
+    "DMRGD": 56,
+    "EUYO": 55,
     "DGNMO": 55,
     "TUCLK": 55,
     "EGEPO": 54,
-    "DMRGD": 54,
-    "MERKO": 53,
+    "DOHOL": 54,
     "CRDFA": 53,
     "KNFRT": 53,
-    "KUVVA": 53,
     "KGYO": 52,
-    "ARTMS": 51,
+    "ISSEN": 50,
+    "LXGYO": 50,
     "GOZDE": 50,
-    "MRGYO": 49,
-    "ISSEN": 49,
-    "LXGYO": 49,
+    "ARTMS": 50,
+    "ECILC": 49,
+    "ORZAX": 49,
+    "KUVVA": 49,
+    "MERKO": 48,
     "BARMA": 48,
-    "ECILC": 46,
+    "BANVT": 47,
     "LKMNH": 46,
-    "ORZAX": 46,
+    "KRVGD": 46,
+    "DOGUB": 46,
     "ATSYH": 46,
-    "SKYLP": 45,
-    "BANVT": 45,
+    "ASTOR": 46,
     "INTEK": 45,
-    "ASTOR": 45,
-    "BYDNR": 44,
-    "IMASM": 44,
-    "KRVGD": 43,
-    "BEGYO": 42,
-    "IZINV": 42,
+    "IZINV": 44,
+    "BEGYO": 43,
+    "BYDNR": 43,
+    "IMASM": 43,
     "IDGYO": 42,
-    "DOGUB": 42,
-    "TEHOL": 41,
-    "ANELE": 41
+    "TEHOL": 42,
+    "HEDEF": 41,
+    "ANELE": 41,
+    "DSTKF": 40
   }
 }

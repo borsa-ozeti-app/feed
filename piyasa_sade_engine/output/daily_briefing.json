@@ -1,41 +1,41 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T11:25:24.445481+00:00",
-  "istanbul_time": "25.12.2026 14:25",
+  "generated_at": "2026-12-25T12:25:18.896317+00:00",
+  "istanbul_time": "25.12.2026 15:25",
   "date": "25.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 293,
+    "advancers": 303,
     "decliners": 282,
-    "unchanged": 49,
+    "unchanged": 39,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11070.69,
+      "price": 11081.26,
       "previous_close": 11094.44,
-      "change_percent": -0.21,
-      "as_of": "2026-12-25T11:25:17.233619+00:00"
+      "change_percent": -0.12,
+      "as_of": "2026-12-25T12:25:05.447886+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14012.69,
+      "price": 14029.63,
       "previous_close": 14071.11,
-      "change_percent": -0.42,
-      "as_of": "2026-12-25T11:25:17.233619+00:00"
+      "change_percent": -0.29,
+      "as_of": "2026-12-25T12:25:05.447886+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6111,
+      "price": 51.6121,
       "previous_close": 51.6091,
-      "change_percent": 0.0,
-      "as_of": "2026-12-25T11:25:17.233619+00:00"
+      "change_percent": 0.01,
+      "as_of": "2026-12-25T12:25:05.447886+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
@@ -43,7 +43,7 @@
       "price": 55.2061,
       "previous_close": 55.2546,
       "change_percent": -0.09,
-      "as_of": "2026-12-25T11:25:17.233619+00:00"
+      "as_of": "2026-12-25T12:25:05.447886+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
@@ -51,15 +51,15 @@
       "price": 3646.7,
       "previous_close": 3646.7,
       "change_percent": 0.0,
-      "as_of": "2026-12-25T11:25:17.233619+00:00"
+      "as_of": "2026-12-25T12:25:05.447886+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6051.1,
+      "price": 6051.22,
       "previous_close": 6050.86,
-      "change_percent": 0.0,
-      "as_of": "2026-12-25T11:25:17.233619+00:00"
+      "change_percent": 0.01,
+      "as_of": "2026-12-25T12:25:05.447886+00:00"
     }
   },
   "morning": {
@@ -84,13 +84,13 @@
     "date": "25.12.2026",
     "ready_at_tr": "18:25",
     "title": "🌙 Borsa Kapanış Özeti: Günün Ardından",
-    "headline": "BIST 100 endeksi günü 11.070,69 puan seviyesinden, %0,21'lik sınırlı bir düşüşle kapattı.",
-    "notification_body": "Borsa İstanbul'da bugün 293 hisse değer kazanırken 282 hisse günü düşüşle tamamladı. Yarın piyasalar enflasyon ve memur maaş zammı beklentilerine odaklanacak.",
+    "headline": "BIST 100 endeksi günü 11.081,26 puan seviyesinden, %0,12'lik sınırlı bir düşüşle tamamladı.",
+    "notification_body": "Borsa İstanbul'da 303 hisse değer kazanırken 282 hisse günü düşüşle kapattı. Piyasa verileri ve yarının beklentileri için tıklayın.",
     "bullets": [
-      "Günün en çok yükselen hisseleri arasında %9,99 artışla MEDTR ve GUNDG öne çıkarken, BAHKM %10,0 düşüşle negatif ayrıştı.",
-      "Borsa İstanbul'da BORSK, GWIND ve SRVGY hisselerinde temettü kaynaklı teorik fiyat düzeltmeleri gerçekleştirildi.",
-      "Yarın açıklanacak 5 aylık enflasyon verileri ışığında, 2027 memur maaş zammı oranları piyasanın ana gündem maddesi olacak.",
-      "Hazine ve Maliye Bakanı Şimşek'in borsa ve fon yatırımcılarına yönelik mesajları ile SPK'nın önümüzdeki hafta atacağı adımlar yakından takip edilecek."
+      "Günün en çok yükselenleri arasında %9,99 artışla MEDTR ve GUNDG hisseleri öne çıkarken, BAHKM %10,0 düşüşle negatif ayrıştı.",
+      "Borsa İstanbul, Beyaz Mobilite'nin endeks kapsamına ilişkin değişiklikleri ve BORSK, GWIND, SRVGY için temettü düzeltmelerini duyurdu.",
+      "Yarın için piyasalar, 2027 yılına yönelik küresel enflasyon baskısı ve Fed'in Mart ayı faiz indirim senaryolarına odaklanacak.",
+      "Memur maaş zamlarını belirleyecek 5 aylık kesinleşen enflasyon verileri ve asgari ücret kararı, yeni haftanın ana gündem maddeleri arasında yer alıyor."
     ],
     "ai_generated": true
   }
