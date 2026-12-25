@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 from piyasa_sade_engine.anomaly_scanner import (
     ANOMALY_FEED_PATH,
@@ -13,9 +13,12 @@ from piyasa_sade_engine.anomaly_scanner import (
     STATE_EXPIRY_DAYS,
     STATE_MIN_SCORE,
     TECH_ENGINES,
+    _extract_distinctive_company_query_name,
+    _fetch_symbol_recent_news,
     _fmt_tr_num,
     _fmt_tr_pct,
     _load_state,
+    _merge_news_sources,
     _update_state,
     build_anomaly_feed,
     compute_calibrated_score,
@@ -24,6 +27,8 @@ from piyasa_sade_engine.anomaly_scanner import (
     validate_anomaly_feed,
 )
 from piyasa_sade_engine.bist_calendar import IST_TZ
+from piyasa_sade_engine.news_aggregator import extract_related_tickers
+from piyasa_sade_engine.spk_guardrail import is_spk_compliant
 
 
 def _make_bars(
@@ -433,6 +438,10 @@ class AnomalyScannerTests(unittest.TestCase):
                     "piyasa_sade_engine.anomaly_scanner._fetch_yahoo_ohlcv",
                     side_effect=fake_fetch,
                 ),
+                patch(
+                    "piyasa_sade_engine.anomaly_scanner._fetch_symbol_recent_news",
+                    return_value=(False, 0, []),
+                ),
             ):
                 feed, next_state = build_anomaly_feed(
                     economy_feed_path=econ_path,
@@ -468,6 +477,275 @@ class AnomalyScannerTests(unittest.TestCase):
             self.assertNotRegex(ev, r"\d+\.\d+", f"Found dot decimal in evidence: {ev}")
         joined = " | ".join(res["evidences"])
         self.assertIn(",", joined)
+
+    def test_pre_move_phase_label_summary_tr_and_recent_news_fields(self):
+        # 1) Pre-move tight coil -> is_pre_move=True, phase_label="Erken Sıkışma (Pre-Move)"
+        closes = [100.0] * 25
+        highs = [104.0 if i < 20 else 100.6 for i in range(25)]
+        lows = [96.0 if i < 20 else 99.4 for i in range(25)]
+        volumes = [100_000.0] * 24 + [230_000.0]
+        pre = score_symbol_bars(
+            _make_bars(closes, highs=highs, lows=lows, volumes=volumes),
+            xu100_ret_20d=0.0,
+            xu100_ret_10d=0.0,
+            news_count_7d=0,
+            news_cross_check_available=False,
+            symbol="COIL",
+            name="COIL SANAYİ A.Ş.",
+        )
+        self.assertIsNotNone(pre)
+        self.assertTrue(pre["is_pre_move"])
+        self.assertEqual(pre["phase_label"], "Erken Sıkışma (Pre-Move)")
+        self.assertEqual(pre["recent_news"], [])
+        self.assertIn("2,3", pre["summary_tr"])
+        self.assertNotRegex(pre["summary_tr"], r"\d+\.\d+")
+        self.assertTrue(is_spk_compliant(pre["summary_tr"]))
+
+        # 2) Parabolic bull -> phase_label="Aşırı Hareket (Pump Riski)" + recent_news capped at 2
+        sample_news = [
+            {"title": "İlk KAP bildirimi", "source": "KAP", "published_at": "2026-12-24T10:00:00+00:00"},
+            {"title": "İkinci haber", "source": "Ekonomim", "published_at": "2026-12-23T10:00:00+00:00"},
+            {"title": "Üçüncü haber kesilmeli", "source": "Foreks", "published_at": "2026-12-22T10:00:00+00:00"},
+        ]
+        bull = score_symbol_bars(
+            _strong_bull_bars(),
+            xu100_ret_20d=0.5,
+            xu100_ret_10d=0.2,
+            news_count_7d=3,
+            news_cross_check_available=True,
+            recent_news=sample_news,
+            symbol="PUMP",
+            name="PUMP A.Ş.",
+        )
+        self.assertIsNotNone(bull)
+        self.assertFalse(bull["is_pre_move"])
+        self.assertEqual(bull["phase_label"], "Aşırı Hareket (Pump Riski)")
+        self.assertEqual(len(bull["recent_news"]), 2)
+        self.assertIn("3 haber/KAP", bull["summary_tr"])
+        self.assertNotRegex(bull["summary_tr"], r"\d+\.\d+")
+        self.assertTrue(is_spk_compliant(bull["summary_tr"]))
+
+        # 3) Pure volume spike -> "Hacim Patlaması"
+        vol_closes = [100.0] * 24 + [102.5]
+        vol_vols = [100_000.0] * 24 + [450_000.0]
+        rvol_item = score_symbol_bars(
+            _make_bars(vol_closes, volumes=vol_vols),
+            xu100_ret_20d=0.0,
+            xu100_ret_10d=0.0,
+            news_count_7d=0,
+            news_cross_check_available=True,
+            symbol="VOLX",
+            name="VOLX A.Ş.",
+        )
+        self.assertIsNotNone(rvol_item)
+        self.assertEqual(rvol_item["phase_label"], "Hacim Patlaması")
+        self.assertIn("4,5", rvol_item["summary_tr"])
+        self.assertIn("KAP/haber", rvol_item["summary_tr"])
+
+        # 4) Gap reversal -> "Boşluk & Dönüş"
+        gap_closes = [100.0] * 24 + [101.0]
+        gap_opens = [100.0] * 24 + [107.0]
+        gap_highs = [100.5] * 24 + [109.5]
+        gap_lows = [99.5] * 24 + [100.8]
+        gap_item = score_symbol_bars(
+            _make_bars(gap_closes, opens=gap_opens, highs=gap_highs, lows=gap_lows),
+            xu100_ret_20d=0.0,
+            xu100_ret_10d=0.0,
+            news_count_7d=0,
+            news_cross_check_available=False,
+            symbol="GAPP",
+            name="GAPP A.Ş.",
+        )
+        self.assertIsNotNone(gap_item)
+        self.assertEqual(gap_item["phase_label"], "Boşluk & Dönüş")
+        self.assertNotRegex(gap_item["summary_tr"], r"\d+\.\d+")
+
+        # 5) Negative XU100 divergence -> "Endeksten Sert Ayrışma"
+        div_closes = [100.0] * 5 + [100.0 - i * 1.4 for i in range(1, 21)]
+        div_item = score_symbol_bars(
+            _make_bars(div_closes),
+            xu100_ret_20d=5.0,
+            xu100_ret_10d=2.0,
+            news_count_7d=0,
+            news_cross_check_available=True,
+            symbol="DIVX",
+            name="DIVX A.Ş.",
+        )
+        self.assertIsNotNone(div_item)
+        self.assertEqual(div_item["phase_label"], "Endeksten Sert Ayrışma")
+        self.assertIn("BIST 100", div_item["summary_tr"])
+        self.assertNotRegex(div_item["summary_tr"], r"\d+\.\d+")
+
+        # 6) Validator rejects malformed optional fields when present
+        bad_news_feed = _make_valid_feed()
+        bad_news_feed["items"][0]["recent_news"] = [
+            {"title": "a", "source": "s", "published_at": "t"},
+            {"title": "b", "source": "s", "published_at": "t"},
+            {"title": "c", "source": "s", "published_at": "t"},
+        ]
+        self.assertTrue(any("recent_news" in e for e in validate_anomaly_feed(bad_news_feed)))
+
+        bad_pre_feed = _make_valid_feed()
+        bad_pre_feed["items"][0]["is_pre_move"] = "yes"
+        self.assertTrue(any("is_pre_move" in e for e in validate_anomaly_feed(bad_pre_feed)))
+
+    def test_targeted_rss_news_cross_check_offline_and_graceful_degradation(self):
+        self.assertEqual(
+            _extract_distinctive_company_query_name("POLHO", "POLİSAN HOLDİNG A.Ş."),
+            "POLİSAN",
+        )
+        self.assertEqual(
+            _extract_distinctive_company_query_name("THYAO", "TÜRK HAVA YOLLARI A.O."),
+            "TÜRK HAVA YOLLARI",
+        )
+        self.assertEqual(
+            _extract_distinctive_company_query_name("ASTOR", "ASTOR ENERJİ A.Ş."),
+            "ASTOR ENERJİ",
+        )
+
+        ref_utc = datetime(2026, 12, 24, 15, 0, tzinfo=timezone.utc)
+        rss_xml = """<?xml version="1.0" encoding="UTF-8"?>
+        <rss version="2.0"><channel>
+          <item>
+            <title>Polisan Holding KAP aciklamasi yapti - Ekonomim</title>
+            <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+            <source>Ekonomim</source>
+          </item>
+          <item>
+            <title>POLHO yeni tesis yatirimi duyurdu - Foreks</title>
+            <pubDate>Tue, 22 Dec 2026 09:00:00 GMT</pubDate>
+            <source>Foreks</source>
+          </item>
+          <item>
+            <title>Borsa gunu dususle kapatti: BIST 100 ozeti - ABC Haber</title>
+            <pubDate>Thu, 24 Dec 2026 11:00:00 GMT</pubDate>
+            <source>ABC Haber</source>
+          </item>
+          <item>
+            <title>POLHO Şirket Profili ve Ortaklık Yapısı - Uzmanpara</title>
+            <pubDate>Thu, 24 Dec 2026 11:00:00 GMT</pubDate>
+            <source>Uzmanpara</source>
+          </item>
+          <item>
+            <title>Cok eski haber - Foreks</title>
+            <pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate>
+            <source>Foreks</source>
+          </item>
+        </channel></rss>""".encode("utf-8")
+
+        mock_session = MagicMock()
+        resp_ok = MagicMock(status_code=200, content=rss_xml)
+        mock_session.get.return_value = resp_ok
+        ok, count_7d, refs = _fetch_symbol_recent_news(
+            mock_session, "POLHO", "POLİSAN HOLDİNG A.Ş.", now_utc=ref_utc
+        )
+        self.assertTrue(ok)
+        self.assertEqual(count_7d, 2)
+        self.assertEqual(len(refs), 2)
+        self.assertEqual(refs[0]["source"], "Ekonomim")
+
+        # Empty valid RSS -> endpoint responded (ok=True, count=0)
+        resp_empty = MagicMock(
+            status_code=200,
+            content=b'<?xml version="1.0"?><rss><channel></channel></rss>',
+        )
+        mock_session.get.return_value = resp_empty
+        ok_empty, count_empty, refs_empty = _fetch_symbol_recent_news(
+            mock_session, "POLHO", "POLİSAN HOLDİNG A.Ş.", now_utc=ref_utc
+        )
+        self.assertTrue(ok_empty)
+        self.assertEqual(count_empty, 0)
+        self.assertEqual(refs_empty, [])
+
+        # Network error -> graceful degradation (ok=False, 0, [])
+        mock_session.get.side_effect = RuntimeError("offline")
+        ok_err, count_err, refs_err = _fetch_symbol_recent_news(
+            mock_session, "POLHO", "POLİSAN HOLDİNG A.Ş.", now_utc=ref_utc
+        )
+        self.assertFalse(ok_err)
+        self.assertEqual(count_err, 0)
+        self.assertEqual(refs_err, [])
+
+        # Merge deduplication between economy_feed and RSS
+        merged_count, merged_refs = _merge_news_sources(
+            1,
+            [{"title": "Polisan Holding KAP aciklamasi yapti", "source": "Ekonomim", "published_at": "2026-12-24T10:00:00+00:00"}],
+            2,
+            refs,
+        )
+        self.assertEqual(merged_count, 2)
+        self.assertEqual(len(merged_refs), 2)
+
+        # End-to-end build_anomaly_feed: RSS returns (True, 0, []) -> news_cross_check_available=True & is_unexplained=True!
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+            econ_path = tmp_dir / "economy_feed.json"
+            state_path = tmp_dir / "anomaly_state.json"
+            econ_path.write_text(json.dumps({"articles": []}), encoding="utf-8")
+            bull_bars = _strong_bull_bars()
+            flat_bars = _make_bars([100.0] * 25)
+
+            def fake_fetch(_session, yahoo_sym, **_kwargs):
+                return flat_bars if yahoo_sym == "XU100.IS" else bull_bars
+
+            with (
+                patch(
+                    "piyasa_sade_engine.anomaly_scanner._fetch_all_bist_from_tradingview",
+                    return_value=[{"symbol": "POLHO", "name": "POLİSAN HOLDİNG A.Ş.", "close": bull_bars[-1]["close"], "prev_close": bull_bars[-2]["close"], "volume": 500_000.0}],
+                ),
+                patch(
+                    "piyasa_sade_engine.anomaly_scanner._fetch_yahoo_ohlcv",
+                    side_effect=fake_fetch,
+                ),
+                patch(
+                    "piyasa_sade_engine.anomaly_scanner._fetch_symbol_recent_news",
+                    return_value=(True, 0, []),
+                ),
+            ):
+                feed, _ = build_anomaly_feed(
+                    economy_feed_path=econ_path,
+                    state_path=state_path,
+                    max_workers=2,
+                    now_utc=ref_utc,
+                )
+
+            self.assertEqual(validate_anomaly_feed(feed), [])
+            self.assertTrue(feed["news_cross_check_available"])
+            self.assertEqual(feed["summary"]["unexplained_count"], 1)
+            self.assertTrue(feed["items"][0]["is_unexplained"])
+            self.assertEqual(feed["items"][0]["recent_news"], [])
+            self.assertIn("KAP/haber", feed["items"][0]["summary_tr"])
+
+    def test_extract_related_tickers_company_names_turkish_case_and_no_false_positives(self):
+        # Turkish İ/ı uppercase & lowercase + distinctive company roots
+        self.assertIn("POLHO", extract_related_tickers("POLİSAN Holding'den yeni yatırım kararı"))
+        self.assertIn("POLHO", extract_related_tickers("Polisan boya üretimini büyütüyor"))
+        self.assertIn("ASELS", extract_related_tickers("ASELSAN yeni savunma sözleşmesi imzaladı"))
+        self.assertIn("TUPRS", extract_related_tickers("Tüpraş'ın 4. çeyrek bilançosu açıklandı"))
+        self.assertIn("KONTR", extract_related_tickers("Kontrolmatik uluslararası ihale kazandı"))
+        self.assertIn("AEFES", extract_related_tickers("Anadolu Efes temettü tarihini duyurdu"))
+        self.assertIn("BIMAS", extract_related_tickers("BİM yeni şube hedeflerini paylaştı"))
+        self.assertIn("ISCTR", extract_related_tickers("İş Bankası'ndan KOBİ destek paketi"))
+
+        # Generic / macro / short / substring words MUST NOT false-match
+        false_positive_headlines = [
+            "Türkiye Cumhuriyet Merkez Bankası politika faizini sabit tuttu",
+            "Borsa İstanbul'da enerji, inşaat, sanayi, ticaret ve gıda hisseleri yükseldi",
+            "Anadolu'da teknoloji, turizm, tekstil ve otomotiv yatırımları arttı",
+            "İstanbul, Ankara, İzmir, Bursa ve Antalya'da gayrimenkul satışları",
+            "Gram altın 6 bin TL sınırını aştı, yeni rekor kırıldı",
+            "Hisse piyasasında yeni genel ve özel sermaye düzenlemesi",
+            "Birim maliyetlerde ve finans hizmetlerinde artış görüldü",
+            "Başkentte ekonomi zirvesi: Federal rezerv ve yükselen enflasyon",
+            "Gelecek hafta kamu ve devlet destekli ulusal lojistik projesi",
+            "Avrupa ve küresel piyasalarda petrol, demir, çelik ve çimento fiyatları",
+        ]
+        for headline in false_positive_headlines:
+            self.assertEqual(
+                extract_related_tickers(headline),
+                [],
+                f"False positive ticker match for: {headline}",
+            )
 
 
 if __name__ == "__main__":

@@ -16,14 +16,17 @@ Piyasa Sade — BIST Anomali Radarı Tarayıcısı (6 Kalibreli Motor)
 from __future__ import annotations
 
 import concurrent.futures
+import email.utils
 import json
 import math
 import os
 import re
 import tempfile
+import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
+from urllib.parse import quote_plus
 
 import requests
 
@@ -34,12 +37,28 @@ try:
         _create_session,
         _fetch_all_bist_from_tradingview,
     )
+    from piyasa_sade_engine.news_aggregator import (
+        USER_AGENT,
+        _GENERIC_COMPANY_WORDS,
+        _tr_lower,
+        clean_title_and_source,
+        is_noise,
+        sanitize_headline,
+    )
 except ImportError:
     from bist_calendar import IST_TZ, get_market_status
     from movers_aggregator import (
         _clean_company_name,
         _create_session,
         _fetch_all_bist_from_tradingview,
+    )
+    from news_aggregator import (
+        USER_AGENT,
+        _GENERIC_COMPANY_WORDS,
+        _tr_lower,
+        clean_title_and_source,
+        is_noise,
+        sanitize_headline,
     )
 
 DATA_NOTE = (
@@ -64,6 +83,11 @@ MAX_ITEMS = 80
 STATE_EXPIRY_DAYS = 30
 STATE_MIN_SCORE = 60
 MIN_FEED_SCORE = 40
+PRE_MOVE_FLAG_MIN_SCORE = 45
+MAX_NEWS_CHECK_CANDIDATES = 35
+NEWS_CHECK_WORKERS = 12
+NEWS_CHECK_TIMEOUT_SECONDS = 4
+MAX_RECENT_NEWS = 2
 YAHOO_TIMEOUT_SECONDS = 8
 SPLIT_JUMP_LIMIT = 0.22  # BIST ±%10 devre kesici üstündeki tek gün sıçramaları bölünme kabul edilir
 
@@ -495,6 +519,132 @@ def _build_alternative(engine_scores: Dict[str, Optional[int]], is_unexplained: 
     return "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir."
 
 
+def _determine_phase_label(
+    engine_scores: Dict[str, Optional[int]],
+    *,
+    is_pre_move: bool,
+    ret_20d: Optional[float],
+) -> str:
+    if is_pre_move and (ret_20d is None or abs(ret_20d) <= 12.0):
+        return "Erken Sıkışma (Pre-Move)"
+    if (engine_scores.get("parabolic") or 0) >= 65:
+        return "Aşırı Hareket (Pump Riski)"
+    if (engine_scores.get("rvol") or 0) >= 65:
+        return "Hacim Patlaması"
+    if (engine_scores.get("gap_reversal") or 0) >= 60:
+        return "Boşluk & Dönüş"
+    if (engine_scores.get("xu100_divergence") or 0) >= 60:
+        return "Endeksten Sert Ayrışma"
+    return "Olağandışı Hareket"
+
+
+def _build_summary_tr(
+    phase_label: str,
+    *,
+    change_1d: float,
+    rvol: Optional[float],
+    ret_10d: Optional[float],
+    ret_20d: Optional[float],
+    vs_xu100: Optional[float],
+    vs_horizon: Optional[int],
+    gap_pct: Optional[float],
+    is_unexplained: bool,
+    news_count_7d: int,
+) -> str:
+    def _with_news_tail(core: str, *, allow_rvol_tail: bool = False) -> str:
+        if is_unexplained:
+            return f"{core}; son 7 günde eşleşen KAP/haber kaydı bulunmadı."
+        if news_count_7d > 0:
+            return f"{core}; son 7 günde {news_count_7d} haber/KAP kaydı eşleşti."
+        if allow_rvol_tail and rvol is not None and rvol >= 1.8:
+            return f"{core}; hacim ortalamanın {_fmt_tr_num(rvol, 1)} katına çıktı."
+        return f"{core}."
+
+    if phase_label == "Erken Sıkışma (Pre-Move)":
+        if rvol is not None:
+            if is_unexplained:
+                return (
+                    f"Son 10 günde dar bantta sıkışırken hacim ortalamanın "
+                    f"{_fmt_tr_num(rvol, 1)} katına çıktı; son 7 günde eşleşen KAP/haber kaydı bulunmadı."
+                )
+            return (
+                f"Son 10 günde dar bantta sıkışırken hacim ortalamanın "
+                f"{_fmt_tr_num(rvol, 1)} katına çıktı — erken kırılım sinyali."
+            )
+        return "Son 10 günde dar fiyat bandında sıkışma gözleniyor — erken kırılım sinyali."
+
+    if phase_label == "Aşırı Hareket (Pump Riski)":
+        if ret_20d is not None and ret_20d >= 20.0:
+            core = f"20 günde {_fmt_tr_pct(ret_20d)} yükselerek aşırı hareket bölgesine girdi"
+        elif ret_10d is not None and ret_10d >= 15.0:
+            core = f"10 günde {_fmt_tr_pct(ret_10d)} yükselerek aşırı hareket bölgesine girdi"
+        else:
+            core = "Son seanslarda peş peşe sert yükselişlerle aşırı hızlandı"
+        return _with_news_tail(core, allow_rvol_tail=True)
+
+    if phase_label == "Hacim Patlaması":
+        rvol_txt = _fmt_tr_num(rvol, 1) if rvol is not None else "2,0"
+        core = (
+            f"İşlem hacmi 20 günlük ortalamanın {rvol_txt} katına çıkarken "
+            f"gün içi değişim {_fmt_tr_pct(change_1d)} oldu"
+        )
+        return _with_news_tail(core)
+
+    if phase_label == "Boşluk & Dönüş":
+        if gap_pct is not None:
+            core = f"{_fmt_tr_pct(gap_pct)} boşluklu açılışın ardından gün içi sert yön dönüşü görüldü"
+        else:
+            core = "Boşluklu açılışın ardından gün içi sert yön dönüşü görüldü"
+        return _with_news_tail(core)
+
+    if phase_label == "Endeksten Sert Ayrışma":
+        if vs_xu100 is not None:
+            h = vs_horizon or 20
+            yon = "yukarı" if vs_xu100 >= 0 else "aşağı"
+            core = f"{h} günde {_fmt_tr_pct(vs_xu100)} farkla BIST 100'den {yon} yönlü sert ayrıştı"
+        else:
+            core = "BIST 100 endeksinden belirgin biçimde ayrıştı"
+        return _with_news_tail(core, allow_rvol_tail=True)
+
+    if ret_20d is not None and abs(ret_20d) >= 15.0:
+        core = f"20 günde {_fmt_tr_pct(ret_20d)} hareketle olağan seyrinin dışına çıktı"
+    elif rvol is not None and rvol >= 1.6:
+        core = (
+            f"Hacim 20 günlük ortalamanın {_fmt_tr_num(rvol, 1)} katına çıkarken "
+            f"fiyat {_fmt_tr_pct(change_1d)} değişti"
+        )
+    else:
+        core = f"Günlük {_fmt_tr_pct(change_1d)} değişimle olağan fiyat-hacim bandının dışına çıktı"
+    return _with_news_tail(core)
+
+
+def _normalize_recent_news(items: Optional[List[Dict[str, Any]]]) -> List[Dict[str, str]]:
+    if not items:
+        return []
+    cleaned: List[Dict[str, str]] = []
+    seen: set[str] = set()
+    for entry in items:
+        if not isinstance(entry, dict):
+            continue
+        title = str(entry.get("title") or "").strip()
+        source = str(entry.get("source") or "").strip() or "Ekonomi Kaynağı"
+        pub = str(entry.get("published_at") or "").strip()
+        if not title:
+            continue
+        key = _tr_lower(title)[:60]
+        if key in seen:
+            continue
+        seen.add(key)
+        cleaned.append({
+            "title": title,
+            "source": source,
+            "published_at": pub,
+        })
+        if len(cleaned) >= MAX_RECENT_NEWS:
+            break
+    return cleaned
+
+
 def score_symbol_bars(
     bars: List[Dict[str, Any]],
     *,
@@ -502,6 +652,7 @@ def score_symbol_bars(
     xu100_ret_10d: Optional[float] = None,
     news_count_7d: int = 0,
     news_cross_check_available: bool = True,
+    recent_news: Optional[List[Dict[str, Any]]] = None,
     symbol: str = "",
     name: str = "",
 ) -> Optional[Dict[str, Any]]:
@@ -557,6 +708,28 @@ def score_symbol_bars(
     total_score = compute_calibrated_score(engine_scores, is_unexplained=is_unexplained)
     level = score_to_level(total_score)
     active_engine_count = sum(1 for v in engine_scores.values() if v is not None)
+    is_pre_move = (
+        engine_scores["pre_move"] is not None
+        and engine_scores["pre_move"] >= PRE_MOVE_FLAG_MIN_SCORE
+    )
+    phase_label = _determine_phase_label(
+        engine_scores,
+        is_pre_move=is_pre_move,
+        ret_20d=ret_20d,
+    )
+    summary_tr = _build_summary_tr(
+        phase_label,
+        change_1d=change_1d,
+        rvol=rvol,
+        ret_10d=ret_10d,
+        ret_20d=ret_20d,
+        vs_xu100=vs_xu100,
+        vs_horizon=vs_horizon,
+        gap_pct=gap_pct,
+        is_unexplained=is_unexplained,
+        news_count_7d=int(news_count_7d),
+    )
+    normalized_news = _normalize_recent_news(recent_news)
 
     vs_xu100_20d = (
         round(ret_20d - xu100_ret_20d, 2)
@@ -589,8 +762,12 @@ def score_symbol_bars(
         "rvol": round(rvol, 2) if rvol is not None else None,
         "score": total_score,
         "level": level,
+        "is_pre_move": is_pre_move,
+        "phase_label": phase_label,
+        "summary_tr": summary_tr,
         "is_unexplained": is_unexplained,
         "news_count_7d": int(news_count_7d),
+        "recent_news": normalized_news,
         "active_engine_count": active_engine_count,
         "engine_scores": engine_scores,
         "evidences": evidences,
@@ -598,17 +775,17 @@ def score_symbol_bars(
     }
 
 
-def _load_recent_news_counts(
+def _load_recent_news_data(
     economy_feed_path: Path = ECONOMY_FEED_PATH,
     now_utc: Optional[datetime] = None,
     known_symbols: Optional[set[str]] = None,
-) -> Tuple[Dict[str, int], int]:
+) -> Tuple[Dict[str, int], Dict[str, List[Dict[str, str]]], int]:
     if not economy_feed_path.exists():
-        return {}, 0
+        return {}, {}, 0
     try:
         payload = json.loads(economy_feed_path.read_text(encoding="utf-8"))
     except Exception:
-        return {}, 0
+        return {}, {}, 0
 
     ref = now_utc or datetime.now(timezone.utc)
     cutoff = ref - timedelta(days=7)
@@ -618,6 +795,7 @@ def _load_recent_news_counts(
     title_token_re = re.compile(r"(?<![A-ZÇĞİÖŞÜ0-9])([A-Z0-9]{4,})(?![A-ZÇĞİÖŞÜ0-9])")
 
     counts: Dict[str, int] = {}
+    refs_by_sym: Dict[str, List[Tuple[datetime, Dict[str, str]]]] = {}
     tagged_article_count = 0
     for article in payload.get("articles") or []:
         if not isinstance(article, dict):
@@ -632,18 +810,211 @@ def _load_recent_news_counts(
             if sym:
                 matched_in_article.add(sym)
 
-        if not matched_in_article and title_candidates:
-            title = str(article.get("title") or "")
-            if title:
-                for token in title_token_re.findall(title):
-                    if token in title_candidates:
-                        matched_in_article.add(token)
+        title = str(article.get("title") or "").strip()
+        if not matched_in_article and title_candidates and title:
+            for token in title_token_re.findall(title):
+                if token in title_candidates:
+                    matched_in_article.add(token)
 
         if matched_in_article:
             tagged_article_count += 1
+            source = str(article.get("source") or "").strip() or "Ekonomi Kaynağı"
+            ref_obj = {
+                "title": sanitize_headline(title) if title else "",
+                "source": source,
+                "published_at": pub_dt.isoformat(),
+            }
             for sym in matched_in_article:
                 counts[sym] = counts.get(sym, 0) + 1
-    return counts, tagged_article_count
+                if ref_obj["title"]:
+                    refs_by_sym.setdefault(sym, []).append((pub_dt, ref_obj))
+
+    recent_by_sym: Dict[str, List[Dict[str, str]]] = {}
+    for sym, entries in refs_by_sym.items():
+        entries.sort(key=lambda pair: pair[0], reverse=True)
+        recent_by_sym[sym] = _normalize_recent_news([r for _, r in entries])
+    return counts, recent_by_sym, tagged_article_count
+
+
+def _load_recent_news_counts(
+    economy_feed_path: Path = ECONOMY_FEED_PATH,
+    now_utc: Optional[datetime] = None,
+    known_symbols: Optional[set[str]] = None,
+) -> Tuple[Dict[str, int], int]:
+    counts, _, tagged_count = _load_recent_news_data(
+        economy_feed_path,
+        now_utc=now_utc,
+        known_symbols=known_symbols,
+    )
+    return counts, tagged_count
+
+
+_LEGAL_SUFFIX_RE = re.compile(
+    r"\b(?:T\.?\s*A\.?\s*[ŞS]\.?|A\.?\s*[ŞS]\.?|T\.?\s*A\.?\s*O\.?|A\.?\s*O\.?|LTD\.?|INC\.?)\b\.?",
+    re.IGNORECASE,
+)
+
+
+def _extract_distinctive_company_query_name(symbol: str, company_name: str) -> str:
+    raw = (company_name or "").strip()
+    if not raw:
+        return ""
+    cleaned = _LEGAL_SUFFIX_RE.sub(" ", raw)
+    cleaned = re.sub(r"[-/(),]+", " ", cleaned)
+    words = [w.strip(" .") for w in cleaned.split() if w.strip(" .")]
+    if not words:
+        return ""
+
+    if len(words) >= 3 and _tr_lower(words[0]) in {"türkiye", "t"}:
+        next_low = _tr_lower(words[1])
+        if next_low not in _GENERIC_COMPANY_WORDS:
+            words = words[1:]
+
+    w0 = words[0]
+    w0_low = _tr_lower(w0)
+    if len(w0) >= 6 and w0_low not in _GENERIC_COMPANY_WORDS:
+        candidate = w0
+    elif len(words) >= 3 and (
+        (w0_low in {"türk", "türkiye"} and _tr_lower(words[1]) in {"hava", "iş", "halk", "garanti", "vakıflar"})
+        or _tr_lower(words[1]) == "ve"
+    ):
+        candidate = " ".join(words[:3])
+    elif len(words) >= 2:
+        candidate = " ".join(words[:2])
+    else:
+        candidate = w0
+
+    candidate = candidate.strip()
+    if len(candidate) < 3 or _normalize_ticker(candidate) == _normalize_ticker(symbol):
+        return ""
+    return candidate
+
+
+_STATIC_HUB_NEWS_RE = re.compile(
+    r"(?:şirket profili|ortaklık yapısı|haberleri ve kap açıklamaları|"
+    r"hisse senedi fiyatları|canlı borsa|en çok yükselen hisseler|"
+    r"en çok düşen hisseler|en çok kazandıran hisseler|en çok kaybettiren hisseler|"
+    r"temettü takvimi|temettü verecek hisseler)",
+    re.IGNORECASE,
+)
+
+
+def _build_symbol_relevance_re(symbol: str, short_name: str) -> re.Pattern[str]:
+    terms: List[str] = []
+    sym_low = _tr_lower(symbol).strip()
+    if sym_low:
+        terms.append(re.escape(sym_low) + r"(?:\.e)?")
+    sn_low = _tr_lower(short_name).strip()
+    if sn_low and len(sn_low) >= 3:
+        terms.append(re.escape(sn_low))
+        parts = sn_low.split()
+        if len(parts) >= 2 and len(parts[0]) >= 5 and parts[0] not in _GENERIC_COMPANY_WORDS:
+            terms.append(re.escape(parts[0]))
+    return re.compile(
+        r"(?<![a-zçğıöşü0-9])(?:" + "|".join(terms) + r")(?![a-zçğıöşü0-9])"
+    )
+
+
+def _fetch_symbol_recent_news(
+    session: requests.Session,
+    symbol: str,
+    company_name: str,
+    *,
+    now_utc: Optional[datetime] = None,
+    timeout: int = NEWS_CHECK_TIMEOUT_SECONDS,
+) -> Tuple[bool, int, List[Dict[str, str]]]:
+    """
+    Tek bir BIST hissesi icin son 7 gunluk hedefli Google News RSS taramasi yapar.
+    Donus: (endpoint_basarili_mi, son_7g_haber_sayisi, en_guncel_2_haber_ref)
+    """
+    sym = _normalize_ticker(symbol)
+    if not sym:
+        return False, 0, []
+
+    short_name = _extract_distinctive_company_query_name(sym, company_name)
+    if short_name:
+        query = f'("{sym}" OR "{short_name}") (borsa OR KAP OR hisse) when:7d'
+    else:
+        query = f'"{sym}" (borsa OR KAP OR hisse) when:7d'
+
+    url = (
+        f"https://news.google.com/rss/search?q={quote_plus(query)}"
+        "&hl=tr&gl=TR&ceid=TR:tr"
+    )
+    try:
+        resp = session.get(url, headers={"User-Agent": USER_AGENT}, timeout=timeout)
+        if resp.status_code != 200:
+            return False, 0, []
+        root = ET.fromstring(resp.content)
+    except Exception:
+        return False, 0, []
+
+    ref_utc = now_utc or datetime.now(timezone.utc)
+    cutoff = ref_utc - timedelta(days=7)
+    max_future = ref_utc + timedelta(days=1)
+    relevance_re = _build_symbol_relevance_re(sym, short_name)
+
+    matched: List[Tuple[datetime, Dict[str, str]]] = []
+    seen_titles: set[str] = set()
+    for item in root.findall(".//item"):
+        raw_title = (item.findtext("title") or "").strip()
+        pub_raw = (item.findtext("pubDate") or "").strip()
+        if not raw_title or not pub_raw:
+            continue
+        try:
+            pub_dt = email.utils.parsedate_to_datetime(pub_raw)
+            if pub_dt.tzinfo is None:
+                pub_dt = pub_dt.replace(tzinfo=timezone.utc)
+            pub_dt = pub_dt.astimezone(timezone.utc)
+        except Exception:
+            continue
+        if pub_dt < cutoff or pub_dt > max_future:
+            continue
+
+        source_el = item.find("source")
+        explicit_source = (source_el.text or "").strip() if source_el is not None else ""
+        title, source = clean_title_and_source(raw_title, explicit_source)
+        title = sanitize_headline(title)
+        if (
+            not title
+            or is_noise(title, source)
+            or _STATIC_HUB_NEWS_RE.search(title)
+            or not relevance_re.search(_tr_lower(title))
+        ):
+            continue
+
+        dedupe_key = _tr_lower(title)[:60]
+        if dedupe_key in seen_titles:
+            continue
+        seen_titles.add(dedupe_key)
+        matched.append((
+            pub_dt,
+            {
+                "title": title,
+                "source": source,
+                "published_at": pub_dt.isoformat(),
+            },
+        ))
+
+    matched.sort(key=lambda pair: pair[0], reverse=True)
+    refs = [ref for _, ref in matched[:MAX_RECENT_NEWS]]
+    return True, len(matched), refs
+
+
+def _merge_news_sources(
+    econ_count: int,
+    econ_refs: List[Dict[str, str]],
+    rss_count: int,
+    rss_refs: List[Dict[str, str]],
+) -> Tuple[int, List[Dict[str, str]]]:
+    rss_keys = {_tr_lower(r.get("title", ""))[:60] for r in rss_refs if r.get("title")}
+    overlap = sum(
+        1 for e in econ_refs if _tr_lower(e.get("title", ""))[:60] in rss_keys
+    )
+    total_count = max(0, int(econ_count) + int(rss_count) - overlap)
+    combined = list(rss_refs) + list(econ_refs)
+    combined.sort(key=lambda r: str(r.get("published_at") or ""), reverse=True)
+    return total_count, _normalize_recent_news(combined)
 
 
 def _fetch_yahoo_ohlcv(
@@ -864,6 +1235,11 @@ def validate_anomaly_feed(data: Dict[str, Any]) -> List[str]:
         if key not in data:
             errors.append(f"Eksik alan: {key}")
 
+    if "news_cross_check_available" in data and not isinstance(
+        data.get("news_cross_check_available"), bool
+    ):
+        errors.append("news_cross_check_available bool olmali.")
+
     summary = data.get("summary")
     if isinstance(summary, dict):
         for sk in ("strong_count", "attention_count", "watch_count", "unexplained_count"):
@@ -919,6 +1295,34 @@ def validate_anomaly_feed(data: Dict[str, Any]) -> List[str]:
             ev = item.get("evidences")
             if not isinstance(ev, list) or len(ev) > 4:
                 errors.append(f"items[{idx}].evidences en fazla 4 elemanli liste olmali.")
+            if "is_pre_move" in item and not isinstance(item.get("is_pre_move"), bool):
+                errors.append(f"items[{idx}].is_pre_move bool olmali.")
+            if "phase_label" in item and (
+                not isinstance(item.get("phase_label"), str)
+                or not item["phase_label"].strip()
+            ):
+                errors.append(f"items[{idx}].phase_label bos olmayan str olmali.")
+            if "summary_tr" in item and (
+                not isinstance(item.get("summary_tr"), str)
+                or not item["summary_tr"].strip()
+            ):
+                errors.append(f"items[{idx}].summary_tr bos olmayan str olmali.")
+            if "recent_news" in item:
+                rn = item.get("recent_news")
+                if not isinstance(rn, list) or len(rn) > MAX_RECENT_NEWS:
+                    errors.append(
+                        f"items[{idx}].recent_news en fazla {MAX_RECENT_NEWS} elemanli liste olmali."
+                    )
+                else:
+                    for n_idx, n_item in enumerate(rn):
+                        if not isinstance(n_item, dict):
+                            errors.append(f"items[{idx}].recent_news[{n_idx}] dict olmali.")
+                            continue
+                        for nk in ("title", "source", "published_at"):
+                            if not isinstance(n_item.get(nk), str):
+                                errors.append(
+                                    f"items[{idx}].recent_news[{n_idx}].{nk} str olmali."
+                                )
     else:
         errors.append("items liste olmali.")
 
@@ -957,14 +1361,16 @@ def build_anomaly_feed(
 
     tv_stocks = _fetch_all_bist_from_tradingview(session)
     known_symbols = {s["symbol"] for s in tv_stocks if s.get("symbol")}
-    news_counts, tagged_article_count = _load_recent_news_counts(
+    econ_counts, econ_recent_by_sym, tagged_article_count = _load_recent_news_data(
         economy_feed_path,
         now_utc=ref_utc,
         known_symbols=known_symbols,
     )
-    news_cross_check_available = tagged_article_count > 0
+    econ_news_available = tagged_article_count > 0
 
-    def _scan_one(stock: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+    def _scan_one(
+        stock: Dict[str, Any],
+    ) -> Optional[Tuple[List[Dict[str, Any]], str, Dict[str, Any]]]:
         sym = stock["symbol"]
         bars = _fetch_yahoo_ohlcv(
             session,
@@ -977,21 +1383,86 @@ def build_anomaly_feed(
         if not bars:
             return None
         display_name = _clean_company_name(sym, str(stock.get("name") or sym))
-        return score_symbol_bars(
+        prelim = score_symbol_bars(
             bars,
             xu100_ret_20d=xu100_ret_20d,
             xu100_ret_10d=xu100_ret_10d,
-            news_count_7d=news_counts.get(sym, 0),
-            news_cross_check_available=news_cross_check_available,
+            news_count_7d=econ_counts.get(sym, 0),
+            news_cross_check_available=econ_news_available,
+            recent_news=econ_recent_by_sym.get(sym, []),
             symbol=sym,
             name=display_name,
         )
+        if prelim is None:
+            return None
+        return bars, display_name, prelim
 
-    scored_results: List[Dict[str, Any]] = []
+    scanned_records: List[Tuple[List[Dict[str, Any]], str, Dict[str, Any]]] = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as pool:
-        for res in pool.map(_scan_one, tv_stocks):
-            if res is not None:
-                scored_results.append(res)
+        for rec in pool.map(_scan_one, tv_stocks):
+            if rec is not None:
+                scanned_records.append(rec)
+
+    # Faz 2: Base skoru >= 40 olan en yuksek 35 aday icin gercek 7 gunluk Google News RSS capraz kontrolu
+    candidate_indices = [
+        idx
+        for idx, (_, _, item) in enumerate(scanned_records)
+        if item["score"] >= MIN_FEED_SCORE
+    ]
+    candidate_indices.sort(
+        key=lambda idx: (
+            scanned_records[idx][2]["score"],
+            scanned_records[idx][2]["rvol"] or 0.0,
+        ),
+        reverse=True,
+    )
+    top_candidate_indices = candidate_indices[:MAX_NEWS_CHECK_CANDIDATES]
+
+    any_rss_ok = False
+    if top_candidate_indices:
+        def _check_candidate(idx: int) -> Tuple[int, bool, int, List[Dict[str, str]]]:
+            _, display_name, item = scanned_records[idx]
+            ok, count_7d, refs = _fetch_symbol_recent_news(
+                session,
+                item["symbol"],
+                display_name,
+                now_utc=ref_utc,
+                timeout=NEWS_CHECK_TIMEOUT_SECONDS,
+            )
+            return idx, ok, count_7d, refs
+
+        with concurrent.futures.ThreadPoolExecutor(
+            max_workers=min(NEWS_CHECK_WORKERS, len(top_candidate_indices))
+        ) as news_pool:
+            for idx, rss_ok, rss_count, rss_refs in news_pool.map(
+                _check_candidate, top_candidate_indices
+            ):
+                if not rss_ok:
+                    continue
+                any_rss_ok = True
+                bars, display_name, item = scanned_records[idx]
+                sym = item["symbol"]
+                combined_count, combined_refs = _merge_news_sources(
+                    econ_counts.get(sym, 0),
+                    econ_recent_by_sym.get(sym, []),
+                    rss_count,
+                    rss_refs,
+                )
+                rescored = score_symbol_bars(
+                    bars,
+                    xu100_ret_20d=xu100_ret_20d,
+                    xu100_ret_10d=xu100_ret_10d,
+                    news_count_7d=combined_count,
+                    news_cross_check_available=True,
+                    recent_news=combined_refs,
+                    symbol=sym,
+                    name=display_name,
+                )
+                if rescored is not None:
+                    scanned_records[idx] = (bars, display_name, rescored)
+
+    news_cross_check_available = bool(econ_news_available or any_rss_ok)
+    scored_results: List[Dict[str, Any]] = [item for _, _, item in scanned_records]
 
     prior_state = _load_state(state_path)
     next_state = _update_state(prior_state, scored_results, ist_now.date())
@@ -1004,6 +1475,7 @@ def build_anomaly_feed(
         "attention_count": sum(1 for r in qualifying if r["level"] == "attention"),
         "watch_count": sum(1 for r in qualifying if r["level"] == "watch"),
         "unexplained_count": sum(1 for r in qualifying if r["is_unexplained"]),
+        "pre_move_count": sum(1 for r in qualifying if r.get("is_pre_move")),
     }
     all_scores = {r["symbol"]: int(r["score"]) for r in qualifying}
 
@@ -1038,14 +1510,18 @@ def main() -> None:
         f"BIST Anomali Radari tamamlandi: "
         f"tarandi={feed['scanned_count']}, skorlandi={feed['scored_count']}, "
         f"guclu={s['strong_count']}, dikkat={s['attention_count']}, "
-        f"izle={s['watch_count']}, habersiz={s['unexplained_count']}"
+        f"izle={s['watch_count']}, habersiz={s['unexplained_count']}, "
+        f"pre_move={s.get('pre_move_count', 0)}, "
+        f"haber_capraz_kontrol={feed['news_cross_check_available']}"
     )
     print("Ilk 10:")
     for item in feed["items"][:10]:
         flag = " [HABERSIZ]" if item["is_unexplained"] else ""
+        pre = " [PRE-MOVE]" if item.get("is_pre_move") else ""
         print(
             f"  {item['symbol']:6s}  skor={item['score']:3d} ({item['level']:9s})  "
-            f"1G={item['change_1d']:+6.2f}%  rvol={item['rvol']}{flag}"
+            f"1G={item['change_1d']:+6.2f}%  rvol={item['rvol']}  "
+            f"faz={item.get('phase_label')}  haber7G={item['news_count_7d']}{pre}{flag}"
         )
 
 

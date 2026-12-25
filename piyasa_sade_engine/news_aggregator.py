@@ -100,12 +100,14 @@ _BRAND_TICKER_ALIASES = {
     "yapı kredi": "YKBNK",
     "koç holding": "KCHOL",
     "sabancı holding": "SAHOL",
-    "bim ": "BIMAS",
+    "bim": "BIMAS",
     "ford otosan": "FROTO",
     "şişecam": "SISE",
     "ereğli": "EREGL",
     "pegasus": "PGSUS",
     "astor": "ASTOR",
+    "halk bankası": "HALKB",
+    "vakıfbank": "VAKBN",
     "nvidia": "NVDA",
     "apple": "AAPL",
     "microsoft": "MSFT",
@@ -115,7 +117,63 @@ _BRAND_TICKER_ALIASES = {
     "palantir": "PLTR",
 }
 
+_GENERIC_COMPANY_WORDS: frozenset[str] = frozenset({
+    # Genel sektörel, kurumsal ve coğrafi kelimeler
+    "türk", "anadolu", "holding", "bankası", "yatırım", "enerji", "inşaat",
+    "sanayi", "sanayii", "ticaret", "gıda", "teknoloji", "teknolojileri",
+    "sigorta", "gayrimenkul", "finans", "fınans", "finansal", "hizmet",
+    "hizmetleri", "turizm", "tekstil", "otomotiv", "elektrik", "maden",
+    "madencilik", "petrol", "demir", "çelik", "çimento", "plastik", "kimya",
+    "ilaç", "sağlık", "eğitim", "medya", "bilişim", "lojistik", "ulaşım",
+    "havacılık", "haberleşme", "perakende", "pazarlama", "üretim", "grup",
+    "grubu", "girişim", "sermaye", "varlık", "yönetim", "menkul", "değerler",
+    "değer", "ortaklık", "ortaklığı", "anonim", "şirketi", "türkiye",
+    "istanbul", "ıstanbul", "ankara", "izmir", "bursa", "antalya", "afyon",
+    "kayseri", "trabzon", "marmara", "marmaris", "boğaziçi", "iskenderun",
+    "etiler", "galata", "gediz", "menderes", "ulusal", "avrupa", "küresel",
+    "birleşik", "doğu", "batı", "kuzey", "güney", "yeni", "genel", "özel",
+    "milli", "devlet", "kamu", "halk", "ekonomi", "piyasa", "borsa", "hisse",
+    # Yaygın Türkçe / finansal / medya / spor kelimeleri (sıfır yanlış eşleşme için)
+    "altın", "gümüş", "dolar", "euro", "büyük", "bizim", "beyaz", "birlik",
+    "doğru", "hayat", "huzur", "indeks", "lider", "makina", "makine", "marka",
+    "misyon", "gübre", "gözde", "kervan", "körfez", "saray", "servet",
+    "smart", "trend", "yaprak", "bayrak", "formül", "başkent", "bereket",
+    "birikim", "darphane", "dinamik", "federal", "gelecek", "goldman",
+    "hareket", "hürriyet", "idealist", "kalkınma", "kapital", "katılım",
+    "koleksiyon", "kristal", "matriks", "platform", "politeknik", "rainbow",
+    "rönesans", "yükselen", "ışıklar", "akademi", "anatolia", "atlantis",
+    "naturel", "tacirler", "midas", "gedik", "arena", "atlas", "atılım",
+    "arzum", "golden", "quick", "quıck", "elite", "seker", "şeker", "doğan",
+    "güler", "selçuk", "timur", "yiğit", "fikret", "lokman", "koray",
+    "mercan", "vişne", "horoz", "kafein", "volkswagen", "beşiktaş",
+    "fenerbahçe", "galatasaray", "trabzonspor", "ınvest", "djıst", "goldıst",
+    "banka", "bank", "taahhüt", "mühendislik", "elektronik", "dağıtım",
+    "doğal", "doğalgaz", "tarım", "orman", "kağıt", "ambalaj", "mobilya",
+    "savunma", "yazılım", "telekom", "iletişim", "liman", "deniz",
+    "denizcilik", "hava", "yolları", "otel", "hastane", "endüstri",
+    "faktoring", "kiralama", "portföy", "işletmeleri", "sistemleri",
+    "ürünleri", "yapı", "proje", "global", "capital", "group", "energy",
+    "power", "solar", "credit", "finansman", "emeklilik", "mağazalar",
+    "fabrikaları", "rafinerileri", "taşımacılığı", "ticari", "sınai",
+})
+
+_NON_ALIAS_PREFIX_WORDS: frozenset[str] = frozenset({
+    "türkiye", "türk", "anadolu", "avrupa", "ulusal", "küresel", "birleşik",
+    "doğu", "batı", "kuzey", "güney", "yeni", "genel", "özel", "milli",
+    "devlet", "kamu", "istanbul", "ıstanbul", "ankara", "izmir", "bursa",
+    "antalya", "ekonomi", "piyasa", "borsa", "hisse",
+})
+
+_LEGAL_SHORT_TOKENS: frozenset[str] = frozenset({
+    "a", "s", "ş", "t", "o", "ve", "ile", "as", "aş", "ao", "tas", "taş", "ltd", "inc",
+})
+
 _KNOWN_TICKERS_CACHE: Optional[set[str]] = None
+_COMPANY_ALIAS_INDEX_CACHE: Optional[tuple[Dict[str, str], Optional[re.Pattern[str]]]] = None
+
+
+def _tr_lower(text: str) -> str:
+    return (text or "").replace("İ", "i").replace("I", "ı").lower()
 
 
 def _load_known_tickers() -> set[str]:
@@ -141,8 +199,89 @@ def _load_known_tickers() -> set[str]:
     return tickers
 
 
+def _load_company_alias_index() -> tuple[Dict[str, str], Optional[re.Pattern[str]]]:
+    global _COMPANY_ALIAS_INDEX_CACHE
+    if _COMPANY_ALIAS_INDEX_CACHE is not None:
+        return _COMPANY_ALIAS_INDEX_CACHE
+
+    alias_map: Dict[str, str] = {
+        _tr_lower(k).strip(): v
+        for k, v in _BRAND_TICKER_ALIASES.items()
+        if k.strip()
+    }
+
+    catalog_file = Path(__file__).resolve().parent / "data" / "bist_companies_v1.json"
+    if catalog_file.exists():
+        try:
+            data = json.loads(catalog_file.read_text(encoding="utf-8"))
+            single_candidates: Dict[str, set[str]] = {}
+            bigram_candidates: Dict[str, set[str]] = {}
+
+            for c in data.get("companies", []):
+                sym = str(c.get("symbol", "")).strip().upper()
+                if not (3 <= len(sym) <= 6) or sym in _AMBIGUOUS_TICKER_WORDS:
+                    continue
+                raw_name = str(c.get("companyName", "")).strip()
+                if not raw_name:
+                    continue
+                tokens = re.findall(r"[a-zçğıöşü0-9]+", _tr_lower(raw_name))
+                if not tokens:
+                    continue
+
+                w0 = tokens[0]
+                if (
+                    len(w0) >= 5
+                    and any(ch.isalpha() for ch in w0)
+                    and w0 not in _GENERIC_COMPANY_WORDS
+                    and w0 not in _LEGAL_SHORT_TOKENS
+                ):
+                    single_candidates.setdefault(w0, set()).add(sym)
+
+                if len(tokens) >= 2:
+                    w1 = tokens[1]
+                    if (
+                        len(w0) >= 2
+                        and len(w1) >= 4
+                        and any(ch.isalpha() for ch in w0)
+                        and any(ch.isalpha() for ch in w1)
+                        and w0 not in _LEGAL_SHORT_TOKENS
+                        and w1 not in _LEGAL_SHORT_TOKENS
+                    ):
+                        distinctive_pair = (
+                            (w0 not in _GENERIC_COMPANY_WORDS)
+                            or (w0 not in _NON_ALIAS_PREFIX_WORDS and w1 not in _GENERIC_COMPANY_WORDS)
+                            or (w0 in _NON_ALIAS_PREFIX_WORDS and w1 not in _GENERIC_COMPANY_WORDS and len(w1) >= 4)
+                        )
+                        if distinctive_pair:
+                            bigram = f"{w0} {w1}"
+                            if len(bigram) >= 8:
+                                bigram_candidates.setdefault(bigram, set()).add(sym)
+
+            for root, syms in single_candidates.items():
+                if len(syms) == 1 and root not in alias_map:
+                    alias_map[root] = next(iter(syms))
+
+            for bigram, syms in bigram_candidates.items():
+                if len(syms) == 1 and bigram not in alias_map:
+                    alias_map[bigram] = next(iter(syms))
+        except Exception:
+            pass
+
+    if alias_map:
+        pattern = re.compile(
+            r"(?<![a-zçğıöşü0-9])("
+            + "|".join(re.escape(k) for k in sorted(alias_map, key=len, reverse=True))
+            + r")(?![a-zçğıöşü0-9])"
+        )
+    else:
+        pattern = None
+
+    _COMPANY_ALIAS_INDEX_CACHE = (alias_map, pattern)
+    return _COMPANY_ALIAS_INDEX_CACHE
+
+
 def get_source_tier(source: str) -> int:
-    low = (source or "").strip().replace("İ", "i").replace("I", "ı").lower()
+    low = _tr_lower(source).strip()
     if any(b in low for b in BLOCKED_SEO_SOURCES):
         return 0
     if any(t in low for t in TIER1_ECONOMY_SOURCES):
@@ -165,10 +304,15 @@ def extract_related_tickers(title: str, summary: str = "") -> List[str]:
     for tok in re.findall(r"\b[A-Z]{3,6}\b", combined_raw):
         if tok in known and tok not in _AMBIGUOUS_TICKER_WORDS and tok not in found:
             found.append(tok)
-    low = combined_raw.lower()
-    for alias, sym in _BRAND_TICKER_ALIASES.items():
-        if alias in low and sym not in found:
-            found.append(sym)
+    alias_map, alias_re = _load_company_alias_index()
+    if alias_re is not None:
+        low = _tr_lower(combined_raw)
+        for m in alias_re.finditer(low):
+            sym = alias_map.get(m.group(1))
+            if sym and sym not in found:
+                found.append(sym)
+                if len(found) >= 4:
+                    break
     return found[:4]
 
 # Saf ekonomi & gündem RSS sorguları
