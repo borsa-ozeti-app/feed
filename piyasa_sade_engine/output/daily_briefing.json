@@ -1,49 +1,49 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T07:32:57.243449+00:00",
-  "istanbul_time": "25.12.2026 10:32",
+  "generated_at": "2026-12-25T08:38:15.791622+00:00",
+  "istanbul_time": "25.12.2026 11:38",
   "date": "25.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 312,
-    "decliners": 246,
-    "unchanged": 66,
+    "advancers": 212,
+    "decliners": 347,
+    "unchanged": 65,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11113.39,
+      "price": 11074.04,
       "previous_close": 11094.44,
-      "change_percent": 0.17,
-      "as_of": "2026-12-25T07:32:49.082113+00:00"
+      "change_percent": -0.18,
+      "as_of": "2026-12-25T08:38:06.963112+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14092.06,
+      "price": 14030.49,
       "previous_close": 14071.11,
-      "change_percent": 0.15,
-      "as_of": "2026-12-25T07:32:49.082113+00:00"
+      "change_percent": -0.29,
+      "as_of": "2026-12-25T08:38:06.963112+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6045,
+      "price": 51.6106,
       "previous_close": 51.6091,
-      "change_percent": -0.01,
-      "as_of": "2026-12-25T07:32:49.082113+00:00"
+      "change_percent": 0.0,
+      "as_of": "2026-12-25T08:38:06.963112+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.21,
+      "price": 55.2443,
       "previous_close": 55.2546,
-      "change_percent": -0.08,
-      "as_of": "2026-12-25T07:32:49.082113+00:00"
+      "change_percent": -0.02,
+      "as_of": "2026-12-25T08:38:06.963112+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
@@ -51,15 +51,15 @@
       "price": 3646.7,
       "previous_close": 3646.7,
       "change_percent": 0.0,
-      "as_of": "2026-12-25T07:32:49.082113+00:00"
+      "as_of": "2026-12-25T08:38:06.963112+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6050.32,
+      "price": 6051.04,
       "previous_close": 6050.86,
-      "change_percent": -0.01,
-      "as_of": "2026-12-25T07:32:49.082113+00:00"
+      "change_percent": 0.0,
+      "as_of": "2026-12-25T08:38:06.963112+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "25.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Yükseliş Eğilimi Sürüyor",
-    "headline": "Borsa İstanbul günü 312 hissenin değer kazandığı pozitif bir kapanışla tamamladı.",
-    "notification_body": "BIST 100 endeksi günü 11.113,39 puandan tamamlarken, piyasada ANGEN ve GUNDG gibi hisseler ön plana çıktı. Yarın gözler enflasyon verileri ve yeni yıl beklentilerinde.",
+    "title": "🌙 Borsa Kapanış Özeti: Günün Ardından",
+    "headline": "Borsa İstanbul'da bugün 212 hisse değer kazanırken, 347 hisse günü düşüşle kapattı.",
+    "notification_body": "BIST 100 endeksi günü 11.074,04 puandan tamamlarken, piyasalarda Noel tatili nedeniyle işlem hacimlerinde daralma gözlendi.",
     "bullets": [
-      "BIST 100 endeksi günü %0,17 değer kazanarak 11.113,39 puandan kapattı; 312 hisse yükselirken 246 hisse değer kaybetti.",
-      "ANGEN, GUNDG ve KCAER günün en çok yükselen hisseleri arasında yer aldı.",
-      "Bakan Şimşek'in fon yatırımcılarına yönelik açıklamaları ve SPK'nın önümüzdeki hafta atacağı adımlar piyasada yakından takip ediliyor.",
-      "Yatırımcılar, Aralık ayı enflasyon verileri ve 2027 yılına dair küresel faiz/enflasyon projeksiyonlarına odaklanmış durumda."
+      "MARTI ve MRGYO %10,00'luk yükselişle günün en çok kazandıranları olurken, BAHKM %10,00 düşüşle en çok değer kaybeden hisse oldu.",
+      "Bakan Şimşek'in fon yatırımcılarına yönelik açıklamaları ve SPK'nın önümüzdeki hafta atacağı adımlar piyasalarca yakından izleniyor.",
+      "Yarın için memur ve asgari ücret zammına dair enflasyon verileri ile 2027 yılına yönelik küresel faiz beklentileri ana gündem maddeleri olacak.",
+      "Borsa İstanbul'da 12 şirketin açıkladığı yeni iş ilişkileri ve bugün temettü ödemesi nedeniyle fiyat düzeltmesine giden 3 hisse takip ediliyor."
     ],
     "ai_generated": true
   }
