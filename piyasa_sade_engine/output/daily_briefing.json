@@ -1,41 +1,41 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T14:33:49.603940+00:00",
-  "istanbul_time": "25.12.2026 17:33",
+  "generated_at": "2026-12-25T15:29:01.055250+00:00",
+  "istanbul_time": "25.12.2026 18:28",
   "date": "25.12.2026",
-  "market_status": "open",
+  "market_status": "closed",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 310,
-    "decliners": 273,
-    "unchanged": 41,
+    "advancers": 296,
+    "decliners": 282,
+    "unchanged": 46,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11071.15,
+      "price": 11073.51,
       "previous_close": 11094.44,
-      "change_percent": -0.21,
-      "as_of": "2026-12-25T14:33:41.904145+00:00"
+      "change_percent": -0.19,
+      "as_of": "2026-12-25T15:28:18.066833+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14010.02,
+      "price": 14020.53,
       "previous_close": 14071.11,
-      "change_percent": -0.43,
-      "as_of": "2026-12-25T14:33:41.904145+00:00"
+      "change_percent": -0.36,
+      "as_of": "2026-12-25T15:28:18.066833+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6094,
+      "price": 51.6112,
       "previous_close": 51.6091,
       "change_percent": 0.0,
-      "as_of": "2026-12-25T14:33:41.904145+00:00"
+      "as_of": "2026-12-25T15:28:18.066833+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
@@ -43,7 +43,7 @@
       "price": 55.2061,
       "previous_close": 55.2546,
       "change_percent": -0.09,
-      "as_of": "2026-12-25T14:33:41.904145+00:00"
+      "as_of": "2026-12-25T15:28:18.066833+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
@@ -51,15 +51,15 @@
       "price": 3646.7,
       "previous_close": 3646.7,
       "change_percent": 0.0,
-      "as_of": "2026-12-25T14:33:41.904145+00:00"
+      "as_of": "2026-12-25T15:28:18.066833+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6050.9,
+      "price": 6051.11,
       "previous_close": 6050.86,
       "change_percent": 0.0,
-      "as_of": "2026-12-25T14:33:41.904145+00:00"
+      "as_of": "2026-12-25T15:28:18.066833+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "25.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Haftayı Tamamlarken",
-    "headline": "Borsa İstanbul günü 11.071,15 puan seviyesinden, %0,21 oranında sınırlı bir düşüşle tamamladı.",
-    "notification_body": "Bugün 310 hisse değer kazanırken 273 hisse günü düşüşle kapattı; piyasa genelinde temkinli bir seyir hakimdi.",
+    "title": "🌙 Borsa Kapanış Özeti ve 2027 Beklentileri",
+    "headline": "BIST 100 endeksi günü yüzde -0,19 düşüşle 11.073,51 puandan tamamlarken, 296 hisse değer kazandı.",
+    "notification_body": "BIST 100 seansı 11.073,51 puandan tamamlarken, yarının takvimi ve Fitch'in 2027 Türkiye raporu radarımızda.",
     "bullets": [
-      "Günün en çok yükselen hisseleri arasında %10,0 artışla ESCAR ve %9,99 yükselişle MEDTR ile GUNDG öne çıktı.",
-      "BIST 30 endeksi günü %0,43 değer kaybıyla 14.010,02 puandan noktaladı.",
-      "Hazine ve Maliye Bakanı Şimşek'in borsa ve fon yatırımcılarına yönelik mesajları ile SPK'nın önümüzdeki hafta atacağı adımlar piyasaların ana gündem maddesi oldu.",
-      "Yarın ve önümüzdeki hafta için TCMB piyasa katılımcıları anketi, aralık ayı enflasyon beklentileri ve asgari ücret düzenlemesinin etkileri yakından takip edilecek."
+      "BIST 100 endeksi günü %-0,19 düşüşle 11.073,51 puandan tamamlarken, BIST 30 endeksi %-0,36 gerileyerek 14.020,53 puan oldu.",
+      "Piyasa genelinde 296 hisse yükseliş kaydederken, 282 hisse günü düşüşle kapattı ve 46 hisse sabit kaldı.",
+      "Günün en çok yükselen hisseleri arasında ESCAR (%10,0) ve ZRGYO (%10,0) öne çıkarken, BAHKM (%-10,0) ve MERKO (%-10,0) en çok düşenler oldu.",
+      "Yarın için Fitch'in 2027 raporundaki büyüme ve enflasyon detayları ile TCMB piyasa katılımcıları anket sonuçları bekleniyor."
     ],
     "ai_generated": true
   }
