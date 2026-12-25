@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T17:25:50.456151+00:00",
+  "generated_at": "2026-12-25T18:24:14.752885+00:00",
   "market_status": "closed",
   "universe": "BIST",
   "scanned_count": 624,
@@ -557,19 +557,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%7,9 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 7 haber/KAP kaydı eşleşti.",
+      "summary_tr": "+%7,9 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 6 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 7,
+      "news_count_7d": 6,
       "recent_news": [
-        {
-          "title": "sekuro plastik haberleri",
-          "source": "Borsatek",
-          "published_at": "2026-12-24T19:22:40+00:00"
-        },
         {
           "title": "Sekuro Plastik’te yönetim kurulu değişikliği",
           "source": "Hisse.net",
           "published_at": "2026-12-24T13:29:41+00:00"
+        },
+        {
+          "title": "Sekuro Plastik'te yönetim kurulu komitelerinin başkanı değişti (SEKUR)",
+          "source": "Borsatek",
+          "published_at": "2026-12-24T13:09:45+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -732,19 +732,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%10,0 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 2 haber/KAP kaydı eşleşti.",
+      "summary_tr": "-%10,0 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 3 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 2,
+      "news_count_7d": 3,
       "recent_news": [
+        {
+          "title": "Kartonsan'ın (KARTN) genel müdürü Ali Cem Cansu görevinden ayrıldı",
+          "source": "Borsatek",
+          "published_at": "2026-12-25T17:30:57+00:00"
+        },
         {
           "title": "KARTONSAN: SPK Başvurusu Geri Çekildi",
           "source": "Finans Hattı",
           "published_at": "2026-12-21T20:10:56+00:00"
-        },
-        {
-          "title": "Kartonsan, esas sözleşme değişikliğine ilişkin SPK başvurusunu geri çekti",
-          "source": "Borsatek",
-          "published_at": "2026-12-21T17:53:58+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1232,18 +1232,29 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,0 katına çıkarken gün içi değişim +%6,9 oldu.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,0 katına çıkarken gün içi değişim +%6,9 oldu; son 7 günde 7 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 5,
+      "news_count_7d": 7,
+      "recent_news": [
+        {
+          "title": "Orzaks, üretimi Türkiye sınırlarının dışına taşıyor: Yeni adres Özbekistan",
+          "source": "Sanayi Gazetesi",
+          "published_at": "2026-12-23T11:00:00+00:00"
+        },
+        {
+          "title": "Orzaks, Özbekistan gummy tesisi devralmasını 1,1 milyon dolarla tamamladı",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-21T09:50:03+00:00"
+        }
+      ],
+      "active_engine_count": 6,
       "engine_scores": {
         "rvol": 81,
         "pre_move": 0,
         "xu100_divergence": 26,
         "parabolic": 63,
         "gap_reversal": 0,
-        "unexplained_move": null
+        "unexplained_move": 0
       },
       "evidences": [
         "Hacim 20G ortalamanın 4,0 katına çıktı",
@@ -1406,19 +1417,14 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%3,8 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 2 haber/KAP kaydı eşleşti.",
+      "summary_tr": "+%3,8 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 1 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 2,
+      "news_count_7d": 1,
       "recent_news": [
         {
           "title": "İz Yatırım bedelsiz sermaye artırımı başvurusunu geri çekti",
           "source": "Paratic Haber",
           "published_at": "2026-12-18T18:45:07+00:00"
-        },
-        {
-          "title": "İZ YATIRIM HOLDİNG: Bedelsiz Sermaye Artırımı Başvurusu Geri Çekildi",
-          "source": "Finans Hattı",
-          "published_at": "2026-12-18T18:23:39+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1500,18 +1506,29 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 6,5 katına çıkarken gün içi değişim +%6,6 oldu.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 6,5 katına çıkarken gün içi değişim +%6,6 oldu; son 7 günde 2 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 5,
+      "news_count_7d": 2,
+      "recent_news": [
+        {
+          "title": "Borsa yükselirken ECILC ve CVKMD tavan oldu",
+          "source": "Paratic Haber",
+          "published_at": "2026-12-24T15:47:17+00:00"
+        },
+        {
+          "title": "Eczacıbaşı Yatırım Holding’den (ECZYT) ECILC paylarında alım",
+          "source": "Paratic Haber",
+          "published_at": "2026-12-23T17:44:07+00:00"
+        }
+      ],
+      "active_engine_count": 6,
       "engine_scores": {
         "rvol": 100,
         "pre_move": 0,
         "xu100_divergence": 0,
         "parabolic": 45,
         "gap_reversal": 0,
-        "unexplained_move": null
+        "unexplained_move": 0
       },
       "evidences": [
         "Hacim 20G ortalamanın 6,5 katına çıktı",
