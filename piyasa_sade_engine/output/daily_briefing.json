@@ -1,41 +1,41 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T13:41:14.830213+00:00",
-  "istanbul_time": "25.12.2026 16:40",
+  "generated_at": "2026-12-25T14:33:49.603940+00:00",
+  "istanbul_time": "25.12.2026 17:33",
   "date": "25.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 321,
-    "decliners": 264,
-    "unchanged": 39,
+    "advancers": 310,
+    "decliners": 273,
+    "unchanged": 41,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11060.68,
+      "price": 11071.15,
       "previous_close": 11094.44,
-      "change_percent": -0.3,
-      "as_of": "2026-12-25T13:40:31.657907+00:00"
+      "change_percent": -0.21,
+      "as_of": "2026-12-25T14:33:41.904145+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13992.97,
+      "price": 14010.02,
       "previous_close": 14071.11,
-      "change_percent": -0.56,
-      "as_of": "2026-12-25T13:40:31.657907+00:00"
+      "change_percent": -0.43,
+      "as_of": "2026-12-25T14:33:41.904145+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6098,
+      "price": 51.6094,
       "previous_close": 51.6091,
       "change_percent": 0.0,
-      "as_of": "2026-12-25T13:40:31.657907+00:00"
+      "as_of": "2026-12-25T14:33:41.904145+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
@@ -43,7 +43,7 @@
       "price": 55.2061,
       "previous_close": 55.2546,
       "change_percent": -0.09,
-      "as_of": "2026-12-25T13:40:31.657907+00:00"
+      "as_of": "2026-12-25T14:33:41.904145+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
@@ -51,15 +51,15 @@
       "price": 3646.7,
       "previous_close": 3646.7,
       "change_percent": 0.0,
-      "as_of": "2026-12-25T13:40:31.657907+00:00"
+      "as_of": "2026-12-25T14:33:41.904145+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6050.95,
+      "price": 6050.9,
       "previous_close": 6050.86,
       "change_percent": 0.0,
-      "as_of": "2026-12-25T13:40:31.657907+00:00"
+      "as_of": "2026-12-25T14:33:41.904145+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "25.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Akşam Kapanışı: Borsa ve Piyasalar Gün Özeti",
-    "headline": "BIST 100 endeksi günü yüzde 0,30 düşüşle 11.060,68 puan seviyesinden tamamladı.",
-    "notification_body": "Borsa İstanbul'da 321 hisse değer kazanırken 264 hisse geriledi. Yarının beklentileri ve günün detayları bültende.",
+    "title": "🌙 Borsa Kapanış Özeti: Haftayı Tamamlarken",
+    "headline": "Borsa İstanbul günü 11.071,15 puan seviyesinden, %0,21 oranında sınırlı bir düşüşle tamamladı.",
+    "notification_body": "Bugün 310 hisse değer kazanırken 273 hisse günü düşüşle kapattı; piyasa genelinde temkinli bir seyir hakimdi.",
     "bullets": [
-      "BIST 100 endeksi günü yüzde 0,30 azalışla 11.060,68 puandan kapatırken, BIST 30 endeksi yüzde 0,56 değer kaybıyla 13.992,97 puana geriledi.",
-      "Piyasa geneline bakıldığında 321 şirket hissesi yükseliş kaydederken, 264 şirket hissesi günü düşüşle kapattı; 39 hisse ise yatay kaldı.",
-      "Günlük bazda en çok yükselen hisseler arasında yüzde 9,99 artışla MEDTR ve GUNDG öne çıkarken, BAHKM ve MERKO yüzde 10,0 düşüşle en çok gerileyenler oldu.",
-      "Yarın için piyasaların odağında TCMB gelişmeleri, enflasyon beklentileri takvimi ve açıklanacak makroekonomik veriler yer alıyor."
+      "Günün en çok yükselen hisseleri arasında %10,0 artışla ESCAR ve %9,99 yükselişle MEDTR ile GUNDG öne çıktı.",
+      "BIST 30 endeksi günü %0,43 değer kaybıyla 14.010,02 puandan noktaladı.",
+      "Hazine ve Maliye Bakanı Şimşek'in borsa ve fon yatırımcılarına yönelik mesajları ile SPK'nın önümüzdeki hafta atacağı adımlar piyasaların ana gündem maddesi oldu.",
+      "Yarın ve önümüzdeki hafta için TCMB piyasa katılımcıları anketi, aralık ayı enflasyon beklentileri ve asgari ücret düzenlemesinin etkileri yakından takip edilecek."
     ],
     "ai_generated": true
   }
