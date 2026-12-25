@@ -1,22 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T18:24:14.289888+00:00",
+  "generated_at": "2026-12-25T19:30:20.198432+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
     {
       "id": "cluster-52befe722a20",
-      "headline": "Haftalık Kapanışta Piyasalarda Satıcılı Seyir",
+      "headline": "Borsa İstanbul'da Haftalık Kapanış Düşüşle Gerçekleşti",
       "category": "Borsa & KAP",
       "is_breaking": true,
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         {
           "name": "CNN Türk Finans",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdFZqRktDWjlMUEpTcWxjaHM4QlJ4Y3czaFg5QnIxQk9JOXNha3hUY3c2dlcwbjZFRTlWUGpJRmRIY1pjOFF0NDdDbjVkZkJWTmgyNHdEamdTTEVqWGd1Mk5WTWpiX3VMcDc3cDhWTC1lZ3ljT3g5WlQxcHVnekFTdDUxTzNabDV5WlZFOW92YlVRX1FlSndwUm9wMXJpdw?oc=5"
-        },
-        {
-          "name": "EKOTÜRK",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVFRJa2dsc0phRmdCVTJRbzAzNUJsTlZ6eXhwQ19OX1dUMGUzQmFWQ09vNW44U3B1SExFYjZ6WkZjRHN4WTlUMHE0V1hUNzlCQWYySU91N2tDM1U0Tk5MWEV5dkJyeDN1aXJMbDJiUnBoODdVV1ZfcWFkeVltamotVzBxMmtNVWl5VnNSY2NTN3dmNHRsUWtQZQ?oc=5"
         },
         {
           "name": "Medyabar",
@@ -25,8 +21,35 @@
       ],
       "published_at": "2026-12-25T16:18:03+00:00",
       "bullets": [
-        "Borsa İstanbul BIST 100 endeksi Noel tatili öncesi düşük işlem hacmi ve satış baskısıyla haftayı düşüşle tamamlarken, altın fiyatlarında da haftalık bazda geri çekilme gözlendi.",
-        "Piyasalardaki bu zayıf seyir, yatırımcıların tatil dönemi öncesinde risk iştahını sınırlandırdığını ve temkinli bir duruş sergilediğini gösteriyor."
+        "Borsa İstanbul BIST 100 endeksi, Noel tatili öncesindeki düşük işlem hacmi ve yatırımcı ilgisinin azalmasıyla haftayı değer kaybıyla tamamladı.",
+        "Piyasalardaki bu zayıf seyir, tatil dönemi kaynaklı düşük likiditenin devam edebileceğine ve kısa vadede yatay bir seyrin sürebileceğine işaret ediyor."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-824f9a6d283f",
+      "headline": "Altın Piyasasında Güncel Görünüm ve Uzun Vadeli Beklentiler",
+      "category": "Altın & Döviz",
+      "is_breaking": false,
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "12punto",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEswR1NIZDZ3QmNvMWtIVi03X2Z2V2tSY19xRTFpYTI5MWdfYkNEOUhqUXdnXy1rSmRDNUJTaEJEcTBudTBmRmtLSmxtWFMxY0pYTDlseHlXQXRtMUl4OHFWTkFwS1FwbjNacEd0djk3ZWxJdy0yVGxjc0NVMDUzRmdJM0R2MWhZZl9LQXVhZU90bmhfbzV0SldvR3RlZXVNN2MzU3pJOHd5LVpzUXRTS2ZiSVlQM28?oc=5"
+        },
+        {
+          "name": "EKOTÜRK",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVFRJa2dsc0phRmdCVTJRbzAzNUJsTlZ6eXhwQ19OX1dUMGUzQmFWQ09vNW44U3B1SExFYjZ6WkZjRHN4WTlUMHE0V1hUNzlCQWYySU91N2tDM1U0Tk5MWEV5dkJyeDN1aXJMbDJiUnBoODdVV1ZfcWFkeVltamotVzBxMmtNVWl5VnNSY2NTN3dmNHRsUWtQZQ?oc=5"
+        },
+        {
+          "name": "Akşam Haberleri",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekhyR1NQVTkyRC1yUVJ6VTdMRk5aNjBpQXZHaDZkMkFXRGJyZGY3bFoyUTNBdDE5ZUgtenRqYXpPWXdIUlBwN0NTWVlGR2FlTGs2TFIxaUtvNDNYeHBhRjBKQUttUUxDd2JwaXVDYjY1cGNMejY0MjZmbHNybGZ4YkpTMGxGUlNIdTZTOXFZclZ1Zms2ZDg2WUVOR1o3b1pua1h2SjVha0FvNkpMbXpTWjFR0gG3AUFVX3lxTE05dnFiOVZPSDNMRk41OTFHNmo3SmppaF9sQlZDeU5iUTJNLTI4aG5zNlk0VDhmWkstLVQ3ZW9lME1mOWtsSGdaXzZvZ2hka2lpc2FtU292aDkzRTdaRjAtZFluUkZvYldFVnlvMXB4VktmTmhEaFZYOWZnd3J3U1FEOHFYX3FJNE9wRmNUYkUwMUtsZG5UMlpkNTBERFRob05KQWxFdzdEUERINElYc2RHdU9SS01VVQ?oc=5"
+        }
+      ],
+      "published_at": "2026-12-25T18:53:48+00:00",
+      "bullets": [
+        "Altın fiyatları haftayı düşüşle kapatırken, piyasa uzmanları uzun vadeli projeksiyonlarda yükseliş beklentilerini korumaya devam ediyor.",
+        "Fiyat hareketleri yatırımcıların küresel ekonomik veriler ve yerel piyasa dinamikleri üzerindeki takibini sürdürmesine neden oluyor."
       ],
       "ai_synthesized": true
     },
@@ -49,24 +72,24 @@
       "published_at": "2026-12-25T15:20:00+00:00",
       "bullets": [
         "Borsa İstanbul BIST 100 endeksi, 25 Aralık 2026 tarihli işlem gününü negatif bir seyirle tamamladı.",
-        "Endeksteki bu geri çekilme, yatırımcıların piyasa genelindeki fiyat hareketlerini ve teknik seviyeleri yakından izlemesine neden oldu."
+        "Endeksteki bu geri çekilme, yatırımcıların piyasa genelindeki fiyat hareketlerini ve teknik seviyeleri yakından takip etmesine neden oldu."
       ],
       "ai_synthesized": true
     },
     {
-      "id": "cluster-62541fe91d4e",
-      "headline": "Küresel Piyasaların 2027 Beklentileri ve Güncel Görünüm",
-      "category": "Küresel",
+      "id": "cluster-6e2d8369ef30",
+      "headline": "Küresel Piyasalar Yeni Yıl Öncesi Tatil Modunda",
+      "category": "Makro & TCMB",
       "is_breaking": false,
       "source_count": 5,
       "sources": [
         {
-          "name": "Borsa Gundem",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXI0ZFhDU0t1LTdqTWZLX2hHVUF4MXQ0eDh5enlpckMzMmRPenk5ajZsQ3A3RXhCa0VGUlRpSzQ0ekFfYmxzNWlfN0tKSjRhT3lzLWxWcEFYOG5RcXM1MGx4Zl9kWktqUzJPV3NKdjVZRzZjRjB2SDRFQXUzUmtMN0R2S0l2Wm43ZTFtMXlSeUpINHNzOG9US25xcw?oc=5"
+          "name": "A Para",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYkxXRGtiS0dFcFhKbDE0TVFobHpJNThMT1VFdlllc2VQYUtuYzdpN0JHNVRBNVpWZTEwOG5TSGs4TE9UdVpzUUhEWWV2cjA3RlhqQlJ1VmFhV0lxWTVMSGU1enl2Q2E5QUhiZGxhT2EyMTUxb2lNaWNwQlY2VXNJckQ3YVdwTEU?oc=5"
         },
         {
-          "name": "Ekonomim",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ0UyVEZTdkRkS1J0TjdhUGZRaEY4ZWJXbnY4OVI5THNobVpuanNycjRobHp0eTVqbVJ4Q2ktTjB3ZG13MEJ5U0ZjTnlyTTFjYWZWZ3cxdDJ2VlNPM2tyU0h6OTdkVm00dTVkMHU0Y3JoUnN6bXlhOXJqTUZxSk1YTWtjZFZKRUdmenZlWmZCUS11UG12Z3I4RVVuQk03ejY5N25JbktOOUNWWWdVbkMxU3ROWXI0ejdYY014cGtNVG1UYVpndnc?oc=5"
+          "name": "Borsa Gundem",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXI0ZFhDU0t1LTdqTWZLX2hHVUF4MXQ0eDh5enlpckMzMmRPenk5ajZsQ3A3RXhCa0VGUlRpSzQ0ekFfYmxzNWlfN0tKSjRhT3lzLWxWcEFYOG5RcXM1MGx4Zl9kWktqUzJPV3NKdjVZRzZjRjB2SDRFQXUzUmtMN0R2S0l2Wm43ZTFtMXlSeUpINHNzOG9US25xcw?oc=5"
         },
         {
           "name": "CNN Türk Finans",
@@ -77,61 +100,41 @@
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc1UtMVdhY3R3b2VuSHRFVUNLQndqVFc0blE0YXVJYjdXVE1RcXpIc1o5aDBCa1RscnV0dWhONjVXallaSlFqQWlmNHZtT1p2RHVHU3NVZlc1WTF1c0ZFZ2JrcDJfM0ZZQkRFQ0o1UnRNWEdQLW9jb1lNSGI2eWFoMkRVNzhvVC1CdUpZVkNzLXJUNlZSeUFkYmR5eFlwd9IBmAFBVV95cUxQZWRDUUtQUS1fOGpoM0phc3pLOVZVRzN3WmM5NWstRWdndW9CdkhvMDduclg1SjVlU1lZNmVrb1lBWGQ5elBTUk5LUWJqbXhIajFrTndaYkNDdlNtcWs0NmExQVFlbmFWUFVpX1lNZkpEaG9vUUZSYTRPbXJTLVlqX3BEUzJleDRRSlpGSEE2YUdidWlVTkFMMQ?oc=5"
         }
       ],
-      "published_at": "2026-12-25T12:35:00+00:00",
+      "published_at": "2026-12-25T13:39:27+00:00",
       "bullets": [
-        "Küresel piyasalarda Noel tatili kaynaklı düşük işlem hacmi gözlemlenirken, 2027 yılına yönelik enflasyon ve faiz baskısı beklentileri öne çıkıyor.",
-        "Fed'in para politikası adımları, yapay zeka sektörü ve enerji fiyatlarındaki gelişmelerin piyasa oynaklığı üzerinde belirleyici olması bekleniyor."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-949d0cc234b8",
-      "headline": "Merkez Bankası Rezervleri ve Küresel Para Politikalarında Yeni Gelişmeler",
-      "category": "Makro & TCMB",
-      "is_breaking": false,
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "Habertürk",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONXVMOW54LUlhRXFueDB1bjB6S1RLMjZVTnhBa18zeFJVQWFSenJJdXNmdy10dWtCZ2c1VXRXdFBaLXl4d2VTU1A0TUdGWENiNmFqTUhDQm5URUYwNkllX2JyVEVhSFowMU53SmRNelU1RkZURk8yY3FZYlRnQ2o3Nnk1SUQxWTZKd2ZDLVJNM0ZGSmgtaUE?oc=5"
-        },
-        {
-          "name": "Paratic Haber",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2ZVMnpaY2VIcHBjcHhxRThRdk5wSWgwNXRIVzEzMGp4Y2tHUVVVZm84MExmbVREbXNLQnFtekNxNGFEZFQyYUNtY3FrelNQdnQ5UFM4SXU0Sy0wcWxqYkFvTzdHZDdJVnpVQWd1WHpGaF9lMzY0MDYwLXExaHpTdVJMeU5NWmlz?oc=5"
-        }
-      ],
-      "published_at": "2026-12-24T11:51:11+00:00",
-      "bullets": [
-        "Türkiye Cumhuriyet Merkez Bankası brüt rezervleri 143,3 milyar dolar seviyesine ulaşırken, Japonya Merkez Bankası'nın gelecekteki faiz kararlarında yapay zeka verilerini dikkate alacağı açıklandı.",
-        "Yurt içi rezervlerdeki değişimler piyasalarda likidite görünümü açısından takip edilirken, küresel merkez bankalarının teknoloji odaklı yeni veri setlerini kullanması para politikası süreçlerinde farklı bir döneme işaret ediyor."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-19fe1dd6edd0",
-      "headline": "Trump'tan Fed'in Faiz Politikasına Eleştiri",
-      "category": "Makro & TCMB",
-      "is_breaking": false,
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "Paratic Haber",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3ay1vZWFmMGU3aE1vZTBKQlhzQXViRXlIRFBVYk1XUXFsM1ROTUZGRF8zRE9ZakZ5bVJueUljNG9NTTY4R2RYdmMyV1dIdTlsdWo4ZE43SnJ3R3c4X2M0YlJWN05oc1hPVDhkX1Exd1hVVVpraHRaeWx3?oc=5"
-        },
-        {
-          "name": "Sabah",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDVDVDVlQVFWdjZVeUc3bEhtbUJTbWFtUjFFVDdfWXpJOGZyY0tPeVJiMmZpRnU2S3I0Q003Ujl3dzJteFFXYjRVcWRyb21CRU5kZ18yYUZaSGt5OWd5YmJzX2VqM3l5c1RtVGlkeVBJUE16aHZYM1JydURZSTNUbWRsamZuRTVhcnlPY2pva2RmbnlxWll2SXFIaVJTVm5iaUM00gGmAUFVX3lxTE8wOUhicWJQWG1Zd2JjaHlLY1BOZExyeWs0c1V5SWNDSUoyZWlVQTNlaUJPbHdrUDRybG5DbjJSYW1keFZFWmNXZFplOEZSemRLSEpWVjRCSlQ2ckk0ZVJSN0c3NldQNy1mbHFkdTMycXhoYlhqS1JkSTlFVjBaSi1qLWM2VWdQaXJ4X0FpSDNxX04ybFhRb3RKVnJEY3VtR09rMFVKNkE?oc=5"
-        }
-      ],
-      "published_at": "2026-12-24T11:39:13+00:00",
-      "bullets": [
-        "Eski ABD Başkanı Donald Trump, Fed'in mevcut para politikasını ve faiz artışlarını eleştirerek ülkenin en büyük sorununun bu olduğunu belirtti.",
-        "Söz konusu açıklamaların, ABD merkez bankasının bağımsızlığı ve gelecekteki faiz adımlarına yönelik piyasa algısı üzerinde dalgalanmalara yol açabileceği değerlendiriliyor."
+        "Noel tatili nedeniyle küresel piyasalarda işlem hacimleri daralırken, yatırımcılar Fed'in gelecek dönem faiz politikalarına ve yapay zeka ile petrol fiyatlarındaki gelişmelere odaklanıyor.",
+        "Düşük likidite ortamında piyasalarda genel olarak pozitif bir seyir izlenirken, 2027 projeksiyonları ve makroekonomik beklentiler varlık fiyatları üzerinde belirleyici olmaya devam ediyor."
       ],
       "ai_synthesized": true
     }
   ],
   "articles": [
+    {
+      "id": "824f9a6d283f",
+      "title": "Mehmet Ali Yıldırımtürk’ten gram altın için 2027 tahmini: 10 bin TL üzeri mümkün",
+      "source": "12punto",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEswR1NIZDZ3QmNvMWtIVi03X2Z2V2tSY19xRTFpYTI5MWdfYkNEOUhqUXdnXy1rSmRDNUJTaEJEcTBudTBmRmtLSmxtWFMxY0pYTDlseHlXQXRtMUl4OHFWTkFwS1FwbjNacEd0djk3ZWxJdy0yVGxjc0NVMDUzRmdJM0R2MWhZZl9LQXVhZU90bmhfbzV0SldvR3RlZXVNN2MzU3pJOHd5LVpzUXRTS2ZiSVlQM28?oc=5",
+      "category": "Altın & Döviz",
+      "published_at": "2026-12-25T18:53:48+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Altın ve Para Piyasaları Uzmanı Mehmet Ali Yıldırımtürk, gram altın fiyatının 2027 yılında 10 bin TL seviyesini aşabileceği öngörüsünde bulundu. Değerlendirme, gram altının uzun vadeli fiyat beklentilerine odaklanmaktadır."
+    },
+    {
+      "id": "b1af2ad9d879",
+      "title": "Altın, dolar, Euro ve borsa: Bu hafta en çok hangi yatırım aracı kazandırdı?",
+      "source": "İstanbul Ticaret Gazetesi",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWURDYktGR0xpc0tieTRyNEs0RDhjZ0VqX0ZHbE9qclVUc1lOQVlKT01TSWEwVE9CX0FabThYbTdOeFBpLUVCaHMyYUVvQUtpUGVHY3JoaWljYktMUk1fX2k5QUYya1pCQV9xRzZ3dlFLTG1vMWtxcTlvMTFQOHZxVmE1aGxuTGh6Mkt5MTc4MnNSUDNOUEUwUzBBTVREdlRlLU5YRkY3M25pNEJv?oc=5",
+      "category": "Altın & Döviz",
+      "published_at": "2026-12-25T18:48:02+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "İstanbul Ticaret Gazetesi, haftalık bazda altın, dolar, Euro ve borsa verilerinin performansını karşılaştırmalı olarak inceledi. Rapor, söz konusu yatırım araçlarının haftalık getiri oranlarını ortaya koymaktadır."
+    },
     {
       "id": "d558437c102e",
       "title": "Borsa İstanbul’da gün sonu: Tavan ve tabanda bekleyen lotlar",
@@ -209,6 +212,32 @@
       "impact_level": "normal",
       "related_tickers": [],
       "ai_summary": "Borsa İstanbul 25 Aralık 2026 tarihinde günü düşüşle tamamladı. Endeksteki değer kaybı piyasa kapanış verilerine yansıdı."
+    },
+    {
+      "id": "fff91a917424",
+      "title": "Tokyo'da enflasyon yılın zirvesine çıktı",
+      "source": "A Para",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdUFwR2cwUTVKNXlWUmxqTXR3SWdGXzlMRTIzbUFtNEUydnlxOV8zOFc0TFJzM3FCTDAteHU4VzM1dGptaWllcVk3RGZSbE1IZzJLeUpTREtsMDJKSEhDTkpndDNWbTRuMHFha3RZYmYxOTlpWTQ0RW5oaXFkWHRfNk81NjFkNGFVWF9V?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-25T13:40:26+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Tokyo'da açıklanan güncel veriler, enflasyon oranının yılın en yüksek seviyesine ulaştığını gösterdi. Artış, Japonya ekonomisindeki fiyat hareketliliğini yansıtmaktadır."
+    },
+    {
+      "id": "6e2d8369ef30",
+      "title": "Küresel piyasalarda tatii sessizliği!",
+      "source": "A Para",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYkxXRGtiS0dFcFhKbDE0TVFobHpJNThMT1VFdlllc2VQYUtuYzdpN0JHNVRBNVpWZTEwOG5TSGs4TE9UdVpzUUhEWWV2cjA3RlhqQlJ1VmFhV0lxWTVMSGU1enl2Q2E5QUhiZGxhT2EyMTUxb2lNaWNwQlY2VXNJckQ3YVdwTEU?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-25T13:39:27+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Küresel piyasalarda işlem hacmi, tatil dönemi nedeniyle düşük seviyelerde seyrediyor. Yatırımcılar, piyasalardaki genel durgunluğu takip etmektedir."
     },
     {
       "id": "c73082ae3b6d",
@@ -484,19 +513,6 @@
       "ai_summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, fon ödemelerinin devam edeceğini açıkladı. Bakanlık tarafından fon süreçlerine ilişkin bilgilendirme yapıldı."
     },
     {
-      "id": "949d0cc234b8",
-      "title": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
-      "source": "Habertürk",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONXVMOW54LUlhRXFueDB1bjB6S1RLMjZVTnhBa18zeFJVQWFSenJJdXNmdy10dWtCZ2c1VXRXdFBaLXl4d2VTU1A0TUdGWENiNmFqTUhDQm5URUYwNkllX2JyVEVhSFowMU53SmRNelU1RkZURk8yY3FZYlRnQ2o3Nnk1SUQxWTZKd2ZDLVJNM0ZGSmgtaUE?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-24T11:51:11+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Türkiye Cumhuriyet Merkez Bankası toplam rezervleri 143,3 milyar dolar seviyesine ulaştı. Söz konusu veri bankanın güncel rezerv durumunu ortaya koydu."
-    },
-    {
       "id": "6f08bfb8ce8d",
       "title": "TCMB rezervlerinde iki hafta sonra yine gerileme",
       "source": "Bloomberght",
@@ -536,30 +552,17 @@
       "ai_summary": "Piyasa beklentileri 2027 yılı içerisinde iki adet Fed faiz artışı yapılacağını fiyatlıyor. Küresel piyasalar Fed'in gelecek dönem faiz politikasına yönelik bu beklentiyi yansıtıyor."
     },
     {
-      "id": "250717a7352e",
-      "title": "Japonya Merkez Bankası faiz kararında yapay zekayı izleyecek",
-      "source": "Paratic Haber",
+      "id": "3544feeac6e1",
+      "title": "Japonya’nın faiz politikasında yapay zeka dönemi",
+      "source": "Bloomberght",
       "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2ZVMnpaY2VIcHBjcHhxRThRdk5wSWgwNXRIVzEzMGp4Y2tHUVVVZm84MExmbVREbXNLQnFtekNxNGFEZFQyYUNtY3FrelNQdnQ5UFM4SXU0Sy0wcWxqYkFvTzdHZDdJVnpVQWd1WHpGaF9lMzY0MDYwLXExaHpTdVJMeU5NWmlz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLTF0SmE2d3N0cVJyX2lhWFBVeVpSQ2ZFdTdjeTdKRnlSS0FjQjJ0V3R2b2lwTzdZODdlNWFWdDNUTnBSbFNjaTE2bURSUzB4TWdreUhERHUwWllnTFRQSHJzQ2NKQU9ERTAwb3RuVElfR0FPWlE1X1AtQlRBbE1ic2ZOMzN2eGh5?oc=5",
       "category": "Makro & TCMB",
-      "published_at": "2026-12-24T07:45:21+00:00",
+      "published_at": "2026-12-24T07:08:05+00:00",
       "is_breaking": false,
-      "impact_level": "high",
+      "impact_level": "normal",
       "related_tickers": [],
-      "ai_summary": "Japonya Merkez Bankası gelecek dönemdeki faiz kararlarında yapay zeka verilerini takip edeceğini açıkladı. Kurumun para politikası stratejisinde teknolojik göstergelerin kullanımı öne çıktı."
-    },
-    {
-      "id": "9411db0223a5",
-      "title": "Trump, Fed'in para politikasını eleştirdi: Faiz artışları 'saçma'",
-      "source": "Sabah",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDVDVDVlQVFWdjZVeUc3bEhtbUJTbWFtUjFFVDdfWXpJOGZyY0tPeVJiMmZpRnU2S3I0Q003Ujl3dzJteFFXYjRVcWRyb21CRU5kZ18yYUZaSGt5OWd5YmJzX2VqM3l5c1RtVGlkeVBJUE16aHZYM1JydURZSTNUbWRsamZuRTVhcnlPY2pva2RmbnlxWll2SXFIaVJTVm5iaUM00gGmAUFVX3lxTE8wOUhicWJQWG1Zd2JjaHlLY1BOZExyeWs0c1V5SWNDSUoyZWlVQTNlaUJPbHdrUDRybG5DbjJSYW1keFZFWmNXZFplOEZSemRLSEpWVjRCSlQ2ckk0ZVJSN0c3NldQNy1mbHFkdTMycXhoYlhqS1JkSTlFVjBaSi1qLWM2VWdQaXJ4X0FpSDNxX04ybFhRb3RKVnJEY3VtR09rMFVKNkE?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-24T07:39:47+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Donald Trump, ABD Merkez Bankası'nın mevcut para politikasına yönelik eleştirilerini dile getirdi. Trump, Fed tarafından uygulanan faiz artışlarını saçma olarak nitelendirdi."
+      "ai_summary": "Japonya Merkez Bankası, faiz politikası kararlarında yapay zeka teknolojilerinden yararlanmaya başladı. Uygulama, para politikası süreçlerinde dijitalleşme adımını temsil etmektedir."
     },
     {
       "id": "f38b5bdd5eb5",
@@ -575,6 +578,19 @@
       "ai_summary": "Küresel piyasalar yeni yıl öncesinde genel olarak pozitif bir seyir izledi. Uluslararası borsalardaki fiyatlamalar iyimser bir eğilim sergiledi."
     },
     {
+      "id": "6e96f1377a0f",
+      "title": "Ticaret uzlaşısı küresel piyasalara moral verdi",
+      "source": "Türkiye'de İş Dünyası",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQl9IMUVVd0pJT3JBX0NIemtmUTZnNFRUdGFlRGpXSm9acHBFWWh4V3JBNFc5WTFWMS0ya05jZTM1TnVQLXdsSVgxU3ZOT3I0OThPdUJHVjJQRmpwUWh4bEpzeUs2Q1AyeXZoakNibGlMU0pOcVprQmtEMmRsNXhnWjBTZFptU2JjNEl0c0FpOXBxZjRp?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-24T06:49:31+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Uluslararası ticari ilişkilerde sağlanan uzlaşı, küresel piyasalarda iyimser bir hava oluşturdu. Gelişme, ticaret politikalarının piyasa duyarlılığı üzerindeki etkisini yansıtmaktadır."
+    },
+    {
       "id": "d0ffb394b5ac",
       "title": "Küresel piyasalar Noel öncesi toparlandı",
       "source": "Ege Alternatif",
@@ -586,19 +602,6 @@
       "impact_level": "normal",
       "related_tickers": [],
       "ai_summary": "Küresel piyasalar Noel tatili öncesinde toparlanma eğilimi sergiledi. Endekslerdeki hareketlilik tatil dönemi dinamikleriyle şekillendi."
-    },
-    {
-      "id": "5a8a304dad74",
-      "title": "Fon mağdurundan SPK’ya ‘ağır hizmet kusuru’ davası",
-      "source": "Gazete Pencere",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVJWc1RPa0FyaFU5MGNGdlMzWENlT1Z6b3VmRi1tVXZUUi1VNU9pdXBEX1pSWkkxak90QjVnal9xTmk0ZTRRTG1JQUtyV1hrSlg2R3VuWUFkUE5hQTlMNzJNcElONHBNdUthQl96NnF6b0VKXzlwR1gtVjNEUXdld29KRUVZU3F5VEY4V2RyZFpvS25Kbmt3?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-24T05:50:51+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Bir yatırım fonu katılımcısı Sermaye Piyasası Kurulu'na karşı ağır hizmet kusuru iddiasıyla dava açtı. Hukuki süreç fon yönetimi ve denetim faaliyetleri kapsamında yürütülüyor."
     },
     {
       "id": "5c228ce06d98",
@@ -614,21 +617,8 @@
       "ai_summary": "Fon işlemleriyle ilgili yaşanan süreçler nedeniyle SPK'ya karşı görevi ihmal davası açıldı. Hukuki süreç fon piyasasındaki gelişmelerle bağlantılı olarak başlatıldı."
     },
     {
-      "id": "743c9f1bc618",
-      "title": "Gelişen piyasalarda iki yıllık ralli tehlikede: Fed’in faiz artırımları sermaye çıkışlarını tetikliyor",
-      "source": "Para Analiz",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanZQcFhieWRCRFFpUnRDaDVOWnE0S0llenRjdFp4Y2ZEbW83a2NlelRKVFZzdUlEMmoxdndDa2JDT1Fjd1RQRGxsZjJ1eVRBbVNQTEJCQ19jVzU2QjcwNlhQejd5SERjLUh0T2JJQWZ5T3NWeHJsQWRZOHpucmFkVW5BZXNtSEpQLTdvTjN2Z011MHVEbGRRTWh4VlRtSXhsVW1FYmZHMTBFcV9GOGZDemttbklOeEk?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-23T19:19:53+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Para Analiz'in haberinde gelişen piyasalarda süregelen iki yıllık rallinin risk altında olduğu vurgulandı. Fed'in faiz artırımlarının ilgili ülkelerden sermaye çıkışlarını tetiklediği belirtildi."
-    },
-    {
       "id": "aba8c87d2ec5",
-      "title": "Emekli zammında beklenen hamle geldi! AK Parti’de 10 maddelik teklif imzaya açıldı",
+      "title": "Asgari ücret tamam sıra emeklide! AK Parti'de imzalar atılıyor: 10 maddelik teklif Meclis yolunda",
       "source": "Takvim",
       "source_tier": 1,
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV29ucFA2SmJKbm15QmdDa0hxRTdicnRvVGRaMWlmNGZ4anZRZjQwdFN4WENFcXdZTVB0SE4wbXZIOHc2Z0xHcEFMN3M3VnF5TmttQzJ1Z19ScERTTlZ2S2xCVF9jUVdrUjNWWmdzSnU0V2tlbmJwY25ZeEpBcF9seC1JaU0tS19sTWIzWU1IZGRzNHVESnJVbDlR?oc=5",
@@ -638,19 +628,6 @@
       "impact_level": "normal",
       "related_tickers": [],
       "ai_summary": "Emekli maaş zammına ilişkin 10 maddelik kanun teklifi AK Parti tarafından imzaya açıldı. Düzenleme emekli maaşlarını ilgilendiren yasal süreçleri kapsıyor."
-    },
-    {
-      "id": "e653178be8f7",
-      "title": "Bloomberg'den 'fon krizi' iddiası: Finansal suçları ihbar edenlere para ödülü gündemde",
-      "source": "Gazete Oksijen",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSFlrWndpLVBQckcyWnNQMjAyUHZpS1B3QUh4Q213VHZSdnJSdE5BYS1DVEVrdVdSck5KZ0RKUngxOHJwNThIdTNpNlhEVEtucEJIS3d1U01yRjlObkpvMUJjd19jcFlVZVVHVDhhT3htVVdPZG9IZjdhcHhsZ3pVMVMyRXRJWHBlUXo2WGstS2loYVl0aVV1S3ZIY3lqV0Q2dE9PS2MxTDgxRXZEc2JSNG92Vzh3Vm1MRDdTaHA1SWU?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-23T12:33:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Bloomberg, finansal suçları ihbar edenlere para ödülü verilmesinin gündemde olduğunu iddia etti. Fon piyasalarındaki usulsüzlükleri önlemeye yönelik yeni bir mekanizma tartışılıyor."
     }
   ],
   "notification_candidates": [

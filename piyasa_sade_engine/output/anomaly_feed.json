@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T18:24:14.752885+00:00",
+  "generated_at": "2026-12-25T19:30:20.877151+00:00",
   "market_status": "closed",
   "universe": "BIST",
   "scanned_count": 624,
@@ -10,9 +10,9 @@
   "data_note": "AKD, L2 emir defteri ve tick taraf kimliği ücretsiz veride yoktur; sadece OHLCV + haber/KAP çapraz kontrolü kullanılır.",
   "summary": {
     "strong_count": 4,
-    "attention_count": 15,
-    "watch_count": 44,
-    "unexplained_count": 4,
+    "attention_count": 16,
+    "watch_count": 43,
+    "unexplained_count": 5,
     "pre_move_count": 0
   },
   "items": [
@@ -511,19 +511,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%44,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 17 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%44,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 18 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 17,
+      "news_count_7d": 18,
       "recent_news": [
+        {
+          "title": "BofA KTLEV hissesinden 37,9 milyon lotluk satış yaptı",
+          "source": "Hisse.net",
+          "published_at": "2026-12-25T16:41:18+00:00"
+        },
         {
           "title": "BofA bugün hangi hisseleri sattı? KTLEV, ASELS ve ASTOR listede",
           "source": "YatırımX",
           "published_at": "2026-12-25T10:39:50+00:00"
-        },
-        {
-          "title": "BofA topladığı hisseleri tavana taşıdı: KTLEV’den çıktı",
-          "source": "Hisse.net",
-          "published_at": "2026-12-25T10:10:13+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -543,6 +543,43 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 11.55,
       "since_first_seen_pct": 0.09
+    },
+    {
+      "symbol": "IZINV",
+      "name": "İZ YATIRIM HOLDİNG A.Ş.",
+      "price": 19.01,
+      "change_1d": 2.54,
+      "ret_10d": -13.67,
+      "ret_20d": -23.04,
+      "vs_xu100_20d": -23.92,
+      "rvol": 2.39,
+      "score": 64,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Boşluk & Dönüş",
+      "summary_tr": "+%3,8 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 54,
+        "pre_move": 0,
+        "xu100_divergence": 71,
+        "parabolic": 0,
+        "gap_reversal": 63,
+        "unexplained_move": 86
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%23,9 negatif ayrışma",
+        "+%3,8 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Hacim 20G ortalamanın 2,4 katına çıktı",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-25",
+      "first_seen_price": 19.01,
+      "since_first_seen_pct": 0.0
     },
     {
       "symbol": "SEKUR",
@@ -779,9 +816,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 13,0 katına çıkarken gün içi değişim +%3,6 oldu; son 7 günde 10 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 13,0 katına çıkarken gün içi değişim +%3,6 oldu; son 7 günde 9 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 10,
+      "news_count_7d": 9,
       "recent_news": [
         {
           "title": "DEVA, Kayseri’de adalet ve hukuk vurgusu yaptı; Şahin derin bir kriz uyarısı verdi",
@@ -1052,9 +1089,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%28,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 12 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%28,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 11 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 12,
+      "news_count_7d": 11,
       "recent_news": [
         {
           "title": "DMR Unlu Mamuller, Alta Gıda'yı 102 milyon liraya devralacak",
@@ -1400,48 +1437,6 @@
         "BIST 100'e göre 20G -%17,0 negatif ayrışma"
       ],
       "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
-      "symbol": "IZINV",
-      "name": "İZ YATIRIM HOLDİNG A.Ş.",
-      "price": 19.01,
-      "change_1d": 2.54,
-      "ret_10d": -13.67,
-      "ret_20d": -23.04,
-      "vs_xu100_20d": -23.92,
-      "rvol": 2.39,
-      "score": 54,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%3,8 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 1 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 1,
-      "recent_news": [
-        {
-          "title": "İz Yatırım bedelsiz sermaye artırımı başvurusunu geri çekti",
-          "source": "Paratic Haber",
-          "published_at": "2026-12-18T18:45:07+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 54,
-        "pre_move": 0,
-        "xu100_divergence": 71,
-        "parabolic": 0,
-        "gap_reversal": 63,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%23,9 negatif ayrışma",
-        "+%3,8 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Hacim 20G ortalamanın 2,4 katına çıktı"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
@@ -2578,6 +2573,7 @@
     "SELEC": 69,
     "RUZYE": 68,
     "KTLEV": 65,
+    "IZINV": 64,
     "SEKUR": 63,
     "CRDFA": 63,
     "ISSEN": 62,
@@ -2597,7 +2593,6 @@
     "DGNMO": 55,
     "TUCLK": 55,
     "EUYO": 54,
-    "IZINV": 54,
     "EGEPO": 54,
     "ECILC": 53,
     "KRVGD": 53,
