@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T21:20:48.540931+00:00",
+  "generated_at": "2026-12-26T05:57:54.505191+00:00",
   "market_status": "weekend",
   "universe": "BIST",
   "scanned_count": 624,
@@ -11,8 +11,8 @@
   "summary": {
     "strong_count": 2,
     "attention_count": 24,
-    "watch_count": 50,
-    "unexplained_count": 47,
+    "watch_count": 46,
+    "unexplained_count": 42,
     "pre_move_count": 1
   },
   "items": [
@@ -23,7 +23,7 @@
       "change_1d": -4.26,
       "ret_10d": 23.78,
       "ret_20d": 71.9,
-      "vs_xu100_20d": 68.63,
+      "vs_xu100_20d": 71.02,
       "rvol": 3.44,
       "score": 87,
       "level": "strong",
@@ -54,7 +54,7 @@
         "unexplained_move": 0
       },
       "evidences": [
-        "BIST 100'e göre 20G +%68,6 pozitif ayrışma",
+        "BIST 100'e göre 20G +%71,0 pozitif ayrışma",
         "20G +%71,9 hızlı yükseliş (4 güçlü gün)",
         "Hacim 20G ortalamanın 3,4 katına çıktı"
       ],
@@ -70,7 +70,7 @@
       "change_1d": -7.78,
       "ret_10d": 8.42,
       "ret_20d": 88.09,
-      "vs_xu100_20d": 84.82,
+      "vs_xu100_20d": 87.21,
       "rvol": 0.42,
       "score": 79,
       "level": "strong",
@@ -101,7 +101,7 @@
         "unexplained_move": 0
       },
       "evidences": [
-        "BIST 100'e göre 20G +%84,8 pozitif ayrışma",
+        "BIST 100'e göre 20G +%87,2 pozitif ayrışma",
         "20G +%88,1 hızlı yükseliş (4 güçlü gün)",
         "-%8,7 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
@@ -111,61 +111,15 @@
       "since_first_seen_pct": -7.78
     },
     {
-      "symbol": "KTLEV",
-      "name": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş.",
-      "price": 11.56,
-      "change_1d": 10.1,
-      "ret_10d": -3.99,
-      "ret_20d": 58.57,
-      "vs_xu100_20d": 55.3,
-      "rvol": 1.41,
-      "score": 73,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%58,6 yükselerek aşırı hareket bölgesine girdi; son 7 günde 19 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 19,
-      "recent_news": [
-        {
-          "title": "BofA’nın borsada satış listesinde Katılımevim ilk sırada",
-          "source": "Paratic Haber",
-          "published_at": "2026-12-25T19:43:48+00:00"
-        },
-        {
-          "title": "BofA KTLEV hissesinden 37,9 milyon lotluk satış yaptı",
-          "source": "Hisse.net",
-          "published_at": "2026-12-25T16:41:18+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 100,
-        "parabolic": 100,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%55,3 pozitif ayrışma",
-        "20G +%58,6 hızlı yükseliş (3 güçlü gün)"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 11.55,
-      "since_first_seen_pct": 0.09
-    },
-    {
       "symbol": "RUZYE",
       "name": "RUZY MADENCİLİK VE ENERJİ YATIRIMLARI SANAYİ VE TİCARET A.Ş.",
       "price": 4.9,
       "change_1d": -4.3,
       "ret_10d": 15.57,
       "ret_20d": 43.27,
-      "vs_xu100_20d": 40.0,
+      "vs_xu100_20d": 42.4,
       "rvol": 0.7,
-      "score": 73,
+      "score": 74,
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
@@ -177,13 +131,13 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 90,
+        "xu100_divergence": 92,
         "parabolic": 82,
         "gap_reversal": 0,
-        "unexplained_move": 92
+        "unexplained_move": 93
       },
       "evidences": [
-        "BIST 100'e göre 20G +%40,0 pozitif ayrışma",
+        "BIST 100'e göre 20G +%42,4 pozitif ayrışma",
         "20G +%43,3 hızlı yükseliş (3 güçlü gün)",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
@@ -193,31 +147,31 @@
       "since_first_seen_pct": -1.61
     },
     {
-      "symbol": "NETGL",
-      "name": "NET GLOBAL ENDUSTRIYEL YATIRIMLAR A.S.",
-      "price": 22.88,
-      "change_1d": 7.82,
-      "ret_10d": 56.93,
-      "ret_20d": 58.89,
-      "vs_xu100_20d": 55.62,
-      "rvol": 0.69,
+      "symbol": "KTLEV",
+      "name": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş.",
+      "price": 11.56,
+      "change_1d": 10.1,
+      "ret_10d": -3.99,
+      "ret_20d": 58.57,
+      "vs_xu100_20d": 57.69,
+      "rvol": 1.41,
       "score": 73,
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%58,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 11 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%58,6 yükselerek aşırı hareket bölgesine girdi; son 7 günde 21 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 11,
+      "news_count_7d": 21,
       "recent_news": [
         {
-          "title": "RTALB ve NETGL hisselerine VBTS tedbiri: Açığa satış ve kredili işlem yasağı geldi",
-          "source": "Para Ajansı",
-          "published_at": "2026-12-24T17:00:00+00:00"
+          "title": "BofA’nın borsada satış listesinde Katılımevim ilk sırada",
+          "source": "Paratic Haber",
+          "published_at": "2026-12-25T19:44:12+00:00"
         },
         {
-          "title": "Borsa İstanbul’dan RTALB ve NETGL hisselerine 1 aylık işlem yasağı!",
-          "source": "Ekovitrin Haber",
-          "published_at": "2026-12-24T05:08:00+00:00"
+          "title": "Para Çıkışında Lider Hisseler Belli Oldu: KTLEV, THYAO, KRDMD Öne Çıktı",
+          "source": "Finans Hattı",
+          "published_at": "2026-12-25T19:40:16+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -230,7 +184,53 @@
         "unexplained_move": 0
       },
       "evidences": [
-        "BIST 100'e göre 20G +%55,6 pozitif ayrışma",
+        "BIST 100'e göre 20G +%57,7 pozitif ayrışma",
+        "20G +%58,6 hızlı yükseliş (3 güçlü gün)"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 11.55,
+      "since_first_seen_pct": 0.09
+    },
+    {
+      "symbol": "NETGL",
+      "name": "NET GLOBAL ENDUSTRIYEL YATIRIMLAR A.S.",
+      "price": 22.88,
+      "change_1d": 7.82,
+      "ret_10d": 56.93,
+      "ret_20d": 58.89,
+      "vs_xu100_20d": 58.01,
+      "rvol": 0.69,
+      "score": 73,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%58,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 10 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 10,
+      "recent_news": [
+        {
+          "title": "Borsa İstanbul’dan RTALB ve NETGL hisselerine 1 aylık işlem yasağı!",
+          "source": "Ekovitrin Haber",
+          "published_at": "2026-12-24T05:08:00+00:00"
+        },
+        {
+          "title": "Para Çıkışı Olan Hisseler: HALKB, NETGL, TKFEN (23.12.2026)",
+          "source": "Finans Hattı",
+          "published_at": "2026-12-23T19:55:14+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 100,
+        "parabolic": 100,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%58,0 pozitif ayrışma",
         "20G +%58,9 hızlı yükseliş (7 güçlü gün)"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
@@ -245,7 +245,7 @@
       "change_1d": 9.97,
       "ret_10d": 75.68,
       "ret_20d": 85.53,
-      "vs_xu100_20d": 82.26,
+      "vs_xu100_20d": 84.65,
       "rvol": 0.46,
       "score": 73,
       "level": "attention",
@@ -276,7 +276,7 @@
         "unexplained_move": 0
       },
       "evidences": [
-        "BIST 100'e göre 20G +%82,3 pozitif ayrışma",
+        "BIST 100'e göre 20G +%84,7 pozitif ayrışma",
         "20G +%85,5 hızlı yükseliş (7 güçlü gün)"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
@@ -291,15 +291,15 @@
       "change_1d": 9.83,
       "ret_10d": 97.92,
       "ret_20d": 118.39,
-      "vs_xu100_20d": 115.12,
+      "vs_xu100_20d": 117.51,
       "rvol": 0.1,
       "score": 73,
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%118,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 10 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%118,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 9 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 10,
+      "news_count_7d": 9,
       "recent_news": [
         {
           "title": "ONCSM ve RTALB tavan: Kovid rallisi mi, tuzak mı? Adil Değer ne diyor?",
@@ -307,9 +307,9 @@
           "published_at": "2026-12-25T08:59:48+00:00"
         },
         {
-          "title": "RTALB ve NETGL hisselerine VBTS tedbiri: Açığa satış ve kredili işlem yasağı geldi",
-          "source": "Para Ajansı",
-          "published_at": "2026-12-24T17:00:00+00:00"
+          "title": "Tedbirin ilk gününde tavan! RTALB dört günde yüzde 45 prim...",
+          "source": "Hisse.net",
+          "published_at": "2026-12-24T11:39:49+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -322,7 +322,7 @@
         "unexplained_move": 0
       },
       "evidences": [
-        "BIST 100'e göre 20G +%115,1 pozitif ayrışma",
+        "BIST 100'e göre 20G +%117,5 pozitif ayrışma",
         "20G +%118,4 hızlı yükseliş (8 güçlü gün)"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
@@ -331,13 +331,60 @@
       "since_first_seen_pct": 9.83
     },
     {
+      "symbol": "MHRGY",
+      "name": "MHR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 2.74,
+      "change_1d": 4.18,
+      "ret_10d": 25.69,
+      "ret_20d": 48.11,
+      "vs_xu100_20d": 47.23,
+      "rvol": 1.67,
+      "score": 72,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%48,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 4 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 4,
+      "recent_news": [
+        {
+          "title": "MHR Gayrimenkul yöneticileri için 9,15 milyon dolarlık sigorta yaptırdı",
+          "source": "Borsatek",
+          "published_at": "2026-12-24T14:58:25+00:00"
+        },
+        {
+          "title": "Quick Sigorta, MHRGY’deki pay oranını %66,43’e yükseltti",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-24T11:42:44+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 25,
+        "pre_move": 0,
+        "xu100_divergence": 100,
+        "parabolic": 90,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%47,2 pozitif ayrışma",
+        "20G +%48,1 hızlı yükseliş (3 güçlü gün)",
+        "Hacim 20G ortalamanın 1,7 katına çıktı"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 2.63,
+      "since_first_seen_pct": 4.18
+    },
+    {
       "symbol": "INTEM",
       "name": "İNTEMA İNŞAAT VE TESİSAT MALZEMELERİ YATIRIM VE PAZARLAMA A.Ş.",
       "price": 139.6,
       "change_1d": 8.55,
       "ret_10d": -2.24,
       "ret_20d": -6.25,
-      "vs_xu100_20d": -9.52,
+      "vs_xu100_20d": -7.12,
       "rvol": 5.58,
       "score": 71,
       "level": "attention",
@@ -367,78 +414,31 @@
       "since_first_seen_pct": 0.94
     },
     {
-      "symbol": "MHRGY",
-      "name": "MHR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 2.74,
-      "change_1d": 4.18,
-      "ret_10d": 25.69,
-      "ret_20d": 48.11,
-      "vs_xu100_20d": 44.84,
-      "rvol": 1.67,
-      "score": 70,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%48,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 4 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 4,
-      "recent_news": [
-        {
-          "title": "MHR Gayrimenkul yöneticileri için 9,15 milyon dolarlık sigorta yaptırdı",
-          "source": "Borsatek",
-          "published_at": "2026-12-24T14:58:25+00:00"
-        },
-        {
-          "title": "Quick Sigorta, MHRGY’deki pay oranını %66,43’e yükseltti",
-          "source": "Investing.com Türkiye",
-          "published_at": "2026-12-24T11:42:44+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 25,
-        "pre_move": 0,
-        "xu100_divergence": 95,
-        "parabolic": 90,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%44,8 pozitif ayrışma",
-        "20G +%48,1 hızlı yükseliş (3 güçlü gün)",
-        "Hacim 20G ortalamanın 1,7 katına çıktı"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 2.63,
-      "since_first_seen_pct": 4.18
-    },
-    {
       "symbol": "KRONT",
       "name": "KRON TEKNOLOJİ A.Ş.",
       "price": 21.92,
       "change_1d": 10.15,
       "ret_10d": 22.12,
       "ret_20d": 50.24,
-      "vs_xu100_20d": 46.97,
+      "vs_xu100_20d": 49.36,
       "rvol": 0.97,
       "score": 70,
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%50,2 yükselerek aşırı hareket bölgesine girdi; son 7 günde 3 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%50,2 yükselerek aşırı hareket bölgesine girdi; son 7 günde 4 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 3,
+      "news_count_7d": 4,
       "recent_news": [
+        {
+          "title": "KRON TEKNOLOJI (KRONT) Hisse Senedi",
+          "source": "Mynet Finans",
+          "published_at": "2026-12-26T01:27:55+00:00"
+        },
         {
           "title": "ARMGD, DMRGD, SELEC ve KRONT için tedbir kararı",
           "source": "Paratic Haber",
           "published_at": "2026-12-21T18:09:05+00:00"
-        },
-        {
-          "title": "KRONT paylarına bir ay süreyle işlem kısıtlaması getirildi",
-          "source": "hibya.com",
-          "published_at": "2026-12-21T15:53:47+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -451,7 +451,7 @@
         "unexplained_move": 0
       },
       "evidences": [
-        "BIST 100'e göre 20G +%47,0 pozitif ayrışma",
+        "BIST 100'e göre 20G +%49,4 pozitif ayrışma",
         "20G +%50,2 hızlı yükseliş (3 güçlü gün)"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
@@ -466,9 +466,9 @@
       "change_1d": 9.27,
       "ret_10d": 35.21,
       "ret_20d": 40.61,
-      "vs_xu100_20d": 37.34,
+      "vs_xu100_20d": 39.73,
       "rvol": 0.31,
-      "score": 68,
+      "score": 69,
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
@@ -491,66 +491,19 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 87,
+        "xu100_divergence": 90,
         "parabolic": 100,
         "gap_reversal": 0,
         "unexplained_move": 0
       },
       "evidences": [
         "20G +%40,6 hızlı yükseliş (5 güçlü gün)",
-        "BIST 100'e göre 20G +%37,3 pozitif ayrışma"
+        "BIST 100'e göre 20G +%39,7 pozitif ayrışma"
       ],
       "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
       "first_seen_date": "2026-12-24",
       "first_seen_price": 114.4,
       "since_first_seen_pct": 9.27
-    },
-    {
-      "symbol": "MAGEN",
-      "name": "MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.",
-      "price": 1.92,
-      "change_1d": 4.92,
-      "ret_10d": -36.42,
-      "ret_20d": -42.69,
-      "vs_xu100_20d": -45.96,
-      "rvol": 2.89,
-      "score": 65,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 2,9 katına çıkarken gün içi değişim +%4,9 oldu; son 7 günde 5 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 5,
-      "recent_news": [
-        {
-          "title": "MAGEN Hisse Senedi Fiyatı ve Grafiği - Margün Enerji Üretim Sanayi ve Ticaret A.Ş.",
-          "source": "Sanayi Gazetesi",
-          "published_at": "2026-12-25T11:01:02+00:00"
-        },
-        {
-          "title": "MAGEN yatırımcısının kabusu! Margün Enerji hissesi yüzde 95 eridi, şimdi de rehinli pay kavgası çıktı",
-          "source": "ParaMedya",
-          "published_at": "2026-12-24T15:47:35+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 65,
-        "pre_move": 0,
-        "xu100_divergence": 100,
-        "parabolic": 0,
-        "gap_reversal": 49,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%46,0 negatif ayrışma",
-        "Hacim 20G ortalamanın 2,9 katına çıktı",
-        "-%5,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 1.83,
-      "since_first_seen_pct": 4.92
     },
     {
       "symbol": "TRILC",
@@ -559,7 +512,7 @@
       "change_1d": 8.96,
       "ret_10d": 21.67,
       "ret_20d": 10.61,
-      "vs_xu100_20d": 7.34,
+      "vs_xu100_20d": 9.73,
       "rvol": 3.95,
       "score": 64,
       "level": "attention",
@@ -595,9 +548,9 @@
       "change_1d": 9.08,
       "ret_10d": -34.14,
       "ret_20d": -24.29,
-      "vs_xu100_20d": -27.56,
+      "vs_xu100_20d": -25.17,
       "rvol": 2.41,
-      "score": 64,
+      "score": 63,
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
@@ -608,26 +561,26 @@
         {
           "title": "KARTONSAN - KAP Haberleri - 2026-12-25 tarihli",
           "source": "Bloomberght",
-          "published_at": "2026-12-25T17:36:00+00:00"
+          "published_at": "2026-12-25T21:08:31+00:00"
         },
         {
-          "title": "Kartonsan'ın (KARTN) genel müdürü Ali Cem Cansu görevinden ayrıldı",
-          "source": "Borsatek",
-          "published_at": "2026-12-25T17:30:57+00:00"
+          "title": "Kartonsan'da pay alım teklifi için 130 TL belirlendi, genel müdür görevinden ayrıldı",
+          "source": "EKOTÜRK",
+          "published_at": "2026-12-25T19:03:23+00:00"
         }
       ],
       "active_engine_count": 6,
       "engine_scores": {
         "rvol": 54,
         "pre_move": 0,
-        "xu100_divergence": 78,
+        "xu100_divergence": 75,
         "parabolic": 0,
         "gap_reversal": 84,
         "unexplained_move": 0
       },
       "evidences": [
         "-%10,0 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "BIST 100'e göre 20G -%27,6 negatif ayrışma",
+        "BIST 100'e göre 20G -%25,2 negatif ayrışma",
         "Hacim 20G ortalamanın 2,4 katına çıktı"
       ],
       "alternative": "Seans açılışındaki likidite dengesizliği veya kâr realizasyonu olabilir.",
@@ -642,9 +595,9 @@
       "change_1d": 7.22,
       "ret_10d": -2.37,
       "ret_20d": -27.58,
-      "vs_xu100_20d": -30.85,
+      "vs_xu100_20d": -28.46,
       "rvol": 1.03,
-      "score": 64,
+      "score": 63,
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
@@ -656,13 +609,13 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 81,
+        "xu100_divergence": 78,
         "parabolic": 0,
         "gap_reversal": 66,
-        "unexplained_move": 89
+        "unexplained_move": 88
       },
       "evidences": [
-        "BIST 100'e göre 20G -%30,9 negatif ayrışma",
+        "BIST 100'e göre 20G -%28,5 negatif ayrışma",
         "-%6,1 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
@@ -678,13 +631,13 @@
       "change_1d": -4.22,
       "ret_10d": -22.34,
       "ret_20d": -39.55,
-      "vs_xu100_20d": -42.82,
+      "vs_xu100_20d": -40.43,
       "rvol": 0.51,
-      "score": 64,
+      "score": 63,
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%42,8 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "summary_tr": "20 günde -%40,4 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
@@ -692,13 +645,13 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 93,
+        "xu100_divergence": 90,
         "parabolic": 0,
         "gap_reversal": 54,
-        "unexplained_move": 93
+        "unexplained_move": 92
       },
       "evidences": [
-        "BIST 100'e göre 20G -%42,8 negatif ayrışma",
+        "BIST 100'e göre 20G -%40,4 negatif ayrışma",
         "-%5,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
@@ -708,57 +661,21 @@
       "since_first_seen_pct": -4.22
     },
     {
-      "symbol": "AKFGY",
-      "name": "AKFEN GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 1.73,
-      "change_1d": 2.37,
-      "ret_10d": -7.49,
-      "ret_20d": -17.22,
-      "vs_xu100_20d": -20.49,
-      "rvol": 4.25,
-      "score": 62,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,2 katına çıkarken gün içi değişim +%2,4 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 83,
-        "pre_move": 0,
-        "xu100_divergence": 60,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 90
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 4,2 katına çıktı",
-        "BIST 100'e göre 20G -%20,5 negatif ayrışma",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 1.73,
-      "since_first_seen_pct": 0.0
-    },
-    {
       "symbol": "ISSEN",
       "name": "İŞBİR SENTETİK DOKUMA SANAYİ A.Ş.",
       "price": 4.79,
       "change_1d": 7.16,
       "ret_10d": 21.88,
       "ret_20d": 8.13,
-      "vs_xu100_20d": 4.86,
+      "vs_xu100_20d": 7.25,
       "rvol": 3.75,
       "score": 62,
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "10 günde +%21,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 8 haber/KAP kaydı eşleşti.",
+      "summary_tr": "10 günde +%21,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 7 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 8,
+      "news_count_7d": 7,
       "recent_news": [
         {
           "title": "İşbir Sentetik (ISSEN) Birleşme SPK Onayı Aldı",
@@ -790,13 +707,60 @@
       "since_first_seen_pct": 7.16
     },
     {
+      "symbol": "MAGEN",
+      "name": "MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.",
+      "price": 1.92,
+      "change_1d": 4.92,
+      "ret_10d": -36.42,
+      "ret_20d": -42.69,
+      "vs_xu100_20d": -43.57,
+      "rvol": 2.89,
+      "score": 62,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 2,9 katına çıkarken gün içi değişim +%4,9 oldu; son 7 günde 5 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 5,
+      "recent_news": [
+        {
+          "title": "MAGEN Hisse Senedi Fiyatı ve Grafiği - Margün Enerji Üretim Sanayi ve Ticaret A.Ş.",
+          "source": "Sanayi Gazetesi",
+          "published_at": "2026-12-25T11:01:02+00:00"
+        },
+        {
+          "title": "MAGEN yatırımcısının kabusu! Margün Enerji hissesi yüzde 95 eridi, şimdi de rehinli pay kavgası çıktı",
+          "source": "ParaMedya",
+          "published_at": "2026-12-24T15:47:35+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 65,
+        "pre_move": 0,
+        "xu100_divergence": 94,
+        "parabolic": 0,
+        "gap_reversal": 49,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%43,6 negatif ayrışma",
+        "Hacim 20G ortalamanın 2,9 katına çıktı",
+        "-%5,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 1.83,
+      "since_first_seen_pct": 4.92
+    },
+    {
       "symbol": "ATSYH",
       "name": "ATLANTİS YATIRIM HOLDİNG A.Ş.",
       "price": 69.05,
       "change_1d": 8.06,
       "ret_10d": 6.56,
       "ret_20d": 2.75,
-      "vs_xu100_20d": -0.52,
+      "vs_xu100_20d": 1.87,
       "rvol": 1.82,
       "score": 62,
       "level": "attention",
@@ -827,77 +791,41 @@
       "since_first_seen_pct": -0.5
     },
     {
-      "symbol": "IMASM",
-      "name": "İMAŞ MAKİNA SANAYİ A.Ş.",
-      "price": 1.51,
-      "change_1d": 0.0,
-      "ret_10d": 12.69,
-      "ret_20d": 17.97,
-      "vs_xu100_20d": 14.7,
-      "rvol": 1.76,
+      "symbol": "QUICK",
+      "name": "QUİCK SİGORTA A.Ş.",
+      "price": 56.3,
+      "change_1d": 11.15,
+      "ret_10d": 17.34,
+      "ret_20d": 31.73,
+      "vs_xu100_20d": 30.85,
+      "rvol": 1.61,
       "score": 62,
       "level": "attention",
       "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%9,9 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde +%30,8 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
       "active_engine_count": 6,
       "engine_scores": {
-        "rvol": 30,
+        "rvol": 21,
         "pre_move": 0,
-        "xu100_divergence": 41,
-        "parabolic": 0,
-        "gap_reversal": 94,
-        "unexplained_move": 93
-      },
-      "evidences": [
-        "+%9,9 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "BIST 100'e göre 20G +%14,7 pozitif ayrışma",
-        "Hacim 20G ortalamanın 1,8 katına çıktı",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Seans açılışındaki likidite dengesizliği veya kâr realizasyonu olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 1.55,
-      "since_first_seen_pct": -2.58
-    },
-    {
-      "symbol": "FLAP",
-      "name": "FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş.",
-      "price": 2.83,
-      "change_1d": 4.81,
-      "ret_10d": 16.46,
-      "ret_20d": 31.63,
-      "vs_xu100_20d": 28.36,
-      "rvol": 1.04,
-      "score": 62,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%31,6 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 78,
-        "parabolic": 65,
+        "xu100_divergence": 81,
+        "parabolic": 55,
         "gap_reversal": 0,
-        "unexplained_move": 88
+        "unexplained_move": 89
       },
       "evidences": [
-        "BIST 100'e göre 20G +%28,4 pozitif ayrışma",
-        "20G +%31,6 hızlı yükseliş (2 güçlü gün)",
+        "BIST 100'e göre 20G +%30,8 pozitif ayrışma",
+        "20G +%31,7 hızlı yükseliş (1 güçlü gün)",
+        "Hacim 20G ortalamanın 1,6 katına çıktı",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
       "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 2.88,
-      "since_first_seen_pct": -1.74
+      "first_seen_date": "2026-12-25",
+      "first_seen_price": 54.45,
+      "since_first_seen_pct": 3.4
     },
     {
       "symbol": "DMRGD",
@@ -906,7 +834,7 @@
       "change_1d": 9.0,
       "ret_10d": 33.1,
       "ret_20d": 32.17,
-      "vs_xu100_20d": 28.9,
+      "vs_xu100_20d": 31.29,
       "rvol": 0.96,
       "score": 62,
       "level": "attention",
@@ -919,7 +847,7 @@
         {
           "title": "DMR UNLU MAMULLE - KAP Haberleri - 2026-12-25 tarihli",
           "source": "Bloomberght",
-          "published_at": "2026-12-25T21:09:13+00:00"
+          "published_at": "2026-12-25T21:08:31+00:00"
         },
         {
           "title": "DMR Unlu Mamuller'in (DMRGD) bağımsız yönetim kurulu üyesi istifa etti",
@@ -931,14 +859,14 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 79,
+        "xu100_divergence": 81,
         "parabolic": 90,
         "gap_reversal": 0,
         "unexplained_move": 0
       },
       "evidences": [
         "20G +%32,2 hızlı yükseliş (2 güçlü gün)",
-        "BIST 100'e göre 20G +%28,9 pozitif ayrışma"
+        "BIST 100'e göre 20G +%31,3 pozitif ayrışma"
       ],
       "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
       "first_seen_date": "2026-12-24",
@@ -952,32 +880,32 @@
       "change_1d": 9.79,
       "ret_10d": 21.04,
       "ret_20d": 16.19,
-      "vs_xu100_20d": 12.92,
+      "vs_xu100_20d": 15.31,
       "rvol": 21.29,
-      "score": 60,
+      "score": 61,
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 21,3 katına çıkarken gün içi değişim +%9,8 oldu; son 7 günde 9 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 21,3 katına çıkarken gün içi değişim +%9,8 oldu; son 7 günde 8 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 9,
+      "news_count_7d": 8,
       "recent_news": [
-        {
-          "title": "DEVA, Kayseri’de adalet ve hukuk vurgusu yaptı; Şahin derin bir kriz uyarısı verdi",
-          "source": "etvturkiye.com",
-          "published_at": "2026-12-24T21:00:00+00:00"
-        },
         {
           "title": "Deva lideri Babacan: Ekonomide zurnanın zırt dediği yerdeyiz",
           "source": "Velev",
           "published_at": "2026-12-24T16:08:47+00:00"
+        },
+        {
+          "title": "DEVA Partisi Genel Başkanı Ali Babacan: 'Asgari ücretlimizin aldığı maaş gıdaya yetmeyecek'",
+          "source": "Adana Haber Ajansı",
+          "published_at": "2026-12-24T09:17:59+00:00"
         }
       ],
       "active_engine_count": 6,
       "engine_scores": {
         "rvol": 100,
         "pre_move": 0,
-        "xu100_divergence": 35,
+        "xu100_divergence": 43,
         "parabolic": 56,
         "gap_reversal": 0,
         "unexplained_move": 0
@@ -985,86 +913,12 @@
       "evidences": [
         "Hacim 20G ortalamanın 21,3 katına çıktı",
         "10G +%21,0 aşırı hızlanma eğilimi",
-        "BIST 100'e göre 20G +%12,9 pozitif ayrışma"
+        "BIST 100'e göre 20G +%15,3 pozitif ayrışma"
       ],
       "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
       "first_seen_date": "2026-12-25",
       "first_seen_price": 77.0,
       "since_first_seen_pct": -0.26
-    },
-    {
-      "symbol": "IDGYO",
-      "name": "İDEALİST GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 2.11,
-      "change_1d": -9.83,
-      "ret_10d": -8.66,
-      "ret_20d": -23.83,
-      "vs_xu100_20d": -27.1,
-      "rvol": 2.17,
-      "score": 60,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%27,1 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 49,
-        "pre_move": 0,
-        "xu100_divergence": 77,
-        "parabolic": 0,
-        "gap_reversal": 41,
-        "unexplained_move": 88
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%27,1 negatif ayrışma",
-        "Hacim 20G ortalamanın 2,2 katına çıktı",
-        "-%4,2 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 2.34,
-      "since_first_seen_pct": -9.83
-    },
-    {
-      "symbol": "QUICK",
-      "name": "QUİCK SİGORTA A.Ş.",
-      "price": 56.3,
-      "change_1d": 11.15,
-      "ret_10d": 17.34,
-      "ret_20d": 31.73,
-      "vs_xu100_20d": 28.46,
-      "rvol": 1.61,
-      "score": 60,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde +%28,5 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 21,
-        "pre_move": 0,
-        "xu100_divergence": 78,
-        "parabolic": 55,
-        "gap_reversal": 0,
-        "unexplained_move": 88
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%28,5 pozitif ayrışma",
-        "20G +%31,7 hızlı yükseliş (1 güçlü gün)",
-        "Hacim 20G ortalamanın 1,6 katına çıktı",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-25",
-      "first_seen_price": 54.45,
-      "since_first_seen_pct": 3.4
     },
     {
       "symbol": "ARTMS",
@@ -1073,13 +927,13 @@
       "change_1d": -2.18,
       "ret_10d": 9.33,
       "ret_20d": 28.84,
-      "vs_xu100_20d": 25.57,
+      "vs_xu100_20d": 27.96,
       "rvol": 1.49,
-      "score": 60,
+      "score": 61,
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde +%25,6 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "summary_tr": "20 günde +%28,0 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
@@ -1087,13 +941,13 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 76,
+        "xu100_divergence": 78,
         "parabolic": 61,
         "gap_reversal": 0,
         "unexplained_move": 88
       },
       "evidences": [
-        "BIST 100'e göre 20G +%25,6 pozitif ayrışma",
+        "BIST 100'e göre 20G +%28,0 pozitif ayrışma",
         "20G +%28,8 hızlı yükseliş (2 güçlü gün)",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
@@ -1103,88 +957,16 @@
       "since_first_seen_pct": 0.0
     },
     {
-      "symbol": "SILVR",
-      "name": "SİLVERLİNE ENDÜSTRİ VE TİCARET A.Ş.",
-      "price": 1.12,
-      "change_1d": 8.74,
-      "ret_10d": -10.4,
-      "ret_20d": -20.57,
-      "vs_xu100_20d": -23.84,
-      "rvol": 2.75,
-      "score": 59,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%23,8 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 62,
-        "pre_move": 0,
-        "xu100_divergence": 71,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 86
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%23,8 negatif ayrışma",
-        "Hacim 20G ortalamanın 2,8 katına çıktı",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
-      "symbol": "BALAT",
-      "name": "BALATACILAR BALATACILIK SANAYİ VE TİCARET A.Ş.",
-      "price": 35.7,
-      "change_1d": -3.51,
-      "ret_10d": -12.93,
-      "ret_20d": -27.79,
-      "vs_xu100_20d": -31.06,
-      "rvol": 2.38,
-      "score": 59,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%31,1 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 53,
-        "pre_move": 0,
-        "xu100_divergence": 81,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 89
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%31,1 negatif ayrışma",
-        "Hacim 20G ortalamanın 2,4 katına çıktı",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
       "symbol": "LXGYO",
       "name": "LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "price": 6.27,
       "change_1d": 5.38,
       "ret_10d": 29.01,
       "ret_20d": 27.7,
-      "vs_xu100_20d": 24.43,
+      "vs_xu100_20d": 26.82,
       "rvol": 1.66,
-      "score": 59,
-      "level": "watch",
+      "score": 60,
+      "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
       "summary_tr": "20 günde +%27,7 yükselerek aşırı hareket bölgesine girdi; son 7 günde 1 haber/KAP kaydı eşleşti.",
@@ -1201,14 +983,14 @@
       "engine_scores": {
         "rvol": 24,
         "pre_move": 0,
-        "xu100_divergence": 73,
+        "xu100_divergence": 77,
         "parabolic": 82,
         "gap_reversal": 0,
         "unexplained_move": 0
       },
       "evidences": [
         "20G +%27,7 hızlı yükseliş (1 güçlü gün)",
-        "BIST 100'e göre 20G +%24,4 pozitif ayrışma",
+        "BIST 100'e göre 20G +%26,8 pozitif ayrışma",
         "Hacim 20G ortalamanın 1,7 katına çıktı"
       ],
       "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
@@ -1217,96 +999,19 @@
       "since_first_seen_pct": 0.0
     },
     {
-      "symbol": "SMART",
-      "name": "SMARTİKS YAZILIM A.Ş.",
-      "price": 19.71,
-      "change_1d": 9.99,
-      "ret_10d": 2.23,
-      "ret_20d": 27.99,
-      "vs_xu100_20d": 24.72,
-      "rvol": 0.28,
-      "score": 59,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde +%24,7 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 74,
-        "parabolic": 59,
-        "gap_reversal": 0,
-        "unexplained_move": 87
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%24,7 pozitif ayrışma",
-        "20G +%28,0 hızlı yükseliş (2 güçlü gün)",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-25",
-      "first_seen_price": 19.71,
-      "since_first_seen_pct": 0.0
-    },
-    {
-      "symbol": "KRVGD",
-      "name": "KERVAN GIDA SANAYİ VE TİCARET A.Ş.",
-      "price": 1.32,
-      "change_1d": 0.76,
-      "ret_10d": -8.97,
-      "ret_20d": -18.52,
-      "vs_xu100_20d": -21.79,
-      "rvol": 5.87,
-      "score": 58,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 5,9 katına çıkarken gün içi değişim +%0,8 oldu; son 7 günde 1 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 1,
-      "recent_news": [
-        {
-          "title": "KERVAN GIDA SANA - KAP Haberleri - 2026-12-24 tarihli",
-          "source": "Bloomberght",
-          "published_at": "2026-12-24T22:14:21+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 95,
-        "pre_move": 0,
-        "xu100_divergence": 64,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 5,9 katına çıktı",
-        "BIST 100'e göre 20G -%21,8 negatif ayrışma"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 1.33,
-      "since_first_seen_pct": -0.75
-    },
-    {
       "symbol": "EFOR",
       "name": "EFOR YATIRIM SANAYİ TİCARET A.Ş.",
       "price": 14.99,
       "change_1d": 4.83,
       "ret_10d": 15.31,
       "ret_20d": 27.57,
-      "vs_xu100_20d": 24.3,
+      "vs_xu100_20d": 26.7,
       "rvol": 0.89,
-      "score": 58,
-      "level": "watch",
+      "score": 60,
+      "level": "attention",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde +%24,3 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "summary_tr": "20 günde +%26,7 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
@@ -1314,13 +1019,13 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 73,
+        "xu100_divergence": 77,
         "parabolic": 59,
         "gap_reversal": 0,
-        "unexplained_move": 87
+        "unexplained_move": 88
       },
       "evidences": [
-        "BIST 100'e göre 20G +%24,3 pozitif ayrışma",
+        "BIST 100'e göre 20G +%26,7 pozitif ayrışma",
         "20G +%27,6 hızlı yükseliş (2 güçlü gün)",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
@@ -1330,76 +1035,149 @@
       "since_first_seen_pct": 4.83
     },
     {
-      "symbol": "GENTS",
-      "name": "GENTAŞ DEKORATİF YÜZEYLER SANAYİ VE TİCARET A.Ş.",
-      "price": 2.37,
-      "change_1d": 3.04,
-      "ret_10d": -9.2,
-      "ret_20d": -16.25,
-      "vs_xu100_20d": -19.52,
-      "rvol": 3.24,
-      "score": 57,
-      "level": "watch",
+      "symbol": "KGYO",
+      "name": "KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 5.2,
+      "change_1d": 9.94,
+      "ret_10d": -28.86,
+      "ret_20d": -21.21,
+      "vs_xu100_20d": -22.09,
+      "rvol": 0.87,
+      "score": 60,
+      "level": "attention",
       "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,2 katına çıkarken gün içi değişim +%3,0 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "phase_label": "Boşluk & Dönüş",
+      "summary_tr": "-%8,1 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
       "active_engine_count": 6,
       "engine_scores": {
-        "rvol": 72,
+        "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 57,
+        "xu100_divergence": 65,
         "parabolic": 0,
-        "gap_reversal": 0,
+        "gap_reversal": 72,
         "unexplained_move": 87
       },
       "evidences": [
-        "Hacim 20G ortalamanın 3,2 katına çıktı",
-        "BIST 100'e göre 20G -%19,5 negatif ayrışma",
+        "-%8,1 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "BIST 100'e göre 20G -%22,1 negatif ayrışma",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
+      "alternative": "Seans açılışındaki likidite dengesizliği veya kâr realizasyonu olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 5.06,
+      "since_first_seen_pct": 2.77
     },
     {
-      "symbol": "IZINV",
-      "name": "İZ YATIRIM HOLDİNG A.Ş.",
-      "price": 19.01,
-      "change_1d": 12.75,
-      "ret_10d": -13.59,
-      "ret_20d": -21.19,
-      "vs_xu100_20d": -24.46,
-      "rvol": 2.45,
-      "score": 57,
-      "level": "watch",
+      "symbol": "SMART",
+      "name": "SMARTİKS YAZILIM A.Ş.",
+      "price": 19.71,
+      "change_1d": 9.99,
+      "ret_10d": 2.23,
+      "ret_20d": 27.99,
+      "vs_xu100_20d": 27.11,
+      "rvol": 0.28,
+      "score": 60,
+      "level": "attention",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%24,5 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "summary_tr": "20 günde +%27,1 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
       "active_engine_count": 6,
       "engine_scores": {
-        "rvol": 55,
+        "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 73,
-        "parabolic": 0,
+        "xu100_divergence": 77,
+        "parabolic": 59,
         "gap_reversal": 0,
-        "unexplained_move": 87
+        "unexplained_move": 88
       },
       "evidences": [
-        "BIST 100'e göre 20G -%24,5 negatif ayrışma",
-        "Hacim 20G ortalamanın 2,4 katına çıktı",
+        "BIST 100'e göre 20G +%27,1 pozitif ayrışma",
+        "20G +%28,0 hızlı yükseliş (2 güçlü gün)",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
       "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
       "first_seen_date": "2026-12-25",
-      "first_seen_price": 19.01,
+      "first_seen_price": 19.71,
       "since_first_seen_pct": 0.0
+    },
+    {
+      "symbol": "AKFGY",
+      "name": "AKFEN GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 1.73,
+      "change_1d": 2.37,
+      "ret_10d": -7.49,
+      "ret_20d": -17.22,
+      "vs_xu100_20d": -18.1,
+      "rvol": 4.25,
+      "score": 59,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,2 katına çıkarken gün içi değişim +%2,4 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 83,
+        "pre_move": 0,
+        "xu100_divergence": 52,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": 90
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 4,2 katına çıktı",
+        "BIST 100'e göre 20G -%18,1 negatif ayrışma",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 1.73,
+      "since_first_seen_pct": 0.0
+    },
+    {
+      "symbol": "IDGYO",
+      "name": "İDEALİST GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 2.11,
+      "change_1d": -9.83,
+      "ret_10d": -8.66,
+      "ret_20d": -23.83,
+      "vs_xu100_20d": -24.71,
+      "rvol": 2.17,
+      "score": 59,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde -%24,7 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 49,
+        "pre_move": 0,
+        "xu100_divergence": 74,
+        "parabolic": 0,
+        "gap_reversal": 41,
+        "unexplained_move": 87
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%24,7 negatif ayrışma",
+        "Hacim 20G ortalamanın 2,2 katına çıktı",
+        "-%4,2 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 2.34,
+      "since_first_seen_pct": -9.83
     },
     {
       "symbol": "BALSU",
@@ -1408,9 +1186,9 @@
       "change_1d": 12.57,
       "ret_10d": 39.75,
       "ret_20d": 22.42,
-      "vs_xu100_20d": 19.15,
+      "vs_xu100_20d": 21.54,
       "rvol": 1.47,
-      "score": 57,
+      "score": 59,
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
@@ -1433,19 +1211,133 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 55,
+        "xu100_divergence": 63,
         "parabolic": 100,
         "gap_reversal": 0,
         "unexplained_move": 0
       },
       "evidences": [
         "10G +%39,7 aşırı hızlanma eğilimi",
-        "BIST 100'e göre 20G +%19,1 pozitif ayrışma"
+        "BIST 100'e göre 20G +%21,5 pozitif ayrışma"
       ],
       "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
       "first_seen_date": "2026-12-24",
       "first_seen_price": 7.5,
       "since_first_seen_pct": 2.67
+    },
+    {
+      "symbol": "GOZDE",
+      "name": "GÖZDE GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 17.95,
+      "change_1d": 4.42,
+      "ret_10d": 26.05,
+      "ret_20d": 23.79,
+      "vs_xu100_20d": 22.91,
+      "rvol": 1.34,
+      "score": 59,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%23,8 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 68,
+        "parabolic": 66,
+        "gap_reversal": 0,
+        "unexplained_move": 85
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%22,9 pozitif ayrışma",
+        "10G +%26,1 aşırı hızlanma eğilimi",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
+      "symbol": "BALAT",
+      "name": "BALATACILAR BALATACILIK SANAYİ VE TİCARET A.Ş.",
+      "price": 35.7,
+      "change_1d": -3.51,
+      "ret_10d": -12.93,
+      "ret_20d": -27.79,
+      "vs_xu100_20d": -28.67,
+      "rvol": 2.38,
+      "score": 58,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde -%28,7 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 53,
+        "pre_move": 0,
+        "xu100_divergence": 79,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": 89
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%28,7 negatif ayrışma",
+        "Hacim 20G ortalamanın 2,4 katına çıktı",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
+      "symbol": "BANVT",
+      "name": "BANVİT BANDIRMA VİTAMİNLİ YEM SANAYİ A.Ş.",
+      "price": 122.2,
+      "change_1d": 2.95,
+      "ret_10d": 15.83,
+      "ret_20d": 22.88,
+      "vs_xu100_20d": 22.0,
+      "rvol": 1.54,
+      "score": 58,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%22,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 1,
+      "recent_news": [
+        {
+          "title": "BANVT Hisse Senedi Fiyatı ve Grafiği - Banvit Bandırma Vitaminli Yem Sanayi A.Ş.",
+          "source": "Sanayi Gazetesi",
+          "published_at": "2026-12-21T23:32:26+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 65,
+        "parabolic": 81,
+        "gap_reversal": 54,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "Son 10 seansta 4 adet sert yükseliş günü",
+        "BIST 100'e göre 20G +%22,0 pozitif ayrışma",
+        "+%4,5 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
+      ],
+      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 118.6,
+      "since_first_seen_pct": 3.04
     },
     {
       "symbol": "KNFRT",
@@ -1454,13 +1346,13 @@
       "change_1d": -5.25,
       "ret_10d": -7.01,
       "ret_20d": 29.41,
-      "vs_xu100_20d": 26.14,
+      "vs_xu100_20d": 28.53,
       "rvol": 0.3,
-      "score": 57,
+      "score": 58,
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde +%26,1 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "summary_tr": "20 günde +%28,5 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
@@ -1468,13 +1360,13 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 76,
+        "xu100_divergence": 79,
         "parabolic": 52,
         "gap_reversal": 0,
-        "unexplained_move": 88
+        "unexplained_move": 89
       },
       "evidences": [
-        "BIST 100'e göre 20G +%26,1 pozitif ayrışma",
+        "BIST 100'e göre 20G +%28,5 pozitif ayrışma",
         "20G +%29,4 hızlı yükseliş (1 güçlü gün)",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
@@ -1484,47 +1376,130 @@
       "since_first_seen_pct": -5.25
     },
     {
-      "symbol": "EUYO",
-      "name": "EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 2.49,
-      "change_1d": -1.97,
-      "ret_10d": -10.11,
-      "ret_20d": -15.02,
-      "vs_xu100_20d": -18.29,
-      "rvol": 6.79,
-      "score": 56,
+      "symbol": "AKSUE",
+      "name": "AKSU ENERJİ VE TİCARET A.Ş.",
+      "price": 14.05,
+      "change_1d": 6.12,
+      "ret_10d": 20.7,
+      "ret_20d": 14.32,
+      "vs_xu100_20d": 13.44,
+      "rvol": 2.43,
+      "score": 57,
       "level": "watch",
       "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 6,8 katına çıkarken gün içi değişim -%2,0 oldu; son 7 günde 3 haber/KAP kaydı eşleşti.",
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "10 günde +%20,7 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 54,
+        "pre_move": 0,
+        "xu100_divergence": 36,
+        "parabolic": 65,
+        "gap_reversal": 0,
+        "unexplained_move": 84
+      },
+      "evidences": [
+        "10G +%20,7 aşırı hızlanma eğilimi",
+        "Hacim 20G ortalamanın 2,4 katına çıktı",
+        "BIST 100'e göre 20G +%13,4 pozitif ayrışma",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
+      "symbol": "VEYAS",
+      "name": "TÜRKER VANGÖLÜ ENERJİ YATIRIM A.Ş.",
+      "price": 85.15,
+      "change_1d": -9.99,
+      "ret_10d": 19.42,
+      "ret_20d": 22.52,
+      "vs_xu100_20d": 21.64,
+      "rvol": 1.54,
+      "score": 57,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%22,5 yükselerek aşırı hareket bölgesine girdi; son 7 günde 11 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 3,
+      "news_count_7d": 11,
       "recent_news": [
         {
-          "title": "EURO YAT. ORT. (EUYO) Hisse Senedi",
-          "source": "Mynet Finans",
-          "published_at": "2026-12-24T05:50:48+00:00"
+          "title": "Borsada Kaybettiren Hisseler: BAHKM, MERKO, VEYAS Ve Diğerleri",
+          "source": "Finans Hattı",
+          "published_at": "2026-12-25T16:55:12+00:00"
         },
         {
-          "title": "Euro Menkul Kıymet’in EUHOL sermayesindeki payı arttı",
-          "source": "hibya.com",
-          "published_at": "2026-12-22T15:47:31+00:00"
+          "title": "Kaymakam Türker'den rehabilitasyon merkezine ziyaret",
+          "source": "İşin Detayı Haber",
+          "published_at": "2026-12-25T12:24:50+00:00"
         }
       ],
       "active_engine_count": 6,
       "engine_scores": {
-        "rvol": 100,
+        "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 53,
-        "parabolic": 0,
+        "xu100_divergence": 64,
+        "parabolic": 91,
         "gap_reversal": 0,
         "unexplained_move": 0
       },
       "evidences": [
-        "Hacim 20G ortalamanın 6,8 katına çıktı",
-        "BIST 100'e göre 20G -%18,3 negatif ayrışma"
+        "10G +%19,4 aşırı hızlanma eğilimi",
+        "BIST 100'e göre 20G +%21,6 pozitif ayrışma"
       ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 94.6,
+      "since_first_seen_pct": -9.99
+    },
+    {
+      "symbol": "DOHOL",
+      "name": "DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.",
+      "price": 18.76,
+      "change_1d": 4.45,
+      "ret_10d": 29.83,
+      "ret_20d": 25.23,
+      "vs_xu100_20d": 24.35,
+      "rvol": 0.82,
+      "score": 57,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%25,2 yükselerek aşırı hareket bölgesine girdi; son 7 günde 3 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 3,
+      "recent_news": [
+        {
+          "title": "DOHOL'dan 909,99 milyon TL'lik sermaye artırımı hamlesi",
+          "source": "YatırımX",
+          "published_at": "2026-12-24T12:46:26+00:00"
+        },
+        {
+          "title": "DOHOL — DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş. (Özel Durum Açıklaması)",
+          "source": "CNN Türk Finans",
+          "published_at": "2026-12-24T12:04:46+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 73,
+        "parabolic": 84,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "20G +%25,2 hızlı yükseliş (2 güçlü gün)",
+        "BIST 100'e göre 20G +%24,4 pozitif ayrışma"
+      ],
+      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
@@ -1536,7 +1511,7 @@
       "change_1d": 9.93,
       "ret_10d": 16.38,
       "ret_20d": 2.37,
-      "vs_xu100_20d": -0.9,
+      "vs_xu100_20d": 1.49,
       "rvol": 3.9,
       "score": 56,
       "level": "watch",
@@ -1566,188 +1541,37 @@
       "since_first_seen_pct": null
     },
     {
-      "symbol": "MRGYO",
-      "name": "MARTI GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 0.84,
-      "change_1d": 5.0,
-      "ret_10d": -1.18,
-      "ret_20d": -16.0,
-      "vs_xu100_20d": -19.27,
-      "rvol": 3.18,
-      "score": 56,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,2 katına çıkarken gün içi değişim +%5,0 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 71,
-        "pre_move": 0,
-        "xu100_divergence": 56,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 86
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 3,2 katına çıktı",
-        "BIST 100'e göre 20G -%19,3 negatif ayrışma",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-25",
-      "first_seen_price": 0.84,
-      "since_first_seen_pct": 0.0
-    },
-    {
-      "symbol": "OYYAT",
-      "name": "OYAK YATIRIM MENKUL DEGERLER A.S.",
-      "price": 17.75,
-      "change_1d": 1.14,
-      "ret_10d": -14.42,
-      "ret_20d": -19.46,
-      "vs_xu100_20d": -22.73,
-      "rvol": 2.59,
+      "symbol": "SILVR",
+      "name": "SİLVERLİNE ENDÜSTRİ VE TİCARET A.Ş.",
+      "price": 1.12,
+      "change_1d": 8.74,
+      "ret_10d": -10.4,
+      "ret_20d": -20.57,
+      "vs_xu100_20d": -21.45,
+      "rvol": 2.75,
       "score": 56,
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%22,7 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "summary_tr": "20 günde -%21,4 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
       "active_engine_count": 6,
       "engine_scores": {
-        "rvol": 58,
+        "rvol": 62,
         "pre_move": 0,
-        "xu100_divergence": 67,
+        "xu100_divergence": 63,
         "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 85
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%22,7 negatif ayrışma",
-        "Hacim 20G ortalamanın 2,6 katına çıktı",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
-      "symbol": "BARMA",
-      "name": "BAREM AMBALAJ SANAYİ VE TİCARET A.Ş.",
-      "price": 3.28,
-      "change_1d": -9.89,
-      "ret_10d": -23.0,
-      "ret_20d": -31.38,
-      "vs_xu100_20d": -34.65,
-      "rvol": 2.56,
-      "score": 56,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%34,7 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 1 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 1,
-      "recent_news": [
-        {
-          "title": "AYES, BARMA ve CEMZY dahil 5 payda dönüşüm başvurusu",
-          "source": "Paratic Haber",
-          "published_at": "2026-12-24T14:56:05+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 57,
-        "pre_move": 0,
-        "xu100_divergence": 85,
-        "parabolic": 0,
-        "gap_reversal": 51,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%34,7 negatif ayrışma",
-        "Hacim 20G ortalamanın 2,6 katına çıktı",
-        "+%4,9 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 3.64,
-      "since_first_seen_pct": -9.89
-    },
-    {
-      "symbol": "AKSUE",
-      "name": "AKSU ENERJİ VE TİCARET A.Ş.",
-      "price": 14.05,
-      "change_1d": 6.12,
-      "ret_10d": 20.7,
-      "ret_20d": 14.32,
-      "vs_xu100_20d": 11.05,
-      "rvol": 2.43,
-      "score": 56,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "10 günde +%20,7 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 54,
-        "pre_move": 0,
-        "xu100_divergence": 29,
-        "parabolic": 65,
         "gap_reversal": 0,
         "unexplained_move": 84
       },
       "evidences": [
-        "10G +%20,7 aşırı hızlanma eğilimi",
-        "Hacim 20G ortalamanın 2,4 katına çıktı",
-        "BIST 100'e göre 20G +%11,1 pozitif ayrışma",
+        "BIST 100'e göre 20G -%21,4 negatif ayrışma",
+        "Hacim 20G ortalamanın 2,8 katına çıktı",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
-      "symbol": "GOZDE",
-      "name": "GÖZDE GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 17.95,
-      "change_1d": 4.42,
-      "ret_10d": 26.05,
-      "ret_20d": 23.79,
-      "vs_xu100_20d": 20.52,
-      "rvol": 1.34,
-      "score": 56,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%23,8 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 60,
-        "parabolic": 66,
-        "gap_reversal": 0,
-        "unexplained_move": 85
-      },
-      "evidences": [
-        "10G +%26,1 aşırı hızlanma eğilimi",
-        "BIST 100'e göre 20G +%20,5 pozitif ayrışma",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
@@ -1759,13 +1583,13 @@
       "change_1d": 6.55,
       "ret_10d": -23.0,
       "ret_20d": -33.14,
-      "vs_xu100_20d": -36.41,
+      "vs_xu100_20d": -34.02,
       "rvol": 1.05,
       "score": 56,
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%36,4 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "summary_tr": "20 günde -%34,0 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
@@ -1773,13 +1597,13 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 86,
+        "xu100_divergence": 84,
         "parabolic": 0,
         "gap_reversal": 41,
-        "unexplained_move": 91
+        "unexplained_move": 90
       },
       "evidences": [
-        "BIST 100'e göre 20G -%36,4 negatif ayrışma",
+        "BIST 100'e göre 20G -%34,0 negatif ayrışma",
         "+%4,1 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
@@ -1795,13 +1619,13 @@
       "change_1d": 9.99,
       "ret_10d": -38.58,
       "ret_20d": -67.46,
-      "vs_xu100_20d": -70.73,
+      "vs_xu100_20d": -68.34,
       "rvol": 0.77,
       "score": 56,
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%70,7 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 3 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde -%68,3 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 3 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
       "news_count_7d": 3,
       "recent_news": [
@@ -1826,7 +1650,7 @@
         "unexplained_move": 0
       },
       "evidences": [
-        "BIST 100'e göre 20G -%70,7 negatif ayrışma",
+        "BIST 100'e göre 20G -%68,3 negatif ayrışma",
         "-%5,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
@@ -1835,15 +1659,228 @@
       "since_first_seen_pct": 9.99
     },
     {
+      "symbol": "KUVVA",
+      "name": "KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş.",
+      "price": 63.05,
+      "change_1d": -4.47,
+      "ret_10d": 14.53,
+      "ret_20d": 22.67,
+      "vs_xu100_20d": 21.79,
+      "rvol": 0.34,
+      "score": 56,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde +%21,8 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 64,
+        "parabolic": 63,
+        "gap_reversal": 0,
+        "unexplained_move": 84
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%21,8 pozitif ayrışma",
+        "Son 10 seansta 3 adet sert yükseliş günü",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 66.0,
+      "since_first_seen_pct": -4.47
+    },
+    {
+      "symbol": "KRVGD",
+      "name": "KERVAN GIDA SANAYİ VE TİCARET A.Ş.",
+      "price": 1.32,
+      "change_1d": 0.76,
+      "ret_10d": -8.97,
+      "ret_20d": -18.52,
+      "vs_xu100_20d": -19.4,
+      "rvol": 5.87,
+      "score": 55,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 5,9 katına çıkarken gün içi değişim +%0,8 oldu; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 1,
+      "recent_news": [
+        {
+          "title": "KERVAN GIDA SANA - KAP Haberleri - 2026-12-24 tarihli",
+          "source": "Bloomberght",
+          "published_at": "2026-12-24T22:14:21+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 95,
+        "pre_move": 0,
+        "xu100_divergence": 56,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 5,9 katına çıktı",
+        "BIST 100'e göre 20G -%19,4 negatif ayrışma"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 1.33,
+      "since_first_seen_pct": -0.75
+    },
+    {
+      "symbol": "ORZAX",
+      "name": "ORZAKS İLAÇ VE KİMYA SANAYİ TİCARET A.Ş.",
+      "price": 72.75,
+      "change_1d": 6.91,
+      "ret_10d": 15.29,
+      "ret_20d": 11.15,
+      "vs_xu100_20d": 10.27,
+      "rvol": 3.96,
+      "score": 55,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,0 katına çıkarken gün içi değişim +%6,9 oldu; son 7 günde 7 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 7,
+      "recent_news": [
+        {
+          "title": "Orzaks, üretimi Türkiye sınırlarının dışına taşıyor: Yeni adres Özbekistan",
+          "source": "Sanayi Gazetesi",
+          "published_at": "2026-12-23T11:00:00+00:00"
+        },
+        {
+          "title": "Orzaks, Özbekistan gummy tesisi devralmasını 1,1 milyon dolarla tamamladı",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-21T09:50:03+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 81,
+        "pre_move": 0,
+        "xu100_divergence": 26,
+        "parabolic": 63,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 4,0 katına çıktı",
+        "Son 10 seansta 3 adet sert yükseliş günü",
+        "BIST 100'e göre 20G +%10,3 pozitif ayrışma"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
+      "symbol": "BARMA",
+      "name": "BAREM AMBALAJ SANAYİ VE TİCARET A.Ş.",
+      "price": 3.28,
+      "change_1d": -9.89,
+      "ret_10d": -23.0,
+      "ret_20d": -31.38,
+      "vs_xu100_20d": -32.26,
+      "rvol": 2.56,
+      "score": 55,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde -%32,3 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 1,
+      "recent_news": [
+        {
+          "title": "AYES, BARMA ve CEMZY dahil 5 payda dönüşüm başvurusu",
+          "source": "Paratic Haber",
+          "published_at": "2026-12-24T14:56:05+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 57,
+        "pre_move": 0,
+        "xu100_divergence": 82,
+        "parabolic": 0,
+        "gap_reversal": 51,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%32,3 negatif ayrışma",
+        "Hacim 20G ortalamanın 2,6 katına çıktı",
+        "+%4,9 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 3.64,
+      "since_first_seen_pct": -9.89
+    },
+    {
+      "symbol": "IMASM",
+      "name": "İMAŞ MAKİNA SANAYİ A.Ş.",
+      "price": 1.51,
+      "change_1d": 0.0,
+      "ret_10d": 12.69,
+      "ret_20d": 17.97,
+      "vs_xu100_20d": 17.09,
+      "rvol": 1.76,
+      "score": 55,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Boşluk & Dönüş",
+      "summary_tr": "+%9,9 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 7 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 7,
+      "recent_news": [
+        {
+          "title": "İmaş Makina, Amerika kıtasındaki bir müşteriye 7,2 milyon dolarlık un değirmeni kurulumu yapacak",
+          "source": "Sanayi Gazetesi",
+          "published_at": "2026-12-24T15:33:20+00:00"
+        },
+        {
+          "title": "İmaş Makina, 7,2 milyon USD’lik un değirmeni sözleşmesi imzaladı",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-24T08:01:31+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 30,
+        "pre_move": 0,
+        "xu100_divergence": 49,
+        "parabolic": 0,
+        "gap_reversal": 94,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "+%9,9 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "BIST 100'e göre 20G +%17,1 pozitif ayrışma",
+        "Hacim 20G ortalamanın 1,8 katına çıktı"
+      ],
+      "alternative": "Seans açılışındaki likidite dengesizliği veya kâr realizasyonu olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 1.55,
+      "since_first_seen_pct": -2.58
+    },
+    {
       "symbol": "EUHOL",
       "name": "EURO YATIRIM HOLDİNG A.Ş.",
       "price": 3.97,
       "change_1d": 4.47,
       "ret_10d": -16.95,
       "ret_20d": -31.55,
-      "vs_xu100_20d": -34.82,
+      "vs_xu100_20d": -32.43,
       "rvol": 0.57,
-      "score": 56,
+      "score": 55,
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
@@ -1861,13 +1898,13 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 85,
+        "xu100_divergence": 82,
         "parabolic": 0,
         "gap_reversal": 69,
         "unexplained_move": 0
       },
       "evidences": [
-        "BIST 100'e göre 20G -%34,8 negatif ayrışma",
+        "BIST 100'e göre 20G -%32,4 negatif ayrışma",
         "+%6,6 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
@@ -1876,164 +1913,51 @@
       "since_first_seen_pct": -2.46
     },
     {
-      "symbol": "TEHOL",
-      "name": "TERA YATIRIM TEKNOLOJİ HOLDİNG A.Ş.",
-      "price": 1.96,
-      "change_1d": -7.55,
-      "ret_10d": -8.41,
-      "ret_20d": -19.67,
-      "vs_xu100_20d": -22.94,
-      "rvol": 0.44,
-      "score": 56,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%22,9 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 68,
-        "parabolic": 0,
-        "gap_reversal": 59,
-        "unexplained_move": 85
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%22,9 negatif ayrışma",
-        "-%6,1 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 2.12,
-      "since_first_seen_pct": -7.55
-    },
-    {
-      "symbol": "BANVT",
-      "name": "BANVİT BANDIRMA VİTAMİNLİ YEM SANAYİ A.Ş.",
-      "price": 122.2,
-      "change_1d": 2.95,
-      "ret_10d": 15.83,
-      "ret_20d": 22.88,
-      "vs_xu100_20d": 19.61,
-      "rvol": 1.54,
-      "score": 55,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%22,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 1 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 1,
-      "recent_news": [
-        {
-          "title": "BANVT Hisse Senedi Fiyatı ve Grafiği - Banvit Bandırma Vitaminli Yem Sanayi A.Ş.",
-          "source": "Sanayi Gazetesi",
-          "published_at": "2026-12-21T23:32:26+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 57,
-        "parabolic": 81,
-        "gap_reversal": 54,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "Son 10 seansta 4 adet sert yükseliş günü",
-        "BIST 100'e göre 20G +%19,6 pozitif ayrışma",
-        "+%4,5 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
-      ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 118.6,
-      "since_first_seen_pct": 3.04
-    },
-    {
-      "symbol": "GATEG",
-      "name": "GATE GROUP TEKNOLOJİ MEDYA VE SİBER GÜVENLİK HİZMETLERİ A.Ş.",
-      "price": 69.5,
-      "change_1d": 2.21,
-      "ret_10d": -24.46,
-      "ret_20d": -22.78,
-      "vs_xu100_20d": -26.05,
-      "rvol": 1.36,
-      "score": 55,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%26,0 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 76,
-        "parabolic": 0,
-        "gap_reversal": 48,
-        "unexplained_move": 88
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%26,0 negatif ayrışma",
-        "+%5,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
-      "symbol": "VEYAS",
-      "name": "TÜRKER VANGÖLÜ ENERJİ YATIRIM A.Ş.",
-      "price": 85.15,
-      "change_1d": -9.99,
-      "ret_10d": 19.42,
-      "ret_20d": 22.52,
-      "vs_xu100_20d": 19.25,
-      "rvol": 1.54,
+      "symbol": "EGEPO",
+      "name": "NASMED ÖZEL SAĞLIK HİZMETLERİ TİCARET A.Ş.",
+      "price": 4.68,
+      "change_1d": 9.86,
+      "ret_10d": 35.65,
+      "ret_20d": 16.71,
+      "vs_xu100_20d": 15.83,
+      "rvol": 1.92,
       "score": 54,
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%22,5 yükselerek aşırı hareket bölgesine girdi; son 7 günde 12 haber/KAP kaydı eşleşti.",
+      "summary_tr": "10 günde +%35,7 yükselerek aşırı hareket bölgesine girdi; son 7 günde 4 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 12,
+      "news_count_7d": 4,
       "recent_news": [
         {
-          "title": "Kaymakam Türker'den rehabilitasyon merkezine ziyaret",
-          "source": "İşin Detayı Haber",
-          "published_at": "2026-12-25T12:24:50+00:00"
+          "title": "Nasmed, pay geri alım programı başlattı: 30 milyon TL fon ayrıldı",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-23T12:45:29+00:00"
         },
         {
-          "title": "Borsa İstanbul, ANGEN.E ve VEYAS.E paylarına açığa satış yasağı getirdi",
-          "source": "Investing.com Türkiye",
-          "published_at": "2026-12-25T07:19:17+00:00"
+          "title": "Nasmed, 30 milyon TL’lik pay geri alım programı başlatıyor",
+          "source": "hibya.com",
+          "published_at": "2026-12-22T15:15:31+00:00"
         }
       ],
       "active_engine_count": 6,
       "engine_scores": {
-        "rvol": 0,
+        "rvol": 40,
         "pre_move": 0,
-        "xu100_divergence": 56,
-        "parabolic": 91,
+        "xu100_divergence": 44,
+        "parabolic": 95,
         "gap_reversal": 0,
         "unexplained_move": 0
       },
       "evidences": [
-        "10G +%19,4 aşırı hızlanma eğilimi",
-        "BIST 100'e göre 20G +%19,2 pozitif ayrışma"
+        "10G +%35,7 aşırı hızlanma eğilimi",
+        "BIST 100'e göre 20G +%15,8 pozitif ayrışma",
+        "Hacim 20G ortalamanın 1,9 katına çıktı"
       ],
       "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
       "first_seen_date": "2026-12-24",
-      "first_seen_price": 94.6,
-      "since_first_seen_pct": -9.99
+      "first_seen_price": 4.26,
+      "since_first_seen_pct": 9.86
     },
     {
       "symbol": "PEKGY",
@@ -2042,15 +1966,15 @@
       "change_1d": 5.33,
       "ret_10d": -8.14,
       "ret_20d": -50.93,
-      "vs_xu100_20d": -54.2,
+      "vs_xu100_20d": -51.81,
       "rvol": 0.96,
       "score": 54,
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%54,2 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 4 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde -%51,8 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 5 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 4,
+      "news_count_7d": 5,
       "recent_news": [
         {
           "title": "Peker GMYO 2026 yılı gayrimenkul değerleme şirketini değiştirdi (PEKGY)",
@@ -2058,9 +1982,9 @@
           "published_at": "2026-12-24T12:00:38+00:00"
         },
         {
-          "title": "SPK'dan Peker GYO'ya Dört Ayrı İdari Para Cezası",
-          "source": "Para Ajansı",
-          "published_at": "2026-12-23T07:30:00+00:00"
+          "title": "PEKGY Mali Tablolar - PEKER GMYO Bilanço",
+          "source": "Uzmanpara",
+          "published_at": "2026-12-23T15:10:01+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -2073,7 +1997,7 @@
         "unexplained_move": 0
       },
       "evidences": [
-        "BIST 100'e göre 20G -%54,2 negatif ayrışma",
+        "BIST 100'e göre 20G -%51,8 negatif ayrışma",
         "-%5,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
@@ -2082,47 +2006,47 @@
       "since_first_seen_pct": 5.33
     },
     {
-      "symbol": "DOHOL",
-      "name": "DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.",
-      "price": 18.76,
-      "change_1d": 4.45,
-      "ret_10d": 29.83,
-      "ret_20d": 25.23,
-      "vs_xu100_20d": 21.96,
-      "rvol": 0.82,
-      "score": 54,
+      "symbol": "EUYO",
+      "name": "EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 2.49,
+      "change_1d": -1.97,
+      "ret_10d": -10.11,
+      "ret_20d": -15.02,
+      "vs_xu100_20d": -15.9,
+      "rvol": 6.79,
+      "score": 53,
       "level": "watch",
       "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%25,2 yükselerek aşırı hareket bölgesine girdi; son 7 günde 3 haber/KAP kaydı eşleşti.",
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 6,8 katına çıkarken gün içi değişim -%2,0 oldu; son 7 günde 3 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
       "news_count_7d": 3,
       "recent_news": [
         {
-          "title": "DOHOL'dan 909,99 milyon TL'lik sermaye artırımı hamlesi",
-          "source": "YatırımX",
-          "published_at": "2026-12-24T12:46:26+00:00"
+          "title": "EURO YAT. ORT. (EUYO) Hisse Senedi",
+          "source": "Mynet Finans",
+          "published_at": "2026-12-25T23:52:46+00:00"
         },
         {
-          "title": "DOHOL — DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş. (Özel Durum Açıklaması)",
-          "source": "CNN Türk Finans",
-          "published_at": "2026-12-24T12:04:46+00:00"
+          "title": "Euro Menkul Kıymet’in EUHOL sermayesindeki payı arttı",
+          "source": "hibya.com",
+          "published_at": "2026-12-22T15:47:31+00:00"
         }
       ],
       "active_engine_count": 6,
       "engine_scores": {
-        "rvol": 0,
+        "rvol": 100,
         "pre_move": 0,
-        "xu100_divergence": 65,
-        "parabolic": 84,
+        "xu100_divergence": 45,
+        "parabolic": 0,
         "gap_reversal": 0,
         "unexplained_move": 0
       },
       "evidences": [
-        "20G +%25,2 hızlı yükseliş (2 güçlü gün)",
-        "BIST 100'e göre 20G +%22,0 pozitif ayrışma"
+        "Hacim 20G ortalamanın 6,8 katına çıktı",
+        "BIST 100'e göre 20G -%15,9 negatif ayrışma"
       ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
@@ -2134,7 +2058,7 @@
       "change_1d": 6.6,
       "ret_10d": 3.22,
       "ret_20d": 3.98,
-      "vs_xu100_20d": 0.71,
+      "vs_xu100_20d": 3.11,
       "rvol": 6.45,
       "score": 53,
       "level": "watch",
@@ -2174,158 +2098,65 @@
       "since_first_seen_pct": null
     },
     {
-      "symbol": "ORZAX",
-      "name": "ORZAKS İLAÇ VE KİMYA SANAYİ TİCARET A.Ş.",
-      "price": 72.75,
-      "change_1d": 6.91,
-      "ret_10d": 15.29,
-      "ret_20d": 11.15,
-      "vs_xu100_20d": 7.88,
-      "rvol": 3.96,
-      "score": 53,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,0 katına çıkarken gün içi değişim +%6,9 oldu; son 7 günde 7 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 7,
-      "recent_news": [
-        {
-          "title": "Orzaks, üretimi Türkiye sınırlarının dışına taşıyor: Yeni adres Özbekistan",
-          "source": "Sanayi Gazetesi",
-          "published_at": "2026-12-23T11:00:00+00:00"
-        },
-        {
-          "title": "Orzaks, Özbekistan gummy tesisi devralmasını 1,1 milyon dolarla tamamladı",
-          "source": "Investing.com Türkiye",
-          "published_at": "2026-12-21T09:50:03+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 81,
-        "pre_move": 0,
-        "xu100_divergence": 0,
-        "parabolic": 63,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 4,0 katına çıktı",
-        "Son 10 seansta 3 adet sert yükseliş günü"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
-      "symbol": "EGEPO",
-      "name": "NASMED ÖZEL SAĞLIK HİZMETLERİ TİCARET A.Ş.",
-      "price": 4.68,
-      "change_1d": 9.86,
-      "ret_10d": 35.65,
-      "ret_20d": 16.71,
-      "vs_xu100_20d": 13.44,
-      "rvol": 1.92,
+      "symbol": "FLAP",
+      "name": "FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş.",
+      "price": 2.83,
+      "change_1d": 4.81,
+      "ret_10d": 16.46,
+      "ret_20d": 31.63,
+      "vs_xu100_20d": 30.75,
+      "rvol": 1.04,
       "score": 53,
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "10 günde +%35,7 yükselerek aşırı hareket bölgesine girdi; son 7 günde 5 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%31,6 yükselerek aşırı hareket bölgesine girdi; son 7 günde 3 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 5,
+      "news_count_7d": 3,
       "recent_news": [
         {
-          "title": "Nasmed, pay geri alım programı başlattı: 30 milyon TL fon ayrıldı",
-          "source": "Investing.com Türkiye",
-          "published_at": "2026-12-23T12:45:29+00:00"
-        },
-        {
-          "title": "Nasmed, 30 milyon TL’lik pay geri alım programı başlatıyor",
-          "source": "hibya.com",
-          "published_at": "2026-12-22T15:15:31+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 40,
-        "pre_move": 0,
-        "xu100_divergence": 36,
-        "parabolic": 95,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "10G +%35,7 aşırı hızlanma eğilimi",
-        "Hacim 20G ortalamanın 1,9 katına çıktı",
-        "BIST 100'e göre 20G +%13,4 pozitif ayrışma"
-      ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 4.26,
-      "since_first_seen_pct": 9.86
-    },
-    {
-      "symbol": "KGYO",
-      "name": "KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 5.2,
-      "change_1d": 9.94,
-      "ret_10d": -28.86,
-      "ret_20d": -21.21,
-      "vs_xu100_20d": -24.48,
-      "rvol": 0.87,
-      "score": 53,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%8,1 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 2 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 2,
-      "recent_news": [
-        {
-          "title": "Koray GMYO'nun yeni yönetim kurulu başkanı Mehmet Kılıçkaya oldu (KGYO)",
+          "title": "Flap Kongre’nin esas sözleşme değişikliği tescil edildi",
           "source": "Borsatek",
-          "published_at": "2026-12-24T08:26:11+00:00"
+          "published_at": "2026-12-23T16:42:48+00:00"
         },
         {
-          "title": "KGYO Mali Tablolar - KORAY GMYO Bilanço",
-          "source": "Uzmanpara",
-          "published_at": "2026-12-23T15:10:01+00:00"
+          "title": "FLAP KONGRE TOPL - KAP Haberleri - 2026-12-22 tarihli",
+          "source": "Bloomberght",
+          "published_at": "2026-12-22T21:46:48+00:00"
         }
       ],
       "active_engine_count": 6,
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 73,
-        "parabolic": 0,
-        "gap_reversal": 72,
+        "xu100_divergence": 81,
+        "parabolic": 65,
+        "gap_reversal": 0,
         "unexplained_move": 0
       },
       "evidences": [
-        "BIST 100'e göre 20G -%24,5 negatif ayrışma",
-        "-%8,1 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
+        "BIST 100'e göre 20G +%30,7 pozitif ayrışma",
+        "20G +%31,6 hızlı yükseliş (2 güçlü gün)"
       ],
       "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": "2026-12-24",
-      "first_seen_price": 5.06,
-      "since_first_seen_pct": 2.77
+      "first_seen_price": 2.88,
+      "since_first_seen_pct": -1.74
     },
     {
-      "symbol": "DESPC",
-      "name": "DESPEC BİLGİSAYAR PAZARLAMA VE TİCARET A.Ş.",
-      "price": 16.51,
-      "change_1d": -1.14,
-      "ret_10d": -15.33,
-      "ret_20d": -19.62,
-      "vs_xu100_20d": -22.89,
-      "rvol": 1.12,
+      "symbol": "ALCAR",
+      "name": "ALARKO CARRIER SANAYİ VE TİCARET A.Ş.",
+      "price": 695.0,
+      "change_1d": 1.16,
+      "ret_10d": 11.92,
+      "ret_20d": 26.02,
+      "vs_xu100_20d": 25.14,
+      "rvol": 0.48,
       "score": 45,
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%22,9 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "summary_tr": "20 günde +%25,1 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
@@ -2333,14 +2164,14 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 68,
-        "parabolic": 0,
-        "gap_reversal": 55,
-        "unexplained_move": 85
+        "xu100_divergence": 75,
+        "parabolic": 47,
+        "gap_reversal": 0,
+        "unexplained_move": 88
       },
       "evidences": [
-        "BIST 100'e göre 20G -%22,9 negatif ayrışma",
-        "+%5,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "BIST 100'e göre 20G +%25,1 pozitif ayrışma",
+        "20G +%26,0 hızlı yükseliş (1 güçlü gün)",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
       "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
@@ -2349,13 +2180,85 @@
       "since_first_seen_pct": null
     },
     {
+      "symbol": "GENTS",
+      "name": "GENTAŞ DEKORATİF YÜZEYLER SANAYİ VE TİCARET A.Ş.",
+      "price": 2.37,
+      "change_1d": 3.04,
+      "ret_10d": -9.2,
+      "ret_20d": -16.25,
+      "vs_xu100_20d": -17.13,
+      "rvol": 3.24,
+      "score": 44,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,2 katına çıkarken gün içi değişim +%3,0 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 72,
+        "pre_move": 0,
+        "xu100_divergence": 49,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": 87
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 3,2 katına çıktı",
+        "BIST 100'e göre 20G -%17,1 negatif ayrışma",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
+      "symbol": "IZINV",
+      "name": "İZ YATIRIM HOLDİNG A.Ş.",
+      "price": 19.01,
+      "change_1d": 12.75,
+      "ret_10d": -13.59,
+      "ret_20d": -21.19,
+      "vs_xu100_20d": -22.06,
+      "rvol": 2.45,
+      "score": 44,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde -%22,1 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 55,
+        "pre_move": 0,
+        "xu100_divergence": 65,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": 84
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%22,1 negatif ayrışma",
+        "Hacim 20G ortalamanın 2,4 katına çıktı",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-25",
+      "first_seen_price": 19.01,
+      "since_first_seen_pct": 0.0
+    },
+    {
       "symbol": "AYES",
       "name": "AYES ÇELİK HASIR VE ÇİT SANAYİ A.Ş.",
       "price": 6.2,
       "change_1d": -0.96,
       "ret_10d": -3.43,
       "ret_20d": -1.59,
-      "vs_xu100_20d": -4.86,
+      "vs_xu100_20d": -2.47,
       "rvol": 2.35,
       "score": 44,
       "level": "watch",
@@ -2386,37 +2289,254 @@
       "since_first_seen_pct": null
     },
     {
-      "symbol": "DARDL",
-      "name": "DARDANEL ÖNENTAŞ GIDA SANAYİ A.Ş.",
-      "price": 0.77,
-      "change_1d": 5.48,
-      "ret_10d": -3.75,
-      "ret_20d": -9.41,
-      "vs_xu100_20d": -12.68,
-      "rvol": 4.22,
-      "score": 43,
+      "symbol": "INTEK",
+      "name": "İNNOSA TEKNOLOJİ A.Ş.",
+      "price": 164.0,
+      "change_1d": -9.69,
+      "ret_10d": -3.24,
+      "ret_20d": 23.31,
+      "vs_xu100_20d": 22.43,
+      "rvol": 0.72,
+      "score": 44,
       "level": "watch",
       "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,2 katına çıkarken gün içi değişim +%5,5 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde +%22,4 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
       "active_engine_count": 6,
       "engine_scores": {
-        "rvol": 83,
+        "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 34,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 90
+        "xu100_divergence": 66,
+        "parabolic": 45,
+        "gap_reversal": 43,
+        "unexplained_move": 85
       },
       "evidences": [
-        "Hacim 20G ortalamanın 4,2 katına çıktı",
-        "BIST 100'e göre 20G -%12,7 negatif ayrışma",
+        "BIST 100'e göre 20G +%22,4 pozitif ayrışma",
+        "Son 10 seansta 2 adet sert yükseliş günü",
+        "-%3,6 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 181.6,
+      "since_first_seen_pct": -9.69
+    },
+    {
+      "symbol": "MRGYO",
+      "name": "MARTI GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 0.84,
+      "change_1d": 5.0,
+      "ret_10d": -1.18,
+      "ret_20d": -16.0,
+      "vs_xu100_20d": -16.88,
+      "rvol": 3.18,
+      "score": 43,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,2 katına çıkarken gün içi değişim +%5,0 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 71,
+        "pre_move": 0,
+        "xu100_divergence": 48,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": 86
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 3,2 katına çıktı",
+        "BIST 100'e göre 20G -%16,9 negatif ayrışma",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
       "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-25",
+      "first_seen_price": 0.84,
+      "since_first_seen_pct": 0.0
+    },
+    {
+      "symbol": "OYYAT",
+      "name": "OYAK YATIRIM MENKUL DEGERLER A.S.",
+      "price": 17.75,
+      "change_1d": 1.14,
+      "ret_10d": -14.42,
+      "ret_20d": -19.46,
+      "vs_xu100_20d": -20.34,
+      "rvol": 2.59,
+      "score": 43,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Olağandışı Hareket",
+      "summary_tr": "20 günde -%19,5 hareketle olağan seyrinin dışına çıktı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 58,
+        "pre_move": 0,
+        "xu100_divergence": 59,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": 83
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%20,3 negatif ayrışma",
+        "Hacim 20G ortalamanın 2,6 katına çıktı",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
+      "symbol": "GATEG",
+      "name": "GATE GROUP TEKNOLOJİ MEDYA VE SİBER GÜVENLİK HİZMETLERİ A.Ş.",
+      "price": 69.5,
+      "change_1d": 2.21,
+      "ret_10d": -24.46,
+      "ret_20d": -22.78,
+      "vs_xu100_20d": -23.66,
+      "rvol": 1.36,
+      "score": 43,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde -%23,7 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 71,
+        "parabolic": 0,
+        "gap_reversal": 48,
+        "unexplained_move": 86
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%23,7 negatif ayrışma",
+        "+%5,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
+      "symbol": "TEHOL",
+      "name": "TERA YATIRIM TEKNOLOJİ HOLDİNG A.Ş.",
+      "price": 1.96,
+      "change_1d": -7.55,
+      "ret_10d": -8.41,
+      "ret_20d": -19.67,
+      "vs_xu100_20d": -20.55,
+      "rvol": 0.44,
+      "score": 43,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde -%20,6 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 60,
+        "parabolic": 0,
+        "gap_reversal": 59,
+        "unexplained_move": 83
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%20,6 negatif ayrışma",
+        "-%6,1 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 2.12,
+      "since_first_seen_pct": -7.55
+    },
+    {
+      "symbol": "YESIL",
+      "name": "YEŞİL YATIRIM HOLDİNG A.Ş.",
+      "price": 0.52,
+      "change_1d": 8.33,
+      "ret_10d": -11.86,
+      "ret_20d": -25.71,
+      "vs_xu100_20d": -26.59,
+      "rvol": 1.89,
+      "score": 42,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde -%26,6 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 38,
+        "pre_move": 0,
+        "xu100_divergence": 77,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": 88
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%26,6 negatif ayrışma",
+        "Hacim 20G ortalamanın 1,9 katına çıktı",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
+      "symbol": "DESPC",
+      "name": "DESPEC BİLGİSAYAR PAZARLAMA VE TİCARET A.Ş.",
+      "price": 16.51,
+      "change_1d": -1.14,
+      "ret_10d": -15.33,
+      "ret_20d": -19.62,
+      "vs_xu100_20d": -20.5,
+      "rvol": 1.12,
+      "score": 42,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde -%20,5 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 60,
+        "parabolic": 0,
+        "gap_reversal": 55,
+        "unexplained_move": 83
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%20,5 negatif ayrışma",
+        "+%5,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
@@ -2428,13 +2548,13 @@
       "change_1d": 2.2,
       "ret_10d": -9.72,
       "ret_20d": -19.35,
-      "vs_xu100_20d": -22.62,
+      "vs_xu100_20d": -20.23,
       "rvol": 2.31,
-      "score": 43,
+      "score": 41,
       "level": "watch",
       "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%22,6 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "phase_label": "Olağandışı Hareket",
+      "summary_tr": "20 günde -%19,4 hareketle olağan seyrinin dışına çıktı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
@@ -2442,270 +2562,17 @@
       "engine_scores": {
         "rvol": 52,
         "pre_move": 0,
-        "xu100_divergence": 67,
+        "xu100_divergence": 59,
         "parabolic": 0,
         "gap_reversal": 0,
-        "unexplained_move": 85
+        "unexplained_move": 83
       },
       "evidences": [
-        "BIST 100'e göre 20G -%22,6 negatif ayrışma",
+        "BIST 100'e göre 20G -%20,2 negatif ayrışma",
         "Hacim 20G ortalamanın 2,3 katına çıktı",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
       "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
-      "symbol": "YESIL",
-      "name": "YEŞİL YATIRIM HOLDİNG A.Ş.",
-      "price": 0.52,
-      "change_1d": 8.33,
-      "ret_10d": -11.86,
-      "ret_20d": -25.71,
-      "vs_xu100_20d": -28.98,
-      "rvol": 1.89,
-      "score": 43,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%29,0 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 38,
-        "pre_move": 0,
-        "xu100_divergence": 79,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 89
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%29,0 negatif ayrışma",
-        "Hacim 20G ortalamanın 1,9 katına çıktı",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
-      "symbol": "SUNTK",
-      "name": "SUN TEKSTİL SANAYİ VE TİCARET A.Ş.",
-      "price": 11.18,
-      "change_1d": 7.19,
-      "ret_10d": 0.45,
-      "ret_20d": -20.77,
-      "vs_xu100_20d": -24.04,
-      "rvol": 0.77,
-      "score": 43,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%24,0 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 72,
-        "parabolic": 0,
-        "gap_reversal": 47,
-        "unexplained_move": 87
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%24,0 negatif ayrışma",
-        "+%4,2 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 11.47,
-      "since_first_seen_pct": -2.53
-    },
-    {
-      "symbol": "KUVVA",
-      "name": "KUVVA GIDA TİCARET VE SANAYİ YATIRIMLARI A.Ş.",
-      "price": 63.05,
-      "change_1d": -4.47,
-      "ret_10d": 14.53,
-      "ret_20d": 22.67,
-      "vs_xu100_20d": 19.4,
-      "rvol": 0.34,
-      "score": 43,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Olağandışı Hareket",
-      "summary_tr": "20 günde +%22,7 hareketle olağan seyrinin dışına çıktı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 56,
-        "parabolic": 63,
-        "gap_reversal": 0,
-        "unexplained_move": 84
-      },
-      "evidences": [
-        "Son 10 seansta 3 adet sert yükseliş günü",
-        "BIST 100'e göre 20G +%19,4 pozitif ayrışma",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 66.0,
-      "since_first_seen_pct": -4.47
-    },
-    {
-      "symbol": "MTRYO",
-      "name": "METRO YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 5.1,
-      "change_1d": -3.23,
-      "ret_10d": -12.82,
-      "ret_20d": -20.19,
-      "vs_xu100_20d": -23.46,
-      "rvol": 2.06,
-      "score": 42,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%23,5 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 46,
-        "pre_move": 0,
-        "xu100_divergence": 70,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 86
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%23,5 negatif ayrışma",
-        "Hacim 20G ortalamanın 2,1 katına çıktı",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
-      "symbol": "NUGYO",
-      "name": "NUROL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 5.59,
-      "change_1d": 2.95,
-      "ret_10d": 1.64,
-      "ret_20d": -11.13,
-      "vs_xu100_20d": -14.4,
-      "rvol": 1.93,
-      "score": 42,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%6,6 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 41,
-        "pre_move": 0,
-        "xu100_divergence": 40,
-        "parabolic": 0,
-        "gap_reversal": 63,
-        "unexplained_move": 84
-      },
-      "evidences": [
-        "+%6,6 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Hacim 20G ortalamanın 1,9 katına çıktı",
-        "BIST 100'e göre 20G -%14,4 negatif ayrışma",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Seans açılışındaki likidite dengesizliği veya kâr realizasyonu olabilir.",
-      "first_seen_date": "2026-12-25",
-      "first_seen_price": 5.52,
-      "since_first_seen_pct": 1.27
-    },
-    {
-      "symbol": "ALCAR",
-      "name": "ALARKO CARRIER SANAYİ VE TİCARET A.Ş.",
-      "price": 695.0,
-      "change_1d": 1.16,
-      "ret_10d": 11.92,
-      "ret_20d": 26.02,
-      "vs_xu100_20d": 22.75,
-      "rvol": 0.48,
-      "score": 42,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde +%22,7 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 67,
-        "parabolic": 47,
-        "gap_reversal": 0,
-        "unexplained_move": 85
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%22,7 pozitif ayrışma",
-        "20G +%26,0 hızlı yükseliş (1 güçlü gün)",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
-      "symbol": "AHSGY",
-      "name": "AHES GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 6.56,
-      "change_1d": 2.5,
-      "ret_10d": -7.08,
-      "ret_20d": -11.59,
-      "vs_xu100_20d": -14.86,
-      "rvol": 3.12,
-      "score": 41,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,1 katına çıkarken gün içi değişim +%2,5 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 70,
-        "pre_move": 0,
-        "xu100_divergence": 41,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 86
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 3,1 katına çıktı",
-        "BIST 100'e göre 20G -%14,9 negatif ayrışma",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
@@ -2717,7 +2584,7 @@
       "change_1d": 9.84,
       "ret_10d": 21.0,
       "ret_20d": 4.15,
-      "vs_xu100_20d": 0.88,
+      "vs_xu100_20d": 3.27,
       "rvol": 2.04,
       "score": 41,
       "level": "watch",
@@ -2747,55 +2614,56 @@
       "since_first_seen_pct": null
     },
     {
-      "symbol": "BUCIM",
-      "name": "BURSA ÇİMENTO FABRİKASI A.Ş.",
-      "price": 1.36,
-      "change_1d": 0.74,
-      "ret_10d": -15.0,
-      "ret_20d": -33.82,
-      "vs_xu100_20d": -37.09,
-      "rvol": 1.67,
-      "score": 41,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%37,1 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 24,
-        "pre_move": 0,
-        "xu100_divergence": 87,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 91
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%37,1 negatif ayrışma",
-        "Hacim 20G ortalamanın 1,7 katına çıktı",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
-      "symbol": "ASTOR",
-      "name": "ASTOR ENERJİ A.Ş.",
-      "price": 127.6,
-      "change_1d": 1.35,
-      "ret_10d": -19.09,
-      "ret_20d": -12.78,
-      "vs_xu100_20d": -16.05,
-      "rvol": 0.9,
+      "symbol": "NUGYO",
+      "name": "NUROL GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 5.59,
+      "change_1d": 2.95,
+      "ret_10d": 1.64,
+      "ret_20d": -11.13,
+      "vs_xu100_20d": -12.01,
+      "rvol": 1.93,
       "score": 41,
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%7,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "summary_tr": "+%6,6 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 41,
+        "pre_move": 0,
+        "xu100_divergence": 32,
+        "parabolic": 0,
+        "gap_reversal": 63,
+        "unexplained_move": 84
+      },
+      "evidences": [
+        "+%6,6 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Hacim 20G ortalamanın 1,9 katına çıktı",
+        "BIST 100'e göre 20G -%12,0 negatif ayrışma",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Seans açılışındaki likidite dengesizliği veya kâr realizasyonu olabilir.",
+      "first_seen_date": "2026-12-25",
+      "first_seen_price": 5.52,
+      "since_first_seen_pct": 1.27
+    },
+    {
+      "symbol": "USHOL",
+      "name": "US YATIRIM HOLDING A.S.",
+      "price": 54.5,
+      "change_1d": 9.0,
+      "ret_10d": 21.11,
+      "ret_20d": 20.04,
+      "vs_xu100_20d": 19.16,
+      "rvol": 1.56,
+      "score": 41,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Olağandışı Hareket",
+      "summary_tr": "20 günde +%20,0 hareketle olağan seyrinin dışına çıktı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
@@ -2803,35 +2671,35 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 45,
-        "parabolic": 0,
-        "gap_reversal": 67,
-        "unexplained_move": 85
+        "xu100_divergence": 56,
+        "parabolic": 56,
+        "gap_reversal": 0,
+        "unexplained_move": 82
       },
       "evidences": [
-        "-%7,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "BIST 100'e göre 20G -%16,1 negatif ayrışma",
+        "BIST 100'e göre 20G +%19,2 pozitif ayrışma",
+        "10G +%21,1 aşırı hızlanma eğilimi",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
-      "alternative": "Seans açılışındaki likidite dengesizliği veya kâr realizasyonu olabilir.",
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
     },
     {
-      "symbol": "INTEK",
-      "name": "İNNOSA TEKNOLOJİ A.Ş.",
-      "price": 164.0,
-      "change_1d": -9.69,
-      "ret_10d": -3.24,
-      "ret_20d": 23.31,
-      "vs_xu100_20d": 20.04,
-      "rvol": 0.72,
+      "symbol": "SUNTK",
+      "name": "SUN TEKSTİL SANAYİ VE TİCARET A.Ş.",
+      "price": 11.18,
+      "change_1d": 7.19,
+      "ret_10d": 0.45,
+      "ret_20d": -20.77,
+      "vs_xu100_20d": -21.64,
+      "rvol": 0.77,
       "score": 41,
       "level": "watch",
       "is_pre_move": false,
-      "phase_label": "Olağandışı Hareket",
-      "summary_tr": "20 günde +%23,3 hareketle olağan seyrinin dışına çıktı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde -%21,6 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
@@ -2839,42 +2707,78 @@
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 58,
-        "parabolic": 45,
-        "gap_reversal": 43,
-        "unexplained_move": 82
+        "xu100_divergence": 64,
+        "parabolic": 0,
+        "gap_reversal": 47,
+        "unexplained_move": 84
       },
       "evidences": [
-        "BIST 100'e göre 20G +%20,0 pozitif ayrışma",
-        "Son 10 seansta 2 adet sert yükseliş günü",
-        "-%3,6 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "BIST 100'e göre 20G -%21,6 negatif ayrışma",
+        "+%4,2 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
       "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
       "first_seen_date": "2026-12-24",
-      "first_seen_price": 181.6,
-      "since_first_seen_pct": -9.69
+      "first_seen_price": 11.47,
+      "since_first_seen_pct": -2.53
     },
     {
-      "symbol": "MARTI",
-      "name": "MARTI OTEL İŞLETMELERİ A.Ş.",
-      "price": 0.94,
-      "change_1d": 4.44,
-      "ret_10d": 5.62,
-      "ret_20d": -6.93,
-      "vs_xu100_20d": -10.2,
-      "rvol": 4.4,
-      "score": 40,
+      "symbol": "ANELE",
+      "name": "ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş.",
+      "price": 10.74,
+      "change_1d": -5.54,
+      "ret_10d": -24.21,
+      "ret_20d": 18.54,
+      "vs_xu100_20d": 17.66,
+      "rvol": 0.18,
+      "score": 41,
       "level": "watch",
       "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,4 katına çıkarken gün içi değişim +%4,4 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "phase_label": "Olağandışı Hareket",
+      "summary_tr": "20 günde +%18,5 hareketle olağan seyrinin dışına çıktı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
       "active_engine_count": 6,
       "engine_scores": {
-        "rvol": 84,
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 51,
+        "parabolic": 45,
+        "gap_reversal": 49,
+        "unexplained_move": 80
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%17,7 pozitif ayrışma",
+        "-%4,6 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Son 10 seansta 2 adet sert yükseliş günü",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
+      "symbol": "DARDL",
+      "name": "DARDANEL ÖNENTAŞ GIDA SANAYİ A.Ş.",
+      "price": 0.77,
+      "change_1d": 5.48,
+      "ret_10d": -3.75,
+      "ret_20d": -9.41,
+      "vs_xu100_20d": -10.29,
+      "rvol": 4.22,
+      "score": 40,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,2 katına çıkarken gün içi değişim +%5,5 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 83,
         "pre_move": 0,
         "xu100_divergence": 26,
         "parabolic": 0,
@@ -2882,14 +2786,14 @@
         "unexplained_move": 90
       },
       "evidences": [
-        "Hacim 20G ortalamanın 4,4 katına çıktı",
-        "BIST 100'e göre 20G -%10,2 negatif ayrışma",
+        "Hacim 20G ortalamanın 4,2 katına çıktı",
+        "BIST 100'e göre 20G -%10,3 negatif ayrışma",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
       "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-25",
-      "first_seen_price": 0.97,
-      "since_first_seen_pct": -3.09
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
     },
     {
       "symbol": "GENIL",
@@ -2898,7 +2802,7 @@
       "change_1d": 9.91,
       "ret_10d": 11.45,
       "ret_20d": 9.91,
-      "vs_xu100_20d": 6.64,
+      "vs_xu100_20d": 9.03,
       "rvol": 2.87,
       "score": 40,
       "level": "watch",
@@ -2934,7 +2838,7 @@
       "change_1d": 4.98,
       "ret_10d": 0.18,
       "ret_20d": -5.74,
-      "vs_xu100_20d": -9.01,
+      "vs_xu100_20d": -6.62,
       "rvol": 2.41,
       "score": 40,
       "level": "watch",
@@ -2964,70 +2868,34 @@
       "since_first_seen_pct": null
     },
     {
-      "symbol": "CUSAN",
-      "name": "ÇUHADAROĞLU METAL SANAYİ VE PAZARLAMA A.Ş.",
-      "price": 10.77,
-      "change_1d": -4.35,
-      "ret_10d": -17.79,
-      "ret_20d": -33.52,
-      "vs_xu100_20d": -36.79,
-      "rvol": 1.62,
+      "symbol": "BUCIM",
+      "name": "BURSA ÇİMENTO FABRİKASI A.Ş.",
+      "price": 1.36,
+      "change_1d": 0.74,
+      "ret_10d": -15.0,
+      "ret_20d": -33.82,
+      "vs_xu100_20d": -34.7,
+      "rvol": 1.67,
       "score": 40,
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%36,8 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "summary_tr": "20 günde -%34,7 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
       "active_engine_count": 6,
       "engine_scores": {
-        "rvol": 22,
+        "rvol": 24,
         "pre_move": 0,
-        "xu100_divergence": 87,
+        "xu100_divergence": 85,
         "parabolic": 0,
         "gap_reversal": 0,
-        "unexplained_move": 91
+        "unexplained_move": 90
       },
       "evidences": [
-        "BIST 100'e göre 20G -%36,8 negatif ayrışma",
-        "Hacim 20G ortalamanın 1,6 katına çıktı",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
-      "symbol": "PSDTC",
-      "name": "PERGAMON STATUS DIŞ TİCARET A.Ş.",
-      "price": 26.02,
-      "change_1d": -3.77,
-      "ret_10d": -17.5,
-      "ret_20d": -17.27,
-      "vs_xu100_20d": -20.54,
-      "rvol": 0.79,
-      "score": 40,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%20,5 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 60,
-        "parabolic": 0,
-        "gap_reversal": 50,
-        "unexplained_move": 83
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%20,5 negatif ayrışma",
-        "-%3,8 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "BIST 100'e göre 20G -%34,7 negatif ayrışma",
+        "Hacim 20G ortalamanın 1,7 katına çıktı",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
       "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
@@ -3039,79 +2907,75 @@
   "all_scores": {
     "POLHO": 87,
     "BIGEN": 79,
+    "RUZYE": 74,
     "KTLEV": 73,
-    "RUZYE": 73,
     "NETGL": 73,
     "ANGEN": 73,
     "RTALB": 73,
+    "MHRGY": 72,
     "INTEM": 71,
-    "MHRGY": 70,
     "KRONT": 70,
-    "SELEC": 68,
-    "MAGEN": 65,
+    "SELEC": 69,
     "TRILC": 64,
-    "KARTN": 64,
-    "DOGUB": 64,
-    "CRDFA": 64,
-    "AKFGY": 62,
+    "KARTN": 63,
+    "DOGUB": 63,
+    "CRDFA": 63,
     "ISSEN": 62,
+    "MAGEN": 62,
     "ATSYH": 62,
-    "IMASM": 62,
-    "FLAP": 62,
+    "QUICK": 62,
     "DMRGD": 62,
-    "DEVA": 60,
-    "IDGYO": 60,
-    "QUICK": 60,
-    "ARTMS": 60,
-    "SILVR": 59,
-    "BALAT": 59,
-    "LXGYO": 59,
-    "SMART": 59,
-    "KRVGD": 58,
-    "EFOR": 58,
-    "GENTS": 57,
-    "IZINV": 57,
-    "BALSU": 57,
-    "KNFRT": 57,
-    "EUYO": 56,
+    "DEVA": 61,
+    "ARTMS": 61,
+    "LXGYO": 60,
+    "EFOR": 60,
+    "KGYO": 60,
+    "SMART": 60,
+    "AKFGY": 59,
+    "IDGYO": 59,
+    "BALSU": 59,
+    "GOZDE": 59,
+    "BALAT": 58,
+    "BANVT": 58,
+    "KNFRT": 58,
+    "AKSUE": 57,
+    "VEYAS": 57,
+    "DOHOL": 57,
     "LKMNH": 56,
-    "MRGYO": 56,
-    "OYYAT": 56,
-    "BARMA": 56,
-    "AKSUE": 56,
-    "GOZDE": 56,
+    "SILVR": 56,
     "DURKN": 56,
     "GUNDG": 56,
-    "EUHOL": 56,
-    "TEHOL": 56,
-    "BANVT": 55,
-    "GATEG": 55,
-    "VEYAS": 54,
+    "KUVVA": 56,
+    "KRVGD": 55,
+    "ORZAX": 55,
+    "BARMA": 55,
+    "IMASM": 55,
+    "EUHOL": 55,
+    "EGEPO": 54,
     "PEKGY": 54,
-    "DOHOL": 54,
+    "EUYO": 53,
     "ECILC": 53,
-    "ORZAX": 53,
-    "EGEPO": 53,
-    "KGYO": 53,
-    "DESPC": 45,
+    "FLAP": 53,
+    "ALCAR": 45,
+    "GENTS": 44,
+    "IZINV": 44,
     "AYES": 44,
-    "DARDL": 43,
-    "ODAS": 43,
-    "YESIL": 43,
-    "SUNTK": 43,
-    "KUVVA": 43,
-    "MTRYO": 42,
-    "NUGYO": 42,
-    "ALCAR": 42,
-    "AHSGY": 41,
+    "INTEK": 44,
+    "MRGYO": 43,
+    "OYYAT": 43,
+    "GATEG": 43,
+    "TEHOL": 43,
+    "YESIL": 42,
+    "DESPC": 42,
+    "ODAS": 41,
     "ATAGY": 41,
-    "BUCIM": 41,
-    "ASTOR": 41,
-    "INTEK": 41,
-    "MARTI": 40,
+    "NUGYO": 41,
+    "USHOL": 41,
+    "SUNTK": 41,
+    "ANELE": 41,
+    "DARDL": 40,
     "GENIL": 40,
     "KENT": 40,
-    "CUSAN": 40,
-    "PSDTC": 40
+    "BUCIM": 40
   }
 }
