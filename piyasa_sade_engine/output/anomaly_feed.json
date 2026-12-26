@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T19:51:25.858271+00:00",
+  "generated_at": "2026-12-26T20:54:00.147170+00:00",
   "market_status": "weekend",
   "universe": "BIST",
   "scanned_count": 624,
@@ -12,7 +12,7 @@
     "strong_count": 4,
     "attention_count": 20,
     "watch_count": 39,
-    "unexplained_count": 32,
+    "unexplained_count": 33,
     "pre_move_count": 0
   },
   "items": [
@@ -332,6 +332,43 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 2.63,
       "since_first_seen_pct": 4.18
+    },
+    {
+      "symbol": "LXGYO",
+      "name": "LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 6.27,
+      "change_1d": 5.38,
+      "ret_10d": 29.01,
+      "ret_20d": 27.7,
+      "vs_xu100_20d": 26.82,
+      "rvol": 1.66,
+      "score": 70,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%27,7 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 24,
+        "pre_move": 0,
+        "xu100_divergence": 77,
+        "parabolic": 82,
+        "gap_reversal": 0,
+        "unexplained_move": 90
+      },
+      "evidences": [
+        "20G +%27,7 hızlı yükseliş (1 güçlü gün)",
+        "BIST 100'e göre 20G +%26,8 pozitif ayrışma",
+        "Hacim 20G ortalamanın 1,7 katına çıktı",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
+      "first_seen_date": "2026-12-25",
+      "first_seen_price": 6.27,
+      "since_first_seen_pct": 0.0
     },
     {
       "symbol": "KRONT",
@@ -768,9 +805,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%10,0 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 23 haber/KAP kaydı eşleşti.",
+      "summary_tr": "-%10,0 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 22 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 23,
+      "news_count_7d": 22,
       "recent_news": [
         {
           "title": "Kartonsan’da genel müdür Ali Cem Cansu görevinden ayrıldı",
@@ -848,48 +885,6 @@
       "first_seen_date": "2026-12-25",
       "first_seen_price": 77.0,
       "since_first_seen_pct": -0.26
-    },
-    {
-      "symbol": "LXGYO",
-      "name": "LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 6.27,
-      "change_1d": 5.38,
-      "ret_10d": 29.01,
-      "ret_20d": 27.7,
-      "vs_xu100_20d": 26.82,
-      "rvol": 1.66,
-      "score": 60,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%27,7 yükselerek aşırı hareket bölgesine girdi; son 7 günde 1 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 1,
-      "recent_news": [
-        {
-          "title": "Luxera GYO haberleri",
-          "source": "Borsatek",
-          "published_at": "2026-12-22T18:00:28+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 24,
-        "pre_move": 0,
-        "xu100_divergence": 77,
-        "parabolic": 82,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "20G +%27,7 hızlı yükseliş (1 güçlü gün)",
-        "BIST 100'e göre 20G +%26,8 pozitif ayrışma",
-        "Hacim 20G ortalamanın 1,7 katına çıktı"
-      ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
-      "first_seen_date": "2026-12-25",
-      "first_seen_price": 6.27,
-      "since_first_seen_pct": 0.0
     },
     {
       "symbol": "BANVT",
@@ -2601,6 +2596,7 @@
     "NETGL": 73,
     "RTALB": 73,
     "MHRGY": 72,
+    "LXGYO": 70,
     "KRONT": 70,
     "SELEC": 69,
     "RUZYE": 68,
@@ -2613,7 +2609,6 @@
     "KGYO": 62,
     "KARTN": 61,
     "DEVA": 60,
-    "LXGYO": 60,
     "BANVT": 60,
     "ARTMS": 60,
     "EFOR": 60,
