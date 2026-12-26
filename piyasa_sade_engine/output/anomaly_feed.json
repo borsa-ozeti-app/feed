@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T10:55:01.590761+00:00",
+  "generated_at": "2026-12-26T11:50:20.448937+00:00",
   "market_status": "weekend",
   "universe": "BIST",
   "scanned_count": 624,
@@ -12,7 +12,7 @@
     "strong_count": 4,
     "attention_count": 21,
     "watch_count": 38,
-    "unexplained_count": 33,
+    "unexplained_count": 32,
     "pre_move_count": 0
   },
   "items": [
@@ -805,19 +805,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%10,0 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 16 haber/KAP kaydı eşleşti.",
+      "summary_tr": "-%10,0 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 17 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 16,
+      "news_count_7d": 17,
       "recent_news": [
+        {
+          "title": "Kartonsan’da ücret pazarlığı! Teklif edilen miktarlar ne kadar?",
+          "source": "Bağımsız Kocaeli Gazetesi",
+          "published_at": "2026-12-26T10:51:25+00:00"
+        },
         {
           "title": "Kartonsan’dan KAP’a iki önemli açıklama! Genel müdür değişti, zorunlu pay teklifi belli oldu",
           "source": "Bağımsız Kocaeli Gazetesi",
           "published_at": "2026-12-26T10:41:31+00:00"
-        },
-        {
-          "title": "Kartonsan'da önemli gelişmeler! Görev değişikliği yapıldı",
-          "source": "İşte Kocaeli",
-          "published_at": "2026-12-26T09:37:19+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -852,9 +852,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 13,0 katına çıkarken gün içi değişim +%3,6 oldu; son 7 günde 6 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 13,0 katına çıkarken gün içi değişim +%3,6 oldu; son 7 günde 7 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 6,
+      "news_count_7d": 7,
       "recent_news": [
         {
           "title": "Deva lideri Babacan: Ekonomide zurnanın zırt dediği yerdeyiz",
@@ -1323,9 +1323,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%22,5 yükselerek aşırı hareket bölgesine girdi; son 7 günde 11 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%22,5 yükselerek aşırı hareket bölgesine girdi; son 7 günde 12 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 11,
+      "news_count_7d": 12,
       "recent_news": [
         {
           "title": "Borsada Kaybettiren Hisseler: BAHKM, MERKO, VEYAS Ve Diğerleri",
@@ -1811,9 +1811,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,0 katına çıkarken gün içi değişim +%6,9 oldu; son 7 günde 7 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,0 katına çıkarken gün içi değişim +%6,9 oldu; son 7 günde 6 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 7,
+      "news_count_7d": 6,
       "recent_news": [
         {
           "title": "Orzaks, üretimi Türkiye sınırlarının dışına taşıyor: Yeni adres Özbekistan",
@@ -1938,42 +1938,6 @@
       "since_first_seen_pct": null
     },
     {
-      "symbol": "ASTOR",
-      "name": "ASTOR ENERJİ A.Ş.",
-      "price": 127.6,
-      "change_1d": -1.62,
-      "ret_10d": -17.84,
-      "ret_20d": -20.7,
-      "vs_xu100_20d": -21.58,
-      "rvol": 0.38,
-      "score": 55,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%7,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 64,
-        "parabolic": 0,
-        "gap_reversal": 60,
-        "unexplained_move": 84
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%21,6 negatif ayrışma",
-        "-%7,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
       "symbol": "EUYO",
       "name": "EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.",
       "price": 2.49,
@@ -1996,9 +1960,9 @@
           "published_at": "2026-12-25T23:52:46+00:00"
         },
         {
-          "title": "Euro Menkul Kıymet’in EUHOL sermayesindeki payı arttı",
-          "source": "hibya.com",
-          "published_at": "2026-12-22T15:47:31+00:00"
+          "title": "Euro Menkul Kıymet YO, hisse fiyatı pay başına NAD’ın 2 katını aştı",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-23T15:22:28+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -2185,6 +2149,47 @@
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
       "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
+      "symbol": "ASTOR",
+      "name": "ASTOR ENERJİ A.Ş.",
+      "price": 127.6,
+      "change_1d": -1.62,
+      "ret_10d": -17.84,
+      "ret_20d": -20.7,
+      "vs_xu100_20d": -21.58,
+      "rvol": 0.38,
+      "score": 45,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Boşluk & Dönüş",
+      "summary_tr": "-%7,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 1,
+      "recent_news": [
+        {
+          "title": "Borsa İstanbul'dan ASTOR Ve VESTL Vadeli İşlemlerine İlişkin Duyuru",
+          "source": "Finans Hattı",
+          "published_at": "2026-12-25T15:55:13+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 64,
+        "parabolic": 0,
+        "gap_reversal": 60,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%21,6 negatif ayrışma",
+        "-%7,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
@@ -2635,12 +2640,12 @@
     "ORZAX": 55,
     "DGNMO": 55,
     "TUCLK": 55,
-    "ASTOR": 55,
     "EUYO": 54,
     "EGEPO": 54,
     "ECILC": 53,
     "KRVGD": 53,
     "DARDL": 45,
+    "ASTOR": 45,
     "INTEK": 44,
     "RAYSG": 43,
     "TEHOL": 43,
