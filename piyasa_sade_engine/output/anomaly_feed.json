@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T07:23:22.457174+00:00",
+  "generated_at": "2026-12-26T08:28:38.349893+00:00",
   "market_status": "weekend",
   "universe": "BIST",
   "scanned_count": 624,
@@ -10,9 +10,9 @@
   "data_note": "AKD, L2 emir defteri ve tick taraf kimliği ücretsiz veride yoktur; sadece OHLCV + haber/KAP çapraz kontrolü kullanılır.",
   "summary": {
     "strong_count": 2,
-    "attention_count": 24,
-    "watch_count": 46,
-    "unexplained_count": 42,
+    "attention_count": 23,
+    "watch_count": 47,
+    "unexplained_count": 41,
     "pre_move_count": 1
   },
   "items": [
@@ -205,19 +205,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%58,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 10 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%58,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 11 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 10,
+      "news_count_7d": 11,
       "recent_news": [
+        {
+          "title": "Halka Arz Edilem Son Hisselerde Haftanın Lideri NETGL Oldu!",
+          "source": "Borsa Gundem",
+          "published_at": "2026-12-26T07:06:00+00:00"
+        },
         {
           "title": "Borsa İstanbul’dan RTALB ve NETGL hisselerine 1 aylık işlem yasağı!",
           "source": "Ekovitrin Haber",
           "published_at": "2026-12-24T05:08:00+00:00"
-        },
-        {
-          "title": "Para Çıkışı Olan Hisseler: HALKB, NETGL, TKFEN (23.12.2026)",
-          "source": "Finans Hattı",
-          "published_at": "2026-12-23T19:55:14+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -587,42 +587,6 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 61.75,
       "since_first_seen_pct": -0.81
-    },
-    {
-      "symbol": "DOGUB",
-      "name": "DOĞUSAN BORU SANAYİ VE TİCARET A.Ş.",
-      "price": 29.72,
-      "change_1d": 7.22,
-      "ret_10d": -2.37,
-      "ret_20d": -27.58,
-      "vs_xu100_20d": -28.46,
-      "rvol": 1.03,
-      "score": 63,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%6,1 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 78,
-        "parabolic": 0,
-        "gap_reversal": 66,
-        "unexplained_move": 88
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%28,5 negatif ayrışma",
-        "-%6,1 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 30.48,
-      "since_first_seen_pct": -2.49
     },
     {
       "symbol": "CRDFA",
@@ -1192,9 +1156,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%22,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 20 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%22,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 19 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 20,
+      "news_count_7d": 19,
       "recent_news": [
         {
           "title": "Türk Fındığı Şili’ye Taşındı! Balsu Gıda Üretime Başladı",
@@ -1425,9 +1389,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%22,5 yükselerek aşırı hareket bölgesine girdi; son 7 günde 11 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%22,5 yükselerek aşırı hareket bölgesine girdi; son 7 günde 12 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 11,
+      "news_count_7d": 12,
       "recent_news": [
         {
           "title": "Borsada Kaybettiren Hisseler: BAHKM, MERKO, VEYAS Ve Diğerleri",
@@ -1625,19 +1589,19 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%68,3 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 2 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde -%68,3 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 3 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 2,
+      "news_count_7d": 3,
       "recent_news": [
+        {
+          "title": "GUNDG Hisse Yorumları (GUNDOGDU GIDA Güncel Yorumlar)",
+          "source": "Mynet Finans",
+          "published_at": "2026-12-25T11:46:22+00:00"
+        },
         {
           "title": "8 gündür taban gidiyordu: GUNDG hisseleri tavan oldu",
           "source": "Hisse.net",
           "published_at": "2026-12-25T08:33:22+00:00"
-        },
-        {
-          "title": "MKK, ODINE ve GUNDG dahil 7 şirkette pay sahipliği değişimlerini açıkladı",
-          "source": "Borsa Gundem",
-          "published_at": "2026-12-23T06:46:00+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -2142,6 +2106,47 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 2.88,
       "since_first_seen_pct": -1.74
+    },
+    {
+      "symbol": "DOGUB",
+      "name": "DOĞUSAN BORU SANAYİ VE TİCARET A.Ş.",
+      "price": 29.72,
+      "change_1d": 7.22,
+      "ret_10d": -2.37,
+      "ret_20d": -27.58,
+      "vs_xu100_20d": -28.46,
+      "rvol": 1.03,
+      "score": 53,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Boşluk & Dönüş",
+      "summary_tr": "-%6,1 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 1,
+      "recent_news": [
+        {
+          "title": "DOGUB Hisse Senedi Fiyatı ve Grafiği - Doğusan Boru Sanayi ve Ticaret A.Ş.",
+          "source": "Sanayi Gazetesi",
+          "published_at": "2026-12-26T06:10:32+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 78,
+        "parabolic": 0,
+        "gap_reversal": 66,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%28,5 negatif ayrışma",
+        "-%6,1 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 30.48,
+      "since_first_seen_pct": -2.49
     },
     {
       "symbol": "ALCAR",
@@ -2918,7 +2923,6 @@
     "SELEC": 69,
     "TRILC": 64,
     "KARTN": 63,
-    "DOGUB": 63,
     "CRDFA": 63,
     "ISSEN": 62,
     "MAGEN": 62,
@@ -2956,6 +2960,7 @@
     "EUYO": 53,
     "ECILC": 53,
     "FLAP": 53,
+    "DOGUB": 53,
     "ALCAR": 45,
     "GENTS": 44,
     "IZINV": 44,
