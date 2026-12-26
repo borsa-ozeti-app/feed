@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T18:17:50.281264+00:00",
+  "generated_at": "2026-12-26T19:06:02.153406+00:00",
   "market_status": "weekend",
   "universe": "BIST",
   "scanned_count": 624,
@@ -12,7 +12,7 @@
     "strong_count": 4,
     "attention_count": 20,
     "watch_count": 39,
-    "unexplained_count": 32,
+    "unexplained_count": 34,
     "pre_move_count": 0
   },
   "items": [
@@ -195,6 +195,42 @@
       "since_first_seen_pct": 0.0
     },
     {
+      "symbol": "SEKUR",
+      "name": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.",
+      "price": 1.58,
+      "change_1d": 4.64,
+      "ret_10d": -11.24,
+      "ret_20d": -43.57,
+      "vs_xu100_20d": -44.45,
+      "rvol": 0.75,
+      "score": 73,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Boşluk & Dönüş",
+      "summary_tr": "+%7,9 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 94,
+        "parabolic": 0,
+        "gap_reversal": 79,
+        "unexplained_move": 93
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%44,5 negatif ayrışma",
+        "+%7,9 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-25",
+      "first_seen_price": 1.62,
+      "since_first_seen_pct": -2.47
+    },
+    {
       "symbol": "NETGL",
       "name": "NET GLOBAL ENDUSTRIYEL YATIRIMLAR A.S.",
       "price": 22.88,
@@ -253,19 +289,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%118,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 9 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%118,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 10 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 9,
+      "news_count_7d": 10,
       "recent_news": [
+        {
+          "title": "SAĞLIK RALLİSİ! ASTOR GLRMK KTLEV İSCTR ALTNY KCAER RTALB GENİL SELEC ECİLC LKMNH",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-26T18:21:55+00:00"
+        },
         {
           "title": "ONCSM ve RTALB tavan: Kovid rallisi mi, tuzak mı? Adil Değer ne diyor?",
           "source": "Investing.com Türkiye",
           "published_at": "2026-12-25T08:59:48+00:00"
-        },
-        {
-          "title": "Tedbirin ilk gününde tavan! RTALB dört günde yüzde 45 prim...",
-          "source": "Hisse.net",
-          "published_at": "2026-12-24T11:39:49+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -285,6 +321,43 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 3.46,
       "since_first_seen_pct": 9.83
+    },
+    {
+      "symbol": "MAGEN",
+      "name": "MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.",
+      "price": 1.92,
+      "change_1d": 4.92,
+      "ret_10d": -36.42,
+      "ret_20d": -42.69,
+      "vs_xu100_20d": -43.57,
+      "rvol": 2.89,
+      "score": 72,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 2,9 katına çıkarken gün içi değişim +%4,9 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 65,
+        "pre_move": 0,
+        "xu100_divergence": 94,
+        "parabolic": 0,
+        "gap_reversal": 49,
+        "unexplained_move": 93
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%43,6 negatif ayrışma",
+        "Hacim 20G ortalamanın 2,9 katına çıktı",
+        "-%5,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 1.83,
+      "since_first_seen_pct": 4.92
     },
     {
       "symbol": "MHRGY",
@@ -392,19 +465,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%40,6 yükselerek aşırı hareket bölgesine girdi; son 7 günde 2 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%40,6 yükselerek aşırı hareket bölgesine girdi; son 7 günde 3 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 2,
+      "news_count_7d": 3,
       "recent_news": [
+        {
+          "title": "SAĞLIK RALLİSİ! ASTOR GLRMK KTLEV İSCTR ALTNY KCAER RTALB GENİL SELEC ECİLC LKMNH",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-26T18:21:55+00:00"
+        },
         {
           "title": "ARMGD, DMRGD, SELEC ve KRONT için tedbir kararı",
           "source": "Paratic Haber",
           "published_at": "2026-12-21T18:09:05+00:00"
-        },
-        {
-          "title": "ARMGD, DMRGD ve SELEC paylarında brüt takas tedbiri uygulanacak",
-          "source": "hibya.com",
-          "published_at": "2026-12-21T15:44:25+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -474,19 +547,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%44,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 21 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%44,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 22 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 21,
+      "news_count_7d": 22,
       "recent_news": [
+        {
+          "title": "SAĞLIK RALLİSİ! ASTOR GLRMK KTLEV İSCTR ALTNY KCAER RTALB GENİL SELEC ECİLC LKMNH",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-26T18:21:55+00:00"
+        },
         {
           "title": "KTLEV Hisse Senedi Fiyatı ve Grafiği - Katılımevim Tasarruf Finansman A.Ş.",
           "source": "Sanayi Gazetesi",
           "published_at": "2026-12-26T10:39:29+00:00"
-        },
-        {
-          "title": "BofA’nın borsada satış listesinde Katılımevim ilk sırada",
-          "source": "Paratic Haber",
-          "published_at": "2026-12-25T19:44:12+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -543,52 +616,6 @@
       "first_seen_date": "2026-12-25",
       "first_seen_price": 19.01,
       "since_first_seen_pct": 0.0
-    },
-    {
-      "symbol": "SEKUR",
-      "name": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.",
-      "price": 1.58,
-      "change_1d": 4.64,
-      "ret_10d": -11.24,
-      "ret_20d": -43.57,
-      "vs_xu100_20d": -44.45,
-      "rvol": 0.75,
-      "score": 63,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%7,9 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 7 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 7,
-      "recent_news": [
-        {
-          "title": "SEKURO PLASTİK AMBALAJ haberleri",
-          "source": "Borsatek",
-          "published_at": "2026-12-24T22:10:09+00:00"
-        },
-        {
-          "title": "Sekuro Plastik, yönetim kuruluna Murat Esen ve Ömer Niyazi Erten’i atadı",
-          "source": "Investing.com Türkiye",
-          "published_at": "2026-12-24T15:19:47+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 94,
-        "parabolic": 0,
-        "gap_reversal": 79,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%44,5 negatif ayrışma",
-        "+%7,9 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-25",
-      "first_seen_price": 1.62,
-      "since_first_seen_pct": -2.47
     },
     {
       "symbol": "CRDFA",
@@ -671,53 +698,6 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 4.47,
       "since_first_seen_pct": 7.16
-    },
-    {
-      "symbol": "MAGEN",
-      "name": "MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.",
-      "price": 1.92,
-      "change_1d": 4.92,
-      "ret_10d": -36.42,
-      "ret_20d": -42.69,
-      "vs_xu100_20d": -43.57,
-      "rvol": 2.89,
-      "score": 62,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 2,9 katına çıkarken gün içi değişim +%4,9 oldu; son 7 günde 5 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 5,
-      "recent_news": [
-        {
-          "title": "MAGEN Hisse Senedi Fiyatı ve Grafiği - Margün Enerji Üretim Sanayi ve Ticaret A.Ş.",
-          "source": "Sanayi Gazetesi",
-          "published_at": "2026-12-25T11:01:02+00:00"
-        },
-        {
-          "title": "MAGEN yatırımcısının kabusu! Margün Enerji hissesi yüzde 95 eridi, şimdi de rehinli pay kavgası çıktı",
-          "source": "ParaMedya",
-          "published_at": "2026-12-24T15:47:35+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 65,
-        "pre_move": 0,
-        "xu100_divergence": 94,
-        "parabolic": 0,
-        "gap_reversal": 49,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%43,6 negatif ayrışma",
-        "Hacim 20G ortalamanın 2,9 katına çıktı",
-        "-%5,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 1.83,
-      "since_first_seen_pct": 4.92
     },
     {
       "symbol": "KGYO",
@@ -815,9 +795,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 13,0 katına çıkarken gün içi değişim +%3,6 oldu; son 7 günde 7 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 13,0 katına çıkarken gün içi değişim +%3,6 oldu; son 7 günde 6 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 7,
+      "news_count_7d": 6,
       "recent_news": [
         {
           "title": "Deva lideri Babacan: Ekonomide zurnanın zırt dediği yerdeyiz",
@@ -1328,9 +1308,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%22,5 yükselerek aşırı hareket bölgesine girdi; son 7 günde 11 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%22,5 yükselerek aşırı hareket bölgesine girdi; son 7 günde 10 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 11,
+      "news_count_7d": 10,
       "recent_news": [
         {
           "title": "Borsada Kaybettiren Hisseler: BAHKM, MERKO, VEYAS Ve Diğerleri",
@@ -2598,18 +2578,18 @@
     "POLHO": 79,
     "BIGEN": 79,
     "TRILC": 77,
+    "SEKUR": 73,
     "NETGL": 73,
     "RTALB": 73,
+    "MAGEN": 72,
     "MHRGY": 72,
     "KRONT": 70,
     "SELEC": 69,
     "RUZYE": 68,
     "KTLEV": 65,
     "IZINV": 64,
-    "SEKUR": 63,
     "CRDFA": 63,
     "ISSEN": 62,
-    "MAGEN": 62,
     "KGYO": 62,
     "KARTN": 61,
     "DEVA": 60,
