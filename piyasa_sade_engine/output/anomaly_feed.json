@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T13:31:00.648056+00:00",
+  "generated_at": "2026-12-26T14:18:16.290986+00:00",
   "market_status": "weekend",
   "universe": "BIST",
-  "scanned_count": 624,
-  "scored_count": 621,
+  "scanned_count": 620,
+  "scored_count": 617,
   "active_engines": 6,
   "news_cross_check_available": true,
   "data_note": "AKD, L2 emir defteri ve tick taraf kimliği ücretsiz veride yoktur; sadece OHLCV + haber/KAP çapraz kontrolü kullanılır.",
   "summary": {
-    "strong_count": 5,
-    "attention_count": 21,
-    "watch_count": 37,
-    "unexplained_count": 37,
+    "strong_count": 4,
+    "attention_count": 18,
+    "watch_count": 40,
+    "unexplained_count": 30,
     "pre_move_count": 0
   },
   "items": [
@@ -195,78 +195,6 @@
       "since_first_seen_pct": 0.0
     },
     {
-      "symbol": "KTLEV",
-      "name": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş.",
-      "price": 11.56,
-      "change_1d": 0.09,
-      "ret_10d": -12.69,
-      "ret_20d": 44.32,
-      "vs_xu100_20d": 43.44,
-      "rvol": 1.34,
-      "score": 75,
-      "level": "strong",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%44,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 93,
-        "parabolic": 84,
-        "gap_reversal": 0,
-        "unexplained_move": 93
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%43,4 pozitif ayrışma",
-        "20G +%44,3 hızlı yükseliş (2 güçlü gün)",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 11.55,
-      "since_first_seen_pct": 0.09
-    },
-    {
-      "symbol": "SEKUR",
-      "name": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.",
-      "price": 1.58,
-      "change_1d": 4.64,
-      "ret_10d": -11.24,
-      "ret_20d": -43.57,
-      "vs_xu100_20d": -44.45,
-      "rvol": 0.75,
-      "score": 73,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%7,9 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 94,
-        "parabolic": 0,
-        "gap_reversal": 79,
-        "unexplained_move": 93
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%44,5 negatif ayrışma",
-        "+%7,9 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-25",
-      "first_seen_price": 1.62,
-      "since_first_seen_pct": -2.47
-    },
-    {
       "symbol": "NETGL",
       "name": "NET GLOBAL ENDUSTRIYEL YATIRIMLAR A.S.",
       "price": 22.88,
@@ -406,43 +334,6 @@
       "since_first_seen_pct": 4.18
     },
     {
-      "symbol": "LXGYO",
-      "name": "LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 6.27,
-      "change_1d": 5.38,
-      "ret_10d": 29.01,
-      "ret_20d": 27.7,
-      "vs_xu100_20d": 26.82,
-      "rvol": 1.66,
-      "score": 70,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%27,7 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 24,
-        "pre_move": 0,
-        "xu100_divergence": 77,
-        "parabolic": 82,
-        "gap_reversal": 0,
-        "unexplained_move": 90
-      },
-      "evidences": [
-        "20G +%27,7 hızlı yükseliş (1 güçlü gün)",
-        "BIST 100'e göre 20G +%26,8 pozitif ayrışma",
-        "Hacim 20G ortalamanın 1,7 katına çıktı",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
-      "first_seen_date": "2026-12-25",
-      "first_seen_price": 6.27,
-      "since_first_seen_pct": 0.0
-    },
-    {
       "symbol": "KRONT",
       "name": "KRON TEKNOLOJİ A.Ş.",
       "price": 21.92,
@@ -571,113 +462,96 @@
       "since_first_seen_pct": -1.61
     },
     {
-      "symbol": "FLAP",
-      "name": "FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş.",
-      "price": 2.83,
-      "change_1d": -1.74,
-      "ret_10d": 17.43,
-      "ret_20d": 34.12,
-      "vs_xu100_20d": 33.24,
-      "rvol": 0.68,
-      "score": 67,
+      "symbol": "KTLEV",
+      "name": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş.",
+      "price": 11.56,
+      "change_1d": 0.09,
+      "ret_10d": -12.69,
+      "ret_20d": 44.32,
+      "vs_xu100_20d": 43.44,
+      "rvol": 1.34,
+      "score": 65,
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%34,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
+      "summary_tr": "20 günde +%44,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 21 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 21,
+      "recent_news": [
+        {
+          "title": "KTLEV Hisse Senedi Fiyatı ve Grafiği - Katılımevim Tasarruf Finansman A.Ş.",
+          "source": "Sanayi Gazetesi",
+          "published_at": "2026-12-26T10:39:29+00:00"
+        },
+        {
+          "title": "BofA’nın borsada satış listesinde Katılımevim ilk sırada",
+          "source": "Paratic Haber",
+          "published_at": "2026-12-25T19:44:12+00:00"
+        }
+      ],
       "active_engine_count": 6,
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 83,
-        "parabolic": 73,
+        "xu100_divergence": 93,
+        "parabolic": 84,
         "gap_reversal": 0,
-        "unexplained_move": 90
+        "unexplained_move": 0
       },
       "evidences": [
-        "BIST 100'e göre 20G +%33,2 pozitif ayrışma",
-        "20G +%34,1 hızlı yükseliş (3 güçlü gün)",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
+        "BIST 100'e göre 20G +%43,4 pozitif ayrışma",
+        "20G +%44,3 hızlı yükseliş (2 güçlü gün)"
       ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": "2026-12-24",
-      "first_seen_price": 2.88,
-      "since_first_seen_pct": -1.74
+      "first_seen_price": 11.55,
+      "since_first_seen_pct": 0.09
     },
     {
-      "symbol": "IZINV",
-      "name": "İZ YATIRIM HOLDİNG A.Ş.",
-      "price": 19.01,
-      "change_1d": 2.54,
-      "ret_10d": -13.67,
-      "ret_20d": -23.04,
-      "vs_xu100_20d": -23.92,
-      "rvol": 2.39,
-      "score": 64,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%3,8 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 54,
-        "pre_move": 0,
-        "xu100_divergence": 71,
-        "parabolic": 0,
-        "gap_reversal": 63,
-        "unexplained_move": 86
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%23,9 negatif ayrışma",
-        "+%3,8 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Hacim 20G ortalamanın 2,4 katına çıktı",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-25",
-      "first_seen_price": 19.01,
-      "since_first_seen_pct": 0.0
-    },
-    {
-      "symbol": "ECILC",
-      "name": "EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
-      "price": 47.5,
-      "change_1d": 6.6,
-      "ret_10d": 3.22,
-      "ret_20d": 3.98,
-      "vs_xu100_20d": 3.11,
-      "rvol": 6.45,
+      "symbol": "SEKUR",
+      "name": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.",
+      "price": 1.58,
+      "change_1d": 4.64,
+      "ret_10d": -11.24,
+      "ret_20d": -43.57,
+      "vs_xu100_20d": -44.45,
+      "rvol": 0.75,
       "score": 63,
       "level": "attention",
       "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 6,5 katına çıkarken gün içi değişim +%6,6 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
+      "phase_label": "Boşluk & Dönüş",
+      "summary_tr": "+%7,9 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 6 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 6,
+      "recent_news": [
+        {
+          "title": "SEKURO PLASTİK AMBALAJ haberleri",
+          "source": "Borsatek",
+          "published_at": "2026-12-24T22:10:09+00:00"
+        },
+        {
+          "title": "Sekuro Plastik’te yönetim kurulu değişikliği",
+          "source": "Hisse.net",
+          "published_at": "2026-12-24T13:29:41+00:00"
+        }
+      ],
       "active_engine_count": 6,
       "engine_scores": {
-        "rvol": 100,
+        "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 0,
-        "parabolic": 45,
-        "gap_reversal": 0,
-        "unexplained_move": 95
+        "xu100_divergence": 94,
+        "parabolic": 0,
+        "gap_reversal": 79,
+        "unexplained_move": 0
       },
       "evidences": [
-        "Hacim 20G ortalamanın 6,5 katına çıktı",
-        "Son 10 seansta 2 adet sert yükseliş günü",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
+        "BIST 100'e göre 20G -%44,5 negatif ayrışma",
+        "+%7,9 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-26",
-      "first_seen_price": 47.5,
-      "since_first_seen_pct": 0.0
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-25",
+      "first_seen_price": 1.62,
+      "since_first_seen_pct": -2.47
     },
     {
       "symbol": "CRDFA",
@@ -809,42 +683,6 @@
       "since_first_seen_pct": 4.92
     },
     {
-      "symbol": "KGYO",
-      "name": "KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 5.2,
-      "change_1d": 2.77,
-      "ret_10d": -28.96,
-      "ret_20d": -28.37,
-      "vs_xu100_20d": -29.25,
-      "rvol": 0.51,
-      "score": 62,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%8,1 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 79,
-        "parabolic": 0,
-        "gap_reversal": 64,
-        "unexplained_move": 89
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%29,3 negatif ayrışma",
-        "-%8,1 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 5.06,
-      "since_first_seen_pct": 2.77
-    },
-    {
       "symbol": "KARTN",
       "name": "KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.",
       "price": 61.25,
@@ -857,19 +695,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%10,0 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 17 haber/KAP kaydı eşleşti.",
+      "summary_tr": "-%10,0 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 19 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 17,
+      "news_count_7d": 19,
       "recent_news": [
+        {
+          "title": "Kartonsan’da 4 aylık görev süresi sona erdi: Genel müdür ayrıldı",
+          "source": "Demokrat Kocaeli",
+          "published_at": "2026-12-26T13:29:00+00:00"
+        },
         {
           "title": "4 ay sürdü; Kartonsan’da genel müdür değişikliği!",
           "source": "Nokta Gazetesi",
           "published_at": "2026-12-26T11:59:58+00:00"
-        },
-        {
-          "title": "Kocaeli’de üretim yapan Kartonsan’da iki önemli gelişme: Genel müdür görevinden ayrıldı",
-          "source": "Kocaeli Gazetesi",
-          "published_at": "2026-12-26T11:49:44+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -937,6 +775,48 @@
       "first_seen_date": "2026-12-25",
       "first_seen_price": 77.0,
       "since_first_seen_pct": -0.26
+    },
+    {
+      "symbol": "LXGYO",
+      "name": "LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 6.27,
+      "change_1d": 5.38,
+      "ret_10d": 29.01,
+      "ret_20d": 27.7,
+      "vs_xu100_20d": 26.82,
+      "rvol": 1.66,
+      "score": 60,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%27,7 yükselerek aşırı hareket bölgesine girdi; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 1,
+      "recent_news": [
+        {
+          "title": "Luxera GYO haberleri",
+          "source": "Borsatek",
+          "published_at": "2026-12-22T18:00:28+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 24,
+        "pre_move": 0,
+        "xu100_divergence": 77,
+        "parabolic": 82,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "20G +%27,7 hızlı yükseliş (1 güçlü gün)",
+        "BIST 100'e göre 20G +%26,8 pozitif ayrışma",
+        "Hacim 20G ortalamanın 1,7 katına çıktı"
+      ],
+      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
+      "first_seen_date": "2026-12-25",
+      "first_seen_price": 6.27,
+      "since_first_seen_pct": 0.0
     },
     {
       "symbol": "BANVT",
@@ -1445,6 +1325,52 @@
       "since_first_seen_pct": -2.49
     },
     {
+      "symbol": "FLAP",
+      "name": "FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş.",
+      "price": 2.83,
+      "change_1d": -1.74,
+      "ret_10d": 17.43,
+      "ret_20d": 34.12,
+      "vs_xu100_20d": 33.24,
+      "rvol": 0.68,
+      "score": 57,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%34,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 4 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 4,
+      "recent_news": [
+        {
+          "title": "FLAP: Esas Sözleşme Güncellemesi KAP’ta",
+          "source": "Finans Hattı",
+          "published_at": "2026-12-23T16:45:16+00:00"
+        },
+        {
+          "title": "Flap Kongre’nin esas sözleşme değişikliği tescil edildi",
+          "source": "Borsatek",
+          "published_at": "2026-12-23T16:42:48+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 83,
+        "parabolic": 73,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%33,2 pozitif ayrışma",
+        "20G +%34,1 hızlı yükseliş (3 güçlü gün)"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 2.88,
+      "since_first_seen_pct": -1.74
+    },
+    {
       "symbol": "DMRGD",
       "name": "DMR UNLU MAMULLER ÜRETİM GIDA TOPTAN PERAKENDE İHRACAT A.Ş.",
       "price": 9.45,
@@ -1864,19 +1790,19 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "10 günde +%36,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 4 haber/KAP kaydı eşleşti.",
+      "summary_tr": "10 günde +%36,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 3 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 4,
+      "news_count_7d": 3,
       "recent_news": [
-        {
-          "title": "Doğanlar Holding İcra Kurulu Üyesi Ogün Doğan’a TÜGİAD’da yeni görev",
-          "source": "YatırımX",
-          "published_at": "2026-12-24T09:09:17+00:00"
-        },
         {
           "title": "DGNMO Mali Tablolar - DOGANLAR MOBILYA Bilanço",
           "source": "Uzmanpara",
           "published_at": "2026-12-23T15:10:00+00:00"
+        },
+        {
+          "title": "Doğanlar Mobilya’da bağımsız YK üyesi Muhterem Şenel istifa etti",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-23T07:24:01+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -2002,9 +1928,9 @@
           "published_at": "2026-12-25T23:52:46+00:00"
         },
         {
-          "title": "Euro Menkul Kıymet’in EUHOL sermayesindeki payı arttı",
-          "source": "hibya.com",
-          "published_at": "2026-12-22T15:47:31+00:00"
+          "title": "Euro Menkul Kıymet YO, hisse fiyatı pay başına NAD’ın 2 katını aştı",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-23T15:22:28+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -2073,6 +1999,52 @@
       "since_first_seen_pct": 9.86
     },
     {
+      "symbol": "ECILC",
+      "name": "EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
+      "price": 47.5,
+      "change_1d": 6.6,
+      "ret_10d": 3.22,
+      "ret_20d": 3.98,
+      "vs_xu100_20d": 3.11,
+      "rvol": 6.45,
+      "score": 53,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 6,5 katına çıkarken gün içi değişim +%6,6 oldu; son 7 günde 2 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 2,
+      "recent_news": [
+        {
+          "title": "Borsa yükselirken ECILC ve CVKMD tavan oldu",
+          "source": "Paratic Haber",
+          "published_at": "2026-12-24T15:47:17+00:00"
+        },
+        {
+          "title": "Eczacıbaşı Yatırım Holding’den (ECZYT) ECILC paylarında alım",
+          "source": "Paratic Haber",
+          "published_at": "2026-12-23T17:44:07+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 100,
+        "pre_move": 0,
+        "xu100_divergence": 0,
+        "parabolic": 45,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 6,5 katına çıktı",
+        "Son 10 seansta 2 adet sert yükseliş günü"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-26",
+      "first_seen_price": 47.5,
+      "since_first_seen_pct": 0.0
+    },
+    {
       "symbol": "KRVGD",
       "name": "KERVAN GIDA SANAYİ VE TİCARET A.Ş.",
       "price": 1.32,
@@ -2112,6 +2084,47 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 1.33,
       "since_first_seen_pct": -0.75
+    },
+    {
+      "symbol": "KGYO",
+      "name": "KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 5.2,
+      "change_1d": 2.77,
+      "ret_10d": -28.96,
+      "ret_20d": -28.37,
+      "vs_xu100_20d": -29.25,
+      "rvol": 0.51,
+      "score": 52,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Boşluk & Dönüş",
+      "summary_tr": "-%8,1 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 1,
+      "recent_news": [
+        {
+          "title": "KGYO Hisse Teknik Analiz - KORAY GMYO Al-Sat Sinyalleri",
+          "source": "Uzmanpara",
+          "published_at": "2026-12-23T15:10:01+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 79,
+        "parabolic": 0,
+        "gap_reversal": 64,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%29,3 negatif ayrışma",
+        "-%8,1 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 5.06,
+      "since_first_seen_pct": 2.77
     },
     {
       "symbol": "DARDL",
@@ -2553,24 +2566,20 @@
     "POLHO": 79,
     "BIGEN": 79,
     "TRILC": 77,
-    "KTLEV": 75,
-    "SEKUR": 73,
     "NETGL": 73,
     "RTALB": 73,
     "MHRGY": 72,
-    "LXGYO": 70,
     "KRONT": 70,
     "SELEC": 69,
     "RUZYE": 68,
-    "FLAP": 67,
-    "IZINV": 64,
-    "ECILC": 63,
+    "KTLEV": 65,
+    "SEKUR": 63,
     "CRDFA": 63,
     "ISSEN": 62,
     "MAGEN": 62,
-    "KGYO": 62,
     "KARTN": 61,
     "DEVA": 60,
+    "LXGYO": 60,
     "BANVT": 60,
     "ARTMS": 60,
     "EFOR": 60,
@@ -2584,6 +2593,7 @@
     "KNFRT": 58,
     "VEYAS": 57,
     "DOGUB": 57,
+    "FLAP": 57,
     "DMRGD": 57,
     "LKMNH": 56,
     "BEGYO": 56,
@@ -2599,7 +2609,9 @@
     "ASTOR": 55,
     "EUYO": 54,
     "EGEPO": 54,
+    "ECILC": 53,
     "KRVGD": 53,
+    "KGYO": 52,
     "DARDL": 45,
     "INTEK": 44,
     "RAYSG": 43,
