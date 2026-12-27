@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T10:20:44.580328+00:00",
+  "generated_at": "2026-12-27T11:25:08.772137+00:00",
   "market_status": "weekend",
   "universe": "BIST",
   "scanned_count": 624,
@@ -10,9 +10,9 @@
   "data_note": "AKD, L2 emir defteri ve tick taraf kimliği ücretsiz veride yoktur; sadece OHLCV + haber/KAP çapraz kontrolü kullanılır.",
   "summary": {
     "strong_count": 4,
-    "attention_count": 21,
-    "watch_count": 38,
-    "unexplained_count": 33,
+    "attention_count": 20,
+    "watch_count": 39,
+    "unexplained_count": 31,
     "pre_move_count": 0
   },
   "items": [
@@ -25,14 +25,25 @@
       "ret_20d": 85.53,
       "vs_xu100_20d": 84.65,
       "rvol": 0.46,
-      "score": 91,
+      "score": 81,
       "level": "strong",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%85,5 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
+      "summary_tr": "20 günde +%85,5 yükselerek aşırı hareket bölgesine girdi; son 7 günde 4 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 4,
+      "recent_news": [
+        {
+          "title": "Borsada haftalık bilanço: ANGEN yükseldi, KERVN düştü",
+          "source": "Hisse.net",
+          "published_at": "2026-12-26T09:17:00+00:00"
+        },
+        {
+          "title": "Borsa İstanbul, ANGEN.E ve VEYAS.E paylarına açığa satış yasağı getirdi",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-25T07:19:17+00:00"
+        }
+      ],
       "active_engine_count": 6,
       "engine_scores": {
         "rvol": 0,
@@ -40,15 +51,14 @@
         "xu100_divergence": 100,
         "parabolic": 100,
         "gap_reversal": 94,
-        "unexplained_move": 95
+        "unexplained_move": 0
       },
       "evidences": [
         "BIST 100'e göre 20G +%84,7 pozitif ayrışma",
         "20G +%85,5 hızlı yükseliş (7 güçlü gün)",
-        "+%10,0 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
+        "+%10,0 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": "2026-12-24",
       "first_seen_price": 9.33,
       "since_first_seen_pct": 9.97
@@ -113,19 +123,19 @@
       "level": "strong",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%88,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 2 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%88,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 3 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 2,
+      "news_count_7d": 3,
       "recent_news": [
+        {
+          "title": "Birleşim Mühendislik’in yönetim kurulu başkanı soruşturma kapsamında ifade verdi",
+          "source": "Borsatek",
+          "published_at": "2026-12-25T15:15:00+00:00"
+        },
         {
           "title": "SPK'dan MIATK, BIGEN ve PEKGY'ye 28,2 milyon TL ceza",
           "source": "Hisse.net",
           "published_at": "2026-12-22T21:36:28+00:00"
-        },
-        {
-          "title": "BIST İstanbul'da 4 hisse %100'den fazla kazandırdı: Lider BIGEN",
-          "source": "YatırımX",
-          "published_at": "2026-12-22T13:48:54+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -197,9 +207,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%58,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 12 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%58,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 13 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 12,
+      "news_count_7d": 13,
       "recent_news": [
         {
           "title": "Halka Arz Edilen Son Hisselerde Haftanın Lideri NETGL Oldu!",
@@ -207,9 +217,9 @@
           "published_at": "2026-12-26T07:06:00+00:00"
         },
         {
-          "title": "NET GLOBAL ENDUSTRIYEL YAT. Hisse Senedi Canlı Grafik",
-          "source": "Mynet Finans",
-          "published_at": "2026-12-25T08:00:00+00:00"
+          "title": "NETGL Hisse Fiyatı ve Grafiği - NET GLOBAL ENDUSTRIYEL YAT. Hisse Senedi",
+          "source": "Uzmanpara",
+          "published_at": "2026-12-25T15:10:01+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -289,19 +299,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%48,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 5 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%48,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 6 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 5,
+      "news_count_7d": 6,
       "recent_news": [
         {
-          "title": "MHRGY Hisse Teknik Analiz - MHR GMYO Al-Sat Sinyalleri",
+          "title": "MHRGY Hisse Fiyatı ve Grafiği - MHR GMYO Hisse Senedi",
           "source": "Uzmanpara",
           "published_at": "2026-12-25T15:10:01+00:00"
         },
         {
-          "title": "MHR Gayrimenkul yöneticileri için 9,15 milyon dolarlık sigorta yaptırdı",
-          "source": "Borsatek",
-          "published_at": "2026-12-24T14:58:25+00:00"
+          "title": "MHRGY Hisse Teknik Analiz - MHR GMYO Al-Sat Sinyalleri",
+          "source": "Uzmanpara",
+          "published_at": "2026-12-25T15:10:01+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -341,14 +351,14 @@
       "news_count_7d": 5,
       "recent_news": [
         {
-          "title": "KRON TEKNOLOJI (KRONT) Hisse Senedi",
-          "source": "Mynet Finans",
-          "published_at": "2026-12-26T01:27:55+00:00"
-        },
-        {
           "title": "Kron Telekomunikasyon Hizmetleri AS (KRONT) Forumu",
           "source": "Investing.com Türkiye",
           "published_at": "2026-12-25T15:09:59+00:00"
+        },
+        {
+          "title": "KRON TEKNOLOJI (KRONT) Hisse Senedi",
+          "source": "Mynet Finans",
+          "published_at": "2026-12-25T08:00:00+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -452,43 +462,6 @@
       "since_first_seen_pct": -1.61
     },
     {
-      "symbol": "BARMA",
-      "name": "BAREM AMBALAJ SANAYİ VE TİCARET A.Ş.",
-      "price": 3.28,
-      "change_1d": -9.89,
-      "ret_10d": -23.0,
-      "ret_20d": -31.38,
-      "vs_xu100_20d": -32.26,
-      "rvol": 2.56,
-      "score": 66,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%32,3 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 57,
-        "pre_move": 0,
-        "xu100_divergence": 82,
-        "parabolic": 0,
-        "gap_reversal": 53,
-        "unexplained_move": 90
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%32,3 negatif ayrışma",
-        "Hacim 20G ortalamanın 2,6 katına çıktı",
-        "+%4,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 3.64,
-      "since_first_seen_pct": -9.89
-    },
-    {
       "symbol": "KTLEV",
       "name": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş.",
       "price": 11.56,
@@ -501,19 +474,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%44,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 20 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%44,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 22 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 20,
+      "news_count_7d": 22,
       "recent_news": [
         {
-          "title": "SAĞLIK RALLİSİ! ASTOR GLRMK KTLEV İSCTR ALTNY KCAER RTALB GENİL SELEC ECİLC LKMNH",
-          "source": "Investing.com Türkiye",
-          "published_at": "2026-12-27T00:20:19+00:00"
+          "title": "Katılımevim (KTLEV) Hisselerinde Kurumsal Alım Dalgalanması",
+          "source": "Finans Hattı",
+          "published_at": "2026-12-27T10:25:14+00:00"
         },
         {
-          "title": "KTLEV Hisse Senedi Fiyatı ve Grafiği - Katılımevim Tasarruf Finansman A.Ş.",
-          "source": "Sanayi Gazetesi",
-          "published_at": "2026-12-26T10:39:29+00:00"
+          "title": "Katılımevim (KTLEV) hisselerinde 2 kurum üzerinden yüklü alım",
+          "source": "Rota Borsa",
+          "published_at": "2026-12-27T10:24:36+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1122,14 +1095,19 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,2 katına çıkarken gün içi değişim +%5,0 oldu; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,2 katına çıkarken gün içi değişim +%5,0 oldu; son 7 günde 2 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 1,
+      "news_count_7d": 2,
       "recent_news": [
         {
           "title": "mrgyo haberleri",
           "source": "Borsatek",
           "published_at": "2026-12-26T12:07:25+00:00"
+        },
+        {
+          "title": "MRGYO Hisse Fiyatı ve Grafiği - MARTI GMYO Hisse Senedi",
+          "source": "Uzmanpara",
+          "published_at": "2026-12-25T15:10:01+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1273,19 +1251,19 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%5,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 3 haber/KAP kaydı eşleşti.",
+      "summary_tr": "+%5,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 4 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 3,
+      "news_count_7d": 4,
       "recent_news": [
+        {
+          "title": "Peker Gayrimenkul'de bağımsız yönetim kurulu üyesi istifa etti (PEKGY)",
+          "source": "Borsatek",
+          "published_at": "2026-12-25T15:15:00+00:00"
+        },
         {
           "title": "PEKGY Hisse Fiyatı ve Grafiği - PEKER GMYO Hisse Senedi",
           "source": "Uzmanpara",
           "published_at": "2026-12-25T15:10:01+00:00"
-        },
-        {
-          "title": "Peker GMYO 2026 yılı gayrimenkul değerleme şirketini değiştirdi (PEKGY)",
-          "source": "Borsatek",
-          "published_at": "2026-12-24T12:00:38+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1437,10 +1415,15 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%34,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%34,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 2 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 1,
+      "news_count_7d": 2,
       "recent_news": [
+        {
+          "title": "FLAP KONGRE TOPL - KAP Haberleri - 2026-12-22 tarihli",
+          "source": "Bloomberght",
+          "published_at": "2026-12-22T21:46:48+00:00"
+        },
         {
           "title": "Flap Kongre’s extraordinary general assembly registered",
           "source": "Borsatek",
@@ -1618,6 +1601,53 @@
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
+    },
+    {
+      "symbol": "BARMA",
+      "name": "BAREM AMBALAJ SANAYİ VE TİCARET A.Ş.",
+      "price": 3.28,
+      "change_1d": -9.89,
+      "ret_10d": -23.0,
+      "ret_20d": -31.38,
+      "vs_xu100_20d": -32.26,
+      "rvol": 2.56,
+      "score": 56,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde -%32,3 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 2 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 2,
+      "recent_news": [
+        {
+          "title": "BARMA Hisse Fiyatı ve Grafiği - BAREM AMBALAJ Hisse Senedi",
+          "source": "Uzmanpara",
+          "published_at": "2026-12-25T15:10:01+00:00"
+        },
+        {
+          "title": "AYES, BARMA ve CEMZY dahil 5 payda dönüşüm başvurusu",
+          "source": "Paratic Haber",
+          "published_at": "2026-12-24T14:56:05+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 57,
+        "pre_move": 0,
+        "xu100_divergence": 82,
+        "parabolic": 0,
+        "gap_reversal": 53,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%32,3 negatif ayrışma",
+        "Hacim 20G ortalamanın 2,6 katına çıktı",
+        "+%4,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 3.64,
+      "since_first_seen_pct": -9.89
     },
     {
       "symbol": "GUNDG",
@@ -2579,7 +2609,7 @@
     }
   ],
   "all_scores": {
-    "ANGEN": 91,
+    "ANGEN": 81,
     "POLHO": 79,
     "BIGEN": 79,
     "TRILC": 77,
@@ -2589,7 +2619,6 @@
     "KRONT": 70,
     "SELEC": 69,
     "RUZYE": 68,
-    "BARMA": 66,
     "KTLEV": 65,
     "IZINV": 64,
     "SEKUR": 63,
@@ -2618,6 +2647,7 @@
     "LKMNH": 56,
     "BEGYO": 56,
     "SILVR": 56,
+    "BARMA": 56,
     "GUNDG": 56,
     "DOHOL": 56,
     "ATSYH": 56,
