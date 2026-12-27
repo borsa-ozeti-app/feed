@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T07:22:41.700942+00:00",
+  "generated_at": "2026-12-27T08:28:41.630334+00:00",
   "market_status": "weekend",
   "universe": "BIST",
   "scanned_count": 624,
@@ -12,7 +12,7 @@
     "strong_count": 4,
     "attention_count": 20,
     "watch_count": 39,
-    "unexplained_count": 32,
+    "unexplained_count": 31,
     "pre_move_count": 0
   },
   "items": [
@@ -123,9 +123,9 @@
       "level": "strong",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%88,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 4 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%88,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 3 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 4,
+      "news_count_7d": 3,
       "recent_news": [
         {
           "title": "Birleşim Mühendislik’in yönetim kurulu başkanı soruşturma kapsamında ifade verdi",
@@ -768,9 +768,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%10,0 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 21 haber/KAP kaydı eşleşti.",
+      "summary_tr": "-%10,0 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 22 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 21,
+      "news_count_7d": 22,
       "recent_news": [
         {
           "title": "Kartonsan’da genel müdür Ali Cem Cansu görevinden ayrıldı",
@@ -1420,7 +1420,7 @@
           "published_at": "2026-12-23T16:45:16+00:00"
         },
         {
-          "title": "Flap Kongre’nin esas sözleşme değişikliği tescil edildi",
+          "title": "Flap Kongre’s amendment to the articles of association registered",
           "source": "Borsatek",
           "published_at": "2026-12-23T16:42:48+00:00"
         }
@@ -1909,9 +1909,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%57,7 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 5 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde -%57,7 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 4 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 5,
+      "news_count_7d": 4,
       "recent_news": [
         {
           "title": "Tuğçelik, Yönetim Kurulu üyesi Begüm Birben’in istifasını duyurdu",
@@ -1941,42 +1941,6 @@
       "first_seen_date": "2026-12-26",
       "first_seen_price": 0.73,
       "since_first_seen_pct": 0.0
-    },
-    {
-      "symbol": "ASTOR",
-      "name": "ASTOR ENERJİ A.Ş.",
-      "price": 127.6,
-      "change_1d": -1.62,
-      "ret_10d": -17.84,
-      "ret_20d": -20.7,
-      "vs_xu100_20d": -21.58,
-      "rvol": 0.38,
-      "score": 55,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%7,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 64,
-        "parabolic": 0,
-        "gap_reversal": 60,
-        "unexplained_move": 84
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%21,6 negatif ayrışma",
-        "-%7,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
     },
     {
       "symbol": "EUYO",
@@ -2190,6 +2154,47 @@
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
       "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
+      "symbol": "ASTOR",
+      "name": "ASTOR ENERJİ A.Ş.",
+      "price": 127.6,
+      "change_1d": -1.62,
+      "ret_10d": -17.84,
+      "ret_20d": -20.7,
+      "vs_xu100_20d": -21.58,
+      "rvol": 0.38,
+      "score": 45,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Boşluk & Dönüş",
+      "summary_tr": "-%7,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 1,
+      "recent_news": [
+        {
+          "title": "İş Bankası (ISCTR) zirveye yerleşti, Astor Enerji (ASTOR) haftanın kaybedeni oldu",
+          "source": "Paratic Haber",
+          "published_at": "2026-12-26T13:27:44+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 64,
+        "parabolic": 0,
+        "gap_reversal": 60,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%21,6 negatif ayrışma",
+        "-%7,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
@@ -2640,12 +2645,12 @@
     "ORZAX": 55,
     "DGNMO": 55,
     "TUCLK": 55,
-    "ASTOR": 55,
     "EUYO": 54,
     "EGEPO": 54,
     "ECILC": 53,
     "KRVGD": 53,
     "DARDL": 45,
+    "ASTOR": 45,
     "INTEK": 44,
     "RAYSG": 43,
     "TEHOL": 43,

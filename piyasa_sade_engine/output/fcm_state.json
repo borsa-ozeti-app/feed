@@ -1,10 +1,9 @@
 {
-  "last_breaking_id": "7f1ae750c5df",
+  "last_breaking_id": "80b59454d834",
   "last_open_date": "2026-12-25",
   "last_evening_date": "2026-12-25",
   "last_morning_date": "2026-12-25",
   "sent_breaking_ids": [
-    "3538fe298dc0",
     "c0e4f6afbc38",
     "6c4d250b03d0",
     "87fd5366767c",
@@ -63,21 +62,10 @@
     "2d1d6ecd32ae",
     "7f1ae750c5df",
     "8a174b06e9cc",
-    "1c9e77875a14"
+    "1c9e77875a14",
+    "80b59454d834"
   ],
   "sent_breaking_stories": [
-    {
-      "id": "52befe722a20",
-      "title": "SON DAKİKA | Borsa haftayı düşüşle kapattı!",
-      "tokens": [
-        "daki",
-        "düşüşle",
-        "haftayı",
-        "kapattı"
-      ],
-      "date": "2026-12-25",
-      "ts_utc": "2026-12-25T16:27:32.319597+00:00"
-    },
     {
       "id": "2d1d6ecd32ae",
       "title": "Borsa İstanbul yükseldi, küresel piyasalar Fed tutanaklarını bekliyor",
@@ -108,6 +96,20 @@
       ],
       "date": "2026-12-26",
       "ts_utc": "2026-12-26T10:18:31.160766+00:00"
+    },
+    {
+      "id": "80b59454d834",
+      "title": "James Thorne’dan Fed’e enflasyon ve faiz uyarısı",
+      "tokens": [
+        "enflasyon",
+        "faiz",
+        "fed",
+        "james",
+        "thorne",
+        "uyarı"
+      ],
+      "date": "2026-12-27",
+      "ts_utc": "2026-12-27T08:28:48.015060+00:00"
     }
   ],
   "sent_anomaly_alerts": {
