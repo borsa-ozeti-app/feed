@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T08:28:40.783122+00:00",
+  "generated_at": "2026-12-27T09:21:46.884065+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
     {
       "id": "cluster-52befe722a20",
-      "headline": "Borsa İstanbul Haftayı Satış Baskısıyla Tamamladı",
+      "headline": "Borsa İstanbul'da Haftalık Kapanış Görünümü",
       "category": "Borsa & KAP",
       "is_breaking": true,
       "source_count": 2,
@@ -21,14 +21,14 @@
       ],
       "published_at": "2026-12-25T16:18:03+00:00",
       "bullets": [
-        "Borsa İstanbul'da Noel tatili öncesi düşük işlem hacmi ve kâr satışlarının etkisiyle BIST 100 endeksi haftayı düşüşle kapattı.",
-        "Piyasalardaki zayıf seyir ve tatil rehaveti, kısa vadeli fiyat hareketlerinde temkinli bir görünümün devam edebileceğine işaret ediyor."
+        "Borsa İstanbul, Noel tatili öncesindeki düşük işlem hacmi ve yatırımcı ilgisinin azalmasıyla haftayı değer kaybıyla tamamladı.",
+        "Piyasalardaki düşük hacimli seyrin, tatil dönemi boyunca devam eden temkinli duruşu yansıtması beklenmektedir."
       ],
       "ai_synthesized": true
     },
     {
       "id": "cluster-a6d785ac8994",
-      "headline": "2026 Yılı Piyasalarında Haftalık Görünüm ve Genel Değerlendirme",
+      "headline": "2026 Yıl Sonu Piyasalarında Görünüm",
       "category": "Altın & Döviz",
       "is_breaking": false,
       "source_count": 4,
@@ -52,14 +52,14 @@
       ],
       "published_at": "2026-12-27T06:32:00+00:00",
       "bullets": [
-        "Borsa İstanbul 25 Aralık kapanış verileriyle haftayı düşüşle tamamlarken, altın ve emtia piyasalarında 2026 yılı genelinde yaşanan hareketlilik dikkat çekti.",
-        "Piyasalardaki mevcut fiyatlamalar, yatırımcıların yıl sonu kapanış verilerini ve küresel emtia piyasalarındaki trendleri takip ettiği bir sürece işaret ediyor."
+        "Borsa İstanbul 2026 yılını düşüşle tamamlarken, altın ve emtia piyasaları yıl genelindeki küresel gelişmelerin etkisiyle hareketli bir seyir izledi.",
+        "Yıl sonu kapanış verileri ve emtia fiyatlarındaki değişimler, yatırımcıların yeni dönemdeki makroekonomik beklentilerini şekillendiren temel faktörler olarak öne çıkıyor."
       ],
       "ai_synthesized": true
     },
     {
       "id": "cluster-7f1ae750c5df",
-      "headline": "Küresel Piyasalarda Enflasyon ve Faiz Beklentileri",
+      "headline": "Küresel Piyasalar: Fed Beklentileri ve Tokyo Enflasyonu",
       "category": "Küresel",
       "is_breaking": false,
       "source_count": 2,
@@ -76,7 +76,30 @@
       "published_at": "2026-12-26T08:46:00+00:00",
       "bullets": [
         "Fed'in faiz artırım ihtimalinin yüzde 85'e yükselmesi ve Tokyo'da enflasyonun yılın zirvesine ulaşması küresel ekonomik görünümü etkiliyor.",
-        "Artan enflasyon verileri ve sıkılaşma beklentileri, merkez bankalarının para politikalarına yönelik piyasa fiyatlamalarında hareketliliğe neden olabilir."
+        "Söz konusu veriler, merkez bankalarının para politikalarına yönelik beklentileri şekillendirerek piyasalardaki fiyatlamalar üzerinde belirleyici bir rol oynayabilir."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-8a174b06e9cc",
+      "headline": "Yılın Son Haftasında Küresel ve Yerel Gündem",
+      "category": "Küresel",
+      "is_breaking": false,
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Foreks.com",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNejNwR3pESTdlSkk5c1RzYTloWFgtVlpxeFdTTXlZdkFJbXF4bnF2YVE5N0lKajhkNjVXXzRYTFZmTUhOY2RraHZCUmJjeURrV3hweG95WmNRRnlDYkk0RGdiZEVWODNtbjloaExOYndQMUExaUZaejgyck9RQ3ZsbXJrYjdzR3dDNlFMZEgwWUhVeF9ITTN4UFRWVk84ZTNQUUEwVG1KMEFtQ0hTX1RqQU1TQlN1T2FYX2JuNVBSYm1pX2xJNS03WjR1akM0RnkzWVhOZUE4S3N6eTh1RW1VcGxTZ0JzbTd4X2FkaHd1M3V5M1pkWERRZVVUUHlxSllMQVI4R21pS0V4Smtpbl84NDZudGtyRGpsbVRmcWtCcG9EMlVu?oc=5"
+        },
+        {
+          "name": "EKOTÜRK",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaDZMLXZtQ0tSdXVsbi1iQnp5YzFYLW96WlpwbWs3NVZ6Yzdra29YWGxLblItTXQtNjFEODE0bmtkTERDVWJpcmhqYU55Ry1ZMXR4UDNLbE5TVW1RYzVlUTJUSlJ2N2lsMkdFMWNZcDhkQmtXNktzNmZHWmF4Ui1SMWl0RXo4dDJscHp5eTd3?oc=5"
+        }
+      ],
+      "published_at": "2026-12-26T08:33:37+00:00",
+      "bullets": [
+        "Küresel piyasalarda Fed odaklı beklentiler öne çıkarken, yurt içinde işsizlik ve dış ticaret verileri takip edilecek ve altın fiyatlarındaki düşüş eğilimi üçüncü haftasına girdi.",
+        "Veri akışı ve merkez bankası beklentileri, piyasalardaki volatilite üzerinde belirleyici bir rol oynayabilir."
       ],
       "ai_synthesized": true
     },
@@ -102,36 +125,26 @@
       ],
       "published_at": "2026-12-26T08:26:02+00:00",
       "bullets": [
-        "Küresel piyasalarda tatil dönemi nedeniyle sakin bir seyir izlenirken, yatırımcıların odağı gelecek hafta açıklanacak ABD Merkez Bankası toplantı tutanaklarına çevrildi.",
+        "Küresel piyasalarda tatil dönemi nedeniyle sakin bir seyir izlenirken, yatırımcıların odağı gelecek hafta açıklanacak ABD Merkez Bankası (Fed) toplantı tutanaklarına çevrildi.",
         "Fed'in para politikasına ilişkin ipuçları ve 2027 yılına yönelik uzun vadeli varlık beklentileri, piyasalardaki fiyatlama eğilimleri üzerinde belirleyici olabilir."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-f3d0b4623576",
-      "headline": "Borsa İstanbul'da Endeks Değişiklikleri ve Gelecek Beklentileri",
-      "category": "Borsa & KAP",
-      "is_breaking": false,
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "Ekonomim",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeV8wMDZBX3JiQ1ZzQUlfR3lnc3RWR2NKczE5Y3lLSU5QUTJtWlJadHZVZU5vMmxHT3NlWU5XTVN2ZmYyOGVTbEFHcjBvWU9tX2JaTUFhaEQ3elNDU3NGZm5ac3FJNXB3amFweFpCN0VqRWtrRGZaZUNkdERYeEFZS2xtZk5MVjFBYjl5QTctc3JQV1FUN1FRY2FqSGlYa0JqdEdkaGU0bE15Rlc0bzhFdjM2QkJ2a3BrMmZZV285UzhqRHhBcUYwbEd3?oc=5"
-        },
-        {
-          "name": "Foreks.com",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT3lTUC05QUJWXzh0cmJETlBqNUt5eGhtRjJNSTA4UUNVeUtqZnpkUExuc3BXc0gtME5abEpuZzVnRHlKZGJfNGJja2RxcXUxbEd0R1ptTEJraS1RNUxlenYtXzRKcVNhXzFqVHhSZXRpc29feDNFc2NVbnNiOC1JczNoRUxFV0RkYXA1eVp0Q3NUSHhaREZxNTF5VnJEbzhkZS1mTU5kTzQ5ZENjVmc5Vmo3b20wQ01DRVdsaXpzRzZDVE9NemlIZ212LXVaLVNveFNGUjZDSVNqZFc3bjFpSHF1Um95NWZmR0E?oc=5"
-        }
-      ],
-      "published_at": "2026-12-26T07:55:00+00:00",
-      "bullets": [
-        "Borsa İstanbul, Beyaz Mobilite'nin endeks kapsamına dahil edildiğini duyururken, piyasa analistleri 2027 yılı için BIST 100 endeksine yönelik 16.300 puanlık bir hedef projeksiyonu paylaştı.",
-        "Söz konusu endeks değişikliği ilgili hissede hareketliliğe neden olabilirken, uzun vadeli endeks tahminleri ise yatırımcıların piyasa beklentilerini şekillendiren bir veri olarak takip ediliyor."
       ],
       "ai_synthesized": true
     }
   ],
   "articles": [
+    {
+      "id": "c0d082ad0c90",
+      "title": "Faiz endişeleri ile değerli metaller geriledi: Kahve fiyatları ayın en yüksek seviyesini gördü",
+      "source": "Sabah",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPam9zdW5MYUQ0M2lDTWE1aGVyWWlSem00RVJLMXdWZ19sRGRqOExCelYtTUNNTnlVTTJsbnVGZUNnYlBSVFJteXZHMmMzS1JodGtPU0R0R1psRjYtX0RYMUYxZFpZVGMzQVl5cEhWa3ZnS24zd21GeHZzTXM4R25VUnFxRi16clpucWtHRWk2S3dZc2NaSTdld1pJQkt3U1V5N2xiUUUwMVhMZXlHc250cDNrM3dNal84bEJndkxoN3ZXYTlIYVh6bm03Ti1rWUnSAdIBQVVfeXFMTkljMnJvTm5JdjgxTFpMS1NmcUxWTGoydlNfZUJzQUZFRFVfUDJocDNxSXNtMmlsTlNaaHlHakRQLVNuTlVQU01lWU56SWlVbEpUZE5Cc0FFX0J1VzF3dWxSMlpDSXF3VU9VOGV0cVM3OXZyWDBIMkpoMHZqUTJvNmFSTkxaX1hmalJ2aFdkUy1OSVd1b1NiV2s4aFJLazNTMFNwb2xzSzlGOGJBV18zUkZnSlozY1RqVkZEN2xHMjA2NHlXb0ZOMVUwSWY4YS05dV93?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-27T08:28:07+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Faiz endişeleri değerli metallerde değer kaybına yol açtı. Kahve fiyatları ise ayın en yüksek seviyesine ulaştı."
+    },
     {
       "id": "36b32286a827",
       "title": "Altın yatırımcısı dikkat! Gram altın 2027'ye nasıl girecek? Yeni haftada piyasaları bekleyen kritik gelişmeler",
@@ -422,6 +435,19 @@
       "ai_summary": "Rusya Merkez Bankası şubat ayında para politikasını sıkılaştırma gereğini değerlendirecek. Alınacak kararlar ülkenin para politikasını doğrudan etkileyecektir."
     },
     {
+      "id": "b0c67ea792ea",
+      "title": "Küresel altın fiyatlarında düşüş üçüncü haftaya taşındı",
+      "source": "EKOTÜRK",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaDZMLXZtQ0tSdXVsbi1iQnp5YzFYLW96WlpwbWs3NVZ6Yzdra29YWGxLblItTXQtNjFEODE0bmtkTERDVWJpcmhqYU55Ry1ZMXR4UDNLbE5TVW1RYzVlUTJUSlJ2N2lsMkdFMWNZcDhkQmtXNktzNmZHWmF4Ui1SMWl0RXo4dDJscHp5eTd3?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-25T20:57:32+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Küresel altın fiyatları üst üste üçüncü haftada düşüş kaydetti. Değerli metal piyasasında negatif seyir devam ediyor."
+    },
+    {
       "id": "52befe722a20",
       "title": "SON DAKİKA | Borsa haftayı düşüşle kapattı!",
       "source": "CNN Türk Finans",
@@ -459,6 +485,32 @@
       "impact_level": "normal",
       "related_tickers": [],
       "ai_summary": "Borsa İstanbul 25 Aralık 2026 tarihinde günü düşüşle tamamladı. Endeksteki değer kaybı piyasa kapanış verilerine yansıdı."
+    },
+    {
+      "id": "79b25c6b212f",
+      "title": "Borsa İstanbul’da haftanın son işlem gününde dalgalı seyir",
+      "source": "Kibris Gerçek",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxNaE9vR202VmNYd1k2VHI3NG1mX0pGNk04UVZMU1pqaG9raGFJWUpfbGtVTzZNWm1oSThfT1VicEg0UnVaYW55S2d3QkV4dzVDdkptOHR2Y0lmNG9aaGdvZEhKa2NOcUR1TkVJQ1BwNkFiSUF1OFRQcEp2MFhMaFlFQ0dsNWFGMXoyUEdLSQ?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-25T15:14:00+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul haftanın son işlem gününde dalgalı bir fiyat hareketi sergiledi. Endeks gün içerisinde değişken bir seyir izledi."
+    },
+    {
+      "id": "5d351e157fa5",
+      "title": "Emre Akanak foreks.com için yazdı: Para ve sermaye piyasalarında yeni denge ve 2027'ye bakış",
+      "source": "Foreks.com",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVE01WTZfaFFURTNTNjBiMGlwNXJmX2dhWEdiOHpOcHgyVGdGOUI0V2RvaWIwNHYwdFo0N1ZrdjZJVWZvUEg0a0F6U2tLeVJ4ZGJIbjJERkJxOU45RV9kWm5uLTNFUDVDbW9DRTRjV0t3Mjg4VDZGNVNkZm9JeHNQcnVuRlN2TnFnMUtrTHN4VHVxRUhXeUZHdGxNbDR2WHhEeXJ2M3FaX3JzbGJFNWtHV1BZc0Q5WFZWTHFOU2pralh5anFUbHpDcnRtcHIxREJQNy1HZHowcnppemJfaFJOMS1YeGY2MURfcVdqNGMxSUdJNVhSMFpIeHg1ZUh1WjF1?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-25T14:18:49+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Para ve sermaye piyasalarında yeni denge arayışları öne çıkıyor. Analizler 2027 yılına yönelik piyasa beklentilerini değerlendiriyor."
     },
     {
       "id": "6ce18f63d7da",
@@ -541,6 +593,19 @@
       "ai_summary": "Bulls Yatırım, 737 milyon TL tutarındaki borcunu ödeyemeyerek temerrüde düştü. Şirketin finansal yükümlülüklerini yerine getiremediği açıklandı."
     },
     {
+      "id": "fce674781a0a",
+      "title": "Borsa İstanbul güne yükselişle başladı",
+      "source": "Haber Kıbrıs",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLURlTlpBaVpWMzhvTlZJelJjd3ZHUTRSRUt6aUQ0OXBoRUtTOW45ZGlNc1BEMVJiN2JLQWxCV2FRSjFwVmo3b1BVQW9TLTNNQ3RUZ2x2d0lHUWFKc0hvM2loQVBiZWduNUNRdWQwV1VvZzM1djBIbUFlWEVVQVNsYUppd3lkRVpaeWtNcjJR?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-25T11:45:35+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul güne pozitif bir başlangıç yaptı. Endeks açılışta yükseliş eğilimi gösterdi."
+    },
+    {
       "id": "988408b8ad2b",
       "title": "(ANALİZ- Kredi ve Mevduat Faiz Oranları (Bizim Menkul))",
       "source": "Uzmanpara",
@@ -554,17 +619,17 @@
       "ai_summary": "Bizim Menkul Değerler tarafından kredi ve mevduat faiz oranlarına ilişkin analiz hazırlandı. Hazırlanan raporda faiz oranlarının mevcut durumu ele alındı."
     },
     {
-      "id": "54c34c4e3d9e",
-      "title": "Pay Bazında Devre Kesici Bildirimi",
-      "source": "CNN Türk Finans",
+      "id": "696cf56d82da",
+      "title": "Savaşlar, petrol ve faiz kararları: Küresel piyasalar 2026'yı nasıl geçirdi?",
+      "source": "Ekonomim",
       "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDQ0TTRERHdLVXoxYWRQSUR0X2V4dXRHNUIyZzN0VzJOZ2JkTFdsc0RKbE41Vmdqb0ZibGNaZ29DbXh0TjRMSGJWRXFZYlJ3Q1RrOFNzU0xIVTN0blhfWUV4N0xCWEpqZmttSl9jQmZuSk95NHZ5N19BTFg4OWoyS25MVVZ2UkdabGx2ekRmZV8?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-25T11:15:27+00:00",
-      "is_breaking": true,
-      "impact_level": "high",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRHl4MnQ3dHBRWHhoT3BrZ3FZY2tyVTNkRXBOWHRKcGFJdG5sTUFWa2Q1WkVtenQwcHpQbHF3X0RFY0oyYUF3UktleVNxWk5BQ1dXU0cteHRnbFRKckxKNmExX1hPYzNscU16TUNTR1o2c2dNTFlzN09mSHg0WXZ4WkdQY3BrWkdoRGczMjN3cjRwZzhpOC1TZGJ1T2Fxdnh2bHdJVWRsMTBfQWNESUotbUFqaDljaHJZSERN?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-25T11:00:00+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
       "related_tickers": [],
-      "ai_summary": "Borsa İstanbul'da pay bazında devre kesici uygulaması devreye alındı. İlgili hisselerdeki işlemler geçici olarak durduruldu."
+      "ai_summary": "Küresel piyasalar 2026 yılında savaşlar, petrol fiyatları ve faiz kararlarından etkilendi. Bu faktörler yıl genelindeki piyasa hareketlerinde belirleyici oldu."
     },
     {
       "id": "27eebca118c6",
@@ -591,71 +656,6 @@
       "impact_level": "normal",
       "related_tickers": [],
       "ai_summary": "ForInvest tarafından düzenlenen borsa kapanış tahmini anketi sonuçlandı. Katılımcıların borsa kapanışına dair beklentileri raporlandı."
-    },
-    {
-      "id": "782089f412b0",
-      "title": "BIST 100'den büyük düşüş",
-      "source": "Bloomberght",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJdFI3dklRc2pDRi1IWDhZazdodm1VY0t1dFVRWURWU0RkVXdZTmN0UmRiMjgyOVZPbDRqUnlYZjNzYmtXMk9zV0o3eFVfVnI3S184a3QwVUVrS2k2bFc1SDZrX3Q2TGZlNTdiaw?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-25T10:34:12+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "BIST 100 endeksinde gün içerisinde sert bir düşüş kaydedildi. Endeksin genel seyri negatif yönde gerçekleşti."
-    },
-    {
-      "id": "127f46082ea0",
-      "title": "Borsa günün ilk yarısında düştü",
-      "source": "Ekonomim",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYk00QjBvYVE1bkpUR1lGOWdQaS16Y1ZNaVJLNFcwaXAxNXhhTHV2aHl6MTc1dnIxOVJoQWdmQnFmM2E3MXR4a2dlODlybndvbVRqbV94MmJVMHpXUm1XY0I4TUppcHhuSlloSFVEbzkzRmhwYWdTc2xuRHZ0WEFIS1k5SEpvdzF5bnRQVnNxRjNXU0FnNUhR?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-25T10:34:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Borsa İstanbul'da BIST 100 endeksi günün ilk yarısında değer kaybetti. Endeks seansın ilk bölümünü düşüşle kapattı."
-    },
-    {
-      "id": "53d5fd0da445",
-      "title": "BDDK, kredi kartı limitlerinde yeni karar aldı",
-      "source": "Haber Rize",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQemhsUTVWVEhFQzc1LVRIeW0tQWFDb3VZRFAzQVlUM3lHU0VzQ3dOd1VZeU9Vd2tFeWtZeXgxR0NVb3Z3Z2pYVHplMklpeFZ6aTZueGJJNGNoemtyd2JuUnR5d2xCa2o4UkNDRzN6SGt0aGV5UHAwZGFMbEZLTl84MnFHWWVmUVgxci1GRHIxOWFkd3hy?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-25T09:52:51+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "BDDK, kredi kartı limitlerine ilişkin yeni bir düzenleme kararı aldı. Karar, bankacılık sektöründeki kredi kartı uygulamalarını kapsıyor."
-    },
-    {
-      "id": "04939235435b",
-      "title": "Uzmanından ECB değerlendirmesi: İki faiz artışı gelebilir",
-      "source": "Ekonomim",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUWJONDdydVBfOWdadEphTHh4ZnZOT203VERNYUx2ZXpyOVIwWm9aNVNOU1JlVTRET3VaT3FNUDZFSWhsbWh0aVNsRGZMblJtNDlSUzVtejhtWFNlWW1vb191d1hhNVB3OVE3WVd6NUFRNURYeVRRTG1aYWNCdFlXa0IwN0pfV0s2VTRDb0E2cEcxdEpxUGlMdW9wQjlrUGk0U0dmcFY5Z3AzSDdDRDNYQw?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-25T09:13:00+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Avrupa Merkez Bankası (ECB) ile ilgili değerlendirmelerde iki faiz artışı gelebileceği öngörüldü. Uzmanlar para politikasına yönelik beklentilerini paylaştı."
-    },
-    {
-      "id": "a075d0cdabdb",
-      "title": "Borsa İstanbul'dan Beyaz Mobilite'nin endeks kapsamına ilişkin değişiklik",
-      "source": "Foreks.com",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT3lTUC05QUJWXzh0cmJETlBqNUt5eGhtRjJNSTA4UUNVeUtqZnpkUExuc3BXc0gtME5abEpuZzVnRHlKZGJfNGJja2RxcXUxbEd0R1ptTEJraS1RNUxlenYtXzRKcVNhXzFqVHhSZXRpc29feDNFc2NVbnNiOC1JczNoRUxFV0RkYXA1eVp0Q3NUSHhaREZxNTF5VnJEbzhkZS1mTU5kTzQ5ZENjVmc5Vmo3b20wQ01DRVdsaXpzRzZDVE9NemlIZ212LXVaLVNveFNGUjZDSVNqZFc3bjFpSHF1Um95NWZmR0E?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-25T09:12:14+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Borsa İstanbul, Beyaz Mobilite şirketinin endeks kapsamına dahil edilmesine yönelik değişikliği duyurdu. Söz konusu düzenleme ilgili endeks yapısında güncellemeyi beraberinde getirdi."
     }
   ],
   "notification_candidates": [
@@ -672,20 +672,6 @@
       "related_tickers": [],
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdFZqRktDWjlMUEpTcWxjaHM4QlJ4Y3czaFg5QnIxQk9JOXNha3hUY3c2dlcwbjZFRTlWUGpJRmRIY1pjOFF0NDdDbjVkZkJWTmgyNHdEamdTTEVqWGd1Mk5WTWpiX3VMcDc3cDhWTC1lZ3ljT3g5WlQxcHVnekFTdDUxTzNabDV5WlZFOW92YlVRX1FlSndwUm9wMXJpdw?oc=5",
       "published_at": "2026-12-25T16:18:03+00:00"
-    },
-    {
-      "id": "54c34c4e3d9e",
-      "notification_key": "ccba98e32e5d",
-      "title": "Borsa & KAP • CNN Türk Finans",
-      "headline": "Pay Bazında Devre Kesici Bildirimi",
-      "body": "Pay Bazında Devre Kesici Bildirimi",
-      "source": "CNN Türk Finans",
-      "category": "Borsa & KAP",
-      "ai_summary": "Borsa İstanbul'da pay bazında devre kesici uygulaması devreye alındı. İlgili hisselerdeki işlemler geçici olarak durduruldu.",
-      "impact_level": "high",
-      "related_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDQ0TTRERHdLVXoxYWRQSUR0X2V4dXRHNUIyZzN0VzJOZ2JkTFdsc0RKbE41Vmdqb0ZibGNaZ29DbXh0TjRMSGJWRXFZYlJ3Q1RrOFNzU0xIVTN0blhfWUV4N0xCWEpqZmttSl9jQmZuSk95NHZ5N19BTFg4OWoyS25MVVZ2UkdabGx2ekRmZV8?oc=5",
-      "published_at": "2026-12-25T11:15:27+00:00"
     }
   ]
 }
