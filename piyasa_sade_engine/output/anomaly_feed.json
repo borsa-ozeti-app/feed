@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T12:19:18.136995+00:00",
+  "generated_at": "2026-12-27T13:16:34.838748+00:00",
   "market_status": "weekend",
   "universe": "BIST",
   "scanned_count": 624,
@@ -10,9 +10,9 @@
   "data_note": "AKD, L2 emir defteri ve tick taraf kimliği ücretsiz veride yoktur; sadece OHLCV + haber/KAP çapraz kontrolü kullanılır.",
   "summary": {
     "strong_count": 4,
-    "attention_count": 21,
-    "watch_count": 38,
-    "unexplained_count": 32,
+    "attention_count": 20,
+    "watch_count": 39,
+    "unexplained_count": 33,
     "pre_move_count": 0
   },
   "items": [
@@ -123,19 +123,19 @@
       "level": "strong",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%88,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 2 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%88,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 3 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 2,
+      "news_count_7d": 3,
       "recent_news": [
+        {
+          "title": "Birleşim Mühendislik’in yönetim kurulu başkanı soruşturma kapsamında ifade verdi",
+          "source": "Borsatek",
+          "published_at": "2026-12-25T15:15:00+00:00"
+        },
         {
           "title": "SPK'dan MIATK, BIGEN ve PEKGY'ye 28,2 milyon TL ceza",
           "source": "Hisse.net",
           "published_at": "2026-12-22T21:36:28+00:00"
-        },
-        {
-          "title": "BIST İstanbul'da 4 hisse %100'den fazla kazandırdı: Lider BIGEN",
-          "source": "YatırımX",
-          "published_at": "2026-12-22T13:48:54+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -195,6 +195,42 @@
       "since_first_seen_pct": 0.0
     },
     {
+      "symbol": "SEKUR",
+      "name": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.",
+      "price": 1.58,
+      "change_1d": 4.64,
+      "ret_10d": -11.24,
+      "ret_20d": -43.57,
+      "vs_xu100_20d": -44.45,
+      "rvol": 0.75,
+      "score": 73,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Boşluk & Dönüş",
+      "summary_tr": "+%7,9 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 94,
+        "parabolic": 0,
+        "gap_reversal": 79,
+        "unexplained_move": 93
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%44,5 negatif ayrışma",
+        "+%7,9 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-25",
+      "first_seen_price": 1.62,
+      "since_first_seen_pct": -2.47
+    },
+    {
       "symbol": "NETGL",
       "name": "NET GLOBAL ENDUSTRIYEL YATIRIMLAR A.S.",
       "price": 22.88,
@@ -207,9 +243,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%58,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 12 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%58,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 11 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 12,
+      "news_count_7d": 11,
       "recent_news": [
         {
           "title": "Halka Arz Edilen Son Hisselerde Haftanın Lideri NETGL Oldu!",
@@ -253,9 +289,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%118,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 9 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%118,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 10 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 9,
+      "news_count_7d": 10,
       "recent_news": [
         {
           "title": "SAĞLIK RALLİSİ! ASTOR GLRMK KTLEV İSCTR ALTNY KCAER RTALB GENİL SELEC ECİLC LKMNH",
@@ -299,9 +335,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%48,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 6 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%48,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 5 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 6,
+      "news_count_7d": 5,
       "recent_news": [
         {
           "title": "MHRGY Hisse Fiyatı ve Grafiği - MHR GMYO Hisse Senedi",
@@ -309,9 +345,9 @@
           "published_at": "2026-12-25T15:10:01+00:00"
         },
         {
-          "title": "MHRGY Hisse Teknik Analiz - MHR GMYO Al-Sat Sinyalleri",
-          "source": "Uzmanpara",
-          "published_at": "2026-12-25T15:10:01+00:00"
+          "title": "MHR Gayrimenkul yöneticileri için 9,15 milyon dolarlık sigorta yaptırdı",
+          "source": "Borsatek",
+          "published_at": "2026-12-24T14:58:25+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -462,43 +498,6 @@
       "since_first_seen_pct": -1.61
     },
     {
-      "symbol": "ORZAX",
-      "name": "ORZAKS İLAÇ VE KİMYA SANAYİ TİCARET A.Ş.",
-      "price": 72.75,
-      "change_1d": 6.91,
-      "ret_10d": 15.29,
-      "ret_20d": 11.15,
-      "vs_xu100_20d": 10.27,
-      "rvol": 3.96,
-      "score": 65,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,0 katına çıkarken gün içi değişim +%6,9 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 81,
-        "pre_move": 0,
-        "xu100_divergence": 26,
-        "parabolic": 63,
-        "gap_reversal": 0,
-        "unexplained_move": 89
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 4,0 katına çıktı",
-        "Son 10 seansta 3 adet sert yükseliş günü",
-        "BIST 100'e göre 20G +%10,3 pozitif ayrışma",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-26",
-      "first_seen_price": 72.75,
-      "since_first_seen_pct": 0.0
-    },
-    {
       "symbol": "KTLEV",
       "name": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş.",
       "price": 11.56,
@@ -511,9 +510,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%44,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 22 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%44,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 21 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 22,
+      "news_count_7d": 21,
       "recent_news": [
         {
           "title": "Katılımevim (KTLEV) Hisselerinde Kurumsal Alım Dalgalanması",
@@ -580,52 +579,6 @@
       "first_seen_date": "2026-12-25",
       "first_seen_price": 19.01,
       "since_first_seen_pct": 0.0
-    },
-    {
-      "symbol": "SEKUR",
-      "name": "SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.",
-      "price": 1.58,
-      "change_1d": 4.64,
-      "ret_10d": -11.24,
-      "ret_20d": -43.57,
-      "vs_xu100_20d": -44.45,
-      "rvol": 0.75,
-      "score": 63,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%7,9 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 6 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 6,
-      "recent_news": [
-        {
-          "title": "SEKURO PLASTİK AMBALAJ haberleri",
-          "source": "Borsatek",
-          "published_at": "2026-12-24T22:10:09+00:00"
-        },
-        {
-          "title": "Sekuro Plastik’te yönetim kurulu değişikliği",
-          "source": "Hisse.net",
-          "published_at": "2026-12-24T13:29:41+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 94,
-        "parabolic": 0,
-        "gap_reversal": 79,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%44,5 negatif ayrışma",
-        "+%7,9 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-25",
-      "first_seen_price": 1.62,
-      "since_first_seen_pct": -2.47
     },
     {
       "symbol": "CRDFA",
@@ -722,9 +675,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 2,9 katına çıkarken gün içi değişim +%4,9 oldu; son 7 günde 2 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 2,9 katına çıkarken gün içi değişim +%4,9 oldu; son 7 günde 3 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 2,
+      "news_count_7d": 3,
       "recent_news": [
         {
           "title": "MAGEN Hisse Senedi Fiyatı ve Grafiği - Margün Enerji Üretim Sanayi ve Ticaret A.Ş.",
@@ -805,19 +758,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%10,0 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 22 haber/KAP kaydı eşleşti.",
+      "summary_tr": "-%10,0 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 24 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 22,
+      "news_count_7d": 24,
       "recent_news": [
+        {
+          "title": "Borsada 61,25 Liradan İşlem Gören Kartonsan’da 130 Liralık Çağrı Fiyatı Başvurusu",
+          "source": "Ticari Hayat",
+          "published_at": "2026-12-27T12:31:00+00:00"
+        },
         {
           "title": "Kartonsan’da genel müdür Ali Cem Cansu görevinden ayrıldı",
           "source": "Çağdaş Kocaeli Gazetesi",
           "published_at": "2026-12-26T15:03:00+00:00"
-        },
-        {
-          "title": "Kartonsan’da 4 aylık görev süresi sona erdi: Genel müdür ayrıldı",
-          "source": "Demokrat Kocaeli",
-          "published_at": "2026-12-26T13:29:00+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1086,9 +1039,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,4 katına çıkarken gün içi değişim +%4,4 oldu; son 7 günde 5 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,4 katına çıkarken gün içi değişim +%4,4 oldu; son 7 günde 4 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 5,
+      "news_count_7d": 4,
       "recent_news": [
         {
           "title": "MARTI Hisse Fiyatı ve Grafiği - MARTI OTEL Hisse Senedi",
@@ -1096,9 +1049,9 @@
           "published_at": "2026-12-25T15:10:01+00:00"
         },
         {
-          "title": "MRGYO Hisse Fiyatı ve Grafiği - MARTI GMYO Hisse Senedi",
-          "source": "Uzmanpara",
-          "published_at": "2026-12-25T15:10:01+00:00"
+          "title": "Martı Otel'den dünya devi Hyatt ile stratejik anlaşma: Dört otel 2027'de Hyatt ağına katılacak",
+          "source": "Foreks.com",
+          "published_at": "2026-12-24T16:19:13+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1288,19 +1241,19 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%5,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 3 haber/KAP kaydı eşleşti.",
+      "summary_tr": "+%5,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 2 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 3,
+      "news_count_7d": 2,
       "recent_news": [
-        {
-          "title": "PEKGY Hisse Fiyatı ve Grafiği - PEKER GMYO Hisse Senedi",
-          "source": "Uzmanpara",
-          "published_at": "2026-12-25T15:10:01+00:00"
-        },
         {
           "title": "Peker GMYO 2026 yılı gayrimenkul değerleme şirketini değiştirdi (PEKGY)",
           "source": "Borsatek",
           "published_at": "2026-12-24T12:00:38+00:00"
+        },
+        {
+          "title": "SPK'dan MIATK, BIGEN ve PEKGY'ye 28,2 milyon TL ceza",
+          "source": "Hisse.net",
+          "published_at": "2026-12-22T21:36:28+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1846,6 +1799,53 @@
       "since_first_seen_pct": -4.47
     },
     {
+      "symbol": "ORZAX",
+      "name": "ORZAKS İLAÇ VE KİMYA SANAYİ TİCARET A.Ş.",
+      "price": 72.75,
+      "change_1d": 6.91,
+      "ret_10d": 15.29,
+      "ret_20d": 11.15,
+      "vs_xu100_20d": 10.27,
+      "rvol": 3.96,
+      "score": 55,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,0 katına çıkarken gün içi değişim +%6,9 oldu; son 7 günde 7 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 7,
+      "recent_news": [
+        {
+          "title": "Orzaks, üretimi Türkiye sınırlarının dışına taşıyor: Yeni adres Özbekistan",
+          "source": "Sanayi Gazetesi",
+          "published_at": "2026-12-23T11:00:00+00:00"
+        },
+        {
+          "title": "Orzaks, Özbekistan gummy tesisi devralmasını 1,1 milyon dolarla tamamladı",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-21T09:50:03+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 81,
+        "pre_move": 0,
+        "xu100_divergence": 26,
+        "parabolic": 63,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 4,0 katına çıktı",
+        "Son 10 seansta 3 adet sert yükseliş günü",
+        "BIST 100'e göre 20G +%10,3 pozitif ayrışma"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-26",
+      "first_seen_price": 72.75,
+      "since_first_seen_pct": 0.0
+    },
+    {
       "symbol": "DGNMO",
       "name": "DOĞANLAR MOBİLYA GRUBU İMALAT SANAYİ VE TİCARET A.Ş.",
       "price": 6.41,
@@ -1858,14 +1858,19 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "10 günde +%36,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "summary_tr": "10 günde +%36,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 2 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 1,
+      "news_count_7d": 2,
       "recent_news": [
         {
           "title": "Doğanlar Mobilya’da bağımsız YK üyesi Muhterem Şenel istifa etti",
           "source": "Investing.com Türkiye",
           "published_at": "2026-12-23T07:24:01+00:00"
+        },
+        {
+          "title": "Doğanlar Mobilya’da bağımsız yönetim kurulu üyesi istifa etti",
+          "source": "Borsatek",
+          "published_at": "2026-12-22T18:05:16+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1899,9 +1904,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%57,7 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 5 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde -%57,7 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 6 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 5,
+      "news_count_7d": 6,
       "recent_news": [
         {
           "title": "Tuğçelik, Yönetim Kurulu üyesi Begüm Birben’in istifasını duyurdu",
@@ -1933,6 +1938,42 @@
       "since_first_seen_pct": 0.0
     },
     {
+      "symbol": "ASTOR",
+      "name": "ASTOR ENERJİ A.Ş.",
+      "price": 127.6,
+      "change_1d": -1.62,
+      "ret_10d": -17.84,
+      "ret_20d": -20.7,
+      "vs_xu100_20d": -21.58,
+      "rvol": 0.38,
+      "score": 55,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Boşluk & Dönüş",
+      "summary_tr": "-%7,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 64,
+        "parabolic": 0,
+        "gap_reversal": 60,
+        "unexplained_move": 84
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%21,6 negatif ayrışma",
+        "-%7,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
       "symbol": "EUYO",
       "name": "EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.",
       "price": 2.49,
@@ -1950,14 +1991,14 @@
       "news_count_7d": 4,
       "recent_news": [
         {
-          "title": "EURO YAT. ORT. (EUYO) Hisse Senedi",
-          "source": "Mynet Finans",
-          "published_at": "2026-12-25T23:52:46+00:00"
-        },
-        {
-          "title": "EUYO Mali Tablolar - EURO YAT. ORT. Bilanço",
+          "title": "EUYO Hisse Teknik Analiz - EURO YAT. ORT. Al-Sat Sinyalleri",
           "source": "Uzmanpara",
           "published_at": "2026-12-25T15:10:01+00:00"
+        },
+        {
+          "title": "EURO YAT. ORT. (EUYO) Hisse Senedi",
+          "source": "Mynet Finans",
+          "published_at": "2026-12-25T08:00:00+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -2144,47 +2185,6 @@
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
       "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
-      "symbol": "ASTOR",
-      "name": "ASTOR ENERJİ A.Ş.",
-      "price": 127.6,
-      "change_1d": -1.62,
-      "ret_10d": -17.84,
-      "ret_20d": -20.7,
-      "vs_xu100_20d": -21.58,
-      "rvol": 0.38,
-      "score": 45,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%7,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 1 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 1,
-      "recent_news": [
-        {
-          "title": "İş Bankası (ISCTR) zirveye yerleşti, Astor Enerji (ASTOR) haftanın kaybedeni oldu",
-          "source": "Paratic Haber",
-          "published_at": "2026-12-26T13:27:44+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 64,
-        "parabolic": 0,
-        "gap_reversal": 60,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%21,6 negatif ayrışma",
-        "-%7,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
@@ -2593,16 +2593,15 @@
     "POLHO": 79,
     "BIGEN": 79,
     "TRILC": 77,
+    "SEKUR": 73,
     "NETGL": 73,
     "RTALB": 73,
     "MHRGY": 72,
     "KRONT": 70,
     "SELEC": 69,
     "RUZYE": 68,
-    "ORZAX": 65,
     "KTLEV": 65,
     "IZINV": 64,
-    "SEKUR": 63,
     "CRDFA": 63,
     "ISSEN": 62,
     "MAGEN": 62,
@@ -2633,14 +2632,15 @@
     "DOHOL": 56,
     "ATSYH": 56,
     "KUVVA": 56,
+    "ORZAX": 55,
     "DGNMO": 55,
     "TUCLK": 55,
+    "ASTOR": 55,
     "EUYO": 54,
     "EGEPO": 54,
     "ECILC": 53,
     "KRVGD": 53,
     "DARDL": 45,
-    "ASTOR": 45,
     "INTEK": 44,
     "RAYSG": 43,
     "TEHOL": 43,
