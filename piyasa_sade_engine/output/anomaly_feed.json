@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T21:24:30.743484+00:00",
+  "generated_at": "2026-12-28T21:31:09.843920+00:00",
   "market_status": "closed",
   "universe": "BIST",
   "scanned_count": 624,
@@ -9,10 +9,10 @@
   "news_cross_check_available": true,
   "data_note": "AKD, L2 emir defteri ve tick taraf kimliği ücretsiz veride yoktur; sadece OHLCV + haber/KAP çapraz kontrolü kullanılır.",
   "summary": {
-    "strong_count": 4,
+    "strong_count": 6,
     "attention_count": 24,
-    "watch_count": 59,
-    "unexplained_count": 56,
+    "watch_count": 57,
+    "unexplained_count": 63,
     "pre_move_count": 20
   },
   "items": [
@@ -64,6 +64,116 @@
       "since_first_seen_pct": 8.36
     },
     {
+      "symbol": "RTALB",
+      "name": "RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.",
+      "price": 4.18,
+      "change_1d": 10.0,
+      "ret_10d": 98.1,
+      "ret_20d": 128.42,
+      "vs_xu100_20d": 127.54,
+      "rvol": 2.8,
+      "score": 89,
+      "level": "strong",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%128,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 62,
+        "pre_move": 0,
+        "xu100_divergence": 100,
+        "parabolic": 100,
+        "gap_reversal": 0,
+        "unexplained_move": 95
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%127,5 pozitif ayrışma",
+        "20G +%128,4 hızlı yükseliş (8 güçlü gün)",
+        "Hacim 20G ortalamanın 2,8 katına çıktı",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 3.46,
+      "since_first_seen_pct": 20.81
+    },
+    {
+      "symbol": "MHRGY",
+      "name": "MHR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 2.8,
+      "change_1d": 6.46,
+      "ret_10d": 28.44,
+      "ret_20d": 51.35,
+      "vs_xu100_20d": 50.47,
+      "rvol": 1.67,
+      "score": 83,
+      "level": "strong",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%51,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 25,
+        "pre_move": 0,
+        "xu100_divergence": 100,
+        "parabolic": 95,
+        "gap_reversal": 0,
+        "unexplained_move": 95
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%50,5 pozitif ayrışma",
+        "20G +%51,4 hızlı yükseliş (3 güçlü gün)",
+        "Hacim 20G ortalamanın 1,7 katına çıktı",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 2.63,
+      "since_first_seen_pct": 6.46
+    },
+    {
+      "symbol": "NETGL",
+      "name": "NET GLOBAL ENDUSTRIYEL YATIRIMLAR A.S.",
+      "price": 20.6,
+      "change_1d": -9.97,
+      "ret_10d": 28.51,
+      "ret_20d": 58.95,
+      "vs_xu100_20d": 58.07,
+      "rvol": 0.94,
+      "score": 83,
+      "level": "strong",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%59,0 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 100,
+        "parabolic": 100,
+        "gap_reversal": 0,
+        "unexplained_move": 95
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%58,1 pozitif ayrışma",
+        "20G +%59,0 hızlı yükseliş (6 güçlü gün)",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 21.22,
+      "since_first_seen_pct": -2.92
+    },
+    {
       "symbol": "TRILC",
       "name": "TURK İLAÇ VE SERUM SANAYİ A.Ş.",
       "price": 0.8,
@@ -99,53 +209,6 @@
       "first_seen_date": "2026-12-25",
       "first_seen_price": 0.73,
       "since_first_seen_pct": 9.59
-    },
-    {
-      "symbol": "RTALB",
-      "name": "RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.",
-      "price": 4.18,
-      "change_1d": 10.0,
-      "ret_10d": 98.1,
-      "ret_20d": 128.42,
-      "vs_xu100_20d": 127.54,
-      "rvol": 2.8,
-      "score": 79,
-      "level": "strong",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%128,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 9 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 9,
-      "recent_news": [
-        {
-          "title": "RTA Laboratuvarları’ndan olağandışı fiyat hareketlerine ilişkin açıklama",
-          "source": "Paratic Haber",
-          "published_at": "2026-12-28T13:16:59+00:00"
-        },
-        {
-          "title": "RTA Laboratuvarları (RTALB), fiyat hareketine ilişkin açıklama yaptı",
-          "source": "Borsatek",
-          "published_at": "2026-12-28T13:13:05+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 62,
-        "pre_move": 0,
-        "xu100_divergence": 100,
-        "parabolic": 100,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%127,5 pozitif ayrışma",
-        "20G +%128,4 hızlı yükseliş (8 güçlü gün)",
-        "Hacim 20G ortalamanın 2,8 katına çıktı"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 3.46,
-      "since_first_seen_pct": 20.81
     },
     {
       "symbol": "POLHO",
@@ -195,97 +258,40 @@
       "since_first_seen_pct": -5.17
     },
     {
-      "symbol": "MHRGY",
-      "name": "MHR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 2.8,
-      "change_1d": 6.46,
-      "ret_10d": 28.44,
-      "ret_20d": 51.35,
-      "vs_xu100_20d": 50.47,
-      "rvol": 1.67,
+      "symbol": "EFOR",
+      "name": "EFOR YATIRIM SANAYİ TİCARET A.Ş.",
+      "price": 16.43,
+      "change_1d": 9.61,
+      "ret_10d": 28.36,
+      "ret_20d": 42.25,
+      "vs_xu100_20d": 41.37,
+      "rvol": 1.1,
       "score": 73,
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%51,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 4 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 4,
-      "recent_news": [
-        {
-          "title": "MHRGY Hisse Teknik Analiz - MHR GMYO Al-Sat Sinyalleri",
-          "source": "Uzmanpara",
-          "published_at": "2026-12-25T15:10:01+00:00"
-        },
-        {
-          "title": "MHR Gayrimenkul yöneticileri için 9,15 milyon dolarlık sigorta yaptırdı",
-          "source": "Borsatek",
-          "published_at": "2026-12-24T14:58:25+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 25,
-        "pre_move": 0,
-        "xu100_divergence": 100,
-        "parabolic": 95,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%50,5 pozitif ayrışma",
-        "20G +%51,4 hızlı yükseliş (3 güçlü gün)",
-        "Hacim 20G ortalamanın 1,7 katına çıktı"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 2.63,
-      "since_first_seen_pct": 6.46
-    },
-    {
-      "symbol": "NETGL",
-      "name": "NET GLOBAL ENDUSTRIYEL YATIRIMLAR A.S.",
-      "price": 20.6,
-      "change_1d": -9.97,
-      "ret_10d": 28.51,
-      "ret_20d": 58.95,
-      "vs_xu100_20d": 58.07,
-      "rvol": 0.94,
-      "score": 73,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%59,0 yükselerek aşırı hareket bölgesine girdi; son 7 günde 10 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 10,
-      "recent_news": [
-        {
-          "title": "Para Çıkışıyla Dikkat Çeken Hisseler: EFOR, NETGL, SASA Listede",
-          "source": "Finans Hattı",
-          "published_at": "2026-12-27T17:55:17+00:00"
-        },
-        {
-          "title": "Halka Arz Edilen Son Hisselerde Haftanın Lideri NETGL Oldu!",
-          "source": "Borsa Gundem",
-          "published_at": "2026-12-26T07:06:00+00:00"
-        }
-      ],
+      "summary_tr": "20 günde +%42,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
       "active_engine_count": 6,
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 100,
-        "parabolic": 100,
+        "xu100_divergence": 91,
+        "parabolic": 81,
         "gap_reversal": 0,
-        "unexplained_move": 0
+        "unexplained_move": 92
       },
       "evidences": [
-        "BIST 100'e göre 20G +%58,1 pozitif ayrışma",
-        "20G +%59,0 hızlı yükseliş (6 güçlü gün)"
+        "BIST 100'e göre 20G +%41,4 pozitif ayrışma",
+        "20G +%42,3 hızlı yükseliş (3 güçlü gün)",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
       "first_seen_date": "2026-12-24",
-      "first_seen_price": 21.22,
-      "since_first_seen_pct": -2.92
+      "first_seen_price": 14.3,
+      "since_first_seen_pct": 14.9
     },
     {
       "symbol": "BIGEN",
@@ -417,6 +423,43 @@
       "since_first_seen_pct": 2.69
     },
     {
+      "symbol": "ISSEN",
+      "name": "İŞBİR SENTETİK DOKUMA SANAYİ A.Ş.",
+      "price": 4.63,
+      "change_1d": 3.58,
+      "ret_10d": 17.81,
+      "ret_20d": 4.51,
+      "vs_xu100_20d": 3.64,
+      "rvol": 4.62,
+      "score": 70,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,6 katına çıkarken gün içi değişim +%3,6 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 86,
+        "pre_move": 0,
+        "xu100_divergence": 0,
+        "parabolic": 63,
+        "gap_reversal": 62,
+        "unexplained_move": 91
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 4,6 katına çıktı",
+        "Son 10 seansta 3 adet sert yükseliş günü",
+        "+%4,7 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 4.47,
+      "since_first_seen_pct": 3.58
+    },
+    {
       "symbol": "SELEC",
       "name": "SELÇUK ECZA DEPOSU TİCARET VE SANAYİ A.Ş.",
       "price": 117.8,
@@ -456,6 +499,78 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 114.4,
       "since_first_seen_pct": 2.97
+    },
+    {
+      "symbol": "KTLEV",
+      "name": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş.",
+      "price": 10.42,
+      "change_1d": -9.86,
+      "ret_10d": -28.43,
+      "ret_20d": 41.0,
+      "vs_xu100_20d": 40.12,
+      "rvol": 1.09,
+      "score": 68,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%41,0 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 90,
+        "parabolic": 69,
+        "gap_reversal": 0,
+        "unexplained_move": 92
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%40,1 pozitif ayrışma",
+        "20G +%41,0 hızlı yükseliş (1 güçlü gün)",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 11.55,
+      "since_first_seen_pct": -9.78
+    },
+    {
+      "symbol": "MANAS",
+      "name": "MANAS ENERJİ YÖNETİMİ SANAYİ VE TİCARET A.Ş.",
+      "price": 4.75,
+      "change_1d": 9.95,
+      "ret_10d": -8.65,
+      "ret_20d": 36.89,
+      "vs_xu100_20d": 36.01,
+      "rvol": 1.01,
+      "score": 68,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%36,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 86,
+        "parabolic": 73,
+        "gap_reversal": 0,
+        "unexplained_move": 91
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%36,0 pozitif ayrışma",
+        "20G +%36,9 hızlı yükseliş (3 güçlü gün)",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-29",
+      "first_seen_price": 4.75,
+      "since_first_seen_pct": 0.0
     },
     {
       "symbol": "ONCSM",
@@ -502,6 +617,42 @@
       "first_seen_date": "2026-12-28",
       "first_seen_price": 8.04,
       "since_first_seen_pct": -4.23
+    },
+    {
+      "symbol": "EGEPO",
+      "name": "NASMED ÖZEL SAĞLIK HİZMETLERİ TİCARET A.Ş.",
+      "price": 4.22,
+      "change_1d": -9.83,
+      "ret_10d": 14.67,
+      "ret_20d": 4.98,
+      "vs_xu100_20d": 4.1,
+      "rvol": 5.51,
+      "score": 67,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 5,5 katına çıkarken gün içi değişim -%9,8 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 93,
+        "pre_move": 0,
+        "xu100_divergence": 0,
+        "parabolic": 63,
+        "gap_reversal": 0,
+        "unexplained_move": 93
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 5,5 katına çıktı",
+        "Son 10 seansta 3 adet sert yükseliş günü",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 4.26,
+      "since_first_seen_pct": -0.94
     },
     {
       "symbol": "ZOREN",
@@ -588,52 +739,6 @@
       "since_first_seen_pct": -3.03
     },
     {
-      "symbol": "EFOR",
-      "name": "EFOR YATIRIM SANAYİ TİCARET A.Ş.",
-      "price": 16.43,
-      "change_1d": 9.61,
-      "ret_10d": 28.36,
-      "ret_20d": 42.25,
-      "vs_xu100_20d": 41.37,
-      "rvol": 1.1,
-      "score": 63,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%42,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 11 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 11,
-      "recent_news": [
-        {
-          "title": "Para Çıkışıyla Dikkat Çeken Hisseler: EFOR, NETGL, SASA Listede",
-          "source": "Finans Hattı",
-          "published_at": "2026-12-27T17:55:17+00:00"
-        },
-        {
-          "title": "Efor Yatırım, içecek sektöründe yeni marka yatırımı için masaya oturdu",
-          "source": "hibya.com",
-          "published_at": "2026-12-26T04:05:14+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 91,
-        "parabolic": 81,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%41,4 pozitif ayrışma",
-        "20G +%42,3 hızlı yükseliş (3 güçlü gün)"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 14.3,
-      "since_first_seen_pct": 14.9
-    },
-    {
       "symbol": "INTEK",
       "name": "İNNOSA TEKNOLOJİ A.Ş.",
       "price": 171.0,
@@ -669,42 +774,6 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 181.6,
       "since_first_seen_pct": -5.84
-    },
-    {
-      "symbol": "TNZTP",
-      "name": "TAPDİ OKSİJEN ÖZEL SAĞLIK VE EĞİTİM HİZMETLERİ SANAYİ TİCARET A.Ş.",
-      "price": 17.37,
-      "change_1d": -9.95,
-      "ret_10d": -4.46,
-      "ret_20d": -16.33,
-      "vs_xu100_20d": -17.21,
-      "rvol": 5.6,
-      "score": 62,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 5,6 katına çıkarken gün içi değişim -%10,0 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 93,
-        "pre_move": 0,
-        "xu100_divergence": 49,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 93
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 5,6 katına çıktı",
-        "BIST 100'e göre 20G -%17,2 negatif ayrışma",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-28",
-      "first_seen_price": 17.37,
-      "since_first_seen_pct": 0.0
     },
     {
       "symbol": "GLRYH",
@@ -807,9 +876,9 @@
       "news_count_7d": 14,
       "recent_news": [
         {
-          "title": "Çemtaş, Bursa Çimento'da payını yüzde 2,03'e yükseltti",
-          "source": "Afyon Star Haber",
-          "published_at": "2026-12-28T15:30:01+00:00"
+          "title": "Çemtaş, Bursa Çimento’da payını yüzde 2,03’e yükseltti",
+          "source": "hibya.com",
+          "published_at": "2026-12-28T15:24:21+00:00"
         },
         {
           "title": "Bursa Çimento'da bedelli sermaye artırımından kalan payların tamamı satıldı",
@@ -907,53 +976,6 @@
       "first_seen_date": "2026-12-25",
       "first_seen_price": 27.88,
       "since_first_seen_pct": 1.08
-    },
-    {
-      "symbol": "ISSEN",
-      "name": "İŞBİR SENTETİK DOKUMA SANAYİ A.Ş.",
-      "price": 4.63,
-      "change_1d": 3.58,
-      "ret_10d": 17.81,
-      "ret_20d": 4.51,
-      "vs_xu100_20d": 3.64,
-      "rvol": 4.62,
-      "score": 60,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,6 katına çıkarken gün içi değişim +%3,6 oldu; son 7 günde 5 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 5,
-      "recent_news": [
-        {
-          "title": "İşbir Sentetik (ISSEN) Birleşme SPK Onayı Aldı",
-          "source": "Finans Hattı",
-          "published_at": "2026-12-24T16:15:14+00:00"
-        },
-        {
-          "title": "İşbir Sentetik Dokuma: SPK, İnter Tekstil Birleşmesini Onayladı",
-          "source": "Finans Hattı",
-          "published_at": "2026-12-23T15:55:24+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 86,
-        "pre_move": 0,
-        "xu100_divergence": 0,
-        "parabolic": 63,
-        "gap_reversal": 62,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 4,6 katına çıktı",
-        "Son 10 seansta 3 adet sert yükseliş günü",
-        "+%4,7 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 4.47,
-      "since_first_seen_pct": 3.58
     },
     {
       "symbol": "PENGD",
@@ -1371,9 +1393,9 @@
       "news_count_7d": 7,
       "recent_news": [
         {
-          "title": "Sekuro Plastik'te atama",
-          "source": "Afyon Star Haber",
-          "published_at": "2026-12-28T15:35:03+00:00"
+          "title": "Sekuro Plastik’te atama",
+          "source": "hibya.com",
+          "published_at": "2026-12-28T15:27:39+00:00"
         },
         {
           "title": "Sekuro Plastik'te genel müdürlük görevine Mehmet Ünal atandı",
@@ -1673,98 +1695,6 @@
       "since_first_seen_pct": null
     },
     {
-      "symbol": "KTLEV",
-      "name": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş.",
-      "price": 10.42,
-      "change_1d": -9.86,
-      "ret_10d": -28.43,
-      "ret_20d": 41.0,
-      "vs_xu100_20d": 40.12,
-      "rvol": 1.09,
-      "score": 58,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%41,0 yükselerek aşırı hareket bölgesine girdi; son 7 günde 26 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 26,
-      "recent_news": [
-        {
-          "title": "Para Çıkışı Olan Hisseler: ECILC, BIMAS Ve KTLEV Dikkat Çekti",
-          "source": "Finans Hattı",
-          "published_at": "2026-12-28T20:00:26+00:00"
-        },
-        {
-          "title": "Katılımevim (KTLEV) Genel Müdürü Değişti: İşte Yeni Yönetim",
-          "source": "Finans Hattı",
-          "published_at": "2026-12-28T19:25:19+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 90,
-        "parabolic": 69,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%40,1 pozitif ayrışma",
-        "20G +%41,0 hızlı yükseliş (1 güçlü gün)"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 11.55,
-      "since_first_seen_pct": -9.78
-    },
-    {
-      "symbol": "MANAS",
-      "name": "MANAS ENERJİ YÖNETİMİ SANAYİ VE TİCARET A.Ş.",
-      "price": 4.75,
-      "change_1d": 9.95,
-      "ret_10d": -8.65,
-      "ret_20d": 36.89,
-      "vs_xu100_20d": 36.01,
-      "rvol": 1.01,
-      "score": 58,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%36,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 8 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 8,
-      "recent_news": [
-        {
-          "title": "TMSF'nin yönettiği Tera, tutuklu Emre Tezmen'in hâlâ başkanı göründüğü Manas Enerji'de yönetim kurulunu değiştirmek için genel kurul istedi",
-          "source": "Patronlar Dünyası",
-          "published_at": "2026-12-28T15:13:47+00:00"
-        },
-        {
-          "title": "Manas Enerji’de olağanüstü genel kurul talebi",
-          "source": "Paratic Haber",
-          "published_at": "2026-12-28T14:39:43+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 86,
-        "parabolic": 73,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%36,0 pozitif ayrışma",
-        "20G +%36,9 hızlı yükseliş (3 güçlü gün)"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
-    },
-    {
       "symbol": "PEKGY",
       "name": "PEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "price": 0.77,
@@ -1777,9 +1707,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%5,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 5 haber/KAP kaydı eşleşti.",
+      "summary_tr": "+%5,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 4 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 5,
+      "news_count_7d": 4,
       "recent_news": [
         {
           "title": "P (PEKGY) Beykoz'da 70 villalık Tera Orman projesini tanıttı",
@@ -1809,52 +1739,6 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 0.75,
       "since_first_seen_pct": 2.67
-    },
-    {
-      "symbol": "EGEPO",
-      "name": "NASMED ÖZEL SAĞLIK HİZMETLERİ TİCARET A.Ş.",
-      "price": 4.22,
-      "change_1d": -9.83,
-      "ret_10d": 14.67,
-      "ret_20d": 4.98,
-      "vs_xu100_20d": 4.1,
-      "rvol": 5.51,
-      "score": 57,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 5,5 katına çıkarken gün içi değişim -%9,8 oldu; son 7 günde 2 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 2,
-      "recent_news": [
-        {
-          "title": "Nasmed, pay geri alım programı başlattı: 30 milyon TL fon ayrıldı",
-          "source": "Investing.com Türkiye",
-          "published_at": "2026-12-23T12:45:29+00:00"
-        },
-        {
-          "title": "Nasmed, 30 milyon TL’lik pay geri alım programı başlatıyor",
-          "source": "hibya.com",
-          "published_at": "2026-12-22T15:15:31+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 93,
-        "pre_move": 0,
-        "xu100_divergence": 0,
-        "parabolic": 63,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 5,5 katına çıktı",
-        "Son 10 seansta 3 adet sert yükseliş günü"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 4.26,
-      "since_first_seen_pct": -0.94
     },
     {
       "symbol": "MTRYO",
@@ -2369,9 +2253,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 6,6 katına çıkarken gün içi değişim -%7,5 oldu; son 7 günde 15 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 6,6 katına çıkarken gün içi değişim -%7,5 oldu; son 7 günde 14 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 15,
+      "news_count_7d": 14,
       "recent_news": [
         {
           "title": "Borsada GLRYH Ve GENIL'de Tedbir Kararı: 1 Ay Kısıtlama",
@@ -2437,6 +2321,47 @@
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
+    },
+    {
+      "symbol": "TNZTP",
+      "name": "TAPDİ OKSİJEN ÖZEL SAĞLIK VE EĞİTİM HİZMETLERİ SANAYİ TİCARET A.Ş.",
+      "price": 17.37,
+      "change_1d": -9.95,
+      "ret_10d": -4.46,
+      "ret_20d": -16.33,
+      "vs_xu100_20d": -17.21,
+      "rvol": 5.6,
+      "score": 52,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 5,6 katına çıkarken gün içi değişim -%10,0 oldu; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 1,
+      "recent_news": [
+        {
+          "title": "Tapdi Oksijen’de Gökten Gök bağımsız yönetim kurulu üyesi olarak tescil edildi",
+          "source": "Borsatek",
+          "published_at": "2026-12-23T14:54:18+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 93,
+        "pre_move": 0,
+        "xu100_divergence": 49,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 5,6 katına çıktı",
+        "BIST 100'e göre 20G -%17,2 negatif ayrışma"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-28",
+      "first_seen_price": 17.37,
+      "since_first_seen_pct": 0.0
     },
     {
       "symbol": "SKYLP",
@@ -3208,27 +3133,29 @@
   ],
   "all_scores": {
     "ANGEN": 90,
+    "RTALB": 89,
+    "MHRGY": 83,
+    "NETGL": 83,
     "TRILC": 79,
-    "RTALB": 79,
     "POLHO": 79,
-    "MHRGY": 73,
-    "NETGL": 73,
+    "EFOR": 73,
     "BIGEN": 72,
     "BARMA": 71,
     "KRONT": 71,
+    "ISSEN": 70,
     "SELEC": 70,
+    "KTLEV": 68,
+    "MANAS": 68,
     "ONCSM": 67,
+    "EGEPO": 67,
     "ZOREN": 63,
     "LXGYO": 63,
-    "EFOR": 63,
     "INTEK": 63,
-    "TNZTP": 62,
     "GLRYH": 62,
     "DSTKF": 62,
     "BUCIM": 61,
     "ULKER": 61,
     "ARTMS": 61,
-    "ISSEN": 60,
     "PENGD": 60,
     "SEYKM": 60,
     "CWENE": 60,
@@ -3248,10 +3175,7 @@
     "MERIT": 58,
     "ODINE": 58,
     "ALCTL": 58,
-    "KTLEV": 58,
-    "MANAS": 58,
     "PEKGY": 58,
-    "EGEPO": 57,
     "MTRYO": 57,
     "BALAT": 57,
     "BAHKM": 57,
@@ -3266,6 +3190,7 @@
     "DOHOL": 54,
     "GENIL": 53,
     "CONSE": 53,
+    "TNZTP": 52,
     "SKYLP": 52,
     "DESA": 51,
     "SNICA": 49,
