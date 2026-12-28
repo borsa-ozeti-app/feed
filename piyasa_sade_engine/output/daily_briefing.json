@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T13:50:52.355615+00:00",
-  "istanbul_time": "28.12.2026 16:50",
+  "generated_at": "2026-12-28T14:40:49.186079+00:00",
+  "istanbul_time": "28.12.2026 17:40",
   "date": "28.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 196,
-    "decliners": 390,
-    "unchanged": 38,
+    "advancers": 171,
+    "decliners": 425,
+    "unchanged": 28,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11079.25,
+      "price": 11059.52,
       "previous_close": 11073.51,
-      "change_percent": 0.05,
-      "as_of": "2026-12-28T13:50:43.485802+00:00"
+      "change_percent": -0.13,
+      "as_of": "2026-12-28T14:40:33.639915+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14024.0,
+      "price": 14003.99,
       "previous_close": 14020.53,
-      "change_percent": 0.02,
-      "as_of": "2026-12-28T13:50:43.485802+00:00"
+      "change_percent": -0.12,
+      "as_of": "2026-12-28T14:40:33.639915+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6474,
+      "price": 51.647,
       "previous_close": 51.6098,
       "change_percent": 0.07,
-      "as_of": "2026-12-28T13:50:43.485802+00:00"
+      "as_of": "2026-12-28T14:40:33.639915+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1498,
+      "price": 55.1739,
       "previous_close": 55.2169,
-      "change_percent": -0.12,
-      "as_of": "2026-12-28T13:50:43.485802+00:00"
+      "change_percent": -0.08,
+      "as_of": "2026-12-28T14:40:33.639915+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3604.2,
+      "price": 3602.7,
       "previous_close": 3646.7,
-      "change_percent": -1.17,
-      "as_of": "2026-12-28T13:50:43.485802+00:00"
+      "change_percent": -1.21,
+      "as_of": "2026-12-28T14:40:33.639915+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5984.78,
+      "price": 5982.25,
       "previous_close": 6050.95,
-      "change_percent": -1.09,
-      "as_of": "2026-12-28T13:50:43.485802+00:00"
+      "change_percent": -1.14,
+      "as_of": "2026-12-28T14:40:33.639915+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "28.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Günün Ardından",
-    "headline": "Borsa İstanbul günü 11.079,25 puandan tamamlarken, piyasa genelinde 196 hisse değer kazandı, 390 hisse ise günü düşüşle kapattı.",
-    "notification_body": "Günü yatay pozitif kapatan BIST 100'de TKNKA, KPEKS ve BEGYO tavan fiyatla öne çıktı. Yarın gözler yıl sonu enflasyon beklentilerine çevriliyor.",
+    "title": "🌙 Borsa Kapanış Özeti: Yılın Son Haftası",
+    "headline": "BIST 100 endeksi günü %0,13 değer kaybıyla 11.059,52 puandan tamamlarken, 171 hisse yükselişle kapandı.",
+    "notification_body": "Piyasa genişliğinde 425 hisse günü düşüşle tamamlarken, TKNKA, RTALB ve KPEKS tavan fiyatla öne çıkan hisseler oldu.",
     "bullets": [
-      "BIST 100 endeksi günü %0,05'lik sınırlı bir artışla 11.079,25 puandan tamamlarken, BIST 30 endeksi %0,02 değer kazandı.",
-      "Günün en çok yükselen hisseleri arasında TKNKA, KPEKS ve BEGYO %10,00'luk artışlarla dikkat çekti.",
-      "SPK'nın fon tasfiyelerine ilişkin 199,5 milyar TL'lik ödeme açıklaması ve 31 Aralık detayları yatırımcıların gündemindeki yerini koruyor.",
-      "Yarın piyasalar, 2026 yılı enflasyon verilerine dair beklentileri ve memur maaş zammı tahminlerini yakından izleyecek."
+      "BIST 100 endeksinde 11.059,52 seviyesi görülürken, BIST 30 endeksi günü 14.003,99 puanla kapattı.",
+      "Ons altın 3.602,70 dolara gerilerken, küresel piyasalardaki Fed faiz artırım beklentileri değerli metaller üzerinde baskı oluşturmaya devam ediyor.",
+      "Yarın piyasalar, 2026 yılı enflasyon verilerine ilişkin beklentileri ve 2027 memur zammı tahminlerini fiyatlamaya başlayacak.",
+      "Yatırımcılar, 31 Aralık'a kadar tamamlanması beklenen fon tasfiye süreçlerine dair KAP bildirimlerini ve yıl sonu makroekonomik karnesini yakından takip edecek."
     ],
     "ai_generated": true
   }
