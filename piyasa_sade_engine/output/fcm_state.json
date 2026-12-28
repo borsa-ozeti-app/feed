@@ -1,10 +1,9 @@
 {
-  "last_breaking_id": "b6fa025011b2",
+  "last_breaking_id": "b7f29647ad4e",
   "last_open_date": "2026-12-28",
   "last_evening_date": "2026-12-28",
   "last_morning_date": "2026-12-28",
   "sent_breaking_ids": [
-    "63f2ec993315",
     "61988e06f8e3",
     "ee15bc08f86f",
     "7e9c7a2faaec",
@@ -63,25 +62,10 @@
     "57085b043aa1",
     "8bba682be252",
     "b6fa025011b2",
-    "ad9057992295"
+    "ad9057992295",
+    "b7f29647ad4e"
   ],
   "sent_breaking_stories": [
-    {
-      "id": "ef6429ba80a7",
-      "title": "Robin Brooks: Fed'den 2027'nin ilk yarısında üç faiz artırımı bekleniyor",
-      "tokens": [
-        "2027",
-        "artırımı",
-        "bekleniyor",
-        "brooks",
-        "faiz",
-        "fed",
-        "robin",
-        "yarıs"
-      ],
-      "date": "2026-12-27",
-      "ts_utc": "2026-12-27T14:53:30.746456+00:00"
-    },
     {
       "id": "81d8c7e7b8a2",
       "title": "Borsa İstanbul’dan 51 Hissede Tedbir Kararı",
@@ -143,6 +127,20 @@
       ],
       "date": "2026-12-28",
       "ts_utc": "2026-12-28T10:38:24.417699+00:00"
+    },
+    {
+      "id": "b7f29647ad4e",
+      "title": "Borsa İstanbul'dan GLRYH Ve GENIL İçin Kredili İşlem Yasağı",
+      "tokens": [
+        "genil",
+        "glryh",
+        "kredili",
+        "stanbul",
+        "yasağı",
+        "şlem"
+      ],
+      "date": "2026-12-28",
+      "ts_utc": "2026-12-28T17:31:15.663005+00:00"
     }
   ],
   "sent_anomaly_alerts": {
@@ -150,6 +148,7 @@
     "ANGEN": "2026-12-28T07:53:45.549995+00:00",
     "SELEC": "2026-12-28T10:38:24.417699+00:00",
     "RTALB": "2026-12-28T14:40:49.636733+00:00",
-    "GLRYH": "2026-12-28T15:32:35.279860+00:00"
+    "GLRYH": "2026-12-28T15:32:35.279860+00:00",
+    "SEYKM": "2026-12-28T17:31:15.663005+00:00"
   }
 }
