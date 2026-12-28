@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T21:08:57.165187+00:00",
+  "generated_at": "2026-12-28T21:16:14.210561+00:00",
   "market_status": "closed",
   "universe": "BIST",
   "scanned_count": 624,
@@ -10,9 +10,9 @@
   "data_note": "AKD, L2 emir defteri ve tick taraf kimliği ücretsiz veride yoktur; sadece OHLCV + haber/KAP çapraz kontrolü kullanılır.",
   "summary": {
     "strong_count": 4,
-    "attention_count": 23,
-    "watch_count": 60,
-    "unexplained_count": 55,
+    "attention_count": 25,
+    "watch_count": 58,
+    "unexplained_count": 57,
     "pre_move_count": 20
   },
   "items": [
@@ -160,9 +160,9 @@
       "level": "strong",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%63,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 7 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%63,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 8 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 7,
+      "news_count_7d": 8,
       "recent_news": [
         {
           "title": "FTSE Russell'dan Polisan Holding kararı",
@@ -458,6 +458,42 @@
       "since_first_seen_pct": 2.97
     },
     {
+      "symbol": "PEKGY",
+      "name": "PEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 0.77,
+      "change_1d": 2.67,
+      "ret_10d": -10.47,
+      "ret_20d": -52.17,
+      "vs_xu100_20d": -53.05,
+      "rvol": 0.96,
+      "score": 68,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Boşluk & Dönüş",
+      "summary_tr": "+%5,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 100,
+        "parabolic": 0,
+        "gap_reversal": 60,
+        "unexplained_move": 95
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%53,1 negatif ayrışma",
+        "+%5,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 0.75,
+      "since_first_seen_pct": 2.67
+    },
+    {
       "symbol": "ONCSM",
       "name": "ONCOSEM ONKOLOJİK SİSTEMLER SANAYİ VE TİCARET A.Ş.",
       "price": 7.7,
@@ -549,6 +585,43 @@
       "first_seen_date": "2026-12-29",
       "first_seen_price": 1.16,
       "since_first_seen_pct": 0.0
+    },
+    {
+      "symbol": "LXGYO",
+      "name": "LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 6.08,
+      "change_1d": 2.18,
+      "ret_10d": 25.1,
+      "ret_20d": 23.83,
+      "vs_xu100_20d": 22.95,
+      "rvol": 2.25,
+      "score": 63,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde +%22,9 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 51,
+        "pre_move": 0,
+        "xu100_divergence": 68,
+        "parabolic": 64,
+        "gap_reversal": 0,
+        "unexplained_move": 85
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%22,9 pozitif ayrışma",
+        "10G +%25,1 aşırı hızlanma eğilimi",
+        "Hacim 20G ortalamanın 2,3 katına çıktı",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-25",
+      "first_seen_price": 6.27,
+      "since_first_seen_pct": -3.03
     },
     {
       "symbol": "EFOR",
@@ -1728,52 +1801,6 @@
       "since_first_seen_pct": null
     },
     {
-      "symbol": "PEKGY",
-      "name": "PEKER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 0.77,
-      "change_1d": 2.67,
-      "ret_10d": -10.47,
-      "ret_20d": -52.17,
-      "vs_xu100_20d": -53.05,
-      "rvol": 0.96,
-      "score": 58,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%5,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 5 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 5,
-      "recent_news": [
-        {
-          "title": "P (PEKGY) Beykoz'da 70 villalık Tera Orman projesini tanıttı",
-          "source": "Borsatek",
-          "published_at": "2026-12-25T15:15:00+00:00"
-        },
-        {
-          "title": "Peker Gayrimenkul'de bağımsız yönetim kurulu üyesi istifa etti (PEKGY)",
-          "source": "Borsatek",
-          "published_at": "2026-12-25T15:15:00+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 100,
-        "parabolic": 0,
-        "gap_reversal": 60,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%53,1 negatif ayrışma",
-        "+%5,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 0.75,
-      "since_first_seen_pct": 2.67
-    },
-    {
       "symbol": "EGEPO",
       "name": "NASMED ÖZEL SAĞLIK HİZMETLERİ TİCARET A.Ş.",
       "price": 4.22,
@@ -1945,9 +1972,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,8 katına çıkarken gün içi değişim +%7,4 oldu; son 7 günde 37 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,8 katına çıkarken gün içi değişim +%7,4 oldu; son 7 günde 35 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 37,
+      "news_count_7d": 35,
       "recent_news": [
         {
           "title": "Ziraat Yatırım'dan KCHOL, THYAO Alımı; ASELS, ISCTR Satışı",
@@ -2332,9 +2359,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 6,6 katına çıkarken gün içi değişim -%7,5 oldu; son 7 günde 15 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 6,6 katına çıkarken gün içi değişim -%7,5 oldu; son 7 günde 14 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 15,
+      "news_count_7d": 14,
       "recent_news": [
         {
           "title": "Borsada GLRYH Ve GENIL'de Tedbir Kararı: 1 Ay Kısıtlama",
@@ -2400,48 +2427,6 @@
       "first_seen_date": null,
       "first_seen_price": null,
       "since_first_seen_pct": null
-    },
-    {
-      "symbol": "LXGYO",
-      "name": "LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 6.08,
-      "change_1d": 2.18,
-      "ret_10d": 25.1,
-      "ret_20d": 23.83,
-      "vs_xu100_20d": 22.95,
-      "rvol": 2.25,
-      "score": 53,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde +%22,9 farkla BIST 100'den yukarı yönlü sert ayrıştı; son 7 günde 1 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 1,
-      "recent_news": [
-        {
-          "title": "Luxera GYO haberleri",
-          "source": "Borsatek",
-          "published_at": "2026-12-22T18:00:28+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 51,
-        "pre_move": 0,
-        "xu100_divergence": 68,
-        "parabolic": 64,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%22,9 pozitif ayrışma",
-        "10G +%25,1 aşırı hızlanma eğilimi",
-        "Hacim 20G ortalamanın 2,3 katına çıktı"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-25",
-      "first_seen_price": 6.27,
-      "since_first_seen_pct": -3.03
     },
     {
       "symbol": "SKYLP",
@@ -3222,8 +3207,10 @@
     "BARMA": 71,
     "KRONT": 71,
     "SELEC": 70,
+    "PEKGY": 68,
     "ONCSM": 67,
     "ZOREN": 63,
+    "LXGYO": 63,
     "EFOR": 63,
     "INTEK": 63,
     "TNZTP": 62,
@@ -3254,7 +3241,6 @@
     "ALCTL": 58,
     "KTLEV": 58,
     "MANAS": 58,
-    "PEKGY": 58,
     "EGEPO": 57,
     "MTRYO": 57,
     "BALAT": 57,
@@ -3270,7 +3256,6 @@
     "DOHOL": 54,
     "GENIL": 53,
     "CONSE": 53,
-    "LXGYO": 53,
     "SKYLP": 52,
     "DESA": 51,
     "SNICA": 49,
