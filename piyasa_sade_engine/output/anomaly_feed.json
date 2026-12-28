@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T19:33:55.471025+00:00",
+  "generated_at": "2026-12-28T20:22:55.642984+00:00",
   "market_status": "closed",
   "universe": "BIST",
   "scanned_count": 624,
@@ -9,10 +9,10 @@
   "news_cross_check_available": true,
   "data_note": "AKD, L2 emir defteri ve tick taraf kimliği ücretsiz veride yoktur; sadece OHLCV + haber/KAP çapraz kontrolü kullanılır.",
   "summary": {
-    "strong_count": 4,
-    "attention_count": 26,
+    "strong_count": 5,
+    "attention_count": 25,
     "watch_count": 48,
-    "unexplained_count": 47,
+    "unexplained_count": 48,
     "pre_move_count": 12
   },
   "items": [
@@ -193,6 +193,43 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 22.06,
       "since_first_seen_pct": -5.17
+    },
+    {
+      "symbol": "LKMNH",
+      "name": "LOKMAN HEKİM ENGÜRÜSAĞ SAĞLIK TURİZM EĞİTİM HİZMETLERİ VE İNŞAAT TAAHHÜT A.Ş.",
+      "price": 9.2,
+      "change_1d": -3.36,
+      "ret_10d": 10.05,
+      "ret_20d": 4.43,
+      "vs_xu100_20d": 3.53,
+      "rvol": 16.89,
+      "score": 78,
+      "level": "strong",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 16,9 katına çıkarken gün içi değişim -%3,4 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 100,
+        "pre_move": 0,
+        "xu100_divergence": 0,
+        "parabolic": 45,
+        "gap_reversal": 75,
+        "unexplained_move": 95
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 16,9 katına çıktı",
+        "+%7,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Son 10 seansta 2 adet sert yükseliş günü",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-28",
+      "first_seen_price": 10.24,
+      "since_first_seen_pct": -10.16
     },
     {
       "symbol": "NETGL",
@@ -455,53 +492,6 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 114.4,
       "since_first_seen_pct": 2.97
-    },
-    {
-      "symbol": "LKMNH",
-      "name": "LOKMAN HEKİM ENGÜRÜSAĞ SAĞLIK TURİZM EĞİTİM HİZMETLERİ VE İNŞAAT TAAHHÜT A.Ş.",
-      "price": 9.2,
-      "change_1d": -3.36,
-      "ret_10d": 10.05,
-      "ret_20d": 4.43,
-      "vs_xu100_20d": 3.53,
-      "rvol": 16.89,
-      "score": 68,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 16,9 katına çıkarken gün içi değişim -%3,4 oldu; son 7 günde 3 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 3,
-      "recent_news": [
-        {
-          "title": "SAĞLIK RALLİSİ! ASTOR GLRMK KTLEV İSCTR ALTNY KCAER RTALB GENİL SELEC ECİLC LKMNH",
-          "source": "Investing.com Türkiye",
-          "published_at": "2026-12-27T00:20:19+00:00"
-        },
-        {
-          "title": "Lokman Hekim'in geri alım işlemiyle şirketteki payı yüzde 6,23'e çıktı",
-          "source": "Afyon Star Haber",
-          "published_at": "2026-12-22T17:25:01+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 100,
-        "pre_move": 0,
-        "xu100_divergence": 0,
-        "parabolic": 45,
-        "gap_reversal": 75,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 16,9 katına çıktı",
-        "+%7,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 10 seansta 2 adet sert yükseliş günü"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-28",
-      "first_seen_price": 10.24,
-      "since_first_seen_pct": -10.16
     },
     {
       "symbol": "GLRYH",
@@ -1087,9 +1077,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,9 katına çıkarken gün içi değişim -%3,3 oldu; son 7 günde 6 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,9 katına çıkarken gün içi değişim -%3,3 oldu; son 7 günde 5 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 6,
+      "news_count_7d": 5,
       "recent_news": [
         {
           "title": "İşbir Sentetik (ISSEN) Birleşme SPK Onayı Aldı",
@@ -1097,9 +1087,9 @@
           "published_at": "2026-12-24T16:15:14+00:00"
         },
         {
-          "title": "İşbir Sentetik’in (Issen) Kolaylaştırılmış Birleşme Sürecine SPK’dan Onay Çıktı ve Dava Sonuçlandı",
-          "source": "Howl.link",
-          "published_at": "2026-12-23T21:48:50+00:00"
+          "title": "İşbir Sentetik Dokuma: SPK, İnter Tekstil Birleşmesini Onayladı",
+          "source": "Finans Hattı",
+          "published_at": "2026-12-23T15:55:24+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1726,9 +1716,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%41,0 yükselerek aşırı hareket bölgesine girdi; son 7 günde 24 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%41,0 yükselerek aşırı hareket bölgesine girdi; son 7 günde 25 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 24,
+      "news_count_7d": 25,
       "recent_news": [
         {
           "title": "Katılımevim (KTLEV) Genel Müdürü Değişti: İşte Yeni Yönetim",
@@ -1736,9 +1726,9 @@
           "published_at": "2026-12-28T19:25:19+00:00"
         },
         {
-          "title": "Katılımevim’de (KTLEV) Genel Müdür değişimi",
-          "source": "Rota Borsa",
-          "published_at": "2026-12-28T19:17:18+00:00"
+          "title": "Emlak Katılım'a geçen Katılımevim'de yönetim değişti",
+          "source": "Hisse.net",
+          "published_at": "2026-12-28T19:24:14+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -3134,13 +3124,13 @@
     "ANGEN": 88,
     "RTALB": 79,
     "POLHO": 79,
+    "LKMNH": 78,
     "NETGL": 73,
     "KRONT": 73,
     "BIGEN": 72,
     "BARMA": 71,
     "ONCSM": 70,
     "SELEC": 70,
-    "LKMNH": 68,
     "GLRYH": 67,
     "SEYKM": 67,
     "LXGYO": 66,
