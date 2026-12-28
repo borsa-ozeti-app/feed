@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T06:19:32.047661+00:00",
-  "istanbul_time": "28.12.2026 09:19",
+  "generated_at": "2026-12-28T07:53:45.202562+00:00",
+  "istanbul_time": "28.12.2026 10:53",
   "date": "28.12.2026",
-  "market_status": "pre_market",
+  "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 296,
-    "decliners": 282,
-    "unchanged": 46,
+    "advancers": 220,
+    "decliners": 354,
+    "unchanged": 50,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11073.51,
-      "previous_close": 11094.44,
-      "change_percent": -0.19,
-      "as_of": "2026-12-28T06:19:24.509586+00:00"
+      "price": 11000.52,
+      "previous_close": 11073.51,
+      "change_percent": -0.66,
+      "as_of": "2026-12-28T07:53:35.149834+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14020.53,
-      "previous_close": 14071.11,
-      "change_percent": -0.36,
-      "as_of": "2026-12-28T06:19:24.509586+00:00"
+      "price": 13919.71,
+      "previous_close": 14020.53,
+      "change_percent": -0.72,
+      "as_of": "2026-12-28T07:53:35.149834+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6479,
+      "price": 51.6474,
       "previous_close": 51.6098,
       "change_percent": 0.07,
-      "as_of": "2026-12-28T06:19:24.509586+00:00"
+      "as_of": "2026-12-28T07:53:35.149834+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1833,
+      "price": 55.1768,
       "previous_close": 55.2169,
-      "change_percent": -0.06,
-      "as_of": "2026-12-28T06:19:24.509586+00:00"
+      "change_percent": -0.07,
+      "as_of": "2026-12-28T07:53:35.149834+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3621.2,
+      "price": 3607.3,
       "previous_close": 3646.7,
-      "change_percent": -0.7,
-      "as_of": "2026-12-28T06:19:24.509586+00:00"
+      "change_percent": -1.08,
+      "as_of": "2026-12-28T07:53:35.149834+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6013.07,
+      "price": 5989.93,
       "previous_close": 6050.95,
-      "change_percent": -0.63,
-      "as_of": "2026-12-28T06:19:24.509586+00:00"
+      "change_percent": -1.01,
+      "as_of": "2026-12-28T07:53:35.149834+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "28.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Günün Ardından",
-    "headline": "Borsa İstanbul'da bugün 296 hisse değer kazanırken 282 hisse günü düşüşle tamamladı.",
-    "notification_body": "BIST 100 endeksi günü 11.073,51 puandan kapatırken, ESCAR ve ZRGYO tavan serisiyle öne çıkan hisseler oldu.",
+    "title": "🌙 Borsa Kapanış Özeti: 220 Hisse Pozitif Ayrıştı",
+    "headline": "BIST 100 endeksi günü 11.000,52 puandan tamamlarken, piyasa genelinde 220 hisse değer kazandı, 354 hisse ise günü düşüşle kapattı.",
+    "notification_body": "Borsa İstanbul'da bugün 220 hisse yükselirken, RTALB ve DGNMO gibi hisseler öne çıktı. Yarın gözler Aralık ayı enflasyon beklentileri ve kira artış oranlarında olacak.",
     "bullets": [
-      "ESCAR, ZRGYO, MEDTR, GUNDG ve SMART hisseleri günü %10'a yakın yükselişle tamamlayarak dikkat çekti.",
-      "BAHKM ve MERKO hisseleri %10'luk düşüşle günün en çok değer kaybedenleri arasında yer aldı.",
-      "Yarın piyasaların odağında Fed tutanakları ve küresel ekonomik veriler yer alacak.",
-      "Ocak ayı kira artış oranlarını belirleyecek olan TÜİK enflasyon verileri ve memur maaş zamları takvimi yakından izleniyor."
+      "Günü 11.000,52 puandan kapatan endekste RTALB, DGNMO ve KARTN hisseleri %10'a yakın yükselişle günün en çok kazandıranları arasında yer aldı.",
+      "Yatırımcılar, 2027 yılına girerken açıklanacak olan Aralık ayı enflasyon verilerini ve bu veriye bağlı olarak belirlenecek Ocak ayı kira artış oranlarını yakından takip ediyor.",
+      "Borsa İstanbul'da temettü takvimi hareketliliği sürerken, yılın son günlerinde 10 şirketin ödeme takvimi yatırımcıların gündemindeki yerini koruyor.",
+      "Kredi kartı faiz dilimlerinde 1 Ocak itibarıyla başlayacak yeni düzenleme ve TCMB'nin enflasyon tahmin anket sonuçları yarınki piyasa beklentilerini şekillendiren ana başlıklar olacak."
     ],
     "ai_generated": true
   }

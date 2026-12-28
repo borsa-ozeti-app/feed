@@ -1,10 +1,9 @@
 {
-  "last_breaking_id": "57085b043aa1",
-  "last_open_date": "2026-12-25",
+  "last_breaking_id": "8bba682be252",
+  "last_open_date": "2026-12-28",
   "last_evening_date": "2026-12-25",
   "last_morning_date": "2026-12-28",
   "sent_breaking_ids": [
-    "996328c6b829",
     "6ebdeceb819e",
     "0a8eb7d27789",
     "63f2ec993315",
@@ -63,7 +62,8 @@
     "80b59454d834",
     "ef6429ba80a7",
     "81d8c7e7b8a2",
-    "57085b043aa1"
+    "57085b043aa1",
+    "8bba682be252"
   ],
   "sent_breaking_stories": [
     {
@@ -121,9 +121,30 @@
       ],
       "date": "2026-12-28",
       "ts_utc": "2026-12-28T06:19:32.505474+00:00"
+    },
+    {
+      "id": "8bba682be252",
+      "title": "Güne Başlarken Bilinmesi Gerekenler: Altın ve gümüşte sert düşüş, piyasalarda Fed ve yıl sonu telaşı",
+      "tokens": [
+        "altın",
+        "başlarken",
+        "bilinme",
+        "düşüş",
+        "fed",
+        "gereken",
+        "gümüşte",
+        "güne",
+        "piyasalarda",
+        "sert",
+        "sonu",
+        "telaşı"
+      ],
+      "date": "2026-12-28",
+      "ts_utc": "2026-12-28T07:53:45.549995+00:00"
     }
   ],
   "sent_anomaly_alerts": {
-    "TRILC": "2026-12-28T06:19:32.505474+00:00"
+    "TRILC": "2026-12-28T06:19:32.505474+00:00",
+    "ANGEN": "2026-12-28T07:53:45.549995+00:00"
   }
 }
