@@ -1,10 +1,9 @@
 {
-  "last_breaking_id": "8bba682be252",
+  "last_breaking_id": "b6fa025011b2",
   "last_open_date": "2026-12-28",
   "last_evening_date": "2026-12-25",
   "last_morning_date": "2026-12-28",
   "sent_breaking_ids": [
-    "6ebdeceb819e",
     "0a8eb7d27789",
     "63f2ec993315",
     "61988e06f8e3",
@@ -63,23 +62,10 @@
     "ef6429ba80a7",
     "81d8c7e7b8a2",
     "57085b043aa1",
-    "8bba682be252"
+    "8bba682be252",
+    "b6fa025011b2"
   ],
   "sent_breaking_stories": [
-    {
-      "id": "80b59454d834",
-      "title": "James Thorne’dan Fed’e enflasyon ve faiz uyarısı",
-      "tokens": [
-        "enflasyon",
-        "faiz",
-        "fed",
-        "james",
-        "thorne",
-        "uyarı"
-      ],
-      "date": "2026-12-27",
-      "ts_utc": "2026-12-27T08:28:48.015060+00:00"
-    },
     {
       "id": "ef6429ba80a7",
       "title": "Robin Brooks: Fed'den 2027'nin ilk yarısında üç faiz artırımı bekleniyor",
@@ -141,10 +127,27 @@
       ],
       "date": "2026-12-28",
       "ts_utc": "2026-12-28T07:53:45.549995+00:00"
+    },
+    {
+      "id": "b6fa025011b2",
+      "title": "Altında 2027 Beklentileri Neler? - Paranın Rotası | A Para videosunu izle | Son Dakika Haberleri",
+      "tokens": [
+        "2027",
+        "altında",
+        "beklenti",
+        "izle",
+        "neler",
+        "para",
+        "rota",
+        "videos"
+      ],
+      "date": "2026-12-28",
+      "ts_utc": "2026-12-28T10:38:24.417699+00:00"
     }
   ],
   "sent_anomaly_alerts": {
     "TRILC": "2026-12-28T06:19:32.505474+00:00",
-    "ANGEN": "2026-12-28T07:53:45.549995+00:00"
+    "ANGEN": "2026-12-28T07:53:45.549995+00:00",
+    "SELEC": "2026-12-28T10:38:24.417699+00:00"
   }
 }
