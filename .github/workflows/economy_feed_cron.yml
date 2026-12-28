@@ -15,6 +15,7 @@ on:
     branches: [main]
     paths:
       - "piyasa_sade_engine/*.py"
+      - "piyasa_sade_engine/output/app_version.json"
       - "tests/*.py"
       - ".github/workflows/economy_feed_cron.yml"
   pull_request:
@@ -171,6 +172,7 @@ jobs:
           cp piyasa_sade_engine/output/daily_briefing.json _pages_dist/
           cp piyasa_sade_engine/output/bist_catalog.json _pages_dist/
           if [ -f piyasa_sade_engine/output/anomaly_feed.json ]; then cp piyasa_sade_engine/output/anomaly_feed.json _pages_dist/; fi
+          if [ -f piyasa_sade_engine/output/app_version.json ]; then cp piyasa_sade_engine/output/app_version.json _pages_dist/; fi
           cp docs/privacy.html _pages_dist/
           cp docs/terms.html _pages_dist/
 
