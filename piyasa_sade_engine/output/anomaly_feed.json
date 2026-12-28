@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T19:32:05.598626+00:00",
+  "generated_at": "2026-12-28T19:33:55.471025+00:00",
   "market_status": "closed",
   "universe": "BIST",
   "scanned_count": 624,
@@ -9,11 +9,11 @@
   "news_cross_check_available": true,
   "data_note": "AKD, L2 emir defteri ve tick taraf kimliği ücretsiz veride yoktur; sadece OHLCV + haber/KAP çapraz kontrolü kullanılır.",
   "summary": {
-    "strong_count": 5,
-    "attention_count": 27,
-    "watch_count": 45,
-    "unexplained_count": 51,
-    "pre_move_count": 11
+    "strong_count": 4,
+    "attention_count": 26,
+    "watch_count": 48,
+    "unexplained_count": 47,
+    "pre_move_count": 12
   },
   "items": [
     {
@@ -52,43 +52,6 @@
       "first_seen_date": "2026-12-25",
       "first_seen_price": 0.73,
       "since_first_seen_pct": 9.59
-    },
-    {
-      "symbol": "POLHO",
-      "name": "POLİSAN HOLDİNG A.Ş.",
-      "price": 20.92,
-      "change_1d": -5.0,
-      "ret_10d": 5.55,
-      "ret_20d": 63.44,
-      "vs_xu100_20d": 62.54,
-      "rvol": 0.57,
-      "score": 89,
-      "level": "strong",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%63,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 100,
-        "parabolic": 100,
-        "gap_reversal": 62,
-        "unexplained_move": 95
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%62,5 pozitif ayrışma",
-        "20G +%63,4 hızlı yükseliş (3 güçlü gün)",
-        "+%7,7 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 22.06,
-      "since_first_seen_pct": -5.17
     },
     {
       "symbol": "ANGEN",
@@ -138,43 +101,6 @@
       "since_first_seen_pct": 8.36
     },
     {
-      "symbol": "BARMA",
-      "name": "BAREM AMBALAJ SANAYİ VE TİCARET A.Ş.",
-      "price": 2.96,
-      "change_1d": -9.76,
-      "ret_10d": -28.16,
-      "ret_20d": -37.68,
-      "vs_xu100_20d": -38.58,
-      "rvol": 5.83,
-      "score": 81,
-      "level": "strong",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 5,8 katına çıkarken gün içi değişim -%9,8 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 95,
-        "pre_move": 0,
-        "xu100_divergence": 89,
-        "parabolic": 0,
-        "gap_reversal": 48,
-        "unexplained_move": 94
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 5,8 katına çıktı",
-        "BIST 100'e göre 20G -%38,6 negatif ayrışma",
-        "+%4,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 3.64,
-      "since_first_seen_pct": -18.68
-    },
-    {
       "symbol": "RTALB",
       "name": "RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.",
       "price": 4.18,
@@ -222,40 +148,51 @@
       "since_first_seen_pct": 20.81
     },
     {
-      "symbol": "EFOR",
-      "name": "EFOR YATIRIM SANAYİ TİCARET A.Ş.",
-      "price": 16.43,
-      "change_1d": 9.61,
-      "ret_10d": 28.36,
-      "ret_20d": 42.25,
-      "vs_xu100_20d": 41.35,
-      "rvol": 1.1,
-      "score": 73,
-      "level": "attention",
+      "symbol": "POLHO",
+      "name": "POLİSAN HOLDİNG A.Ş.",
+      "price": 20.92,
+      "change_1d": -5.0,
+      "ret_10d": 5.55,
+      "ret_20d": 63.44,
+      "vs_xu100_20d": 62.54,
+      "rvol": 0.57,
+      "score": 79,
+      "level": "strong",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%42,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
+      "summary_tr": "20 günde +%63,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 8 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 8,
+      "recent_news": [
+        {
+          "title": "FTSE Russell'dan Polisan Holding kararı",
+          "source": "Borsamatik",
+          "published_at": "2026-12-25T05:58:00+00:00"
+        },
+        {
+          "title": "FTSE Russell'dan Polisan Holding kararı: Endeksten çıkarılıyor",
+          "source": "CNBC-e",
+          "published_at": "2026-12-25T05:18:24+00:00"
+        }
+      ],
       "active_engine_count": 6,
       "engine_scores": {
         "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 91,
-        "parabolic": 81,
-        "gap_reversal": 0,
-        "unexplained_move": 92
+        "xu100_divergence": 100,
+        "parabolic": 100,
+        "gap_reversal": 62,
+        "unexplained_move": 0
       },
       "evidences": [
-        "BIST 100'e göre 20G +%41,4 pozitif ayrışma",
-        "20G +%42,3 hızlı yükseliş (3 güçlü gün)",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
+        "BIST 100'e göre 20G +%62,5 pozitif ayrışma",
+        "20G +%63,4 hızlı yükseliş (3 güçlü gün)",
+        "+%7,7 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
       "first_seen_date": "2026-12-24",
-      "first_seen_price": 14.3,
-      "since_first_seen_pct": 14.9
+      "first_seen_price": 22.06,
+      "since_first_seen_pct": -5.17
     },
     {
       "symbol": "NETGL",
@@ -391,6 +328,48 @@
       "since_first_seen_pct": -16.96
     },
     {
+      "symbol": "BARMA",
+      "name": "BAREM AMBALAJ SANAYİ VE TİCARET A.Ş.",
+      "price": 2.96,
+      "change_1d": -9.76,
+      "ret_10d": -28.16,
+      "ret_20d": -37.68,
+      "vs_xu100_20d": -38.58,
+      "rvol": 5.83,
+      "score": 71,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 5,8 katına çıkarken gün içi değişim -%9,8 oldu; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 1,
+      "recent_news": [
+        {
+          "title": "AYES, BARMA ve CEMZY dahil 5 payda dönüşüm başvurusu",
+          "source": "Paratic Haber",
+          "published_at": "2026-12-24T14:56:05+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 95,
+        "pre_move": 0,
+        "xu100_divergence": 89,
+        "parabolic": 0,
+        "gap_reversal": 48,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 5,8 katına çıktı",
+        "BIST 100'e göre 20G -%38,6 negatif ayrışma",
+        "+%4,4 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 3.64,
+      "since_first_seen_pct": -18.68
+    },
+    {
       "symbol": "ONCSM",
       "name": "ONCOSEM ONKOLOJİK SİSTEMLER SANAYİ VE TİCARET A.Ş.",
       "price": 7.7,
@@ -523,78 +502,6 @@
       "first_seen_date": "2026-12-28",
       "first_seen_price": 10.24,
       "since_first_seen_pct": -10.16
-    },
-    {
-      "symbol": "OYYAT",
-      "name": "OYAK YATIRIM MENKUL DEGERLER A.S.",
-      "price": 17.85,
-      "change_1d": 0.56,
-      "ret_10d": -13.52,
-      "ret_20d": -19.67,
-      "vs_xu100_20d": -20.57,
-      "rvol": 7.03,
-      "score": 68,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 7,0 katına çıkarken gün içi değişim +%0,6 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 100,
-        "pre_move": 0,
-        "xu100_divergence": 60,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 95
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 7,0 katına çıktı",
-        "BIST 100'e göre 20G -%20,6 negatif ayrışma",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-28",
-      "first_seen_price": 17.77,
-      "since_first_seen_pct": 0.45
-    },
-    {
-      "symbol": "MTRYO",
-      "name": "METRO YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 4.78,
-      "change_1d": -6.27,
-      "ret_10d": -20.99,
-      "ret_20d": -22.15,
-      "vs_xu100_20d": -23.05,
-      "rvol": 4.79,
-      "score": 67,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,8 katına çıkarken gün içi değişim -%6,3 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 87,
-        "pre_move": 0,
-        "xu100_divergence": 68,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 91
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 4,8 katına çıktı",
-        "BIST 100'e göre 20G -%23,0 negatif ayrışma",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-28",
-      "first_seen_price": 4.78,
-      "since_first_seen_pct": 0.0
     },
     {
       "symbol": "GLRYH",
@@ -772,6 +679,52 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 2.63,
       "since_first_seen_pct": 6.46
+    },
+    {
+      "symbol": "EFOR",
+      "name": "EFOR YATIRIM SANAYİ TİCARET A.Ş.",
+      "price": 16.43,
+      "change_1d": 9.61,
+      "ret_10d": 28.36,
+      "ret_20d": 42.25,
+      "vs_xu100_20d": 41.35,
+      "rvol": 1.1,
+      "score": 63,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%42,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 12 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 12,
+      "recent_news": [
+        {
+          "title": "Para Çıkışıyla Dikkat Çeken Hisseler: EFOR, NETGL, SASA Listede",
+          "source": "Finans Hattı",
+          "published_at": "2026-12-27T17:55:17+00:00"
+        },
+        {
+          "title": "Efor Yatırım, uluslararası bir gruba ait içecek markasını almak için görüşüyor",
+          "source": "Borsametre",
+          "published_at": "2026-12-27T14:12:00+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 91,
+        "parabolic": 81,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%41,4 pozitif ayrışma",
+        "20G +%42,3 hızlı yükseliş (3 güçlü gün)"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 14.3,
+      "since_first_seen_pct": 14.9
     },
     {
       "symbol": "INTEK",
@@ -1596,6 +1549,52 @@
       "since_first_seen_pct": 3.09
     },
     {
+      "symbol": "OYYAT",
+      "name": "OYAK YATIRIM MENKUL DEGERLER A.S.",
+      "price": 17.85,
+      "change_1d": 0.56,
+      "ret_10d": -13.52,
+      "ret_20d": -19.67,
+      "vs_xu100_20d": -20.57,
+      "rvol": 7.03,
+      "score": 58,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 7,0 katına çıkarken gün içi değişim +%0,6 oldu; son 7 günde 8 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 8,
+      "recent_news": [
+        {
+          "title": "Tüpraş (TUPRS) hisselerinde OYAK Yatırım üzerinden yüklü alım",
+          "source": "Rota Borsa",
+          "published_at": "2026-12-28T19:06:42+00:00"
+        },
+        {
+          "title": "Borsa Yorumu / Oyak Yatırım – (28.12.2026)",
+          "source": "Para & Borsa",
+          "published_at": "2026-12-28T06:43:56+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 100,
+        "pre_move": 0,
+        "xu100_divergence": 60,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 7,0 katına çıktı",
+        "BIST 100'e göre 20G -%20,6 negatif ayrışma"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-28",
+      "first_seen_price": 17.77,
+      "since_first_seen_pct": 0.45
+    },
+    {
       "symbol": "ORZAX",
       "name": "ORZAKS İLAÇ VE KİMYA SANAYİ TİCARET A.Ş.",
       "price": 65.5,
@@ -1851,6 +1850,47 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 7.5,
       "since_first_seen_pct": 2.93
+    },
+    {
+      "symbol": "MTRYO",
+      "name": "METRO YATIRIM ORTAKLIĞI A.Ş.",
+      "price": 4.78,
+      "change_1d": -6.27,
+      "ret_10d": -20.99,
+      "ret_20d": -22.15,
+      "vs_xu100_20d": -23.05,
+      "rvol": 4.79,
+      "score": 57,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,8 katına çıkarken gün içi değişim -%6,3 oldu; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 1,
+      "recent_news": [
+        {
+          "title": "MTRYO Mali Tablolar - METRO YAT. ORT. Bilanço",
+          "source": "Uzmanpara",
+          "published_at": "2026-12-23T15:10:01+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 87,
+        "pre_move": 0,
+        "xu100_divergence": 68,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 4,8 katına çıktı",
+        "BIST 100'e göre 20G -%23,0 negatif ayrışma"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-28",
+      "first_seen_price": 4.78,
+      "since_first_seen_pct": 0.0
     },
     {
       "symbol": "BALAT",
@@ -3016,6 +3056,42 @@
       "since_first_seen_pct": null
     },
     {
+      "symbol": "DESA",
+      "name": "DESA DERİ SANAYİ VE TİCARET A.Ş.",
+      "price": 6.16,
+      "change_1d": -0.65,
+      "ret_10d": -6.38,
+      "ret_20d": -10.33,
+      "vs_xu100_20d": -11.23,
+      "rvol": 1.59,
+      "score": 40,
+      "level": "watch",
+      "is_pre_move": true,
+      "phase_label": "Erken Sıkışma (Pre-Move)",
+      "summary_tr": "Son 10 günde dar bantta sıkışırken hacim ortalamanın 1,6 katına çıktı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 51,
+        "xu100_divergence": 29,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": 80
+      },
+      "evidences": [
+        "10G yatay bantta (-%6,4) ATR sıkışması ve hacim artışı",
+        "BIST 100'e göre 20G -%11,2 negatif ayrışma",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Bilanço veya sektör katalizörü öncesi olağan volatilite sıkışması olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
       "symbol": "BANVT",
       "name": "BANVİT BANDIRMA VİTAMİNLİ YEM SANAYİ A.Ş.",
       "price": 117.1,
@@ -3055,23 +3131,21 @@
   ],
   "all_scores": {
     "TRILC": 90,
-    "POLHO": 89,
     "ANGEN": 88,
-    "BARMA": 81,
     "RTALB": 79,
-    "EFOR": 73,
+    "POLHO": 79,
     "NETGL": 73,
     "KRONT": 73,
     "BIGEN": 72,
+    "BARMA": 71,
     "ONCSM": 70,
     "SELEC": 70,
     "LKMNH": 68,
-    "OYYAT": 68,
-    "MTRYO": 67,
     "GLRYH": 67,
     "SEYKM": 67,
     "LXGYO": 66,
     "MHRGY": 65,
+    "EFOR": 63,
     "INTEK": 63,
     "GENIL": 62,
     "TNZTP": 62,
@@ -3093,12 +3167,14 @@
     "MRGYO": 59,
     "CRDFA": 59,
     "SEKUR": 59,
+    "OYYAT": 58,
     "ORZAX": 58,
     "ZRGYO": 58,
     "AVOD": 58,
     "KTLEV": 58,
     "MANAS": 58,
     "BALSU": 58,
+    "MTRYO": 57,
     "BALAT": 57,
     "BAHKM": 57,
     "OZRDN": 57,
@@ -3130,6 +3206,7 @@
     "INTET": 41,
     "FORMT": 41,
     "PENGD": 40,
+    "DESA": 40,
     "BANVT": 40
   }
 }
