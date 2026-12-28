@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T14:40:49.186079+00:00",
-  "istanbul_time": "28.12.2026 17:40",
+  "generated_at": "2026-12-28T15:32:34.890865+00:00",
+  "istanbul_time": "28.12.2026 18:32",
   "date": "28.12.2026",
-  "market_status": "open",
+  "market_status": "closed",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 171,
-    "decliners": 425,
-    "unchanged": 28,
+    "advancers": 163,
+    "decliners": 441,
+    "unchanged": 20,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11059.52,
+      "price": 11043.34,
       "previous_close": 11073.51,
-      "change_percent": -0.13,
-      "as_of": "2026-12-28T14:40:33.639915+00:00"
+      "change_percent": -0.27,
+      "as_of": "2026-12-28T15:32:23.936610+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14003.99,
+      "price": 13983.25,
       "previous_close": 14020.53,
-      "change_percent": -0.12,
-      "as_of": "2026-12-28T14:40:33.639915+00:00"
+      "change_percent": -0.27,
+      "as_of": "2026-12-28T15:32:23.936610+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.647,
+      "price": 51.6462,
       "previous_close": 51.6098,
       "change_percent": 0.07,
-      "as_of": "2026-12-28T14:40:33.639915+00:00"
+      "as_of": "2026-12-28T15:32:23.936610+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1739,
+      "price": 55.1502,
       "previous_close": 55.2169,
-      "change_percent": -0.08,
-      "as_of": "2026-12-28T14:40:33.639915+00:00"
+      "change_percent": -0.12,
+      "as_of": "2026-12-28T15:32:23.936610+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3602.7,
+      "price": 3605.6,
       "previous_close": 3646.7,
-      "change_percent": -1.21,
-      "as_of": "2026-12-28T14:40:33.639915+00:00"
+      "change_percent": -1.13,
+      "as_of": "2026-12-28T15:32:23.936610+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5982.25,
+      "price": 5986.97,
       "previous_close": 6050.95,
-      "change_percent": -1.14,
-      "as_of": "2026-12-28T14:40:33.639915+00:00"
+      "change_percent": -1.06,
+      "as_of": "2026-12-28T15:32:23.936610+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "28.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Yılın Son Haftası",
-    "headline": "BIST 100 endeksi günü %0,13 değer kaybıyla 11.059,52 puandan tamamlarken, 171 hisse yükselişle kapandı.",
-    "notification_body": "Piyasa genişliğinde 425 hisse günü düşüşle tamamlarken, TKNKA, RTALB ve KPEKS tavan fiyatla öne çıkan hisseler oldu.",
+    "title": "🌙 Borsa Kapanış: Günün Özeti",
+    "headline": "BIST 100 endeksi günü %0,27 değer kaybıyla 11.043,34 puandan tamamlarken, 163 hisse yükseliş kaydetti.",
+    "notification_body": "Piyasada 441 hisse günü düşüşle kapatırken, TKNKA, RTALB ve BEGYO tavan fiyatla öne çıkan hisseler oldu.",
     "bullets": [
-      "BIST 100 endeksinde 11.059,52 seviyesi görülürken, BIST 30 endeksi günü 14.003,99 puanla kapattı.",
-      "Ons altın 3.602,70 dolara gerilerken, küresel piyasalardaki Fed faiz artırım beklentileri değerli metaller üzerinde baskı oluşturmaya devam ediyor.",
-      "Yarın piyasalar, 2026 yılı enflasyon verilerine ilişkin beklentileri ve 2027 memur zammı tahminlerini fiyatlamaya başlayacak.",
-      "Yatırımcılar, 31 Aralık'a kadar tamamlanması beklenen fon tasfiye süreçlerine dair KAP bildirimlerini ve yıl sonu makroekonomik karnesini yakından takip edecek."
+      "BIST 30 endeksi de %0,27 oranında gerileyerek 13.983,25 puandan günü kapattı.",
+      "KGYO, USHOL ve NETGL günün en çok değer kaybeden hisseleri arasında yer aldı.",
+      "Yarın piyasalar, 2026 yılı enflasyon verilerine ilişkin beklentileri ve memur maaş zammı tahminlerini fiyatlamaya başlayacak.",
+      "Kredi kartı asgari ödeme sisteminde 4 gün sonra başlayacak yeni düzenleme ve TCMB'nin rezerv verileri yatırımcıların radarında kalmaya devam edecek."
     ],
     "ai_generated": true
   }
