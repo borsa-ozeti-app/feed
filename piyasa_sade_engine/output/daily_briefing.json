@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T11:33:06.374421+00:00",
-  "istanbul_time": "28.12.2026 14:33",
+  "generated_at": "2026-12-28T12:34:24.437886+00:00",
+  "istanbul_time": "28.12.2026 15:34",
   "date": "28.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 290,
-    "decliners": 282,
-    "unchanged": 52,
+    "advancers": 216,
+    "decliners": 363,
+    "unchanged": 45,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11119.29,
+      "price": 11080.82,
       "previous_close": 11073.51,
-      "change_percent": 0.41,
-      "as_of": "2026-12-28T11:32:53.906511+00:00"
+      "change_percent": 0.07,
+      "as_of": "2026-12-28T12:34:16.043191+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14069.21,
+      "price": 14018.31,
       "previous_close": 14020.53,
-      "change_percent": 0.35,
-      "as_of": "2026-12-28T11:32:53.906511+00:00"
+      "change_percent": -0.02,
+      "as_of": "2026-12-28T12:34:16.043191+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.65,
+      "price": 51.6488,
       "previous_close": 51.6098,
       "change_percent": 0.08,
-      "as_of": "2026-12-28T11:32:53.906511+00:00"
+      "as_of": "2026-12-28T12:34:16.043191+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1643,
+      "price": 55.1697,
       "previous_close": 55.2169,
-      "change_percent": -0.1,
-      "as_of": "2026-12-28T11:32:53.906511+00:00"
+      "change_percent": -0.09,
+      "as_of": "2026-12-28T12:34:16.043191+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3612.1,
+      "price": 3609.8,
       "previous_close": 3646.7,
-      "change_percent": -0.95,
-      "as_of": "2026-12-28T11:32:53.906511+00:00"
+      "change_percent": -1.01,
+      "as_of": "2026-12-28T12:34:16.043191+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5998.2,
+      "price": 5994.24,
       "previous_close": 6050.95,
-      "change_percent": -0.87,
-      "as_of": "2026-12-28T11:32:53.906511+00:00"
+      "change_percent": -0.94,
+      "as_of": "2026-12-28T12:34:16.043191+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "28.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Gün Sonu: Borsa İstanbul'da Kapanış",
-    "headline": "Borsa İstanbul'da gün, 290 hissenin yükselişiyle dengeli bir seyirle tamamlanıyor.",
-    "notification_body": "Piyasada bugün 290 hisse değer kazanırken 282 hisse düşüş kaydetti. Yatırımcılar yıl sonu enflasyon verilerine ve temettü takvimine odaklanmış durumda.",
+    "title": "🌙 Borsa Kapanış Özeti: Yılın Son Haftası",
+    "headline": "BIST 100 endeksi günü 11.080,82 puandan tamamlarken, piyasa genelinde 216 hisse yükseldi, 363 hisse değer kaybetti.",
+    "notification_body": "BIST 100 günü artıda kapatırken, RTALB ve BEGYO tavan fiyatla öne çıktı. Yarın gözler yıl sonu enflasyon beklentilerine çevriliyor.",
     "bullets": [
-      "Bugün piyasada toplam 624 hisse işlem görürken, RTALB ve BEGYO %10,0'luk yükselişlerle günün en çok kazandıranları arasında yer aldı.",
-      "BAHKM %9,11 ve BARMA %8,54'lük düşüşlerle günün en çok değer kaybeden hisseleri oldu.",
-      "Yarın piyasalar, Aralık ayı enflasyon verilerine ilişkin beklentileri ve TCMB'nin güncel makroekonomik raporlarını yakından takip edecek.",
-      "Borsa İstanbul'da 10 şirketin temettü ödeme takvimi ve tasfiye sürecindeki fonlara ilişkin 31 Aralık tarihli SPK bilgilendirmeleri gündemin ana maddeleri arasında."
+      "RTALB, BEGYO, NETAS, DGNMO ve KARTN günü %10'a yakın yükselişlerle tamamlayarak en çok kazandıranlar listesine girdi.",
+      "BAHKM, TNZTP ve ISSEN hisseleri günün en çok değer kaybedenleri arasında yer aldı.",
+      "SPK'nın fon tasfiyelerine ilişkin 31 Aralık tarihli ödeme takvimi ve mağduriyet giderme süreci yakından takip ediliyor.",
+      "Yarın piyasalar, 2026 yıl sonu enflasyon verilerine ilişkin beklentileri ve TCMB'nin güncel makroekonomik analizlerini fiyatlamaya devam edecek."
     ],
     "ai_generated": true
   }
