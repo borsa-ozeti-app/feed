@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T07:53:45.202562+00:00",
-  "istanbul_time": "28.12.2026 10:53",
+  "generated_at": "2026-12-28T09:25:38.120491+00:00",
+  "istanbul_time": "28.12.2026 12:25",
   "date": "28.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 220,
-    "decliners": 354,
-    "unchanged": 50,
+    "advancers": 307,
+    "decliners": 265,
+    "unchanged": 52,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11000.52,
+      "price": 11125.04,
       "previous_close": 11073.51,
-      "change_percent": -0.66,
-      "as_of": "2026-12-28T07:53:35.149834+00:00"
+      "change_percent": 0.47,
+      "as_of": "2026-12-28T09:25:27.370187+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13919.71,
+      "price": 14091.06,
       "previous_close": 14020.53,
-      "change_percent": -0.72,
-      "as_of": "2026-12-28T07:53:35.149834+00:00"
+      "change_percent": 0.5,
+      "as_of": "2026-12-28T09:25:27.370187+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6474,
+      "price": 51.6496,
       "previous_close": 51.6098,
-      "change_percent": 0.07,
-      "as_of": "2026-12-28T07:53:35.149834+00:00"
+      "change_percent": 0.08,
+      "as_of": "2026-12-28T09:25:27.370187+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1768,
+      "price": 55.2246,
       "previous_close": 55.2169,
-      "change_percent": -0.07,
-      "as_of": "2026-12-28T07:53:35.149834+00:00"
+      "change_percent": 0.01,
+      "as_of": "2026-12-28T09:25:27.370187+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3607.3,
+      "price": 3614.9,
       "previous_close": 3646.7,
-      "change_percent": -1.08,
-      "as_of": "2026-12-28T07:53:35.149834+00:00"
+      "change_percent": -0.87,
+      "as_of": "2026-12-28T09:25:27.370187+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5989.93,
+      "price": 6002.81,
       "previous_close": 6050.95,
-      "change_percent": -1.01,
-      "as_of": "2026-12-28T07:53:35.149834+00:00"
+      "change_percent": -0.8,
+      "as_of": "2026-12-28T09:25:27.370187+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "28.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: 220 Hisse Pozitif Ayrıştı",
-    "headline": "BIST 100 endeksi günü 11.000,52 puandan tamamlarken, piyasa genelinde 220 hisse değer kazandı, 354 hisse ise günü düşüşle kapattı.",
-    "notification_body": "Borsa İstanbul'da bugün 220 hisse yükselirken, RTALB ve DGNMO gibi hisseler öne çıktı. Yarın gözler Aralık ayı enflasyon beklentileri ve kira artış oranlarında olacak.",
+    "title": "🌙 Borsa Kapanış Özeti: Yılın Son Haftası",
+    "headline": "Borsa İstanbul'da 307 hisse değer kazanırken, 265 hisse günü düşüşle tamamladı.",
+    "notification_body": "BIST 100 endeksi günü 11.125,04 puandan tamamlarken, RTALB ve NETAS günün en çok yükselen hisseleri arasında öne çıktı.",
     "bullets": [
-      "Günü 11.000,52 puandan kapatan endekste RTALB, DGNMO ve KARTN hisseleri %10'a yakın yükselişle günün en çok kazandıranları arasında yer aldı.",
-      "Yatırımcılar, 2027 yılına girerken açıklanacak olan Aralık ayı enflasyon verilerini ve bu veriye bağlı olarak belirlenecek Ocak ayı kira artış oranlarını yakından takip ediyor.",
-      "Borsa İstanbul'da temettü takvimi hareketliliği sürerken, yılın son günlerinde 10 şirketin ödeme takvimi yatırımcıların gündemindeki yerini koruyor.",
-      "Kredi kartı faiz dilimlerinde 1 Ocak itibarıyla başlayacak yeni düzenleme ve TCMB'nin enflasyon tahmin anket sonuçları yarınki piyasa beklentilerini şekillendiren ana başlıklar olacak."
+      "Günü %0,47 yükselişle kapatan BIST 100 endeksinde, RTALB %10,00 ve NETAS %9,99 primle en çok kazandıranlar listesinde yer aldı.",
+      "BAHKM %8,02 ve DMRGD %7,20 değer kaybıyla günün en çok düşüş kaydeden hisseleri oldu.",
+      "4 Ocak 2027 tarihinde açıklanacak memur ve memur emeklisi maaş zam oranları, yeni yılın ilk haftası için ana beklenti konumunda.",
+      "Ocak ayı kira artış oranlarını belirleyecek olan aralık ayı enflasyon verileri ve 10 şirketin temettü ödeme takvimi yatırımcıların radarında."
     ],
     "ai_generated": true
   }
