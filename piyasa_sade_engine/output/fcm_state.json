@@ -1,10 +1,9 @@
 {
-  "last_breaking_id": "81d8c7e7b8a2",
+  "last_breaking_id": "57085b043aa1",
   "last_open_date": "2026-12-25",
   "last_evening_date": "2026-12-25",
-  "last_morning_date": "2026-12-25",
+  "last_morning_date": "2026-12-28",
   "sent_breaking_ids": [
-    "87fd5366767c",
     "996328c6b829",
     "6ebdeceb819e",
     "0a8eb7d27789",
@@ -63,7 +62,8 @@
     "1c9e77875a14",
     "80b59454d834",
     "ef6429ba80a7",
-    "81d8c7e7b8a2"
+    "81d8c7e7b8a2",
+    "57085b043aa1"
   ],
   "sent_breaking_stories": [
     {
@@ -107,10 +107,23 @@
       ],
       "date": "2026-12-27",
       "ts_utc": "2026-12-27T20:54:13.350522+00:00"
+    },
+    {
+      "id": "57085b043aa1",
+      "title": "TCMB araştırmacılarından yapay zeka ihracatı uyarısı",
+      "tokens": [
+        "araştırmacılar",
+        "ihracatı",
+        "tcmb",
+        "uyarı",
+        "yapay",
+        "zeka"
+      ],
+      "date": "2026-12-28",
+      "ts_utc": "2026-12-28T06:19:32.505474+00:00"
     }
   ],
   "sent_anomaly_alerts": {
-    "POLHO": "2026-12-24T21:00:46.839914+00:00",
-    "TRILC": "2026-12-25T16:45:31.202388+00:00"
+    "TRILC": "2026-12-28T06:19:32.505474+00:00"
   }
 }

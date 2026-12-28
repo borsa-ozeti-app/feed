@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T20:54:09.239205+00:00",
-  "market_status": "weekend",
+  "generated_at": "2026-12-28T06:19:24.670194+00:00",
+  "market_status": "pre_market",
   "universe": "BIST",
   "scanned_count": 624,
   "scored_count": 621,
@@ -10,9 +10,9 @@
   "data_note": "AKD, L2 emir defteri ve tick taraf kimliği ücretsiz veride yoktur; sadece OHLCV + haber/KAP çapraz kontrolü kullanılır.",
   "summary": {
     "strong_count": 4,
-    "attention_count": 20,
-    "watch_count": 39,
-    "unexplained_count": 31,
+    "attention_count": 22,
+    "watch_count": 37,
+    "unexplained_count": 33,
     "pre_move_count": 0
   },
   "items": [
@@ -76,9 +76,9 @@
       "level": "strong",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%68,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 10 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%68,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 9 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 10,
+      "news_count_7d": 9,
       "recent_news": [
         {
           "title": "FTSE Russell'dan Polisan Holding kararı",
@@ -207,9 +207,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%58,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 13 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%58,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 11 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 13,
+      "news_count_7d": 11,
       "recent_news": [
         {
           "title": "Para Çıkışıyla Dikkat Çeken Hisseler: EFOR, NETGL, SASA Listede",
@@ -253,9 +253,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%118,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 10 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%118,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 9 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 10,
+      "news_count_7d": 9,
       "recent_news": [
         {
           "title": "SAĞLIK RALLİSİ! ASTOR GLRMK KTLEV İSCTR ALTNY KCAER RTALB GENİL SELEC ECİLC LKMNH",
@@ -299,19 +299,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%48,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 6 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%48,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 4 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 6,
+      "news_count_7d": 4,
       "recent_news": [
-        {
-          "title": "MHRGY Hisse Fiyatı ve Grafiği - MHR GMYO Hisse Senedi",
-          "source": "Uzmanpara",
-          "published_at": "2026-12-25T15:10:01+00:00"
-        },
         {
           "title": "MHRGY Hisse Teknik Analiz - MHR GMYO Al-Sat Sinyalleri",
           "source": "Uzmanpara",
           "published_at": "2026-12-25T15:10:01+00:00"
+        },
+        {
+          "title": "MHR Gayrimenkul yöneticileri için 9,15 milyon dolarlık sigorta yaptırdı",
+          "source": "Borsatek",
+          "published_at": "2026-12-24T14:58:25+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -462,6 +462,78 @@
       "since_first_seen_pct": -1.61
     },
     {
+      "symbol": "GUNDG",
+      "name": "GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ VE DIŞ TİCARET A.Ş.",
+      "price": 39.86,
+      "change_1d": 9.99,
+      "ret_10d": -38.58,
+      "ret_20d": -67.46,
+      "vs_xu100_20d": -68.34,
+      "rvol": 0.77,
+      "score": 66,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Endeksten Sert Ayrışma",
+      "summary_tr": "20 günde -%68,3 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 100,
+        "parabolic": 0,
+        "gap_reversal": 54,
+        "unexplained_move": 95
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%68,3 negatif ayrışma",
+        "-%5,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 36.24,
+      "since_first_seen_pct": 9.99
+    },
+    {
+      "symbol": "DOHOL",
+      "name": "DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.",
+      "price": 18.76,
+      "change_1d": 2.23,
+      "ret_10d": 28.23,
+      "ret_20d": 25.48,
+      "vs_xu100_20d": 24.61,
+      "rvol": 0.56,
+      "score": 66,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%25,5 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "is_unexplained": true,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 74,
+        "parabolic": 80,
+        "gap_reversal": 0,
+        "unexplained_move": 89
+      },
+      "evidences": [
+        "20G +%25,5 hızlı yükseliş (2 güçlü gün)",
+        "BIST 100'e göre 20G +%24,6 pozitif ayrışma",
+        "Son 7 günde eşleşen haber/KAP kaydı yok"
+      ],
+      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
+      "first_seen_date": "2026-12-26",
+      "first_seen_price": 18.76,
+      "since_first_seen_pct": 0.0
+    },
+    {
       "symbol": "KTLEV",
       "name": "KATILIMEVİM TASARRUF FİNANSMAN A.Ş.",
       "price": 11.56,
@@ -508,40 +580,39 @@
       "since_first_seen_pct": 0.09
     },
     {
-      "symbol": "IZINV",
-      "name": "İZ YATIRIM HOLDİNG A.Ş.",
-      "price": 19.01,
-      "change_1d": 2.54,
-      "ret_10d": -13.67,
-      "ret_20d": -23.04,
-      "vs_xu100_20d": -23.92,
-      "rvol": 2.39,
-      "score": 64,
+      "symbol": "ECILC",
+      "name": "EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
+      "price": 47.5,
+      "change_1d": 6.6,
+      "ret_10d": 3.22,
+      "ret_20d": 3.98,
+      "vs_xu100_20d": 3.11,
+      "rvol": 6.45,
+      "score": 63,
       "level": "attention",
       "is_pre_move": false,
-      "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%3,8 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 6,5 katına çıkarken gün içi değişim +%6,6 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
       "is_unexplained": true,
       "news_count_7d": 0,
       "recent_news": [],
       "active_engine_count": 6,
       "engine_scores": {
-        "rvol": 54,
+        "rvol": 100,
         "pre_move": 0,
-        "xu100_divergence": 71,
-        "parabolic": 0,
-        "gap_reversal": 63,
-        "unexplained_move": 86
+        "xu100_divergence": 0,
+        "parabolic": 45,
+        "gap_reversal": 0,
+        "unexplained_move": 95
       },
       "evidences": [
-        "BIST 100'e göre 20G -%23,9 negatif ayrışma",
-        "+%3,8 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Hacim 20G ortalamanın 2,4 katına çıktı",
+        "Hacim 20G ortalamanın 6,5 katına çıktı",
+        "Son 10 seansta 2 adet sert yükseliş günü",
         "Son 7 günde eşleşen haber/KAP kaydı yok"
       ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-25",
-      "first_seen_price": 19.01,
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-26",
+      "first_seen_price": 47.5,
       "since_first_seen_pct": 0.0
     },
     {
@@ -639,19 +710,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "10 günde +%21,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 7 haber/KAP kaydı eşleşti.",
+      "summary_tr": "10 günde +%21,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 6 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 7,
+      "news_count_7d": 6,
       "recent_news": [
-        {
-          "title": "ISSEN Hisse Fiyatı ve Grafiği - ISBIR SENTETIK DOKUMA Hisse Senedi",
-          "source": "Uzmanpara",
-          "published_at": "2026-12-25T15:10:00+00:00"
-        },
         {
           "title": "İşbir Sentetik (ISSEN) Birleşme SPK Onayı Aldı",
           "source": "Finans Hattı",
           "published_at": "2026-12-24T16:15:14+00:00"
+        },
+        {
+          "title": "İşbir Sentetik’in (Issen) Kolaylaştırılmış Birleşme Sürecine SPK’dan Onay Çıktı ve Dava Sonuçlandı",
+          "source": "Howl.link",
+          "published_at": "2026-12-23T21:48:50+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -685,19 +756,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 2,9 katına çıkarken gün içi değişim +%4,9 oldu; son 7 günde 3 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 2,9 katına çıkarken gün içi değişim +%4,9 oldu; son 7 günde 5 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 3,
+      "news_count_7d": 5,
       "recent_news": [
+        {
+          "title": "Margün Enerji'de (MAGEN) iki bağımsız yönetim kurulu üyesi istifa etti",
+          "source": "Borsatek",
+          "published_at": "2026-12-28T06:02:22+00:00"
+        },
         {
           "title": "MAGEN Hisse Senedi Fiyatı ve Grafiği - Margün Enerji Üretim Sanayi ve Ticaret A.Ş.",
           "source": "Sanayi Gazetesi",
           "published_at": "2026-12-25T11:01:02+00:00"
-        },
-        {
-          "title": "MAGEN yatırımcısının kabusu! Margün Enerji hissesi yüzde 95 eridi, şimdi de rehinli pay kavgası çıktı",
-          "source": "ParaMedya",
-          "published_at": "2026-12-24T15:47:35+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -768,19 +839,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%10,0 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 24 haber/KAP kaydı eşleşti.",
+      "summary_tr": "-%10,0 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 25 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 24,
+      "news_count_7d": 25,
       "recent_news": [
+        {
+          "title": "Kartonsan'da zorunlu pay alım teklifi fiyatı 130 TL olarak belirlendi",
+          "source": "Foreks.com",
+          "published_at": "2026-12-28T04:54:26+00:00"
+        },
         {
           "title": "Borsada 61,25 Liradan İşlem Gören Kartonsan’da 130 Liralık Çağrı Fiyatı Başvurusu",
           "source": "Ticari Hayat",
           "published_at": "2026-12-27T12:31:00+00:00"
-        },
-        {
-          "title": "Kartonsan’da genel müdür Ali Cem Cansu görevinden ayrıldı",
-          "source": "Çağdaş Kocaeli Gazetesi",
-          "published_at": "2026-12-26T15:03:00+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -815,19 +886,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 13,0 katına çıkarken gün içi değişim +%3,6 oldu; son 7 günde 10 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 13,0 katına çıkarken gün içi değişim +%3,6 oldu; son 7 günde 6 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 10,
+      "news_count_7d": 6,
       "recent_news": [
         {
-          "title": "DEVA Partisi Genel Başkanı Ali Babacan konuşuyor – Canlı Yayın",
-          "source": "Ajans04",
-          "published_at": "2026-12-27T11:42:55+00:00"
+          "title": "DEVA Partisi Genel Başkanı Ali Babacan: 'Asgari ücretlimizin aldığı maaş gıdaya yetmeyecek'",
+          "source": "Adana Haber Ajansı",
+          "published_at": "2026-12-24T09:17:59+00:00"
         },
         {
-          "title": "DEVA Partisi lideri Babacan, KAAN-1'in ilk uçuşu sonrası Demiroğlu'na tebrik iletti",
+          "title": "Fon mağdurları, DEVA Partisi genel merkezinde Babacan'a mağduriyetlerini anlattı",
           "source": "Son Dakika",
-          "published_at": "2026-12-26T17:41:00+00:00"
+          "published_at": "2026-12-24T07:17:30+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1049,19 +1120,19 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,4 katına çıkarken gün içi değişim +%4,4 oldu; son 7 günde 6 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,4 katına çıkarken gün içi değişim +%4,4 oldu; son 7 günde 2 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 6,
+      "news_count_7d": 2,
       "recent_news": [
         {
           "title": "5 gündür apartman boşluğunda mahsur kalan martı, 1 saatlik operasyonla kurtarıldı",
-          "source": "www.isindetayi.com",
-          "published_at": "2026-12-27T15:30:25+00:00"
+          "source": "İşin Detayı Haber",
+          "published_at": "2026-12-27T15:30:00+00:00"
         },
         {
-          "title": "MARTI Hisse Fiyatı ve Grafiği - MARTI OTEL Hisse Senedi",
-          "source": "Uzmanpara",
-          "published_at": "2026-12-25T15:10:01+00:00"
+          "title": "Martı Otel'den dünya devi Hyatt ile stratejik anlaşma: Dört otel 2027'de Hyatt ağına katılacak",
+          "source": "Foreks.com",
+          "published_at": "2026-12-24T16:19:13+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1095,19 +1166,14 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,2 katına çıkarken gün içi değişim +%5,0 oldu; son 7 günde 2 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,2 katına çıkarken gün içi değişim +%5,0 oldu; son 7 günde 1 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 2,
+      "news_count_7d": 1,
       "recent_news": [
         {
           "title": "mrgyo haberleri",
           "source": "Borsatek",
           "published_at": "2026-12-26T12:07:25+00:00"
-        },
-        {
-          "title": "MRGYO Hisse Fiyatı ve Grafiği - MARTI GMYO Hisse Senedi",
-          "source": "Uzmanpara",
-          "published_at": "2026-12-25T15:10:01+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1251,19 +1317,14 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "+%5,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 4 haber/KAP kaydı eşleşti.",
+      "summary_tr": "+%5,3 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 1 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 4,
+      "news_count_7d": 1,
       "recent_news": [
         {
-          "title": "Peker Gayrimenkul'de bağımsız yönetim kurulu üyesi istifa etti (PEKGY)",
-          "source": "Borsatek",
-          "published_at": "2026-12-25T15:15:00+00:00"
-        },
-        {
-          "title": "PEKGY Hisse Fiyatı ve Grafiği - PEKER GMYO Hisse Senedi",
-          "source": "Uzmanpara",
-          "published_at": "2026-12-25T15:10:01+00:00"
+          "title": "Özlale’den SPK’ye Peker GYO soruları: \"88 milyar TL’lik teklif nasıl onaylandı?\"",
+          "source": "Yenigün Gazetesi",
+          "published_at": "2026-12-27T18:58:00+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1456,9 +1517,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%28,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 14 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%28,9 yükselerek aşırı hareket bölgesine girdi; son 7 günde 13 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 14,
+      "news_count_7d": 13,
       "recent_news": [
         {
           "title": "DMR UNLU MAMULLE - KAP Haberleri - 2026-12-25 tarihli",
@@ -1610,15 +1671,10 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%32,3 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 2 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde -%32,3 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 1 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 2,
+      "news_count_7d": 1,
       "recent_news": [
-        {
-          "title": "BARMA Hisse Fiyatı ve Grafiği - BAREM AMBALAJ Hisse Senedi",
-          "source": "Uzmanpara",
-          "published_at": "2026-12-25T15:10:01+00:00"
-        },
         {
           "title": "AYES, BARMA ve CEMZY dahil 5 payda dönüşüm başvurusu",
           "source": "Paratic Haber",
@@ -1643,98 +1699,6 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 3.64,
       "since_first_seen_pct": -9.89
-    },
-    {
-      "symbol": "GUNDG",
-      "name": "GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ VE DIŞ TİCARET A.Ş.",
-      "price": 39.86,
-      "change_1d": 9.99,
-      "ret_10d": -38.58,
-      "ret_20d": -67.46,
-      "vs_xu100_20d": -68.34,
-      "rvol": 0.77,
-      "score": 56,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Endeksten Sert Ayrışma",
-      "summary_tr": "20 günde -%68,3 farkla BIST 100'den aşağı yönlü sert ayrıştı; son 7 günde 3 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 3,
-      "recent_news": [
-        {
-          "title": "GUNDG Hisse Yorumları (GUNDOGDU GIDA Güncel Yorumlar)",
-          "source": "Mynet Finans",
-          "published_at": "2026-12-25T11:46:22+00:00"
-        },
-        {
-          "title": "8 gündür taban gidiyordu: GUNDG hisseleri tavan oldu",
-          "source": "Hisse.net",
-          "published_at": "2026-12-25T08:33:22+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 100,
-        "parabolic": 0,
-        "gap_reversal": 54,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "BIST 100'e göre 20G -%68,3 negatif ayrışma",
-        "-%5,3 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
-      ],
-      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 36.24,
-      "since_first_seen_pct": 9.99
-    },
-    {
-      "symbol": "DOHOL",
-      "name": "DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.",
-      "price": 18.76,
-      "change_1d": 2.23,
-      "ret_10d": 28.23,
-      "ret_20d": 25.48,
-      "vs_xu100_20d": 24.61,
-      "rvol": 0.56,
-      "score": 56,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%25,5 yükselerek aşırı hareket bölgesine girdi; son 7 günde 3 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 3,
-      "recent_news": [
-        {
-          "title": "DOHOL'dan 909,99 milyon TL'lik sermaye artırımı hamlesi",
-          "source": "YatırımX",
-          "published_at": "2026-12-24T12:46:26+00:00"
-        },
-        {
-          "title": "DOHOL — DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş. (Özel Durum Açıklaması)",
-          "source": "CNN Türk Finans",
-          "published_at": "2026-12-24T12:04:46+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 74,
-        "parabolic": 80,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "20G +%25,5 hızlı yükseliş (2 güçlü gün)",
-        "BIST 100'e göre 20G +%24,6 pozitif ayrışma"
-      ],
-      "alternative": "Sektörel momentum veya güçlü bilanço fiyatlaması sürüyor olabilir.",
-      "first_seen_date": "2026-12-26",
-      "first_seen_price": 18.76,
-      "since_first_seen_pct": 0.0
     },
     {
       "symbol": "ATSYH",
@@ -1821,9 +1785,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,0 katına çıkarken gün içi değişim +%6,9 oldu; son 7 günde 7 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 4,0 katına çıkarken gün içi değişim +%6,9 oldu; son 7 günde 6 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 7,
+      "news_count_7d": 6,
       "recent_news": [
         {
           "title": "Orzaks, üretimi Türkiye sınırlarının dışına taşıyor: Yeni adres Özbekistan",
@@ -1831,9 +1795,9 @@
           "published_at": "2026-12-23T11:00:00+00:00"
         },
         {
-          "title": "Orzaks, Özbekistan gummy tesisi devralmasını 1,1 milyon dolarla tamamladı",
-          "source": "Investing.com Türkiye",
-          "published_at": "2026-12-21T09:50:03+00:00"
+          "title": "orzax haberleri",
+          "source": "Borsatek",
+          "published_at": "2026-12-22T15:24:49+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1994,6 +1958,48 @@
       "since_first_seen_pct": 0.0
     },
     {
+      "symbol": "IZINV",
+      "name": "İZ YATIRIM HOLDİNG A.Ş.",
+      "price": 19.01,
+      "change_1d": 2.54,
+      "ret_10d": -13.67,
+      "ret_20d": -23.04,
+      "vs_xu100_20d": -23.92,
+      "rvol": 2.39,
+      "score": 54,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Boşluk & Dönüş",
+      "summary_tr": "+%3,8 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 1,
+      "recent_news": [
+        {
+          "title": "IZINV Hisse Fiyatı ve Grafiği - IZ YATIRIM HOLDING Hisse Senedi",
+          "source": "Uzmanpara",
+          "published_at": "2026-12-25T15:10:00+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 54,
+        "pre_move": 0,
+        "xu100_divergence": 71,
+        "parabolic": 0,
+        "gap_reversal": 63,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "BIST 100'e göre 20G -%23,9 negatif ayrışma",
+        "+%3,8 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
+        "Hacim 20G ortalamanın 2,4 katına çıktı"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-25",
+      "first_seen_price": 19.01,
+      "since_first_seen_pct": 0.0
+    },
+    {
       "symbol": "EGEPO",
       "name": "NASMED ÖZEL SAĞLIK HİZMETLERİ TİCARET A.Ş.",
       "price": 4.68,
@@ -2039,52 +2045,6 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 4.26,
       "since_first_seen_pct": 9.86
-    },
-    {
-      "symbol": "ECILC",
-      "name": "EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş.",
-      "price": 47.5,
-      "change_1d": 6.6,
-      "ret_10d": 3.22,
-      "ret_20d": 3.98,
-      "vs_xu100_20d": 3.11,
-      "rvol": 6.45,
-      "score": 53,
-      "level": "watch",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 6,5 katına çıkarken gün içi değişim +%6,6 oldu; son 7 günde 2 haber/KAP kaydı eşleşti.",
-      "is_unexplained": false,
-      "news_count_7d": 2,
-      "recent_news": [
-        {
-          "title": "Borsa yükselirken ECILC ve CVKMD tavan oldu",
-          "source": "Paratic Haber",
-          "published_at": "2026-12-24T15:47:17+00:00"
-        },
-        {
-          "title": "Eczacıbaşı Yatırım Holding’den (ECZYT) ECILC paylarında alım",
-          "source": "Paratic Haber",
-          "published_at": "2026-12-23T17:44:07+00:00"
-        }
-      ],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 100,
-        "pre_move": 0,
-        "xu100_divergence": 0,
-        "parabolic": 45,
-        "gap_reversal": 0,
-        "unexplained_move": 0
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 6,5 katına çıktı",
-        "Son 10 seansta 2 adet sert yükseliş günü"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-26",
-      "first_seen_price": 47.5,
-      "since_first_seen_pct": 0.0
     },
     {
       "symbol": "KRVGD",
@@ -2614,8 +2574,10 @@
     "KRONT": 70,
     "SELEC": 69,
     "RUZYE": 68,
+    "GUNDG": 66,
+    "DOHOL": 66,
     "KTLEV": 65,
-    "IZINV": 64,
+    "ECILC": 63,
     "SEKUR": 63,
     "CRDFA": 63,
     "ISSEN": 62,
@@ -2643,16 +2605,14 @@
     "BEGYO": 56,
     "SILVR": 56,
     "BARMA": 56,
-    "GUNDG": 56,
-    "DOHOL": 56,
     "ATSYH": 56,
     "KUVVA": 56,
     "ORZAX": 55,
     "DGNMO": 55,
     "TUCLK": 55,
     "EUYO": 54,
+    "IZINV": 54,
     "EGEPO": 54,
-    "ECILC": 53,
     "KRVGD": 53,
     "DARDL": 45,
     "ASTOR": 45,

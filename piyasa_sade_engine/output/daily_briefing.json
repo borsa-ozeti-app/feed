@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T20:54:12.976920+00:00",
-  "istanbul_time": "27.12.2026 23:54",
-  "date": "27.12.2026",
-  "market_status": "weekend",
-  "active_mode": "evening",
+  "generated_at": "2026-12-28T06:19:32.047661+00:00",
+  "istanbul_time": "28.12.2026 09:19",
+  "date": "28.12.2026",
+  "market_status": "pre_market",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 296,
@@ -19,7 +19,7 @@
       "price": 11073.51,
       "previous_close": 11094.44,
       "change_percent": -0.19,
-      "as_of": "2026-12-27T20:54:09.118699+00:00"
+      "as_of": "2026-12-28T06:19:24.509586+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,73 +27,71 @@
       "price": 14020.53,
       "previous_close": 14071.11,
       "change_percent": -0.36,
-      "as_of": "2026-12-27T20:54:09.118699+00:00"
+      "as_of": "2026-12-28T06:19:24.509586+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6025,
-      "previous_close": 51.6091,
-      "change_percent": -0.01,
-      "as_of": "2026-12-27T20:54:09.118699+00:00"
+      "price": 51.6479,
+      "previous_close": 51.6098,
+      "change_percent": 0.07,
+      "as_of": "2026-12-28T06:19:24.509586+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2169,
-      "previous_close": 55.2546,
-      "change_percent": -0.07,
-      "as_of": "2026-12-27T20:54:09.118699+00:00"
+      "price": 55.1833,
+      "previous_close": 55.2169,
+      "change_percent": -0.06,
+      "as_of": "2026-12-28T06:19:24.509586+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3651.5,
+      "price": 3621.2,
       "previous_close": 3646.7,
-      "change_percent": 0.13,
-      "as_of": "2026-12-27T20:54:09.118699+00:00"
+      "change_percent": -0.7,
+      "as_of": "2026-12-28T06:19:24.509586+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6058.05,
-      "previous_close": 6050.86,
-      "change_percent": 0.12,
-      "as_of": "2026-12-27T20:54:09.118699+00:00"
+      "price": 6013.07,
+      "previous_close": 6050.95,
+      "change_percent": -0.63,
+      "as_of": "2026-12-28T06:19:24.509586+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-27",
+    "id": "morning-2026-12-28",
     "type": "morning",
-    "date": "27.12.2026",
-    "ready_at_tr": "kapali",
-    "title": "📅 Hafta Sonu · Dünün Özeti & Güncel Kur (27.12.2026)",
-    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son kapanış ve güncel döviz/altın (27.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 11.073,51 (-%0,19). Bugünün güncel döviz ve altın verileri: Dolar/TL 51,60 (-%0,01) · Gram Altın (Spot/Banka) 6.058,05 TL (+%0,12).",
+    "date": "28.12.2026",
+    "ready_at_tr": "09:30",
+    "title": "☀️ Güne Başlarken: Piyasalarda Son Durum",
+    "headline": "Borsa İstanbul haftaya 11.094,44 seviyesinden gelen satış baskısıyla 11.073,51 puandan başladı.",
+    "notification_body": "BIST 100 endeksi güne %0,19 düşüşle başlarken, Dolar/TL 51,64 seviyesinde işlem görüyor. Gram altın ise 6.013,07 TL seviyesine geriledi.",
     "bullets": [
-      "Dünkü/son kapanış referansı: BIST 100 11.073,51 (-%0,19).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51,60 (-%0,01) · Gram Altın (Spot/Banka) 6.058,05 TL (+%0,12).",
-      "Güncel seansta öne çıkan ilk hareketler: ESCAR (+%10,00), ZRGYO (+%10,00), MEDTR (+%9,99).",
-      "Bugünün sıcak gündemi: Borsa İstanbul’dan 51 Hissede Tedbir Kararı.",
-      "İzlenen ikinci başlık: Fon soruşturmasında tutuklanan Emre Tezmen’in şirketine AKP'li belediyeden 28 milyon liralık ihale."
+      "Dolar/TL %0,07 artışla 51,6479 seviyesinde seyrediyor.",
+      "Gram altın %0,63 değer kaybıyla 6.013,07 TL seviyesinden işlem görüyor.",
+      "Küresel piyasalarda çip gerilimi ve jeopolitik riskler yatırımcı iştahını baskılıyor.",
+      "TCMB araştırmacılarının yapay zeka ihracatı üzerine yaptığı uyarılar yakından takip ediliyor."
     ],
-    "ai_generated": false
+    "ai_generated": true
   },
   "evening": {
-    "id": "evening-2026-12-27",
+    "id": "evening-2026-12-28",
     "type": "evening",
-    "date": "27.12.2026",
-    "ready_at_tr": "kapali",
-    "title": "🌙 Hafta Sonu · Yeni Hafta Beklentileri (27.12.2026)",
-    "headline": "Son seans kapanışı (296 yükselen, 282 düşen) ve açılış öncesi takip edilecekler",
-    "notification_body": "BIST 100 11.073,51 (-%0,19). 624 ana BIST hissesinden 282 tanesi düşüşte, 296 tanesi yükselişte kapattı.",
+    "date": "28.12.2026",
+    "ready_at_tr": "18:25",
+    "title": "🌙 Borsa Kapanış Özeti: Günün Ardından",
+    "headline": "Borsa İstanbul'da bugün 296 hisse değer kazanırken 282 hisse günü düşüşle tamamladı.",
+    "notification_body": "BIST 100 endeksi günü 11.073,51 puandan kapatırken, ESCAR ve ZRGYO tavan serisiyle öne çıkan hisseler oldu.",
     "bullets": [
-      "Son işlem günü kapanışı: BIST 100 11.073,51 (-%0,19); 624 BIST hissesinden 296 hisse artıda, 282 hisse ekside yer aldı.",
-      "Günün öne çıkanları — Yükselenler: ESCAR (+%10,00), ZRGYO (+%10,00) | Baskı görenler: BAHKM (-%10,00), MERKO (-%10,00).",
-      "Yarın ve yaklaşan takvim: TÜİK Aralık Enflasyonu (TÜFE) (8 gün kaldı, 04.01.2027) piyasanın ana odağında.",
-      "Yarına taşınan başlık: Küresel piyasalar yılın son haftasında hangi verileri izleyecek?.",
-      "Yarına taşınan başlık: Robin Brooks: Fed'den 2027'nin ilk yarısında üç faiz artırımı bekleniyor."
+      "ESCAR, ZRGYO, MEDTR, GUNDG ve SMART hisseleri günü %10'a yakın yükselişle tamamlayarak dikkat çekti.",
+      "BAHKM ve MERKO hisseleri %10'luk düşüşle günün en çok değer kaybedenleri arasında yer aldı.",
+      "Yarın piyasaların odağında Fed tutanakları ve küresel ekonomik veriler yer alacak.",
+      "Ocak ayı kira artış oranlarını belirleyecek olan TÜİK enflasyon verileri ve memur maaş zamları takvimi yakından izleniyor."
     ],
-    "ai_generated": false
+    "ai_generated": true
   }
 }
