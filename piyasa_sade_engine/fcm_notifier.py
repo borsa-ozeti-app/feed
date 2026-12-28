@@ -557,12 +557,19 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
 
     # 5) Opsiyonel yüksek güvenli Anomali Radar push (borsa_anomaly)
     #    - Hafta sonu ve tatilde çalışmaz
+    #    - Sadece BIST seans saatlerinde (09:30–18:15 TR) gönderilir (akşam gürültüsü yok)
+    #    - Günlük toplam en fazla 2 bildirim + sembol bazlı 24 saat bekleme
     #    - score >= 75 VE (rvol >= 1.5 VEYA is_unexplained == True)
-    #    - Sembol bazlı 24 saat bekleme (48 saatten eski kayıtlar temizlenir)
-    #    - Çalışma başına en fazla 1 anomali bildirimi
     try:
         anomaly_path = OUT_DIR / "anomaly_feed.json"
-        if anomaly_path.exists():
+        in_anomaly_window = (9, 30) <= (ist_now.hour, ist_now.minute) <= (18, 15)
+        daily_anomaly_date = str(state.get("anomaly_daily_date") or "")
+        daily_anomaly_count = (
+            int(state.get("anomaly_daily_count") or 0)
+            if daily_anomaly_date == today_key
+            else 0
+        )
+        if anomaly_path.exists() and (in_anomaly_window or force_test) and daily_anomaly_count < 2:
             anomaly = json.loads(anomaly_path.read_text(encoding="utf-8"))
             market_status = str(anomaly.get("market_status") or "").strip().lower()
             if isinstance(anomaly, dict) and market_status not in ("weekend", "holiday"):
@@ -647,6 +654,8 @@ def run_fcm_dispatch(now_utc: datetime | None = None) -> int:
                     if ok:
                         pruned_alerts[best_sym] = now_utc.isoformat()
                         state["sent_anomaly_alerts"] = pruned_alerts
+                        state["anomaly_daily_date"] = today_key
+                        state["anomaly_daily_count"] = daily_anomaly_count + 1
                         sent_count += 1
                         state_dirty = True
                 elif raw_alerts and len(pruned_alerts) != len(raw_alerts):

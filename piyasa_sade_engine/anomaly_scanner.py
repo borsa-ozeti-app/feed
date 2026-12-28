@@ -311,10 +311,10 @@ def _calc_pre_move(
         return None, None
     atr_ratio = atr_5 / atr_20
 
-    if abs(ret_10d) <= 7.0 and atr_ratio < 0.80 and rvol >= 1.5:
-        comp = _lin_scale(0.80 - atr_ratio, 0.0, 0.35, 35.0, 78.0)
-        vol_bonus = _lin_scale(rvol, 1.5, 3.5, 6.0, 22.0)
-        quiet_bonus = 8.0 if abs(ret_10d) <= 4.0 else 0.0
+    if abs(ret_10d) <= 8.0 and atr_ratio < 0.90 and rvol >= 1.4:
+        comp = _lin_scale(0.90 - atr_ratio, 0.0, 0.40, 38.0, 78.0)
+        vol_bonus = _lin_scale(rvol, 1.4, 3.2, 8.0, 22.0)
+        quiet_bonus = 8.0 if abs(ret_10d) <= 4.5 else 0.0
         return _clamp_score(comp + vol_bonus + quiet_bonus), atr_ratio
     return 0, atr_ratio
 
@@ -706,12 +706,18 @@ def score_symbol_bars(
     }
 
     total_score = compute_calibrated_score(engine_scores, is_unexplained=is_unexplained)
-    level = score_to_level(total_score)
-    active_engine_count = sum(1 for v in engine_scores.values() if v is not None)
     is_pre_move = (
         engine_scores["pre_move"] is not None
         and engine_scores["pre_move"] >= PRE_MOVE_FLAG_MIN_SCORE
     )
+    # Pre-Move (erken sıkışma) hisseleri doğası gereği henüz parabolik/ayrışma üretmediği için
+    # güçlü sıkışma + hacim artışında 40 altı eşikte elenmemesi için taban skor korunur.
+    if is_pre_move and rvol is not None and rvol >= 1.4:
+        pre_floor = min(68, int(round(engine_scores["pre_move"] * 0.78)))
+        if total_score < pre_floor:
+            total_score = pre_floor
+    level = score_to_level(total_score)
+    active_engine_count = sum(1 for v in engine_scores.values() if v is not None)
     phase_label = _determine_phase_label(
         engine_scores,
         is_pre_move=is_pre_move,

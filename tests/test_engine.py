@@ -542,6 +542,13 @@ class EngineAuditTests(unittest.TestCase):
                                     "is_unexplained": True,
                                     "evidences": ["Habersiz güçlü teknik sinyal"],
                                 },
+                                {
+                                    "symbol": "KCHOL",
+                                    "score": 76,
+                                    "rvol": 2.1,
+                                    "is_unexplained": False,
+                                    "evidences": ["Üçüncü aday — günlük 2 limiti test eder"],
+                                },
                             ],
                         }
                     ),
@@ -567,7 +574,13 @@ class EngineAuditTests(unittest.TestCase):
                 self.assertEqual(fcm_notifier.run_fcm_dispatch(now_utc=now_utc), 0)
                 self.assertEqual(len(sent), 0)
 
-                # Open market: picks highest valid (THYAO, score=82, rvol=2.4), skips LOWSC & ILLIQ
+                # After-hours (20:30 TR = 17:30 UTC) must be skipped even on weekdays
+                _write_anomaly("closed")
+                after_hours = datetime(2026, 12, 16, 17, 30, tzinfo=timezone.utc)
+                self.assertEqual(fcm_notifier.run_fcm_dispatch(now_utc=after_hours), 0)
+                self.assertEqual(len(sent), 0)
+
+                # Open market (13:00 TR): picks highest valid (THYAO, score=82, rvol=2.4)
                 _write_anomaly("open")
                 self.assertEqual(fcm_notifier.run_fcm_dispatch(now_utc=now_utc), 1)
                 self.assertEqual(sent[0]["topic"], "borsa_anomaly")
@@ -575,12 +588,12 @@ class EngineAuditTests(unittest.TestCase):
                 self.assertEqual(sent[0]["channel_id"], "piyasa_sade_economy")
                 self.assertEqual(sent[0]["news_id"], "anomaly_THYAO")
 
-                # 12h later: THYAO is on 24h cooldown -> picks ASELS (is_unexplained=True allows rvol < 1.5)
-                self.assertEqual(fcm_notifier.run_fcm_dispatch(now_utc=now_utc + timedelta(hours=12)), 1)
+                # 2h later (15:00 TR): THYAO on 24h cooldown -> picks ASELS (daily count becomes 2)
+                self.assertEqual(fcm_notifier.run_fcm_dispatch(now_utc=now_utc + timedelta(hours=2)), 1)
                 self.assertEqual(sent[1]["news_id"], "anomaly_ASELS")
 
-                # 13h later: both THYAO & ASELS are on cooldown -> sends nothing (LOWSC & ILLIQ ignored)
-                self.assertEqual(fcm_notifier.run_fcm_dispatch(now_utc=now_utc + timedelta(hours=13)), 0)
+                # 3h later (16:00 TR): KCHOL is valid, but daily cap (max 2/day) blocks 3rd push!
+                self.assertEqual(fcm_notifier.run_fcm_dispatch(now_utc=now_utc + timedelta(hours=3)), 0)
                 self.assertEqual(len(sent), 2)
 
 
