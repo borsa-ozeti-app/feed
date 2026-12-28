@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T12:34:24.437886+00:00",
-  "istanbul_time": "28.12.2026 15:34",
+  "generated_at": "2026-12-28T13:50:52.355615+00:00",
+  "istanbul_time": "28.12.2026 16:50",
   "date": "28.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 216,
-    "decliners": 363,
-    "unchanged": 45,
+    "advancers": 196,
+    "decliners": 390,
+    "unchanged": 38,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11080.82,
+      "price": 11079.25,
       "previous_close": 11073.51,
-      "change_percent": 0.07,
-      "as_of": "2026-12-28T12:34:16.043191+00:00"
+      "change_percent": 0.05,
+      "as_of": "2026-12-28T13:50:43.485802+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14018.31,
+      "price": 14024.0,
       "previous_close": 14020.53,
-      "change_percent": -0.02,
-      "as_of": "2026-12-28T12:34:16.043191+00:00"
+      "change_percent": 0.02,
+      "as_of": "2026-12-28T13:50:43.485802+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6488,
+      "price": 51.6474,
       "previous_close": 51.6098,
-      "change_percent": 0.08,
-      "as_of": "2026-12-28T12:34:16.043191+00:00"
+      "change_percent": 0.07,
+      "as_of": "2026-12-28T13:50:43.485802+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1697,
+      "price": 55.1498,
       "previous_close": 55.2169,
-      "change_percent": -0.09,
-      "as_of": "2026-12-28T12:34:16.043191+00:00"
+      "change_percent": -0.12,
+      "as_of": "2026-12-28T13:50:43.485802+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3609.8,
+      "price": 3604.2,
       "previous_close": 3646.7,
-      "change_percent": -1.01,
-      "as_of": "2026-12-28T12:34:16.043191+00:00"
+      "change_percent": -1.17,
+      "as_of": "2026-12-28T13:50:43.485802+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5994.24,
+      "price": 5984.78,
       "previous_close": 6050.95,
-      "change_percent": -0.94,
-      "as_of": "2026-12-28T12:34:16.043191+00:00"
+      "change_percent": -1.09,
+      "as_of": "2026-12-28T13:50:43.485802+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "28.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Yılın Son Haftası",
-    "headline": "BIST 100 endeksi günü 11.080,82 puandan tamamlarken, piyasa genelinde 216 hisse yükseldi, 363 hisse değer kaybetti.",
-    "notification_body": "BIST 100 günü artıda kapatırken, RTALB ve BEGYO tavan fiyatla öne çıktı. Yarın gözler yıl sonu enflasyon beklentilerine çevriliyor.",
+    "title": "🌙 Borsa Kapanış Özeti: Günün Ardından",
+    "headline": "Borsa İstanbul günü 11.079,25 puandan tamamlarken, piyasa genelinde 196 hisse değer kazandı, 390 hisse ise günü düşüşle kapattı.",
+    "notification_body": "Günü yatay pozitif kapatan BIST 100'de TKNKA, KPEKS ve BEGYO tavan fiyatla öne çıktı. Yarın gözler yıl sonu enflasyon beklentilerine çevriliyor.",
     "bullets": [
-      "RTALB, BEGYO, NETAS, DGNMO ve KARTN günü %10'a yakın yükselişlerle tamamlayarak en çok kazandıranlar listesine girdi.",
-      "BAHKM, TNZTP ve ISSEN hisseleri günün en çok değer kaybedenleri arasında yer aldı.",
-      "SPK'nın fon tasfiyelerine ilişkin 31 Aralık tarihli ödeme takvimi ve mağduriyet giderme süreci yakından takip ediliyor.",
-      "Yarın piyasalar, 2026 yıl sonu enflasyon verilerine ilişkin beklentileri ve TCMB'nin güncel makroekonomik analizlerini fiyatlamaya devam edecek."
+      "BIST 100 endeksi günü %0,05'lik sınırlı bir artışla 11.079,25 puandan tamamlarken, BIST 30 endeksi %0,02 değer kazandı.",
+      "Günün en çok yükselen hisseleri arasında TKNKA, KPEKS ve BEGYO %10,00'luk artışlarla dikkat çekti.",
+      "SPK'nın fon tasfiyelerine ilişkin 199,5 milyar TL'lik ödeme açıklaması ve 31 Aralık detayları yatırımcıların gündemindeki yerini koruyor.",
+      "Yarın piyasalar, 2026 yılı enflasyon verilerine dair beklentileri ve memur maaş zammı tahminlerini yakından izleyecek."
     ],
     "ai_generated": true
   }
