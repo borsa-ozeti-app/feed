@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T06:42:48.772567+00:00",
-  "istanbul_time": "29.12.2026 09:42",
+  "generated_at": "2026-12-29T07:58:19.646681+00:00",
+  "istanbul_time": "29.12.2026 10:58",
   "date": "29.12.2026",
-  "market_status": "pre_market",
+  "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 163,
-    "decliners": 441,
-    "unchanged": 20,
+    "advancers": 450,
+    "decliners": 135,
+    "unchanged": 39,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11043.34,
-      "previous_close": 11073.51,
-      "change_percent": -0.27,
-      "as_of": "2026-12-29T06:42:40.219586+00:00"
+      "price": 11178.14,
+      "previous_close": 11043.34,
+      "change_percent": 1.22,
+      "as_of": "2026-12-29T07:58:12.020394+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13983.25,
-      "previous_close": 14020.53,
-      "change_percent": -0.27,
-      "as_of": "2026-12-29T06:42:40.219586+00:00"
+      "price": 14170.49,
+      "previous_close": 13983.25,
+      "change_percent": 1.34,
+      "as_of": "2026-12-29T07:58:12.020394+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6636,
+      "price": 51.6723,
       "previous_close": 51.6495,
-      "change_percent": 0.03,
-      "as_of": "2026-12-29T06:42:40.219586+00:00"
+      "change_percent": 0.04,
+      "as_of": "2026-12-29T07:58:12.020394+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1302,
+      "price": 55.1279,
       "previous_close": 55.0794,
       "change_percent": 0.09,
-      "as_of": "2026-12-29T06:42:40.219586+00:00"
+      "as_of": "2026-12-29T07:58:12.020394+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3630.9,
+      "price": 3630.0,
       "previous_close": 3603.1,
-      "change_percent": 0.77,
-      "as_of": "2026-12-29T06:42:40.219586+00:00"
+      "change_percent": 0.75,
+      "as_of": "2026-12-29T07:58:12.020394+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6031.01,
+      "price": 6030.53,
       "previous_close": 5983.2,
-      "change_percent": 0.8,
-      "as_of": "2026-12-29T06:42:40.219586+00:00"
+      "change_percent": 0.79,
+      "as_of": "2026-12-29T07:58:12.020394+00:00"
     }
   },
   "morning": {
@@ -67,32 +67,32 @@
     "type": "morning",
     "date": "29.12.2026",
     "ready_at_tr": "09:30",
-    "title": "☀️ Dünün Özeti & Bugünün Verileri • 29.12.2026",
-    "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (29.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 11.043,34 (-%0,27). Bugünün güncel döviz ve altın verileri: Dolar/TL 51,66 (+%0,03) · Gram Altın (Spot/Banka) 6.031,01 TL (+%0,80).",
+    "title": "☀️ Borsa İstanbul'da Yükselişle Başlangıç",
+    "headline": "Borsa İstanbul haftanın ilk işlem gününe pozitif bir ivmeyle giriş yaptı.",
+    "notification_body": "BIST 100 endeksi 11.178,14 puan seviyesine yükselirken, gram altın 6.030,53 TL ile 6 bin TL sınırını aştı. Piyasalar bugün enflasyon beklentilerini yakından takip ediyor.",
     "bullets": [
-      "Dünkü/son kapanış referansı: BIST 100 11.043,34 (-%0,27).",
-      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51,66 (+%0,03) · Gram Altın (Spot/Banka) 6.031,01 TL (+%0,80).",
-      "Güncel seansta öne çıkan ilk hareketler: TKNKA (+%10,00), RTALB (+%10,00), BEGYO (+%10,00).",
-      "Bugünün sıcak gündemi: Konya’da altın fiyatları güne böyle başladı! Gram altın 6 bin TL’yi aştı.",
-      "İzlenen ikinci başlık: Borsa İstanbul haftanın ilk işlem gününü düşüşle tamamladı."
+      "BIST 100 endeksi %1,22 değer kazanarak 11.178,14 puana ulaştı; BIST 30 endeksi ise %1,34 artışla 14.170,49 puanda seyrediyor.",
+      "Dolar/TL 51,6723 seviyesinden işlem görürken, Euro/TL %0,09 artışla 55,1279 seviyesinde fiyatlanıyor.",
+      "Gram altın %0,79 yükselişle 6.030,53 TL'ye ulaşırken, ons altın 3.630,0 dolar seviyesinde işlem görüyor.",
+      "Piyasaların odağında TÜİK tarafından açıklanacak Aralık ayı enflasyon verileri ve 2027 yılına dair ekonomik beklentiler yer alıyor."
     ],
-    "ai_generated": false
+    "ai_generated": true
   },
   "evening": {
     "id": "evening-2026-12-29",
     "type": "evening",
     "date": "29.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Günün Ardından",
-    "headline": "Borsa İstanbul'da bugün 163 hisse değer kazanırken 441 hisse günü düşüşle tamamladı.",
-    "notification_body": "BIST 100 endeksi günü %0,27 değer kaybıyla 11.043,34 puandan kapattı; gözler yarın açıklanacak yıl sonu enflasyon beklentilerine çevrildi.",
+    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 11.178,14 (+%1,22)",
+    "headline": "Bugün 450 yükselen / 135 düşenle kapandı — yarın izlenecek kritik başlıklar (29.12.2026)",
+    "notification_body": "BIST 100 11.178,14 (+%1,22). 624 ana BIST hissesinden 135 tanesi düşüşte, 450 tanesi yükselişte kapattı.",
     "bullets": [
-      "TKNKA, RTALB ve BEGYO günü tavan fiyatla tamamlarken, KGYO ve USHOL en çok değer kaybeden hisseler arasında yer aldı.",
-      "Yarın açıklanacak 2026 Aralık ayı enflasyon verileri, 2027 memur maaş zamları ve refah payı düzenlemeleri için belirleyici olacak.",
-      "SPK tarafından duyurulan Atlas Portföy'e bağlı dokuz fonun tasfiye süreci ve ARDYZ ile MEDTR hisselerindeki temettü düzeltmeleri takip edilecek.",
-      "Yatırımcılar, TCMB'nin yapay zeka yatırımlarının ihracata etkisine dair analizlerini ve 2027 yılı için daralan faiz indirim alanı beklentilerini izlemeye devam edecek."
+      "Bugünün kapanış tablosu: BIST 100 11.178,14 (+%1,22); taranan 624 BIST hissesinden 450 hisse artıda, 135 hisse ekside kapattı.",
+      "Günün öne çıkanları — Yükselenler: KARTN (+%9,95), ISSEN (+%9,94) | Baskı görenler: EUKYO (-%9,99), MANAS (-%6,74).",
+      "Yarın ve yaklaşan takvim: TÜİK Aralık Enflasyonu (TÜFE) (6 gün kaldı, 04.01.2027) piyasanın ana odağında.",
+      "Yarına taşınan başlık: SON DAKİKA | BIST 100 yeniden yükselişte! Borsada gözler 11.100 puanda.",
+      "Yarına taşınan başlık: Fed’in 2027 faiz politikasında yeni beklenti: Goldman Sachs iki aya dikkat çekti."
     ],
-    "ai_generated": true
+    "ai_generated": false
   }
 }

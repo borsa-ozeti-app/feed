@@ -1,10 +1,9 @@
 {
-  "last_breaking_id": "f97a169d6ad4",
-  "last_open_date": "2026-12-28",
+  "last_breaking_id": "7d54af03486e",
+  "last_open_date": "2026-12-29",
   "last_evening_date": "2026-12-28",
   "last_morning_date": "2026-12-29",
   "sent_breaking_ids": [
-    "7e9c7a2faaec",
     "34c6310e916c",
     "0cafd3c77c71",
     "d7e6ed82e027",
@@ -63,29 +62,10 @@
     "ad9057992295",
     "b7f29647ad4e",
     "3870bb54d061",
-    "f97a169d6ad4"
+    "f97a169d6ad4",
+    "7d54af03486e"
   ],
   "sent_breaking_stories": [
-    {
-      "id": "8bba682be252",
-      "title": "Güne Başlarken Bilinmesi Gerekenler: Altın ve gümüşte sert düşüş, piyasalarda Fed ve yıl sonu telaşı",
-      "tokens": [
-        "altın",
-        "başlarken",
-        "bilinme",
-        "düşüş",
-        "fed",
-        "gereken",
-        "gümüşte",
-        "güne",
-        "piyasalarda",
-        "sert",
-        "sonu",
-        "telaşı"
-      ],
-      "date": "2026-12-28",
-      "ts_utc": "2026-12-28T07:53:45.549995+00:00"
-    },
     {
       "id": "b6fa025011b2",
       "title": "Altında 2027 Beklentileri Neler? - Paranın Rotası | A Para videosunu izle | Son Dakika Haberleri",
@@ -132,10 +112,25 @@
       ],
       "date": "2026-12-29",
       "ts_utc": "2026-12-29T06:42:49.223750+00:00"
+    },
+    {
+      "id": "7d54af03486e",
+      "title": "SON DAKİKA | BIST 100 yeniden yükselişte! Borsada gözler 11.100 puanda",
+      "tokens": [
+        "bist",
+        "borsada",
+        "daki",
+        "gözler",
+        "puanda",
+        "yeni",
+        "yükselişte"
+      ],
+      "date": "2026-12-29",
+      "ts_utc": "2026-12-29T07:58:20.479815+00:00"
     }
   ],
   "sent_anomaly_alerts": {
-    "TRILC": "2026-12-28T06:19:32.505474+00:00",
+    "TRILC": "2026-12-29T07:58:20.479815+00:00",
     "ANGEN": "2026-12-28T07:53:45.549995+00:00",
     "SELEC": "2026-12-28T10:38:24.417699+00:00",
     "RTALB": "2026-12-28T14:40:49.636733+00:00",
@@ -144,5 +139,5 @@
     "KRONT": "2026-12-29T06:42:49.223750+00:00"
   },
   "anomaly_daily_date": "2026-12-29",
-  "anomaly_daily_count": 1
+  "anomaly_daily_count": 2
 }
