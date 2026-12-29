@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T13:25:22.815493+00:00",
-  "istanbul_time": "29.12.2026 16:25",
+  "generated_at": "2026-12-29T14:31:38.555595+00:00",
+  "istanbul_time": "29.12.2026 17:30",
   "date": "29.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 536,
-    "decliners": 73,
-    "unchanged": 15,
+    "advancers": 532,
+    "decliners": 75,
+    "unchanged": 17,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11386.08,
+      "price": 11410.45,
       "previous_close": 11043.34,
-      "change_percent": 3.1,
-      "as_of": "2026-12-29T13:25:10.536091+00:00"
+      "change_percent": 3.32,
+      "as_of": "2026-12-29T14:30:51.691607+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14450.22,
+      "price": 14480.78,
       "previous_close": 13983.25,
-      "change_percent": 3.34,
-      "as_of": "2026-12-29T13:25:10.536091+00:00"
+      "change_percent": 3.56,
+      "as_of": "2026-12-29T14:30:51.691607+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
@@ -35,31 +35,31 @@
       "price": 51.6722,
       "previous_close": 51.6495,
       "change_percent": 0.04,
-      "as_of": "2026-12-29T13:25:10.536091+00:00"
+      "as_of": "2026-12-29T14:30:51.691607+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.153,
+      "price": 55.217,
       "previous_close": 55.0794,
-      "change_percent": 0.13,
-      "as_of": "2026-12-29T13:25:10.536091+00:00"
+      "change_percent": 0.25,
+      "as_of": "2026-12-29T14:30:51.691607+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3603.5,
+      "price": 3600.4,
       "previous_close": 3603.1,
-      "change_percent": 0.01,
-      "as_of": "2026-12-29T13:25:10.536091+00:00"
+      "change_percent": -0.07,
+      "as_of": "2026-12-29T14:30:51.691607+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5986.49,
+      "price": 5981.34,
       "previous_close": 5983.2,
-      "change_percent": 0.06,
-      "as_of": "2026-12-29T13:25:10.536091+00:00"
+      "change_percent": -0.03,
+      "as_of": "2026-12-29T14:30:51.691607+00:00"
     }
   },
   "morning": {
@@ -83,16 +83,15 @@
     "type": "evening",
     "date": "29.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 11.386,08 (+%3,10)",
-    "headline": "Bugün 536 yükselen / 73 düşenle kapandı — yarın izlenecek kritik başlıklar (29.12.2026)",
-    "notification_body": "BIST 100 11.386,08 (+%3,10). 624 ana BIST hissesinden 73 tanesi düşüşte, 536 tanesi yükselişte kapattı.",
+    "title": "🌙 Kapanış Raporu: BIST 100 ve Öne Çıkanlar",
+    "headline": "BIST 100 endeksi günü %3,32 artışla 11.410,45 puandan tamamladı.",
+    "notification_body": "BIST 100 endeksi günü güçlü bir yükselişle kapatırken, toplam 532 hisse değer kazandı.",
     "bullets": [
-      "Bugünün kapanış tablosu: BIST 100 11.386,08 (+%3,10); taranan 624 BIST hissesinden 536 hisse artıda, 73 hisse ekside kapattı.",
-      "Günün öne çıkanları — Yükselenler: ONCSM (+%10,00), LYDHO (+%10,00) | Baskı görenler: KERVN (-%9,86), BIGEN (-%6,78).",
-      "Yarın ve yaklaşan takvim: TÜİK Aralık Enflasyonu (TÜFE) (6 gün kaldı, 04.01.2027) piyasanın ana odağında.",
-      "Yarına taşınan başlık: Gram altında 2027 tahmini: 7 bin 200 TL’ye ulaşabilir.",
-      "Yarına taşınan başlık: Küresel piyasalarda gözler Fed tutanakları ve ABD-Çin geriliminde."
+      "BIST 100 endeksi 11.410,45 puana ulaşırken, BIST 30 endeksi %3,56 değer kazancıyla 14.480,78 puan oldu.",
+      "Günün kapanış verilerine göre toplam 624 hisse işlem görürken, 532 hisse yükseldi, 75 hisse düştü ve 17 hisse yatay kaldı.",
+      "ONCSM, LYDHO, MARMR, GLRYH ve SARAE hisseleri %10,0'a yakın günlük artışlarla öne çıkan paylar arasında yer aldı.",
+      "Yarın açıklanacak enflasyon verileri ve makroekonomik takvim piyasaların yakın takibinde kalmaya devam ediyor."
     ],
-    "ai_generated": false
+    "ai_generated": true
   }
 }
