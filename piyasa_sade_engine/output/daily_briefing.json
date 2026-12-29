@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T07:58:19.646681+00:00",
-  "istanbul_time": "29.12.2026 10:58",
+  "generated_at": "2026-12-29T09:14:53.324605+00:00",
+  "istanbul_time": "29.12.2026 12:14",
   "date": "29.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 450,
-    "decliners": 135,
-    "unchanged": 39,
+    "advancers": 490,
+    "decliners": 109,
+    "unchanged": 25,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11178.14,
+      "price": 11274.55,
       "previous_close": 11043.34,
-      "change_percent": 1.22,
-      "as_of": "2026-12-29T07:58:12.020394+00:00"
+      "change_percent": 2.09,
+      "as_of": "2026-12-29T09:14:40.491304+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14170.49,
+      "price": 14302.17,
       "previous_close": 13983.25,
-      "change_percent": 1.34,
-      "as_of": "2026-12-29T07:58:12.020394+00:00"
+      "change_percent": 2.28,
+      "as_of": "2026-12-29T09:14:40.491304+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6723,
+      "price": 51.6744,
       "previous_close": 51.6495,
-      "change_percent": 0.04,
-      "as_of": "2026-12-29T07:58:12.020394+00:00"
+      "change_percent": 0.05,
+      "as_of": "2026-12-29T09:14:40.491304+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1279,
+      "price": 55.2017,
       "previous_close": 55.0794,
-      "change_percent": 0.09,
-      "as_of": "2026-12-29T07:58:12.020394+00:00"
+      "change_percent": 0.22,
+      "as_of": "2026-12-29T09:14:40.491304+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3630.0,
+      "price": 3629.8,
       "previous_close": 3603.1,
-      "change_percent": 0.75,
-      "as_of": "2026-12-29T07:58:12.020394+00:00"
+      "change_percent": 0.74,
+      "as_of": "2026-12-29T09:14:40.491304+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 6030.53,
+      "price": 6030.44,
       "previous_close": 5983.2,
       "change_percent": 0.79,
-      "as_of": "2026-12-29T07:58:12.020394+00:00"
+      "as_of": "2026-12-29T09:14:40.491304+00:00"
     }
   },
   "morning": {
@@ -83,15 +83,15 @@
     "type": "evening",
     "date": "29.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 11.178,14 (+%1,22)",
-    "headline": "Bugün 450 yükselen / 135 düşenle kapandı — yarın izlenecek kritik başlıklar (29.12.2026)",
-    "notification_body": "BIST 100 11.178,14 (+%1,22). 624 ana BIST hissesinden 135 tanesi düşüşte, 450 tanesi yükselişte kapattı.",
+    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 11.274,55 (+%2,09)",
+    "headline": "Bugün 490 yükselen / 109 düşenle kapandı — yarın izlenecek kritik başlıklar (29.12.2026)",
+    "notification_body": "BIST 100 11.274,55 (+%2,09). 624 ana BIST hissesinden 109 tanesi düşüşte, 490 tanesi yükselişte kapattı.",
     "bullets": [
-      "Bugünün kapanış tablosu: BIST 100 11.178,14 (+%1,22); taranan 624 BIST hissesinden 450 hisse artıda, 135 hisse ekside kapattı.",
-      "Günün öne çıkanları — Yükselenler: KARTN (+%9,95), ISSEN (+%9,94) | Baskı görenler: EUKYO (-%9,99), MANAS (-%6,74).",
+      "Bugünün kapanış tablosu: BIST 100 11.274,55 (+%2,09); taranan 624 BIST hissesinden 490 hisse artıda, 109 hisse ekside kapattı.",
+      "Günün öne çıkanları — Yükselenler: LYDHO (+%10,00), KARTN (+%9,95) | Baskı görenler: BIGEN (-%6,86), PEKGY (-%6,49).",
       "Yarın ve yaklaşan takvim: TÜİK Aralık Enflasyonu (TÜFE) (6 gün kaldı, 04.01.2027) piyasanın ana odağında.",
-      "Yarına taşınan başlık: SON DAKİKA | BIST 100 yeniden yükselişte! Borsada gözler 11.100 puanda.",
-      "Yarına taşınan başlık: Fed’in 2027 faiz politikasında yeni beklenti: Goldman Sachs iki aya dikkat çekti."
+      "Yarına taşınan başlık: BORSA İSTANBUL'DA BUGÜN | 29 Aralık 2026 Salı BIST 100 endeksinde yükseliş! Borsa kaç puan oldu?.",
+      "Yarına taşınan başlık: Dolar kuru ve altın fiyatları: 29 Aralık güncel liste."
     ],
     "ai_generated": false
   }
