@@ -1,11 +1,9 @@
 {
-  "last_breaking_id": "b7f29647ad4e",
+  "last_breaking_id": "f97a169d6ad4",
   "last_open_date": "2026-12-28",
   "last_evening_date": "2026-12-28",
-  "last_morning_date": "2026-12-28",
+  "last_morning_date": "2026-12-29",
   "sent_breaking_ids": [
-    "61988e06f8e3",
-    "ee15bc08f86f",
     "7e9c7a2faaec",
     "34c6310e916c",
     "0cafd3c77c71",
@@ -63,35 +61,11 @@
     "8bba682be252",
     "b6fa025011b2",
     "ad9057992295",
-    "b7f29647ad4e"
+    "b7f29647ad4e",
+    "3870bb54d061",
+    "f97a169d6ad4"
   ],
   "sent_breaking_stories": [
-    {
-      "id": "81d8c7e7b8a2",
-      "title": "Borsa İstanbul’dan 51 Hissede Tedbir Kararı",
-      "tokens": [
-        "hissede",
-        "kararı",
-        "stanbul",
-        "tedbir"
-      ],
-      "date": "2026-12-27",
-      "ts_utc": "2026-12-27T20:54:13.350522+00:00"
-    },
-    {
-      "id": "57085b043aa1",
-      "title": "TCMB araştırmacılarından yapay zeka ihracatı uyarısı",
-      "tokens": [
-        "araştırmacılar",
-        "ihracatı",
-        "tcmb",
-        "uyarı",
-        "yapay",
-        "zeka"
-      ],
-      "date": "2026-12-28",
-      "ts_utc": "2026-12-28T06:19:32.505474+00:00"
-    },
     {
       "id": "8bba682be252",
       "title": "Güne Başlarken Bilinmesi Gerekenler: Altın ve gümüşte sert düşüş, piyasalarda Fed ve yıl sonu telaşı",
@@ -141,6 +115,23 @@
       ],
       "date": "2026-12-28",
       "ts_utc": "2026-12-28T17:31:15.663005+00:00"
+    },
+    {
+      "id": "f97a169d6ad4",
+      "title": "Goldman Sachs Fed tahminini değiştirdi: 2027'de iki faiz artışı bekliyor",
+      "tokens": [
+        "2027",
+        "artışı",
+        "bekliyor",
+        "değiştirdi",
+        "faiz",
+        "fed",
+        "goldman",
+        "sachs",
+        "tahmin"
+      ],
+      "date": "2026-12-29",
+      "ts_utc": "2026-12-29T06:42:49.223750+00:00"
     }
   ],
   "sent_anomaly_alerts": {
@@ -149,6 +140,9 @@
     "SELEC": "2026-12-28T10:38:24.417699+00:00",
     "RTALB": "2026-12-28T14:40:49.636733+00:00",
     "GLRYH": "2026-12-28T15:32:35.279860+00:00",
-    "SEYKM": "2026-12-28T17:31:15.663005+00:00"
-  }
+    "SEYKM": "2026-12-28T17:31:15.663005+00:00",
+    "KRONT": "2026-12-29T06:42:49.223750+00:00"
+  },
+  "anomaly_daily_date": "2026-12-29",
+  "anomaly_daily_count": 1
 }

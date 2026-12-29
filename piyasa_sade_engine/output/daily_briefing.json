@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T21:31:18.589390+00:00",
-  "istanbul_time": "29.12.2026 00:31",
+  "generated_at": "2026-12-29T06:42:48.772567+00:00",
+  "istanbul_time": "29.12.2026 09:42",
   "date": "29.12.2026",
-  "market_status": "closed",
-  "active_mode": "evening",
+  "market_status": "pre_market",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 163,
@@ -19,7 +19,7 @@
       "price": 11043.34,
       "previous_close": 11073.51,
       "change_percent": -0.27,
-      "as_of": "2026-12-28T21:31:09.720089+00:00"
+      "as_of": "2026-12-29T06:42:40.219586+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,39 +27,39 @@
       "price": 13983.25,
       "previous_close": 14020.53,
       "change_percent": -0.27,
-      "as_of": "2026-12-28T21:31:09.720089+00:00"
+      "as_of": "2026-12-29T06:42:40.219586+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6423,
-      "previous_close": 51.6098,
-      "change_percent": 0.06,
-      "as_of": "2026-12-28T21:31:09.720089+00:00"
+      "price": 51.6636,
+      "previous_close": 51.6495,
+      "change_percent": 0.03,
+      "as_of": "2026-12-29T06:42:40.219586+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1242,
-      "previous_close": 55.2169,
-      "change_percent": -0.17,
-      "as_of": "2026-12-28T21:31:09.720089+00:00"
+      "price": 55.1302,
+      "previous_close": 55.0794,
+      "change_percent": 0.09,
+      "as_of": "2026-12-29T06:42:40.219586+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3608.4,
-      "previous_close": 3646.7,
-      "change_percent": -1.05,
-      "as_of": "2026-12-28T21:31:09.720089+00:00"
+      "price": 3630.9,
+      "previous_close": 3603.1,
+      "change_percent": 0.77,
+      "as_of": "2026-12-29T06:42:40.219586+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5991.17,
-      "previous_close": 6050.95,
-      "change_percent": -0.99,
-      "as_of": "2026-12-28T21:31:09.720089+00:00"
+      "price": 6031.01,
+      "previous_close": 5983.2,
+      "change_percent": 0.8,
+      "as_of": "2026-12-29T06:42:40.219586+00:00"
     }
   },
   "morning": {
@@ -67,30 +67,31 @@
     "type": "morning",
     "date": "29.12.2026",
     "ready_at_tr": "09:30",
-    "title": "☀️ Güne Bakış: Piyasalarda Yıl Sonu Temkinliliği",
-    "headline": "Borsa İstanbul haftaya 11.073,51 puandan gelen satış baskısıyla 11.043,34 seviyesinden giriş yaptı.",
-    "notification_body": "Dolar/TL 51,64 seviyesinde dengelenirken, küresel piyasalardaki negatif seyir ve altın fiyatlarındaki geri çekilme bugün yatırımcıların odağında.",
+    "title": "☀️ Dünün Özeti & Bugünün Verileri • 29.12.2026",
+    "headline": "Dünkü kapanış referansı, bugünün canlı kur/altın verileri ve açılış gündemi (29.12.2026)",
+    "notification_body": "Son kapanış: BIST 100 11.043,34 (-%0,27). Bugünün güncel döviz ve altın verileri: Dolar/TL 51,66 (+%0,03) · Gram Altın (Spot/Banka) 6.031,01 TL (+%0,80).",
     "bullets": [
-      "Dolar/TL 51,6423 seviyesinden işlem görürken, Gram Altın %0,99 değer kaybıyla 5.991,17 TL seviyesine geriledi.",
-      "Küresel piyasalarda çip sektöründeki düşüşler ve Küba krizi kaynaklı petrol fiyatlarındaki hareketlilik yakından izleniyor.",
-      "TCMB rezervleri 25 Aralık haftası itibarıyla 147,3 milyar dolar seviyesinde gerçekleşti.",
-      "Kredi kartı asgari ödeme düzenlemelerinde yeni döneme 4 gün kala piyasalarda hazırlıklar sürüyor."
+      "Dünkü/son kapanış referansı: BIST 100 11.043,34 (-%0,27).",
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51,66 (+%0,03) · Gram Altın (Spot/Banka) 6.031,01 TL (+%0,80).",
+      "Güncel seansta öne çıkan ilk hareketler: TKNKA (+%10,00), RTALB (+%10,00), BEGYO (+%10,00).",
+      "Bugünün sıcak gündemi: Konya’da altın fiyatları güne böyle başladı! Gram altın 6 bin TL’yi aştı.",
+      "İzlenen ikinci başlık: Borsa İstanbul haftanın ilk işlem gününü düşüşle tamamladı."
     ],
-    "ai_generated": true
+    "ai_generated": false
   },
   "evening": {
     "id": "evening-2026-12-29",
     "type": "evening",
     "date": "29.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Satıcılı Seyir Sürüyor",
-    "headline": "Borsa İstanbul günü 163 hissenin yükselişi ve 441 hissenin düşüşüyle negatif bölgede tamamladı.",
-    "notification_body": "Yılın son haftasında piyasalar temkinli; Tofaş'ın üretim molası ve SPK'nın fon tasfiye süreçleri yarının ana gündem maddeleri arasında.",
+    "title": "🌙 Borsa Kapanış Özeti: Günün Ardından",
+    "headline": "Borsa İstanbul'da bugün 163 hisse değer kazanırken 441 hisse günü düşüşle tamamladı.",
+    "notification_body": "BIST 100 endeksi günü %0,27 değer kaybıyla 11.043,34 puandan kapattı; gözler yarın açıklanacak yıl sonu enflasyon beklentilerine çevrildi.",
     "bullets": [
-      "BIST 100 endeksi günü %0,27 değer kaybıyla 11.043,34 puandan kapatırken, TKNKA ve RTALB tavan fiyatla öne çıkan hisseler oldu.",
-      "Tofaş, yıl sonu itibarıyla üretime geçici olarak ara vereceğini KAP üzerinden yatırımcılarına duyurdu.",
-      "SPK, 9 fonun tasfiye işlemlerinin 31 Aralık tarihine kadar tamamlanacağını ve 199,5 milyar TL'lik ödeme sürecinin devam ettiğini açıkladı.",
-      "Yarın Borsa İstanbul'da ARDYZ ve MEDTR hisselerinde temettü sonrası fiyat düzeltmeleri takip edilecek."
+      "TKNKA, RTALB ve BEGYO günü tavan fiyatla tamamlarken, KGYO ve USHOL en çok değer kaybeden hisseler arasında yer aldı.",
+      "Yarın açıklanacak 2026 Aralık ayı enflasyon verileri, 2027 memur maaş zamları ve refah payı düzenlemeleri için belirleyici olacak.",
+      "SPK tarafından duyurulan Atlas Portföy'e bağlı dokuz fonun tasfiye süreci ve ARDYZ ile MEDTR hisselerindeki temettü düzeltmeleri takip edilecek.",
+      "Yatırımcılar, TCMB'nin yapay zeka yatırımlarının ihracata etkisine dair analizlerini ve 2027 yılı için daralan faiz indirim alanı beklentilerini izlemeye devam edecek."
     ],
     "ai_generated": true
   }
