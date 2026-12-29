@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T19:37:08.352523+00:00",
+  "generated_at": "2026-12-29T20:28:52.866675+00:00",
   "market_status": "closed",
   "universe": "BIST",
   "scanned_count": 624,
@@ -9,50 +9,13 @@
   "news_cross_check_available": true,
   "data_note": "AKD, L2 emir defteri ve tick taraf kimliği ücretsiz veride yoktur; sadece OHLCV + haber/KAP çapraz kontrolü kullanılır.",
   "summary": {
-    "strong_count": 4,
-    "attention_count": 39,
+    "strong_count": 3,
+    "attention_count": 40,
     "watch_count": 56,
-    "unexplained_count": 69,
+    "unexplained_count": 67,
     "pre_move_count": 27
   },
   "items": [
-    {
-      "symbol": "BIGEN",
-      "name": "BİRLEŞİM GRUP ENERJİ YATIRIMLARI A.Ş.",
-      "price": 26.28,
-      "change_1d": 9.96,
-      "ret_10d": -11.22,
-      "ret_20d": 53.95,
-      "vs_xu100_20d": 50.94,
-      "rvol": 1.37,
-      "score": 88,
-      "level": "strong",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%54,0 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 100,
-        "parabolic": 98,
-        "gap_reversal": 66,
-        "unexplained_move": 95
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%50,9 pozitif ayrışma",
-        "20G +%54,0 hızlı yükseliş (3 güçlü gün)",
-        "-%6,2 boşluklu açılış sonrası gün içi dönüş/fitil reddi",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 28.78,
-      "since_first_seen_pct": -8.69
-    },
     {
       "symbol": "ANGEN",
       "name": "ANATOLİA TANI VE BİYOTEKNOLOJİ ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME SANAYİ VE TİCARET A.Ş.",
@@ -148,40 +111,51 @@
       "since_first_seen_pct": 32.66
     },
     {
-      "symbol": "CEMTS",
-      "name": "ÇEMTAŞ ÇELİK MAKİNA SANAYİ VE TİCARET A.Ş.",
-      "price": 4.48,
-      "change_1d": 0.45,
-      "ret_10d": -18.99,
-      "ret_20d": -24.07,
-      "vs_xu100_20d": -27.08,
-      "rvol": 8.72,
-      "score": 75,
+      "symbol": "BIGEN",
+      "name": "BİRLEŞİM GRUP ENERJİ YATIRIMLARI A.Ş.",
+      "price": 26.28,
+      "change_1d": 9.96,
+      "ret_10d": -11.22,
+      "ret_20d": 53.95,
+      "vs_xu100_20d": 50.94,
+      "rvol": 1.37,
+      "score": 78,
       "level": "strong",
       "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 8,7 katına çıkarken gün içi değişim +%0,4 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%54,0 yükselerek aşırı hareket bölgesine girdi; son 7 günde 2 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 2,
+      "recent_news": [
+        {
+          "title": "Birleşim Mühendislik’in yönetim kurulu başkanı soruşturma kapsamında ifade verdi",
+          "source": "Borsatek",
+          "published_at": "2026-12-25T15:15:00+00:00"
+        },
+        {
+          "title": "SPK'dan MIATK, BIGEN ve PEKGY'ye 28,2 milyon TL ceza",
+          "source": "Hisse.net",
+          "published_at": "2026-12-22T21:36:28+00:00"
+        }
+      ],
       "active_engine_count": 6,
       "engine_scores": {
-        "rvol": 100,
+        "rvol": 0,
         "pre_move": 0,
-        "xu100_divergence": 77,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": 95
+        "xu100_divergence": 100,
+        "parabolic": 98,
+        "gap_reversal": 66,
+        "unexplained_move": 0
       },
       "evidences": [
-        "Hacim 20G ortalamanın 8,7 katına çıktı",
-        "BIST 100'e göre 20G -%27,1 negatif ayrışma",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
+        "BIST 100'e göre 20G +%50,9 pozitif ayrışma",
+        "20G +%54,0 hızlı yükseliş (3 güçlü gün)",
+        "-%6,2 boşluklu açılış sonrası gün içi dönüş/fitil reddi"
       ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-29",
-      "first_seen_price": 4.41,
-      "since_first_seen_pct": 1.59
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 28.78,
+      "since_first_seen_pct": -8.69
     },
     {
       "symbol": "BEGYO",
@@ -663,6 +637,52 @@
       "since_first_seen_pct": -0.7
     },
     {
+      "symbol": "CEMTS",
+      "name": "ÇEMTAŞ ÇELİK MAKİNA SANAYİ VE TİCARET A.Ş.",
+      "price": 4.48,
+      "change_1d": 0.45,
+      "ret_10d": -18.99,
+      "ret_20d": -24.07,
+      "vs_xu100_20d": -27.08,
+      "rvol": 8.72,
+      "score": 65,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 8,7 katına çıkarken gün içi değişim +%0,4 oldu; son 7 günde 8 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 8,
+      "recent_news": [
+        {
+          "title": "Çemtaş’ın Mardin’deki 37 MW’lık Güneş Santralleri Üretime Geçti",
+          "source": "RayHaber",
+          "published_at": "2026-12-29T17:45:55+00:00"
+        },
+        {
+          "title": "[Son Dakika] ÇEMTAŞ, Bursa Çimento artırımında kalan payların tamamını aldı",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-29T14:36:09+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 100,
+        "pre_move": 0,
+        "xu100_divergence": 77,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 8,7 katına çıktı",
+        "BIST 100'e göre 20G -%27,1 negatif ayrışma"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-29",
+      "first_seen_price": 4.41,
+      "since_first_seen_pct": 1.59
+    },
+    {
       "symbol": "NETAS",
       "name": "NETAŞ TELEKOMÜNİKASYON A.Ş.",
       "price": 51.4,
@@ -1121,9 +1141,9 @@
       "level": "attention",
       "is_pre_move": true,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,4 katına çıkarken gün içi değişim +%3,3 oldu; son 7 günde 15 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,4 katına çıkarken gün içi değişim +%3,3 oldu; son 7 günde 14 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 15,
+      "news_count_7d": 14,
       "recent_news": [
         {
           "title": "BofA'dan 95,3 milyon lotluk SASA alımı",
@@ -1766,19 +1786,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Boşluk & Dönüş",
-      "summary_tr": "-%6,5 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 11 haber/KAP kaydı eşleşti.",
+      "summary_tr": "-%6,5 boşluklu açılışın ardından gün içi sert yön dönüşü görüldü; son 7 günde 13 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 11,
+      "news_count_7d": 13,
       "recent_news": [
+        {
+          "title": "SPK Peker GYO’nun (PEKGY) başvurusuna onay verdi",
+          "source": "Rota Borsa",
+          "published_at": "2026-12-29T19:41:44+00:00"
+        },
         {
           "title": "Peker GYO, Tera GYO unvanından vazgeçti",
           "source": "www.borsagundem.com.tr",
           "published_at": "2026-12-29T17:18:00+00:00"
-        },
-        {
-          "title": "Peker GYO unvan değişikliğinden vazgeçti",
-          "source": "www.borsagundem.com.tr",
-          "published_at": "2026-12-29T17:04:14+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -2047,19 +2067,19 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%27,0 yükselerek aşırı hareket bölgesine girdi; son 7 günde 24 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%27,0 yükselerek aşırı hareket bölgesine girdi; son 7 günde 25 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 24,
+      "news_count_7d": 25,
       "recent_news": [
+        {
+          "title": "Balsu Gıda fındık kabuğu tesisi için yeni tarih verdi",
+          "source": "Ege Alternatif",
+          "published_at": "2026-12-29T20:14:00+00:00"
+        },
         {
           "title": "Balsu'nun fındık kabuğundan aktif karbon üretecek HENDEX tesisinde seri üretim Mart 2027'de başlayacak",
           "source": "Mynet Finans",
           "published_at": "2026-12-29T15:04:34+00:00"
-        },
-        {
-          "title": "BALSU’da 2026 özeti: Yüzde 50’yi aşan kayıptan sonra...",
-          "source": "Hisse.net",
-          "published_at": "2026-12-29T13:58:43+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -2537,19 +2557,19 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%25,2 yükselerek aşırı hareket bölgesine girdi; son 7 günde 8 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%25,2 yükselerek aşırı hareket bölgesine girdi; son 7 günde 9 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 8,
+      "news_count_7d": 9,
       "recent_news": [
+        {
+          "title": "Altınay Savunma: Pay Bazında Devre Kesici Bildirimi",
+          "source": "ssbulten.com.tr",
+          "published_at": "2026-12-29T19:46:42+00:00"
+        },
         {
           "title": "Altınay Savunma’ya (ALTNY) 16,5 milyon dolarlık yeni sözleşme",
           "source": "Paratic Haber",
           "published_at": "2026-12-29T18:48:34+00:00"
-        },
-        {
-          "title": "Altınay Savunma (ALTNY) Yeni İş İlişkisiyle Ciroya Katkı Sağlayacak",
-          "source": "Finans Hattı",
-          "published_at": "2026-12-29T18:05:21+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -3022,7 +3042,7 @@
       "ret_20d": -7.52,
       "vs_xu100_20d": -10.53,
       "rvol": 1.77,
-      "score": 46,
+      "score": 47,
       "level": "watch",
       "is_pre_move": true,
       "phase_label": "Erken Sıkışma (Pre-Move)",
@@ -3033,7 +3053,7 @@
       "active_engine_count": 6,
       "engine_scores": {
         "rvol": 31,
-        "pre_move": 59,
+        "pre_move": 60,
         "xu100_divergence": 27,
         "parabolic": 0,
         "gap_reversal": 0,
@@ -3196,10 +3216,9 @@
     }
   ],
   "all_scores": {
-    "BIGEN": 88,
     "ANGEN": 87,
     "RTALB": 80,
-    "CEMTS": 75,
+    "BIGEN": 78,
     "BEGYO": 73,
     "KRONT": 72,
     "PLTUR": 71,
@@ -3211,6 +3230,7 @@
     "MACKO": 68,
     "QNBFK": 68,
     "CCOLA": 66,
+    "CEMTS": 65,
     "NETAS": 65,
     "QNBTR": 65,
     "MHRGY": 65,
@@ -3271,7 +3291,7 @@
     "FORMT": 50,
     "MGROS": 48,
     "OZKGY": 48,
-    "AEFES": 46,
+    "AEFES": 47,
     "TCKRC": 46,
     "MASFN": 45,
     "KOCMT": 45,
