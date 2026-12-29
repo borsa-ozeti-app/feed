@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T12:00:21.679631+00:00",
-  "istanbul_time": "29.12.2026 15:00",
+  "generated_at": "2026-12-29T13:25:22.815493+00:00",
+  "istanbul_time": "29.12.2026 16:25",
   "date": "29.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 518,
-    "decliners": 88,
-    "unchanged": 18,
+    "advancers": 536,
+    "decliners": 73,
+    "unchanged": 15,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11347.91,
+      "price": 11386.08,
       "previous_close": 11043.34,
-      "change_percent": 2.76,
-      "as_of": "2026-12-29T12:00:10.086905+00:00"
+      "change_percent": 3.1,
+      "as_of": "2026-12-29T13:25:10.536091+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14398.87,
+      "price": 14450.22,
       "previous_close": 13983.25,
-      "change_percent": 2.97,
-      "as_of": "2026-12-29T12:00:10.086905+00:00"
+      "change_percent": 3.34,
+      "as_of": "2026-12-29T13:25:10.536091+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6742,
+      "price": 51.6722,
       "previous_close": 51.6495,
-      "change_percent": 0.05,
-      "as_of": "2026-12-29T12:00:10.086905+00:00"
+      "change_percent": 0.04,
+      "as_of": "2026-12-29T13:25:10.536091+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2189,
+      "price": 55.153,
       "previous_close": 55.0794,
-      "change_percent": 0.25,
-      "as_of": "2026-12-29T12:00:10.086905+00:00"
+      "change_percent": 0.13,
+      "as_of": "2026-12-29T13:25:10.536091+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3604.8,
+      "price": 3603.5,
       "previous_close": 3603.1,
-      "change_percent": 0.05,
-      "as_of": "2026-12-29T12:00:10.086905+00:00"
+      "change_percent": 0.01,
+      "as_of": "2026-12-29T13:25:10.536091+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5988.89,
+      "price": 5986.49,
       "previous_close": 5983.2,
-      "change_percent": 0.1,
-      "as_of": "2026-12-29T12:00:10.086905+00:00"
+      "change_percent": 0.06,
+      "as_of": "2026-12-29T13:25:10.536091+00:00"
     }
   },
   "morning": {
@@ -83,15 +83,15 @@
     "type": "evening",
     "date": "29.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 11.347,91 (+%2,76)",
-    "headline": "Bugün 518 yükselen / 88 düşenle kapandı — yarın izlenecek kritik başlıklar (29.12.2026)",
-    "notification_body": "BIST 100 11.347,91 (+%2,76). 624 ana BIST hissesinden 88 tanesi düşüşte, 518 tanesi yükselişte kapattı.",
+    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 11.386,08 (+%3,10)",
+    "headline": "Bugün 536 yükselen / 73 düşenle kapandı — yarın izlenecek kritik başlıklar (29.12.2026)",
+    "notification_body": "BIST 100 11.386,08 (+%3,10). 624 ana BIST hissesinden 73 tanesi düşüşte, 536 tanesi yükselişte kapattı.",
     "bullets": [
-      "Bugünün kapanış tablosu: BIST 100 11.347,91 (+%2,76); taranan 624 BIST hissesinden 518 hisse artıda, 88 hisse ekside kapattı.",
-      "Günün öne çıkanları — Yükselenler: LYDHO (+%10,00), GLRYH (+%10,00) | Baskı görenler: KERVN (-%9,86), SELEC (-%5,01).",
+      "Bugünün kapanış tablosu: BIST 100 11.386,08 (+%3,10); taranan 624 BIST hissesinden 536 hisse artıda, 73 hisse ekside kapattı.",
+      "Günün öne çıkanları — Yükselenler: ONCSM (+%10,00), LYDHO (+%10,00) | Baskı görenler: KERVN (-%9,86), BIGEN (-%6,78).",
       "Yarın ve yaklaşan takvim: TÜİK Aralık Enflasyonu (TÜFE) (6 gün kaldı, 04.01.2027) piyasanın ana odağında.",
-      "Yarına taşınan başlık: BIST 100 Günün İlk Yarısında Yüzde 2,75 Yükseldi: Tüm Sektörler Artıda.",
-      "Yarına taşınan başlık: Sanayiciden faiz tepkisi: Yüzde 50 faizle yatırım beklenemez!."
+      "Yarına taşınan başlık: Gram altında 2027 tahmini: 7 bin 200 TL’ye ulaşabilir.",
+      "Yarına taşınan başlık: Küresel piyasalarda gözler Fed tutanakları ve ABD-Çin geriliminde."
     ],
     "ai_generated": false
   }
