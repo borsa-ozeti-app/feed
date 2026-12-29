@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T16:33:55.949110+00:00",
-  "istanbul_time": "29.12.2026 19:33",
+  "generated_at": "2026-12-29T17:30:40.581066+00:00",
+  "istanbul_time": "29.12.2026 20:30",
   "date": "29.12.2026",
   "market_status": "closed",
   "active_mode": "evening",
@@ -19,7 +19,7 @@
       "price": 11475.92,
       "previous_close": 11043.34,
       "change_percent": 3.92,
-      "as_of": "2026-12-29T16:33:47.897036+00:00"
+      "as_of": "2026-12-29T17:30:34.513494+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,39 +27,39 @@
       "price": 14570.13,
       "previous_close": 13983.25,
       "change_percent": 4.2,
-      "as_of": "2026-12-29T16:33:47.897036+00:00"
+      "as_of": "2026-12-29T17:30:34.513494+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6709,
+      "price": 51.6716,
       "previous_close": 51.6495,
       "change_percent": 0.04,
-      "as_of": "2026-12-29T16:33:47.897036+00:00"
+      "as_of": "2026-12-29T17:30:34.513494+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0247,
+      "price": 54.999,
       "previous_close": 55.0794,
-      "change_percent": -0.1,
-      "as_of": "2026-12-29T16:33:47.897036+00:00"
+      "change_percent": -0.15,
+      "as_of": "2026-12-29T17:30:34.513494+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3576.2,
+      "price": 3571.7,
       "previous_close": 3603.1,
-      "change_percent": -0.75,
-      "as_of": "2026-12-29T16:33:47.897036+00:00"
+      "change_percent": -0.87,
+      "as_of": "2026-12-29T17:30:34.513494+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5940.99,
+      "price": 5933.6,
       "previous_close": 5983.2,
-      "change_percent": -0.71,
-      "as_of": "2026-12-29T16:33:47.897036+00:00"
+      "change_percent": -0.83,
+      "as_of": "2026-12-29T17:30:34.513494+00:00"
     }
   },
   "morning": {
@@ -83,16 +83,15 @@
     "type": "evening",
     "date": "29.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Bugünün Özeti & Yarının Beklentileri • BIST 100 11.475,92 (+%3,92)",
-    "headline": "Bugün 519 yükselen / 84 düşenle kapandı — yarın izlenecek kritik başlıklar (29.12.2026)",
-    "notification_body": "BIST 100 11.475,92 (+%3,92). 624 ana BIST hissesinden 84 tanesi düşüşte, 519 tanesi yükselişte kapattı.",
+    "title": "🌙 Borsa Kapanış Özeti: Güçlü Yükseliş",
+    "headline": "Borsa İstanbul günü %3,92 değer kazancıyla 11.475,92 puandan tamamladı.",
+    "notification_body": "BIST 100 endeksi 519 hissenin yükselişiyle günü güçlü kapattı. Turizm sektörü hacim zirvesine yerleşirken, piyasalar yarınki gelişmelere odaklandı.",
     "bullets": [
-      "Bugünün kapanış tablosu: BIST 100 11.475,92 (+%3,92); taranan 624 BIST hissesinden 519 hisse artıda, 84 hisse ekside kapattı.",
-      "Günün öne çıkanları — Yükselenler: ONCSM (+%10,00), LYDHO (+%10,00) | Baskı görenler: USAK (-%9,38), USHOL (-%7,26).",
-      "Yarın ve yaklaşan takvim: TÜİK Aralık Enflasyonu (TÜFE) (6 gün kaldı, 04.01.2027) piyasanın ana odağında.",
-      "Yarına taşınan başlık: 29 Aralık 2026 Piyasa Kapanışı: BIST 100 %3,92 yükseldi, dolar 51,6712 ₺, gram altın 5.942.",
-      "Yarına taşınan başlık: Borsa günü yükselişle tamamladı."
+      "BIST 100 endeksinde 519 hisse değer kazanırken, 84 hisse günü düşüşle tamamladı.",
+      "ONCSM, LYDHO ve GLRYH hisseleri %10,00'luk yükselişle günün en çok kazandıranları arasında öne çıktı.",
+      "Otokar'ın endeks hesaplamasına ilişkin duyurusu ve SPK'nın fon tasfiyelerine dair güncel açıklamaları piyasada takip edilen önemli başlıklar oldu.",
+      "Yarın için sanayicilerin faiz politikalarına yönelik tepkileri ve 10 şirketin açıklanan temettü ödeme takvimi yatırımcıların gündeminde olacak."
     ],
-    "ai_generated": false
+    "ai_generated": true
   }
 }
