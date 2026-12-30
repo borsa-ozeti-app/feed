@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T15:34:33.888335+00:00",
+  "generated_at": "2026-12-30T16:30:27.357052+00:00",
   "market_status": "closed",
   "universe": "BIST",
   "scanned_count": 624,
@@ -9,49 +9,13 @@
   "news_cross_check_available": true,
   "data_note": "AKD, L2 emir defteri ve tick taraf kimliği ücretsiz veride yoktur; sadece OHLCV + haber/KAP çapraz kontrolü kullanılır.",
   "summary": {
-    "strong_count": 6,
+    "strong_count": 5,
     "attention_count": 39,
     "watch_count": 48,
-    "unexplained_count": 63,
-    "pre_move_count": 31
+    "unexplained_count": 60,
+    "pre_move_count": 30
   },
   "items": [
-    {
-      "symbol": "RTALB",
-      "name": "RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.",
-      "price": 5.04,
-      "change_1d": 9.8,
-      "ret_10d": 97.65,
-      "ret_20d": 184.75,
-      "vs_xu100_20d": 181.06,
-      "rvol": 0.38,
-      "score": 83,
-      "level": "strong",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%184,7 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 100,
-        "parabolic": 100,
-        "gap_reversal": 0,
-        "unexplained_move": 95
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%181,1 pozitif ayrışma",
-        "20G +%184,7 hızlı yükseliş (8 güçlü gün)",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 3.46,
-      "since_first_seen_pct": 45.66
-    },
     {
       "symbol": "ANGEN",
       "name": "ANATOLİA TANI VE BİYOTEKNOLOJİ ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME SANAYİ VE TİCARET A.Ş.",
@@ -471,9 +435,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%52,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 8 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%52,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 6 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 8,
+      "news_count_7d": 6,
       "recent_news": [
         {
           "title": "Para Çıkışıyla Dikkat Çeken Hisseler: EFOR, NETGL, SASA Listede",
@@ -503,6 +467,52 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 21.22,
       "since_first_seen_pct": -9.28
+    },
+    {
+      "symbol": "RTALB",
+      "name": "RTA LABORATUVARLARI BİYOLOJİK ÜRÜNLER İLAÇ VE MAKİNE SANAYİ TİCARET A.Ş.",
+      "price": 5.04,
+      "change_1d": 9.8,
+      "ret_10d": 97.65,
+      "ret_20d": 184.75,
+      "vs_xu100_20d": 181.06,
+      "rvol": 0.38,
+      "score": 73,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%184,7 yükselerek aşırı hareket bölgesine girdi; son 7 günde 5 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 5,
+      "recent_news": [
+        {
+          "title": "RTA Laboratuvarları’ndan olağandışı fiyat hareketlerine ilişkin açıklama",
+          "source": "Paratic Haber",
+          "published_at": "2026-12-28T13:16:59+00:00"
+        },
+        {
+          "title": "RTA Laboratuvarları (RTALB), fiyat hareketine ilişkin açıklama yaptı",
+          "source": "Borsatek",
+          "published_at": "2026-12-28T13:10:39+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 100,
+        "parabolic": 100,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%181,1 pozitif ayrışma",
+        "20G +%184,7 hızlı yükseliş (8 güçlü gün)"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 3.46,
+      "since_first_seen_pct": 45.66
     },
     {
       "symbol": "SELEC",
@@ -945,43 +955,6 @@
       "since_first_seen_pct": 10.65
     },
     {
-      "symbol": "ISMEN",
-      "name": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
-      "price": 29.7,
-      "change_1d": 7.92,
-      "ret_10d": 18.33,
-      "ret_20d": 18.14,
-      "vs_xu100_20d": 14.45,
-      "rvol": 3.65,
-      "score": 65,
-      "level": "attention",
-      "is_pre_move": false,
-      "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,7 katına çıkarken gün içi değişim +%7,9 oldu; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 79,
-        "pre_move": 0,
-        "xu100_divergence": 40,
-        "parabolic": 61,
-        "gap_reversal": 0,
-        "unexplained_move": 89
-      },
-      "evidences": [
-        "Hacim 20G ortalamanın 3,7 katına çıktı",
-        "10G +%18,3 aşırı hızlanma eğilimi",
-        "BIST 100'e göre 20G +%14,5 pozitif ayrışma",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
-      "first_seen_date": "2026-12-30",
-      "first_seen_price": 29.7,
-      "since_first_seen_pct": 0.0
-    },
-    {
       "symbol": "ALKLC",
       "name": "ALTINKILIÇ GIDA VE SÜT SANAYİ TİCARET A.Ş.",
       "price": 25.32,
@@ -994,14 +967,19 @@
       "level": "attention",
       "is_pre_move": true,
       "phase_label": "Olağandışı Hareket",
-      "summary_tr": "Hacim 20 günlük ortalamanın 2,3 katına çıkarken fiyat +%1,6 değişti; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "summary_tr": "Hacim 20 günlük ortalamanın 2,3 katına çıkarken fiyat +%1,6 değişti; son 7 günde 2 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 1,
+      "news_count_7d": 2,
       "recent_news": [
         {
           "title": "6 Hissede Tedbirler Kalkıyor: LIDER, TMPOL, OZATD, MANAS, ALKLC, TEHOL",
           "source": "Finans Hattı",
           "published_at": "2026-12-29T17:55:15+00:00"
+        },
+        {
+          "title": "ALKLC Hisse Yorumları (ALTINKILIC GIDA VE SUT Güncel Yorumlar)",
+          "source": "Mynet Finans",
+          "published_at": "2026-12-25T08:00:00+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1147,7 +1125,7 @@
       "phase_label": "Erken Sıkışma (Pre-Move)",
       "summary_tr": "Son 10 günde dar bantta sıkışırken hacim ortalamanın 15,8 katına çıktı — erken kırılım sinyali.",
       "is_unexplained": false,
-      "news_count_7d": 5,
+      "news_count_7d": 3,
       "recent_news": [
         {
           "title": "AYES, pay geri alım bütçesini 250 milyon TL’ye çıkardı",
@@ -2489,9 +2467,9 @@
       "level": "watch",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%36,2 yükselerek aşırı hareket bölgesine girdi; son 7 günde 27 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%36,2 yükselerek aşırı hareket bölgesine girdi; son 7 günde 28 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 27,
+      "news_count_7d": 28,
       "recent_news": [
         {
           "title": "KTLEV Hisse Senedi Fiyatı ve Grafiği - Katılımevim Tasarruf Finansman A.Ş.",
@@ -2521,6 +2499,53 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 11.55,
       "since_first_seen_pct": -1.9
+    },
+    {
+      "symbol": "ISMEN",
+      "name": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
+      "price": 29.7,
+      "change_1d": 7.92,
+      "ret_10d": 18.33,
+      "ret_20d": 18.14,
+      "vs_xu100_20d": 14.45,
+      "rvol": 3.65,
+      "score": 55,
+      "level": "watch",
+      "is_pre_move": false,
+      "phase_label": "Hacim Patlaması",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,7 katına çıkarken gün içi değişim +%7,9 oldu; son 7 günde 4 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 4,
+      "recent_news": [
+        {
+          "title": "İş Yatırım'ın (ISMEN) satın aldığı kripto platformu İş Kripto adını aldı",
+          "source": "Borsatek",
+          "published_at": "2026-12-30T15:00:58+00:00"
+        },
+        {
+          "title": "İş Yatırım 59,8 milyon lotluk ISCTR hissesi topladı",
+          "source": "Hisse.net",
+          "published_at": "2026-12-30T09:40:10+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 79,
+        "pre_move": 0,
+        "xu100_divergence": 40,
+        "parabolic": 61,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "Hacim 20G ortalamanın 3,7 katına çıktı",
+        "10G +%18,3 aşırı hızlanma eğilimi",
+        "BIST 100'e göre 20G +%14,5 pozitif ayrışma"
+      ],
+      "alternative": "Kurumsal portföy değişimi, endeks düzenlemesi veya blok işlem kaynaklı olabilir.",
+      "first_seen_date": "2026-12-30",
+      "first_seen_price": 29.7,
+      "since_first_seen_pct": 0.0
     },
     {
       "symbol": "KERVN",
@@ -3188,7 +3213,6 @@
     }
   ],
   "all_scores": {
-    "RTALB": 83,
     "ANGEN": 78,
     "GLRYH": 78,
     "PRZMA": 76,
@@ -3199,6 +3223,7 @@
     "EGEPO": 73,
     "KRONT": 73,
     "NETGL": 73,
+    "RTALB": 73,
     "SELEC": 73,
     "KARTN": 71,
     "INTEK": 71,
@@ -3209,7 +3234,6 @@
     "DMRGD": 68,
     "DZGYO": 67,
     "MHRGY": 66,
-    "ISMEN": 65,
     "ALKLC": 65,
     "AVPGY": 65,
     "BEGYO": 65,
@@ -3250,6 +3274,7 @@
     "ARDYZ": 56,
     "YYAPI": 56,
     "KTLEV": 56,
+    "ISMEN": 55,
     "KERVN": 55,
     "MANAS": 55,
     "TSGYO": 55,
@@ -3268,7 +3293,6 @@
     "GENIL": 44,
     "ESEN": 44,
     "VAKBN": 44,
-    "BAGFS": 44,
     "KLSYN": 44,
     "KLGYO": 43,
     "ISCTR": 43,
