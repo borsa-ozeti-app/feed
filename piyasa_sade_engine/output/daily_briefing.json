@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T14:39:07.445624+00:00",
-  "istanbul_time": "30.12.2026 17:39",
+  "generated_at": "2026-12-30T15:34:47.175773+00:00",
+  "istanbul_time": "30.12.2026 18:34",
   "date": "30.12.2026",
-  "market_status": "open",
+  "market_status": "closed",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 543,
-    "decliners": 69,
-    "unchanged": 12,
+    "advancers": 546,
+    "decliners": 60,
+    "unchanged": 18,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11502.56,
+      "price": 11516.85,
       "previous_close": 11475.92,
-      "change_percent": 0.23,
-      "as_of": "2026-12-30T14:38:57.765886+00:00"
+      "change_percent": 0.36,
+      "as_of": "2026-12-30T15:34:31.313298+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14571.17,
+      "price": 14586.36,
       "previous_close": 14570.13,
-      "change_percent": 0.01,
-      "as_of": "2026-12-30T14:38:57.765886+00:00"
+      "change_percent": 0.11,
+      "as_of": "2026-12-30T15:34:31.313298+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6992,
+      "price": 51.7005,
       "previous_close": 51.6874,
-      "change_percent": 0.02,
-      "as_of": "2026-12-30T14:38:57.765886+00:00"
+      "change_percent": 0.03,
+      "as_of": "2026-12-30T15:34:31.313298+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0359,
+      "price": 54.9993,
       "previous_close": 54.9316,
-      "change_percent": 0.19,
-      "as_of": "2026-12-30T14:38:57.765886+00:00"
+      "change_percent": 0.12,
+      "as_of": "2026-12-30T15:34:31.313298+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3556.1,
+      "price": 3562.7,
       "previous_close": 3564.2,
-      "change_percent": -0.23,
-      "as_of": "2026-12-30T14:38:57.765886+00:00"
+      "change_percent": -0.04,
+      "as_of": "2026-12-30T15:34:31.313298+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5910.84,
+      "price": 5921.95,
       "previous_close": 5922.95,
-      "change_percent": -0.2,
-      "as_of": "2026-12-30T14:38:57.765886+00:00"
+      "change_percent": -0.02,
+      "as_of": "2026-12-30T15:34:31.313298+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "30.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "BIST 100 endeksi günü %0,23 değer kazanarak 11.502,56 puan seviyesinden tamamladı.",
-    "notification_body": "Borsa İstanbul'da 543 hisse değer kazanırken, 69 hisse günü düşüşle kapattı. Piyasalar yarın açıklanacak veriler ve Fed beklentilerine odaklandı.",
+    "title": "🌙 Borsa Kapanış Özeti: 30 Aralık",
+    "headline": "Borsa İstanbul günü 11.516,85 puan seviyesinden, %0,36'lık sınırlı bir yükselişle tamamladı.",
+    "notification_body": "BIST 100 endeksinde 546 hisse değer kazanırken, 60 hisse günü düşüşle kapattı. YYAPI, BRKVY ve INTEK tavan fiyatla öne çıkan hisseler oldu.",
     "bullets": [
-      "Günün en çok yükselenleri arasında %10,0 artışla YYAPI, BRKVY, INTEK, SMRTG ve KTLEV hisseleri öne çıktı.",
-      "Kapanışta KERVAN, TABGD ve KRPLS hisseleri günün en çok değer kaybedenleri arasında yer aldı.",
-      "Yarın piyasalar, Fed'in 2027 yılına dair faiz artırım projeksiyonları ve küresel çapta açıklanacak enflasyon verilerini fiyatlamaya devam edecek.",
-      "Yatırımcılar, aralık ayı enflasyon beklentileri ve ekonomi yönetiminin 2027 yılına ilişkin ihracat ve faiz politikalarına dair açıklamalarını takip edecek."
+      "BIST 30 endeksi günü %0,11 artışla 14.586,36 puandan kapattı.",
+      "YYAPI, BRKVY, INTEK, SMRTG ve BTCIM günü %10,00 yükselişle tavan kapatan hisseler arasında yer aldı.",
+      "KERVN, BRSAN ve TABGD günün en çok değer kaybeden hisseleri olarak kaydedildi.",
+      "Yarın için AA Finans'ın Aralık ayı Enflasyon Beklenti Anketi sonuçları ve 2027 yılına dair makroekonomik projeksiyonlar yatırımcıların radarında olacak."
     ],
     "ai_generated": true
   }
