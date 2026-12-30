@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T08:40:05.572719+00:00",
-  "istanbul_time": "30.12.2026 11:40",
+  "generated_at": "2026-12-30T09:35:25.772074+00:00",
+  "istanbul_time": "30.12.2026 12:35",
   "date": "30.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 522,
-    "decliners": 79,
-    "unchanged": 23,
+    "advancers": 523,
+    "decliners": 80,
+    "unchanged": 21,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11532.54,
+      "price": 11516.57,
       "previous_close": 11475.92,
-      "change_percent": 0.49,
-      "as_of": "2026-12-30T08:39:57.587040+00:00"
+      "change_percent": 0.35,
+      "as_of": "2026-12-30T09:35:17.778695+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14611.67,
+      "price": 14584.93,
       "previous_close": 14570.13,
-      "change_percent": 0.29,
-      "as_of": "2026-12-30T08:39:57.587040+00:00"
+      "change_percent": 0.1,
+      "as_of": "2026-12-30T09:35:17.778695+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.7002,
+      "price": 51.6979,
       "previous_close": 51.6874,
       "change_percent": 0.02,
-      "as_of": "2026-12-30T08:39:57.587040+00:00"
+      "as_of": "2026-12-30T09:35:17.778695+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 54.9919,
+      "price": 54.9817,
       "previous_close": 54.9316,
-      "change_percent": 0.11,
-      "as_of": "2026-12-30T08:39:57.587040+00:00"
+      "change_percent": 0.09,
+      "as_of": "2026-12-30T09:35:17.778695+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3568.9,
+      "price": 3561.4,
       "previous_close": 3564.2,
-      "change_percent": 0.13,
-      "as_of": "2026-12-30T08:39:57.587040+00:00"
+      "change_percent": -0.08,
+      "as_of": "2026-12-30T09:35:17.778695+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5932.23,
+      "price": 5919.5,
       "previous_close": 5922.95,
-      "change_percent": 0.16,
-      "as_of": "2026-12-30T08:39:57.587040+00:00"
+      "change_percent": -0.06,
+      "as_of": "2026-12-30T09:35:17.778695+00:00"
     }
   },
   "morning": {
@@ -84,13 +84,13 @@
     "date": "30.12.2026",
     "ready_at_tr": "18:25",
     "title": "🌙 Borsa İstanbul'da Yılın Son İşlem Günlerine Doğru",
-    "headline": "Borsa İstanbul'da bugün 522 hisse değer kazanırken, 11.500 puan seviyesinin üzerindeki seyir korundu.",
-    "notification_body": "Bugün 522 hisse yükselişle günü tamamlarken, piyasalar 4 Ocak'ta açıklanacak enflasyon verilerine ve yeni yıl düzenlemelerine odaklandı.",
+    "headline": "Borsa İstanbul'da bugün 523 hisse değer kazanırken, 80 hisse negatif ayrıştı.",
+    "notification_body": "BIST 100 endeksi günü 11.516,57 puanla tamamladı. Yarın açıklanacak enflasyon verileri ve 2027 ekonomi ajandası yatırımcıların radarında olacak.",
     "bullets": [
-      "Bugün toplam 624 hisse içerisinde 522 hisse yükselirken, 79 hisse değer kaybetti.",
-      "BRKVY, MEDTR ve LYDHO günün en çok yükselen hisseleri arasında öne çıktı.",
-      "1 Ocak 2027 itibarıyla yürürlüğe girecek kredi kartı faiz oranları değişikliği yakından izleniyor.",
-      "Yarın ve önümüzdeki günlerde TÜİK'in açıklayacağı Aralık ayı enflasyon verileri ile memur ve emekli maaşlarına yönelik beklentiler piyasanın ana gündemi olacak."
+      "BRKVY, MEDTR, LYDHO, ANGEN ve UFUK hisseleri günün en çok yükselenleri arasında yer aldı.",
+      "PRZMA, DGNMO, SMART, BIGEN ve TABGD hisseleri ise gün sonunda en çok değer kaybedenler oldu.",
+      "Yarın açıklanacak TÜİK Aralık ayı enflasyon rakamları, memur ve emekli maaş zammı beklentileri açısından kritik önem taşıyor.",
+      "Piyasalar, 2027 yılına girerken Fed'in şahin duruş tartışmaları ve küresel jeopolitik riskleri fiyatlamaya devam edecek."
     ],
     "ai_generated": true
   }
