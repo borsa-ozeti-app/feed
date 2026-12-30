@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T19:37:26.798606+00:00",
+  "generated_at": "2026-12-30T20:28:41.224811+00:00",
   "market_status": "closed",
   "universe": "BIST",
   "scanned_count": 624,
@@ -11,9 +11,9 @@
   "summary": {
     "strong_count": 5,
     "attention_count": 25,
-    "watch_count": 63,
+    "watch_count": 62,
     "unexplained_count": 6,
-    "pre_move_count": 31
+    "pre_move_count": 30
   },
   "items": [
     {
@@ -213,7 +213,7 @@
         {
           "title": "İşbir Sentetik'in bağlı ortaklığıyla birleşmesi tescil edildi",
           "source": "N24",
-          "published_at": "2026-12-30T15:19:16+00:00"
+          "published_at": "2026-12-30T19:47:35+00:00"
         },
         {
           "title": "İşbir Sentetik (ISSEN), İnter Tekstil’i devralarak birleşti",
@@ -573,9 +573,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,9 katına çıkarken gün içi değişim +%2,1 oldu; son 7 günde 14 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,9 katına çıkarken gün içi değişim +%2,1 oldu; son 7 günde 15 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 14,
+      "news_count_7d": 15,
       "recent_news": [
         {
           "title": "Kartonsan’ın 1 milyar TL’ye sattığı arazinin alıcısı ortaya çıktı: Yıllık 4,92 milyon dolar kira getirecek",
@@ -967,14 +967,19 @@
       "level": "attention",
       "is_pre_move": true,
       "phase_label": "Olağandışı Hareket",
-      "summary_tr": "Hacim 20 günlük ortalamanın 2,3 katına çıkarken fiyat +%1,6 değişti; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "summary_tr": "Hacim 20 günlük ortalamanın 2,3 katına çıkarken fiyat +%1,6 değişti; son 7 günde 2 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 1,
+      "news_count_7d": 2,
       "recent_news": [
         {
           "title": "6 Hissede Tedbirler Kalkıyor: LIDER, TMPOL, OZATD, MANAS, ALKLC, TEHOL",
           "source": "Finans Hattı",
           "published_at": "2026-12-29T17:55:15+00:00"
+        },
+        {
+          "title": "ALKLC Hisse Yorumları (ALTINKILIC GIDA VE SUT Güncel Yorumlar)",
+          "source": "Mynet Finans",
+          "published_at": "2026-12-25T08:00:00+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1052,7 +1057,7 @@
       "phase_label": "Erken Sıkışma (Pre-Move)",
       "summary_tr": "Son 10 günde dar bantta sıkışırken hacim ortalamanın 15,8 katına çıktı — erken kırılım sinyali.",
       "is_unexplained": false,
-      "news_count_7d": 4,
+      "news_count_7d": 3,
       "recent_news": [
         {
           "title": "AYES, pay geri alım bütçesini 250 milyon TL’ye çıkardı",
@@ -1524,17 +1529,17 @@
       "phase_label": "Erken Sıkışma (Pre-Move)",
       "summary_tr": "Son 10 günde dar bantta sıkışırken hacim ortalamanın 1,7 katına çıktı — erken kırılım sinyali.",
       "is_unexplained": false,
-      "news_count_7d": 12,
+      "news_count_7d": 10,
       "recent_news": [
-        {
-          "title": "Kocaeli'de çökme sonucu bir kişi hayatını kaybetti, metro çalışması durduruldu",
-          "source": "www.isindetayi.com",
-          "published_at": "2026-12-30T13:58:02+00:00"
-        },
         {
           "title": "1 Ocak 2027 İstanbul'da hangi metro hatları ücretsiz? Marmaray ve diğer hatlar bedava mı?",
           "source": "Haber Sunum",
-          "published_at": "2026-12-30T13:40:30+00:00"
+          "published_at": "2026-12-30T19:40:30+00:00"
+        },
+        {
+          "title": "Kocaeli'de çökme sonucu bir kişi hayatını kaybetti, metro çalışması durduruldu",
+          "source": "İşin Detayı Haber",
+          "published_at": "2026-12-30T13:58:02+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -3223,7 +3228,6 @@
     "GENIL": 44,
     "ESEN": 44,
     "VAKBN": 44,
-    "BAGFS": 44,
     "KLSYN": 44,
     "KLGYO": 43,
     "ISCTR": 43,
