@@ -1,10 +1,9 @@
 {
-  "last_breaking_id": "e3a25d0cbd77",
+  "last_breaking_id": "d9e157ef7535",
   "last_open_date": "2026-12-30",
   "last_evening_date": "2026-12-29",
   "last_morning_date": "2026-12-30",
   "sent_breaking_ids": [
-    "eb94791eab25",
     "c97c8df2a10d",
     "e55f712c0d97",
     "06751d723646",
@@ -63,7 +62,8 @@
     "89416ac5128a",
     "1930634fc513",
     "3c8fa0e70d0c",
-    "e3a25d0cbd77"
+    "e3a25d0cbd77",
+    "d9e157ef7535"
   ],
   "sent_breaking_stories": [
     {
@@ -158,6 +158,26 @@
       ],
       "date": "2026-12-30",
       "ts_utc": "2026-12-30T08:40:06.026686+00:00"
+    },
+    {
+      "id": "d9e157ef7535",
+      "title": "Küresel piyasaların gözü Fed'de: 2027'nin faiz rotasına ilişkin kritik ipuçları bugün gelecek",
+      "tokens": [
+        "2027",
+        "bugün",
+        "faiz",
+        "fed",
+        "gelecek",
+        "gözü",
+        "ilişkin",
+        "ipuç",
+        "kritik",
+        "küresel",
+        "piyasaların",
+        "rotasına"
+      ],
+      "date": "2026-12-30",
+      "ts_utc": "2026-12-30T10:32:39.292908+00:00"
     }
   ],
   "sent_anomaly_alerts": {
@@ -166,8 +186,9 @@
     "RTALB": "2026-12-28T14:40:49.636733+00:00",
     "GLRYH": "2026-12-28T15:32:35.279860+00:00",
     "SEYKM": "2026-12-28T17:31:15.663005+00:00",
-    "KRONT": "2026-12-29T06:42:49.223750+00:00"
+    "KRONT": "2026-12-29T06:42:49.223750+00:00",
+    "PRZMA": "2026-12-30T10:32:39.292908+00:00"
   },
-  "anomaly_daily_date": "2026-12-29",
-  "anomaly_daily_count": 2
+  "anomaly_daily_date": "2026-12-30",
+  "anomaly_daily_count": 1
 }
