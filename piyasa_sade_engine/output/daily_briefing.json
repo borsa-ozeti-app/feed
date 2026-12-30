@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T12:28:08.205239+00:00",
-  "istanbul_time": "30.12.2026 15:27",
+  "generated_at": "2026-12-30T13:45:21.127574+00:00",
+  "istanbul_time": "30.12.2026 16:44",
   "date": "30.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 548,
+    "advancers": 550,
     "decliners": 62,
-    "unchanged": 14,
+    "unchanged": 12,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11522.31,
+      "price": 11513.67,
       "previous_close": 11475.92,
-      "change_percent": 0.4,
-      "as_of": "2026-12-30T12:27:19.133574+00:00"
+      "change_percent": 0.33,
+      "as_of": "2026-12-30T13:44:47.444993+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14595.38,
+      "price": 14584.08,
       "previous_close": 14570.13,
-      "change_percent": 0.17,
-      "as_of": "2026-12-30T12:27:19.133574+00:00"
+      "change_percent": 0.1,
+      "as_of": "2026-12-30T13:44:47.444993+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6992,
+      "price": 51.6714,
       "previous_close": 51.6874,
-      "change_percent": 0.02,
-      "as_of": "2026-12-30T12:27:19.133574+00:00"
+      "change_percent": -0.03,
+      "as_of": "2026-12-30T13:44:47.444993+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 54.9612,
+      "price": 54.9772,
       "previous_close": 54.9316,
-      "change_percent": 0.05,
-      "as_of": "2026-12-30T12:27:19.133574+00:00"
+      "change_percent": 0.08,
+      "as_of": "2026-12-30T13:44:47.444993+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3545.4,
+      "price": 3539.5,
       "previous_close": 3564.2,
-      "change_percent": -0.53,
-      "as_of": "2026-12-30T12:27:19.133574+00:00"
+      "change_percent": -0.69,
+      "as_of": "2026-12-30T13:44:47.444993+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5893.05,
+      "price": 5880.08,
       "previous_close": 5922.95,
-      "change_percent": -0.5,
-      "as_of": "2026-12-30T12:27:19.133574+00:00"
+      "change_percent": -0.72,
+      "as_of": "2026-12-30T13:44:47.444993+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "30.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Gün Sonu ve Yarın",
-    "headline": "BIST 100 endeksi günü yüzde 0,40 artışla tamamlarken, 548 hisse değer kazandı.",
-    "notification_body": "BIST 100 11.522,31 puandan kapandı. Toplam 624 hisse içinde 548 şirket yükselirken, yarın için TCMB ve enflasyon takvimi izlenecek.",
+    "title": "🌙 Borsa İstanbul'da Kapanış Özeti",
+    "headline": "BIST 100 endeksi günü 11.513,67 puan seviyesinden, %0,33'lük sınırlı bir yükselişle tamamladı.",
+    "notification_body": "Piyasa genişliğinde 550 hisse değer kazanırken 62 hisse günü düşüşle kapattı; yatırımcılar Aralık ayı enflasyon verilerine odaklandı.",
     "bullets": [
-      "BIST 100 endeksi günü yüzde 0,40 artışla 11.522,31 puandan, BIST 30 ise yüzde 0,17 yükselişle 14.595,38 puandan kapandı.",
-      "Piyasa genişliğinde 548 hisse yükselirken, 62 hissede düşüş görüldü ve 14 hisse yatay kaldı.",
-      "Günlük bazda YYAPI, BRKVY, INTEK, SMRTG ve ISVEA hisseleri yüzde 10,0 artışla en çok yükselenler arasında yer aldı.",
-      "Yarın için aralık ayı resmi enflasyon verileri, 2027 ekonomi ajandası ve SPK'nın serbest fonlara yönelik BIST 100 muafiyeti kararları takip edilecek."
+      "YYAPI, BRKVY, INTEK, SMRTG ve ISVEA günü tavan fiyatla kapatarak en çok yükselenler listesinde öne çıktı.",
+      "KERVN ve TABGD hisseleri günün en çok değer kaybedenleri arasında yer aldı.",
+      "Yarın piyasalar, AA Finans Aralık ayı Enflasyon Beklenti Anketi ve açıklanacak olan resmi enflasyon verilerine kilitlenmiş durumda.",
+      "Fed'in 2027 yılına dair şahin faiz artırım beklentileri ve Avrupa'daki enflasyon haritası yarının ana gündem maddeleri olacak."
     ],
     "ai_generated": true
   }
