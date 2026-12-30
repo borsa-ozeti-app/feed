@@ -1,10 +1,9 @@
 {
-  "last_breaking_id": "d9e157ef7535",
+  "last_breaking_id": "4803054b3d3d",
   "last_open_date": "2026-12-30",
   "last_evening_date": "2026-12-30",
   "last_morning_date": "2026-12-30",
   "sent_breaking_ids": [
-    "e55f712c0d97",
     "06751d723646",
     "7760576420c5",
     "ea10df4ca3f8",
@@ -63,47 +62,10 @@
     "3c8fa0e70d0c",
     "e3a25d0cbd77",
     "d9e157ef7535",
-    "64f579833ee3"
+    "64f579833ee3",
+    "4803054b3d3d"
   ],
   "sent_breaking_stories": [
-    {
-      "id": "3137528947a3",
-      "title": "Altın yükselişini koruyamadı, Fed tutanakları öncesi yön arayışı sürüyor",
-      "tokens": [
-        "altın",
-        "arayışı",
-        "fed",
-        "koruyamadı",
-        "sürüyor",
-        "tutanak",
-        "yükseliş",
-        "öncesi"
-      ],
-      "date": "2026-12-29",
-      "ts_utc": "2026-12-29T15:34:25.246816+00:00"
-    },
-    {
-      "id": "260b69590394",
-      "title": "Borsa İstanbul'da sert yükseliş, BIST 100 endeksi günü yüzde 3,92 artışla kapattı, endeksin yıllık getirisi pozitife dön",
-      "tokens": [
-        "artışla",
-        "bist",
-        "döndü",
-        "endek",
-        "endeksin",
-        "getiri",
-        "günü",
-        "kapattı",
-        "pozitife",
-        "sert",
-        "stanbul",
-        "yükseliş",
-        "yüzde",
-        "yıllık"
-      ],
-      "date": "2026-12-29",
-      "ts_utc": "2026-12-29T19:37:13.452968+00:00"
-    },
     {
       "id": "75049511f495",
       "title": "SPK'dan altı yatırım fonu için tasfiye kararı",
@@ -178,6 +140,19 @@
       ],
       "date": "2026-12-30",
       "ts_utc": "2026-12-30T10:32:39.292908+00:00"
+    },
+    {
+      "id": "4803054b3d3d",
+      "title": "Fed tutanaklarında faiz artışı mesajı",
+      "tokens": [
+        "artışı",
+        "faiz",
+        "fed",
+        "mesajı",
+        "tutanak"
+      ],
+      "date": "2026-12-30",
+      "ts_utc": "2026-12-30T19:37:31.758752+00:00"
     }
   ],
   "sent_anomaly_alerts": {
