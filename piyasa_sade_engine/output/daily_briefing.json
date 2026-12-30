@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T06:09:03.870399+00:00",
-  "istanbul_time": "30.12.2026 09:09",
+  "generated_at": "2026-12-30T07:34:03.759637+00:00",
+  "istanbul_time": "30.12.2026 10:34",
   "date": "30.12.2026",
-  "market_status": "pre_market",
+  "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 519,
-    "decliners": 84,
-    "unchanged": 21,
+    "advancers": 520,
+    "decliners": 73,
+    "unchanged": 31,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11475.92,
-      "previous_close": 11043.34,
-      "change_percent": 3.92,
-      "as_of": "2026-12-30T06:08:57.467570+00:00"
+      "price": 11507.39,
+      "previous_close": 11475.92,
+      "change_percent": 0.27,
+      "as_of": "2026-12-30T07:33:54.950192+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14570.13,
-      "previous_close": 13983.25,
-      "change_percent": 4.2,
-      "as_of": "2026-12-30T06:08:57.467570+00:00"
+      "price": 14592.56,
+      "previous_close": 14570.13,
+      "change_percent": 0.15,
+      "as_of": "2026-12-30T07:33:54.950192+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6977,
+      "price": 51.7004,
       "previous_close": 51.6874,
-      "change_percent": 0.02,
-      "as_of": "2026-12-30T06:08:57.467570+00:00"
+      "change_percent": 0.03,
+      "as_of": "2026-12-30T07:33:54.950192+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0379,
+      "price": 55.0555,
       "previous_close": 54.9316,
-      "change_percent": 0.19,
-      "as_of": "2026-12-30T06:08:57.467570+00:00"
+      "change_percent": 0.23,
+      "as_of": "2026-12-30T07:33:54.950192+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3576.3,
+      "price": 3572.9,
       "previous_close": 3564.2,
-      "change_percent": 0.34,
-      "as_of": "2026-12-30T06:08:57.467570+00:00"
+      "change_percent": 0.24,
+      "as_of": "2026-12-30T07:33:54.950192+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5944.24,
+      "price": 5938.9,
       "previous_close": 5922.95,
-      "change_percent": 0.36,
-      "as_of": "2026-12-30T06:08:57.467570+00:00"
+      "change_percent": 0.27,
+      "as_of": "2026-12-30T07:33:54.950192+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "30.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Gün Sonu Özeti",
-    "headline": "BIST 100 endeksi günü %3,92 artışla 11.475,92 puandan tamamladı.",
-    "notification_body": "Bugün 519 hisse değer kazanırken 84 hisse düşüş yaşadı. Yarın küresel piyasalarda Fed tutanakları ve enflasyon verileri bekleniyor.",
+    "title": "🌙 Borsa İstanbul'da Yükselişle Kapanış",
+    "headline": "BIST 100 endeksi günü 11.507,39 puanla tamamlarken, 520 hisse değer kazandı, 73 hisse ise günü düşüşle kapattı.",
+    "notification_body": "Borsa İstanbul'da pozitif seyir hakim olurken, MEDTR, LYDHO ve UFUK hisseleri günün en çok yükselenleri arasında yer aldı. Gözler 4 Ocak'taki enflasyon verilerine çevrildi.",
     "bullets": [
-      "BIST 100 endeksi 11.475,92 puana yükselirken, BIST 30 endeksi %4,20 oranında değer kazandı.",
-      "Günün en çok yükselen hisseleri arasında %10,0 artışla ONCSM, LYDHO ve GLRYH öne çıktı.",
-      "Yarın küresel piyasalarda Fed toplantı tutanakları açıklanacak; yatırımcılar faiz artışı beklentilerini fiyatlamaya devam ediyor.",
-      "Yurt içinde 2027'nin ilk yarısına ilişkin yeni emir limitleri ve şirketlerin ortaklık yapısına dair güncel KAP bildirimleri izlenecek."
+      "MEDTR, LYDHO ve UFUK hisseleri %9,99'a yakın yükselişle günün en çok kazandıranları oldu; PRZMA ise %9,71 düşüşle en çok değer kaybeden hisse olarak öne çıktı.",
+      "AA Finans ve piyasa analistlerinin yıl sonu enflasyon beklentileri %29,81 ile %29,89 bandında yoğunlaştı.",
+      "Memur ve emekli maaşlarını doğrudan etkileyecek olan TÜİK Aralık ayı enflasyon verileri 4 Ocak tarihinde açıklanacak.",
+      "1 Ocak 2027 itibarıyla yürürlüğe girecek olan yeni kredi kartı faiz oranları ve kira artış oranlarına ilişkin düzenlemeler yarının önemli başlıkları arasında."
     ],
     "ai_generated": true
   }
