@@ -1,10 +1,9 @@
 {
-  "last_breaking_id": "3c8fa0e70d0c",
+  "last_breaking_id": "e3a25d0cbd77",
   "last_open_date": "2026-12-30",
   "last_evening_date": "2026-12-29",
   "last_morning_date": "2026-12-30",
   "sent_breaking_ids": [
-    "6d6c77404918",
     "eb94791eab25",
     "c97c8df2a10d",
     "e55f712c0d97",
@@ -63,24 +62,10 @@
     "295eaef76d51",
     "89416ac5128a",
     "1930634fc513",
-    "3c8fa0e70d0c"
+    "3c8fa0e70d0c",
+    "e3a25d0cbd77"
   ],
   "sent_breaking_stories": [
-    {
-      "id": "7d54af03486e",
-      "title": "SON DAKİKA | BIST 100 yeniden yükselişte! Borsada gözler 11.100 puanda",
-      "tokens": [
-        "bist",
-        "borsada",
-        "daki",
-        "gözler",
-        "puanda",
-        "yeni",
-        "yükselişte"
-      ],
-      "date": "2026-12-29",
-      "ts_utc": "2026-12-29T07:58:20.479815+00:00"
-    },
     {
       "id": "3137528947a3",
       "title": "Altın yükselişini koruyamadı, Fed tutanakları öncesi yön arayışı sürüyor",
@@ -159,11 +144,24 @@
       ],
       "date": "2026-12-30",
       "ts_utc": "2026-12-30T07:34:04.163732+00:00"
+    },
+    {
+      "id": "e3a25d0cbd77",
+      "title": "Gamze Kıvanç | Fed’de Şahin Zirve Tartışması:",
+      "tokens": [
+        "fed",
+        "gamze",
+        "kıvanç",
+        "tartışma",
+        "zirve",
+        "şahin"
+      ],
+      "date": "2026-12-30",
+      "ts_utc": "2026-12-30T08:40:06.026686+00:00"
     }
   ],
   "sent_anomaly_alerts": {
     "TRILC": "2026-12-29T07:58:20.479815+00:00",
-    "ANGEN": "2026-12-28T07:53:45.549995+00:00",
     "SELEC": "2026-12-28T10:38:24.417699+00:00",
     "RTALB": "2026-12-28T14:40:49.636733+00:00",
     "GLRYH": "2026-12-28T15:32:35.279860+00:00",
