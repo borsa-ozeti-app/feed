@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T16:30:27.357052+00:00",
+  "generated_at": "2026-12-30T17:29:18.907333+00:00",
   "market_status": "closed",
   "universe": "BIST",
   "scanned_count": 624,
@@ -11,9 +11,9 @@
   "summary": {
     "strong_count": 5,
     "attention_count": 39,
-    "watch_count": 48,
-    "unexplained_count": 60,
-    "pre_move_count": 30
+    "watch_count": 49,
+    "unexplained_count": 61,
+    "pre_move_count": 31
   },
   "items": [
     {
@@ -29,19 +29,19 @@
       "level": "strong",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%103,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 7 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%103,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 8 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 7,
+      "news_count_7d": 8,
       "recent_news": [
+        {
+          "title": "Anatolia Tanı'dan (ANGEN) 64,8 milyon TL'lik laboratuvar hizmeti sözleşmesi",
+          "source": "Borsatek",
+          "published_at": "2026-12-30T15:27:25+00:00"
+        },
         {
           "title": "Haftada yüzde 63 kazandıran ANGEN olağandışı hareket yok dedi",
           "source": "YatırımX",
           "published_at": "2026-12-28T13:27:37+00:00"
-        },
-        {
-          "title": "Anatolia Tanı’dan (ANGEN) olağandışı fiyat hareketlerine ilişkin açıklama",
-          "source": "Paratic Haber",
-          "published_at": "2026-12-28T13:01:09+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -435,9 +435,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%52,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 6 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%52,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 5 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 6,
+      "news_count_7d": 5,
       "recent_news": [
         {
           "title": "Para Çıkışıyla Dikkat Çeken Hisseler: EFOR, NETGL, SASA Listede",
@@ -573,9 +573,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,9 katına çıkarken gün içi değişim +%2,1 oldu; son 7 günde 17 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 3,9 katına çıkarken gün içi değişim +%2,1 oldu; son 7 günde 16 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 17,
+      "news_count_7d": 16,
       "recent_news": [
         {
           "title": "Kartonsan’ın 1 milyar TL’ye sattığı arazinin alıcısı ortaya çıktı: Yıllık 4,92 milyon dolar kira getirecek",
@@ -967,19 +967,14 @@
       "level": "attention",
       "is_pre_move": true,
       "phase_label": "Olağandışı Hareket",
-      "summary_tr": "Hacim 20 günlük ortalamanın 2,3 katına çıkarken fiyat +%1,6 değişti; son 7 günde 2 haber/KAP kaydı eşleşti.",
+      "summary_tr": "Hacim 20 günlük ortalamanın 2,3 katına çıkarken fiyat +%1,6 değişti; son 7 günde 1 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 2,
+      "news_count_7d": 1,
       "recent_news": [
         {
           "title": "6 Hissede Tedbirler Kalkıyor: LIDER, TMPOL, OZATD, MANAS, ALKLC, TEHOL",
           "source": "Finans Hattı",
           "published_at": "2026-12-29T17:55:15+00:00"
-        },
-        {
-          "title": "ALKLC Hisse Yorumları (ALTINKILIC GIDA VE SUT Güncel Yorumlar)",
-          "source": "Mynet Finans",
-          "published_at": "2026-12-25T08:00:00+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1125,7 +1120,7 @@
       "phase_label": "Erken Sıkışma (Pre-Move)",
       "summary_tr": "Son 10 günde dar bantta sıkışırken hacim ortalamanın 15,8 katına çıktı — erken kırılım sinyali.",
       "is_unexplained": false,
-      "news_count_7d": 3,
+      "news_count_7d": 4,
       "recent_news": [
         {
           "title": "AYES, pay geri alım bütçesini 250 milyon TL’ye çıkardı",
@@ -3293,6 +3288,7 @@
     "GENIL": 44,
     "ESEN": 44,
     "VAKBN": 44,
+    "BAGFS": 44,
     "KLSYN": 44,
     "KLGYO": 43,
     "ISCTR": 43,
