@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T11:27:17.212662+00:00",
-  "istanbul_time": "30.12.2026 14:27",
+  "generated_at": "2026-12-30T12:28:08.205239+00:00",
+  "istanbul_time": "30.12.2026 15:27",
   "date": "30.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 546,
-    "decliners": 65,
-    "unchanged": 13,
+    "advancers": 548,
+    "decliners": 62,
+    "unchanged": 14,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11524.31,
+      "price": 11522.31,
       "previous_close": 11475.92,
-      "change_percent": 0.42,
-      "as_of": "2026-12-30T11:27:07.506914+00:00"
+      "change_percent": 0.4,
+      "as_of": "2026-12-30T12:27:19.133574+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14598.16,
+      "price": 14595.38,
       "previous_close": 14570.13,
-      "change_percent": 0.19,
-      "as_of": "2026-12-30T11:27:07.506914+00:00"
+      "change_percent": 0.17,
+      "as_of": "2026-12-30T12:27:19.133574+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.697,
+      "price": 51.6992,
       "previous_close": 51.6874,
       "change_percent": 0.02,
-      "as_of": "2026-12-30T11:27:07.506914+00:00"
+      "as_of": "2026-12-30T12:27:19.133574+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 54.978,
+      "price": 54.9612,
       "previous_close": 54.9316,
-      "change_percent": 0.08,
-      "as_of": "2026-12-30T11:27:07.506914+00:00"
+      "change_percent": 0.05,
+      "as_of": "2026-12-30T12:27:19.133574+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3555.0,
+      "price": 3545.4,
       "previous_close": 3564.2,
-      "change_percent": -0.26,
-      "as_of": "2026-12-30T11:27:07.506914+00:00"
+      "change_percent": -0.53,
+      "as_of": "2026-12-30T12:27:19.133574+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5908.76,
+      "price": 5893.05,
       "previous_close": 5922.95,
-      "change_percent": -0.24,
-      "as_of": "2026-12-30T11:27:07.506914+00:00"
+      "change_percent": -0.5,
+      "as_of": "2026-12-30T12:27:19.133574+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "30.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Yıl Sonu Hareketliliği",
-    "headline": "Borsa İstanbul günü 546 hissenin değer kazandığı, 65 hissenin ise değer kaybettiği pozitif bir tabloyla tamamladı.",
-    "notification_body": "BIST 100 endeksi günü 11.524,31 puanla kapatırken, piyasa genişliği yükseliş yönünde güçlü bir ivme gösterdi.",
+    "title": "🌙 Borsa Gün Sonu ve Yarın",
+    "headline": "BIST 100 endeksi günü yüzde 0,40 artışla tamamlarken, 548 hisse değer kazandı.",
+    "notification_body": "BIST 100 11.522,31 puandan kapandı. Toplam 624 hisse içinde 548 şirket yükselirken, yarın için TCMB ve enflasyon takvimi izlenecek.",
     "bullets": [
-      "YYAPI, BRKVY, INTEK, SMRTG ve MEDTR hisseleri günü tavan fiyatlarla tamamlayarak öne çıktı.",
-      "KERVN, TABGD ve BRKO hisseleri ise günün en çok değer kaybedenleri arasında yer aldı.",
-      "Yarın açıklanacak TÜİK Aralık ayı enflasyon verileri ve 2027 yılına dair ekonomi ajandası yatırımcıların ana gündem maddesi olacak.",
-      "1 Ocak itibarıyla yürürlüğe girecek kredi kartı faiz oranları ve Fed'in 2027 faiz rotasına ilişkin beklentiler piyasaların yarınki yönünü belirleyecek."
+      "BIST 100 endeksi günü yüzde 0,40 artışla 11.522,31 puandan, BIST 30 ise yüzde 0,17 yükselişle 14.595,38 puandan kapandı.",
+      "Piyasa genişliğinde 548 hisse yükselirken, 62 hissede düşüş görüldü ve 14 hisse yatay kaldı.",
+      "Günlük bazda YYAPI, BRKVY, INTEK, SMRTG ve ISVEA hisseleri yüzde 10,0 artışla en çok yükselenler arasında yer aldı.",
+      "Yarın için aralık ayı resmi enflasyon verileri, 2027 ekonomi ajandası ve SPK'nın serbest fonlara yönelik BIST 100 muafiyeti kararları takip edilecek."
     ],
     "ai_generated": true
   }
