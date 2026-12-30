@@ -1,106 +1,405 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T21:26:00.805536+00:00",
+  "generated_at": "2026-12-30T06:08:57.024838+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
     {
-      "id": "cluster-0b5342a6e034",
-      "headline": "Borsa İstanbul'da Düzenleme ve Yükseliş Eğilimi",
+      "id": "cluster-87afb532138e",
+      "headline": "SPK'dan Borsa İstanbul'da Yeni Düzenlemeler",
       "category": "Borsa & KAP",
       "is_breaking": true,
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
+        {
+          "name": "Haberizma",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeTZyVE9pRXF5Q2lVRkJfZnlrTF8zZmNiUFR3bThWTnJJMTJhbl9pcl8wY25JVm1MN0hRS0dYWlZXY1Awcjh0WVl2WDktY0xGT2ZLaHpDUTRUQ3VGbVgtMHpkU0p0VC1ncmNYZEY2bkF6T21lRFRvVXItckpUeDBQeHlITHZJMXZfZXhsUTl1NWg3Y201el94Sg?oc=5"
+        },
         {
           "name": "Foreks.com",
           "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNemZ0TFpvNTZvUWpBYzltSU9EdHJ4ZlVjeHJSSElCdi1GQWRJUzM4bTRUZGdjMHBhbEhiU3NPNWliTnhWcThpTUxOaXdGcjg1RDZZTEg1cTVxREZWWDEtanBoUjREc1JpeVIyWVRoLWEweTFVRnk1RkRDbHhmbkF1TTU0cHYtUHNQWm5UYldaRk1vV2VzZ0dkNnFsRVpFT0lRWTFCWE1uVEhPV3pwbGhvd0pZV0JnT2dsMEI1bXZONFBZTHBTWXdwdzVsWXhXT3BWZ3ZQZDBGTDJZVGtmZ1p5QWlWLUs1dEQyVHZzOW5lbFpPNmM1X1R3QWVaZUdCa3M0bmhJbEJR?oc=5"
         },
         {
-          "name": "Patronlar Dünyası",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbnRXVVhFeFRvY1VZbHEyZkUwdU1QcDRoSzRob2hKcU1sTHpkRUI2eVZpWHlrNm93YnVyVVFUdzZSV3NzZVJwcTc1a0lMa2M0OVc2eFdMNl8xTXQzSEdfMWVaVWdodElLNDl5OGNEeFNhRW9LRWJqSWhVTXZKSm1qWGcta2NzMEhjYXFmVzVDUEhTaUVZSFpnSEhUMUhyNW5WOWZvVG1JWmJ6anpPN29Zc21ibGctTEhyX1lSMFBnZWR6eS0xOGRrTk5BSWYyNm92MTktSFVNZnZZc0N5b3UxenVES3V4dWM?oc=5"
-        }
-      ],
-      "published_at": "2026-12-29T20:57:30+00:00",
-      "bullets": [
-        "SPK, serbest fonlara BIST 100 muafiyeti getirerek pay sahipliği yapısında yeni düzenlemelere gitti.",
-        "Düzenleme haberleri ve piyasa hareketliliğiyle BIST 100 endeksi günü yüzde 3,92 oranında değer kazanarak kapattı."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-738bd8b4fb2a",
-      "headline": "Altın Fiyatlarında Dalgalı Seyir ve Piyasa Kapanışı",
-      "category": "Altın & Döviz",
-      "is_breaking": false,
-      "source_count": 7,
-      "sources": [
-        {
-          "name": "kayserihaber.com",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbGVPQ0xGbWVsVWVSRllhVjFETl9EeUZBSHlJNUhTbnViVGw1VVFqdzJIakk3RC1BOWdFZDhDYTZSbGJoX0lseDVNd19ISjlRUjdwWURodTJiX0M1SHZOYjllSzg5Vm5DaGttb0ZSd3pqWWx5M1MwN1BnZ3hmRVNQTDBRZ21JV1FlSm1KaHNZZW5iN0E3MmJoNXJUMGxJRzR6?oc=5"
-        },
-        {
-          "name": "Aposto",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYk9CX09RWlhaR2pYTFNoMnVrS01MQktQUDVmMDRpaGtCcGpTQmlhVlhFRTFYVkh3NnVCM2pGUTlPX1R0Slc2TW15V013M1F6bTh3Ykp4bnZlRzQ?oc=5"
-        },
-        {
-          "name": "Ekonomim",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXNRU0VrX1hhdVVaSm1RWTNFdEVfZzVqWHVKeGZWT0g5WGlBcFRCelZoc3p0Y2ppWWV6VVNzcDdsVkgxSkluZ3VzWTRhZWlUR3pDYU1tSV9fM0tPVkVMVVRWTGdNb3JfVFk1RHU4VmM1S3NtN2lPOGktcHVWd3J2Z1BvVnVVZjhoVnk0ZDBuQlhsRmFrbmRUVEkzR0RNcHdhN2xSX0sxcUhHSHRrTkVoNFZqeDNKM2RPbFE?oc=5"
-        },
-        {
-          "name": "Konya Şehir Haberleri",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeTRzT3cxX0tVVEFfY3JjMk44MDNicTU4ZnhIM1ZpeGU5am9PMExfOUg2X19PSG9xZnZGOGcyRmwtVTNBb1pDNUtQTGRIc2FfcG83bS1QUGg1TVZzWDZ0dlF0am55ZzA1NGgya1RkZ3dObzJwV2VmMTBsODRWbEtxVzktVVpjdk9xTlZCRTBKSVFZNUQ3bm9xSmsyNllneGN6LTYxdHFR0gGrAUFVX3lxTFBHMlBNWUktMHZJZmpQTDROSi12MHpfWlFTUk94M243dnNCX0dyZFlHenN3OEZfTlM3ZnY1ZmFxUnpiSGt0Q2hfME1IdVpDOFhQdkhUck9ZejVMb095eTlzaVNKZFpMTGhST0RaWThPZHVqSnkyTl9sLXRQcUlnMEwtUEJGMTAxQ0E5Q2dGTmlIOFYzakowbGM5dFVaRV9mRGxsdGtSRWdXX0VBMA?oc=5"
-        }
-      ],
-      "published_at": "2026-12-29T19:50:00+00:00",
-      "bullets": [
-        "BIST 100 endeksinin %3,92 değer kazandığı 29 Aralık 2026 kapanışında, gram altın 6.000 TL seviyesi etrafında hareketliliğini sürdürdü.",
-        "Altın fiyatlarındaki değişimler, küresel merkez bankalarının para politikalarına dair beklentiler ve Fed tutanaklarına yönelik piyasa odaklanması ile şekillenmeye devam ediyor."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-4b5295c80771",
-      "headline": "Küresel Kurumlardan Altın Fiyatları İçin 2027 Tahminleri",
-      "category": "Altın & Döviz",
-      "is_breaking": false,
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "Paratic Haber",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tSk54bUFqUUUtOXdkLUVGbjN4cTg3bWg3U1JzQzJnZlpKR2tacDlOZ2l1UkhsZWQ4WGxtZ3VETkRCV2pIVDFmNkI1RUhHaHdXbWFJQ1ljZjRnUmxFd1M0Y2d1R3hNSkJmSVhtN1dkRU40THlpQ2RTdDJfdXY?oc=5"
-        },
-        {
-          "name": "Investing.com Türkiye",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNWZQYVdhMXJWQ1MwYXYyTVJSRF8zS3ZQNVpwMmk2NDdwa0VfdXM2NzRYNFFZaThoSnExaVltSXZmZ0trS3RNaDIzOHUwSURCVWlzZnhmbXFCR1BSdmlXTXcyc2tGd3RGQ1NKQ1ZJalRmXzQwQUVPb19pY2YwaHQweHFINXBSelpZNmlPSmoyZ3BYZXpuRElzaW5ibVlhRmhkYzNyUTA2Q0U?oc=5"
-        }
-      ],
-      "published_at": "2026-12-29T12:46:27+00:00",
-      "bullets": [
-        "UBS ve Bank of America gibi uluslararası finans kuruluşları, 2027 yılına yönelik ons altın fiyat beklentilerini 3.500 ile 5.000 dolar aralığında güncelledi.",
-        "Söz konusu tahminler, piyasalarda değerli metallere yönelik uzun vadeli beklentilerin şekillenmesinde bir referans noktası oluştururken, yerel piyasalarda da gram altın fiyatları üzerinde farklı projeksiyonların tartışılmasına zemin hazırlıyor."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-7d54af03486e",
-      "headline": "BIST 100 Endeksinde Yükseliş Eğilimi",
-      "category": "Borsa & KAP",
-      "is_breaking": true,
-      "source_count": 1,
-      "sources": [
-        {
           "name": "CNN Türk Finans",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWm1TeXkwalZCNnJvaEpwTUMzSnZ0cnFIaUdGMW5pcHZzbVdsRTA2NEFpVEd6NFhWT3BISDJ2ZUJLYlplWDZINkNicjM4ZmdEZVpnUjlPYkY4RnVVdkEwVkxTWnF1SjRMYlN0VV9xX2Z5YXVPN3d4MDZ3QTR3dE9RMmk2Vmd2MWpLam1QRlJGNW0zbmg3TXA3Mjh6d2xvaDhRc3NQZTBZdWhSaGhwcklzOFBhbU5hMVpPSGc?oc=5"
         }
       ],
-      "published_at": "2026-12-29T07:00:22+00:00",
+      "published_at": "2026-12-30T06:01:57+00:00",
       "bullets": [
-        "Borsa İstanbul'da BIST 100 endeksi, gün içerisinde yukarı yönlü bir seyir izleyerek 11.100 puan seviyesine odaklandı.",
-        "Endeksin teknik direnç seviyelerine yaklaşması, piyasa katılımcılarının bu kritik eşikteki fiyat hareketlerini yakından takip etmesine neden oluyor."
+        "Sermaye Piyasası Kurulu, serbest fonlara BIST 100 endeksindeki pay sahipliği sınırlamalarında muafiyet getiren ve yüzde 3 eşiğini düzenleyen yeni kararlarını açıkladı.",
+        "Söz konusu düzenlemelerin, kurumsal yatırımcıların piyasa hareketleri ve Borsa İstanbul'un genel seyri üzerinde operasyonel değişiklikler yaratması bekleniyor."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-2bebf0297855",
+      "headline": "Altın Fiyatlarında Güncel Görünüm ve Fed Beklentileri",
+      "category": "Altın & Döviz",
+      "is_breaking": false,
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Diken",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sTW02YlpHYUNrcmJobGJrU3dYcmRFbTlEbE9zcTNWNHR4Y2tYek5QWmJ6ZElCSEg4TEdqRXFzM3pXUTZOSURrNWtmSVlsMWlIaWF1azNldGMwaWV4dkF3cEdOWWg4emRTbU5JclczZEtVUnF4R0t0UHlB?oc=5"
+        },
+        {
+          "name": "Türkiye'de İş Dünyası",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaTdkRWF2M1VUMC1JWUN5VnlmOEtVMU4walJTVjVSZEptVG4yLVpyeFlJcUdYd0pVOEJXQlhxQmZ0cXVaYU8yeldmRklCQ2RvZTcxYXNSV3RDOHFMQlpfMkM5ZUN2U3ZEU2ZuRHlPMWRpRDdrSVlGSGxNRlZQdEdLTmNRb0lJaXRXTmxzdGd5TGJyaVRPZ2tJQUQyTGRmS3Zf?oc=5"
+        },
+        {
+          "name": "Foreks.com",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUVpjQURIeWFfbmNPZW9xbnR4MTA5c1JfZnhqZ01nREZzZVhLZFdMcEJCM0h0eEhhLVcyQzJjSUJRLVpEeW1iSXdsUjF1Ti1zamFLQ2dJT1JSdnlXZEpRTUZPVVIzck41V3JBanlZMV82dlRudGxZUEt2QmtIR0thQkRUc0FqZmNsMFNsaEpYcU9OcWl6Sk9vSDJoUjU3YWtSTFp1bmJkRnBhczJrQmswVU1wbEZZRUkzOGY1emRuaE83eDNwbFJBMkc1dTR1STlTWmdlNkpLeGVEWlVjcElBaHFvZVlXTzY3X0F0aGZiNFNhcDk0UHRwc09n?oc=5"
+        },
+        {
+          "name": "Herbir Emlak",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnZNRnRUdmQ4Tk9RUEU4dnhhRG1acUtnZUFDWm9NM3BTcEY5NDRNY21aOERuOEJ0TklDLW9Ya3JEdnI2RWZVdTlHRHpHMm1uQy1hYzJjWjlMMkZEOVJlVVZUcDNpWXhkcmNScEVUbU9WbWlEWm9mMmdSM29zYm5mcm9icThBWG9fSWVhOThLb1ItUVZEeXBXTFVJMVRQMldhVHpmX21XSHB4MklIRmNJX2dsMVJ4Qnhna3N2R3RGdTJndUNUUDRJbUJHejNtdw?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30T06:01:13+00:00",
+      "bullets": [
+        "Altın fiyatları, haftanın açılışındaki düşük seviyelerin ardından toparlanarak gram başına 6 bin TL'nin üzerine yükseldi.",
+        "Küresel piyasalarda yaklaşan Fed tutanakları ve merkez bankasının alacağı kararlar, kıymetli madenlerin yönü üzerinde belirleyici olmaya devam ediyor."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-8c2f956518d0",
+      "headline": "SPK'dan Borsa İstanbul ve Fon Piyasalarına Yönelik Yeni Düzenlemeler",
+      "category": "Borsa & KAP",
+      "is_breaking": false,
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Haber Global",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzR0S1d2OUdCaDR0ODBxSUFWNFQwTGtld1IwckFSQVAyaFhUNm8yRXJINDlNV0FFTEpNY0VveWZkTml0S0tSc0lKYWRVUmJGQWxhd1gxTjhtaTBCbVVRSXloZFJGSVZCVXlKU3J6Nl9ndXVPdlZHSkdRdE81a3R6ZlVxQ2pXczFCWXEzOUVCZ1JMdmpyX0MxeXJWbUxfMnlKa0pWbA?oc=5"
+        },
+        {
+          "name": "Haber3",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR3drbkJRM0thQVMwdnczb1lYRDR4bWNLV3FVSVg0SFh1MUtZdmJxMWh5YUxBQlQwS09oanZaM0I0VVlkQkVEZGl5WW9meGJzRUx3Xy1FcUp6amxZRlZyWjYtcGxEWXg1aVptdFVlaWxvT2ZMVE9Ma1dJM195NGJCRmx5NHpGM2NfNkw0MUw5VjlOME5leXAyMGlqSW5keEk?oc=5"
+        },
+        {
+          "name": "EKOTÜRK",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOay13a0ZMYy1HV0ExYWgxRy05a3VXMFNGdVY1RHV6U1ptVWhSZG9PV3BhOVlwbDFNQjRZVllacEhlNng1bHY1VFk2cDhtYVdVNEJ3eHp5VlhSS0p1bGd5X2ZYTVRFTXpOaU1EbDZiNVVPdl9tSFVTN0tHN0JnTUh2b2xMMGMyQTRtWE1WU2dkajhndw?oc=5"
+        },
+        {
+          "name": "Haber 7",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUnlZX1hqblFTQUw0YXpfWC1qd0FkNDRGYkhKQlJUMzcxSWM3bkViWGVvVXJiM3c0VmlQU0hxbnJTdEhiMnhzcXFPNVYyaGE0U0xIU0kwWW05WDY4ODNGNkxUT01QOF9SbXZkTENhNkZTUnQwUWxDOE5VV1BYMUs4RnhFdWZBd3M5TE9rNmJWbjkzd1lHQWhOVnJJZXR3ZUpkMkJKUkIwTVBDWlRVaExtOFFtVlVIMERzT2ZudThkONIBwgFBVV95cUxOaE1mTVhFTnE2SGV4RFNQMWo1SmtnSUVQTnRJT0s0U1RyTm9TMDJNVHBiRVZsR1JPRU91a2FSQ3lSdy16cGlfbmpwbzBaMEhHYzVvTno2TTN6R2tmSjNoX2dzanpOQ2xTTERCdUhIeEJ4b19hSnNhaGNDWFpGLUs0Tl9jRDE4QlBlTXNTMjNzTWpxTmhDa0xBd3hqX0hfb1hIR2xIc2c5WVpKLXhBZFdTT3BmSzNyVTYxVGExTC1jeHhkQQ?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30T05:54:00+00:00",
+      "bullets": [
+        "Sermaye Piyasası Kurulu, BIST 100 hisselerinin bildirim süreçlerini güncelleyerek tasfiye sürecindeki fonlar için yeni düzenlemeleri yürürlüğe aldı.",
+        "Söz konusu kararların piyasa şeffaflığını artırması ve yatırımcı bilgilendirme süreçlerinde standartlaşma sağlaması beklenmektedir."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-3ef699ee25b7",
+      "headline": "SPK'dan Yatırım Fonları ve Ortaklık Yapılarına Yeni Düzenleme",
+      "category": "Gündem & X",
+      "is_breaking": false,
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Gazete Oksijen",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSm1FUnJudi1YWFRHNTZLZkk1QkNIMWo1NTNUQWdlTlBjMFVKUWpWNUtzVlJnRjhjMWZ1U1Y3aE1zdlJKM2R6aDNwOTE1dHdvblBoZVVVUnhzVWpuVEdmdWRJU241Y1kyLUR2aTViMGtWNFU2SS10ekQxWjN4eHhGaUZHV2RyYmlsY2FwVnd4MnplVGF0OWhzbWlZOU82RjYyaGRFR3QwWGY1dDItdEluWjdoek1Ha2VrclE?oc=5"
+        },
+        {
+          "name": "Habertürk",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTDNpWER6N3ZyS0RLbUxFaWg2bmlRTXVqeGxPSl9lT085SUpJMV96ZXJ3MGp4cm9heDVyNHlCdEJyc21JXzhvT1ZFalJfS254d0ZQWGR1a2VSUExZQi1WSWFjQW5nbTBEbHotR1dDM1BIMUc1TER3R2MxNUJxbEMyXzk5OVd3S1dENDEzbTN3VzdWazFlZF9zSlJnMlBJalg2eEhCSW45VGxEM1hkZ05KSWJqTXFPbVdZYmxmMTBn?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30T05:17:00+00:00",
+      "bullets": [
+        "Sermaye Piyasası Kurulu, 29 yatırım fonunun yeniden işleme açılmasına ve şirketlerin ortaklık yapılarında yeni düzenlemelere gidilmesine karar verdi.",
+        "Söz konusu kararların, yatırım fonlarının likidite süreçlerini ve şirketlerin kurumsal yönetim standartlarını etkileyerek piyasa şeffaflığını artırması bekleniyor."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-7163ee900563",
+      "headline": "Küresel Piyasalar Fed ve Jeopolitik Gelişmelere Odaklandı",
+      "category": "Makro & TCMB",
+      "is_breaking": false,
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Foreks.com",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMk53WU14WW5oZlZzMUNnZ0ljOUtDZEFYWnBFak9ubDdQWjAzOVBPS1VLQk9LaUY5NUw5Vm15OG9iWkxUeDN2NmlYM193ZXRGQlZZVklpekZNWlZxSjJCZ09XUTZhSE9aNDNST3d4UDRtczBfQUFNS21iaWItVkEzRExvejF0SG9WU3c2Nk8zWnNOakh3bVBOeG1ELXdXMGRmT3hnZmZ6Y2puc1dpaHdrN1kyNHBtZnNRTEdheTBQUGt5Z29DOFJiMERIc05YQVZkQTVEaVlBTkJkTjBUUmc4cElRVXRobXdFU0J0dW8xZGtvT1BtTFdhS1BIbThKZw?oc=5"
+        },
+        {
+          "name": "Investing.com Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdFJzaWEya2J4Q09kRUI1YV93cHpIaUZFTVZ4Um10a01BUF9ySXdXd1lLdU96MndVaE4wMXFkZldNVzVOYjhHT3A0SzJ2VEtHcDcxbTRxVVN1RlZ1RE1EclJpOGZpaVpnalJfdUl2RnczOTZ0eVh4NUtGZGdFaVJBcF9QRGozbmxzR3JHdUdrbzhwa2l2WlJCcHRRVG5rMHExZ1FjX09ZSzQwMjJ2UkdJaFNmVkRNa05sQXNnOUNDb3RLc3RZdE5yZXYzSURiYWxldnc?oc=5"
+        }
+      ],
+      "published_at": "2026-12-30T05:16:29+00:00",
+      "bullets": [
+        "Fed tutanakları öncesinde artan faiz beklentileri ve jeopolitik gerilimler, küresel piyasalarda belirsizliği artırıyor.",
+        "Söz konusu gelişmelerin, petrol fiyatlarındaki hareketlilikle birlikte piyasalarda oynaklığı tetiklemesi bekleniyor."
       ],
       "ai_synthesized": true
     }
   ],
   "articles": [
+    {
+      "id": "87afb532138e",
+      "title": "SPK’dan Borsada Kritik Kararlar: BIST 100 Muafiyeti ve Yüzde 3 Eşiği",
+      "source": "Haberizma",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeTZyVE9pRXF5Q2lVRkJfZnlrTF8zZmNiUFR3bThWTnJJMTJhbl9pcl8wY25JVm1MN0hRS0dYWlZXY1Awcjh0WVl2WDktY0xGT2ZLaHpDUTRUQ3VGbVgtMHpkU0p0VC1ncmNYZEY2bkF6T21lRFRvVXItckpUeDBQeHlITHZJMXZfZXhsUTl1NWg3Y201el94Sg?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-30T06:01:57+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "SPK, BIST 100 endeksi için muafiyet düzenlemesi getirdi. İşlemlerde yüzde 3 eşiği uygulaması belirlendi."
+    },
+    {
+      "id": "2bebf0297855",
+      "title": "Gram altın güne nasıl başladı? – 30 Aralık 2026",
+      "source": "Diken",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sTW02YlpHYUNrcmJobGJrU3dYcmRFbTlEbE9zcTNWNHR4Y2tYek5QWmJ6ZElCSEg4TEdqRXFzM3pXUTZOSURrNWtmSVlsMWlIaWF1azNldGMwaWV4dkF3cEdOWWg4emRTbU5JclczZEtVUnF4R0t0UHlB?oc=5",
+      "category": "Altın & Döviz",
+      "published_at": "2026-12-30T06:01:13+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Gram altın 30 Aralık 2026 tarihinde güne başladı. Piyasadaki fiyat hareketleri izleniyor."
+    },
+    {
+      "id": "f96f30351a36",
+      "title": "Borsa İstanbul Şirket Haberleri (30 Aralık)",
+      "source": "Borsa Gundem",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BN3YyNWZyLVdrZHNVLXlNOWNHSElDUGdKMVNJODh4Q0hzYmFFS003LVp5dDhDVUdudXRRVktJTkw5NmZPMUUtY2c1WVZMVEhOdjZ0YWdCU01SNklXUWZzemdTNXVkMkxQWWhwYkRjQkNHZVZhcXFNX21vRHlORXc?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-30T05:55:00+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul'da işlem gören şirketlere ilişkin güncel haber akışı paylaşıldı. 30 Aralık tarihli şirket duyuruları yayınlandı."
+    },
+    {
+      "id": "8c2f956518d0",
+      "title": "SPK'dan Borsa İstanbul kararı: BIST 100 hisseleri de bildirilecek",
+      "source": "Haber Global",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzR0S1d2OUdCaDR0ODBxSUFWNFQwTGtld1IwckFSQVAyaFhUNm8yRXJINDlNV0FFTEpNY0VveWZkTml0S0tSc0lKYWRVUmJGQWxhd1gxTjhtaTBCbVVRSXloZFJGSVZCVXlKU3J6Nl9ndXVPdlZHSkdRdE81a3R6ZlVxQ2pXczFCWXEzOUVCZ1JMdmpyX0MxeXJWbUxfMnlKa0pWbA?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-30T05:54:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "SPK, Borsa İstanbul'da işlem gören BIST 100 hisselerine ilişkin bildirim zorunluluğu getirdi. Şirketlerin pay bilgileri kuruma iletilecek."
+    },
+    {
+      "id": "1d31453a6c01",
+      "title": "Bursa’da yıl sonu altın hareketliliği!",
+      "source": "bursa tv",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Mb3NMdlZuRlFUeDhHeTRkcUJuOEttOXh3T0xtXzJHSXpOOUx6SWFXeW4xY3N0YnE1cGJfUUxjcHpGZTBGQ1M1WXNpR3Y3T2FRTkhnblJKLU1rVHZKVnpXckN6YWxLUTJuc3d4MkF6OXc?oc=5",
+      "category": "Altın & Döviz",
+      "published_at": "2026-12-30T05:40:00+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Bursa piyasasında yıl sonu altın hareketliliği yaşanıyor. Fiziksel altın talebi ve piyasa aktivitesi gözlemleniyor."
+    },
+    {
+      "id": "ae667c4001a5",
+      "title": "SPK'dan tasfiye sürecindeki fonlar ve BIST 100 kararı",
+      "source": "Haber3",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR3drbkJRM0thQVMwdnczb1lYRDR4bWNLV3FVSVg0SFh1MUtZdmJxMWh5YUxBQlQwS09oanZaM0I0VVlkQkVEZGl5WW9meGJzRUx3Xy1FcUp6amxZRlZyWjYtcGxEWXg1aVptdFVlaWxvT2ZMVE9Ma1dJM195NGJCRmx5NHpGM2NfNkw0MUw5VjlOME5leXAyMGlqSW5keEk?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-30T05:34:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "SPK, tasfiye sürecindeki yatırım fonları için yeni kararlar aldı. BIST 100 endeksine yönelik düzenlemeler güncellendi."
+    },
+    {
+      "id": "59e8676fc1aa",
+      "title": "Borsa İstanbul'da 2027'nin ilk yarısına ilişkin emir limitleri belli oldu",
+      "source": "EKOTÜRK",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU0FONmctZ2hQNnNHZjMxOW90YXhXWHFPeHk2NzhEMXIwSUFvZVQ3V1hVLUtxTTRJWjhpZFF3RGxnS1NZcjNnTVY4ckk5djk0YnFoRFNoX0ZaVllzWFE5aXpUekMyMXpFRjN6dU0tZmQ2enJJRjBha1lYY3NjWnFvRXVEbjh2eldsajZkcGtITmRWQy1pWi1SZmtfRjg1TXlQcDVj?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-30T05:22:36+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul'da 2027 yılının ilk yarısı için emir limitleri belirlendi. İşlem kuralları yeni dönem için duyuruldu."
+    },
+    {
+      "id": "3ef699ee25b7",
+      "title": "SPK'dan yatırım fonlarına ilişkin yeni kararlar: 29 fon yeniden işleme açılacak",
+      "source": "Gazete Oksijen",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSm1FUnJudi1YWFRHNTZLZkk1QkNIMWo1NTNUQWdlTlBjMFVKUWpWNUtzVlJnRjhjMWZ1U1Y3aE1zdlJKM2R6aDNwOTE1dHdvblBoZVVVUnhzVWpuVEdmdWRJU241Y1kyLUR2aTViMGtWNFU2SS10ekQxWjN4eHhGaUZHV2RyYmlsY2FwVnd4MnplVGF0OWhzbWlZOU82RjYyaGRFR3QwWGY1dDItdEluWjdoek1Ha2VrclE?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-30T05:17:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "SPK, yatırım fonlarına yönelik yeni düzenlemeler kapsamında 29 fonun işleme açılmasına karar verdi. Fonların faaliyetlerine devam etmesi planlanıyor."
+    },
+    {
+      "id": "7163ee900563",
+      "title": "Fed tutanakları öncesi faiz artışı beklentileri güçlendi: Piyasalar ocak ayına kilitlendi",
+      "source": "Foreks.com",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMk53WU14WW5oZlZzMUNnZ0ljOUtDZEFYWnBFak9ubDdQWjAzOVBPS1VLQk9LaUY5NUw5Vm15OG9iWkxUeDN2NmlYM193ZXRGQlZZVklpekZNWlZxSjJCZ09XUTZhSE9aNDNST3d4UDRtczBfQUFNS21iaWItVkEzRExvejF0SG9WU3c2Nk8zWnNOakh3bVBOeG1ELXdXMGRmT3hnZmZ6Y2puc1dpaHdrN1kyNHBtZnNRTEdheTBQUGt5Z29DOFJiMERIc05YQVZkQTVEaVlBTkJkTjBUUmc4cElRVXRobXdFU0J0dW8xZGtvT1BtTFdhS1BIbThKZw?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-30T05:16:29+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Fed tutanakları öncesinde piyasalarda faiz artışı beklentileri yoğunlaştı. Yatırımcılar ocak ayı verilerine odaklandı."
+    },
+    {
+      "id": "996e4ee8d882",
+      "title": "Küresel piyasalarda gözler bugün açıklanacak Fed toplantı tutanaklarında",
+      "source": "hibya.com",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkJFTUZhZHdQbkRRcU9NdjNJcW1JQkRQR2hLVGFzbEdJSWNTY1ljaVFHRTlwX3V6TUdBbjZHUFA5ai10MThqM0otc0ZZYTRUX2gzQTBtaklwTEpvWFJGMWZNWkxlY1lIYW1MSnRadk5UdlZ0ajV4TDVNOUxHazBpb3JrMkZLYzdfbEFkNTh5eExlR2RwejdSZDE0SmJzRFU?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-30T05:11:08+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Küresel piyasalar Fed toplantı tutanaklarının açıklanmasını bekliyor. Faiz kararlarına dair ipuçları takip ediliyor."
+    },
+    {
+      "id": "295eaef76d51",
+      "title": "SPK'dan yatırım fonları ve şirketlerin ortaklık yapısına ilişkin yeni düzenleme",
+      "source": "Habertürk",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTDNpWER6N3ZyS0RLbUxFaWg2bmlRTXVqeGxPSl9lT085SUpJMV96ZXJ3MGp4cm9heDVyNHlCdEJyc21JXzhvT1ZFalJfS254d0ZQWGR1a2VSUExZQi1WSWFjQW5nbTBEbHotR1dDM1BIMUc1TER3R2MxNUJxbEMyXzk5OVd3S1dENDEzbTN3VzdWazFlZF9zSlJnMlBJalg2eEhCSW45VGxEM1hkZ05KSWJqTXFPbVdZYmxmMTBn?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-30T04:48:06+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "SPK, yatırım fonları ve şirketlerin ortaklık yapısına dair yeni düzenlemeler yayımladı. Kurumsal yönetim kuralları güncellendi."
+    },
+    {
+      "id": "3d291dd6618d",
+      "title": "Altında 13 yılın en sert yıllık düşüşü: Kayıp yüzde 18",
+      "source": "Bold Medya",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT3ppNkowdnhtVmw5SGdLeXluWFhVN01YN0h3T0RkNV9qZ3NqV3ludTJVLUNMSkY5S1lZMV9rbE94R0I1ZFBHQ3E2OHNSemJhd0pENmtWX0p5aDVWRkZBMlYwRk50U2VqbldWYTdwTXQ5b0RVMkVtZmEwR2hLRVJtV3FZYWNOeVJJek90ZFdORHpSQQ?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-30T04:41:54+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Altın fiyatlarında son 13 yılın en yüksek yıllık düşüşü kaydedildi. Yıllık bazda yüzde 18 oranında değer kaybı gerçekleşti."
+    },
+    {
+      "id": "7a95241c43c3",
+      "title": "Altın beş haftanın dibinde, gram 5 bin 902 TL'den açıldı",
+      "source": "Türkiye'de İş Dünyası",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaTdkRWF2M1VUMC1JWUN5VnlmOEtVMU4walJTVjVSZEptVG4yLVpyeFlJcUdYd0pVOEJXQlhxQmZ0cXVaYU8yeldmRklCQ2RvZTcxYXNSV3RDOHFMQlpfMkM5ZUN2U3ZEU2ZuRHlPMWRpRDdrSVlGSGxNRlZQdEdLTmNRb0lJaXRXTmxzdGd5TGJyaVRPZ2tJQUQyTGRmS3Zf?oc=5",
+      "category": "Altın & Döviz",
+      "published_at": "2026-12-30T04:23:13+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Gram altın 5 bin 902 TL seviyesinden güne başladı. Fiyatlar son beş haftanın en düşük seviyesine geriledi."
+    },
+    {
+      "id": "ba07a2264cea",
+      "title": "Fon krizinin ardından yeni önlemler! SPK borsada yatırım kurallarını değiştiriyor",
+      "source": "Haber Hürriyeti",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmZRaWFHS2NxOEdPdWV1a0dueVRFYzJGYTI1QkJCYVBoSk94QVdpRXBDQmUwU29SX0hIbHA0Zy12LV9aYUpzT2FHeHByYU91Q0VkUWNySUZOdjNiUUZDaVFrWGlDUjVmREdrR3l5dDE0T2haSHpuRWtzZjh0ZXN0SXZ1YV9jcmp4Mm51YmRNczc1Y1VobTJ6N1lHSU1nMTdMZTZJblVIOFRub0pjYjFVV0NIcEpiMmNiWWFqOEdRZGdVTjhL0gHKAUFVX3lxTE9ZdDFsVlpZR2tjQVRRSzVYZDk5NWEyYVNFc19mam83VGs2eWYzZG9PU2xXY0ZGc0FIb25ETTdKelpmTkQ0T3Y5NnM2eUMycXRGRG5TQmdCQnFNdHdEWnU3SG1qV0FkcGlEbjRreHJwNlQ2dFBGT2ViZE9VS3k4UWpOa3pvUmtqbkJoME1hR2M2YUUzcFRLWnU5clFETzdIV19wb2NlZnVHM1ZHNnNFalpCRGhiLXBWTTFXdjBjdWFsVnZ4bnpTWUpYblE?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-30T04:22:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "SPK, fon piyasalarındaki gelişmelerin ardından yeni önlemler aldı. Borsadaki yatırım kurallarında değişikliğe gidildi."
+    },
+    {
+      "id": "8d3360619d10",
+      "title": "Altın 5 haftanın dibini gördü, dolarda yeni zirve! Dikkatler FED’de",
+      "source": "Türkiye Gazetesi",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSWJrYjdJekNXQ0tHUk95Tkc1d3lJM2YxOUtqbkJxNnVUc2V4V0lYT3owZ0Z1bFRfVUMzdjdDUlNFU1BoMzVibENkNlBnT3hMQmM3b3hCd205VEhNMDhxSExxOHdQMTVmVzg4OFU5elY4OGhzcUNFeEtRVXB5bUN6dDg3ZUJRS0pCUWdHcENSWHd3RS1PR0FoSnVJVlpjbml6N3FReklsbVU1UDdxakotdS04ZGlteGEwU3N1QTlkU0M1QQ?oc=5",
+      "category": "Altın & Döviz",
+      "published_at": "2026-12-30T03:46:55+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Altın fiyatları son beş haftanın en düşük seviyesine indi. Dolar kurunda yeni zirveler görülürken Fed kararları bekleniyor."
+    },
+    {
+      "id": "6b0a381eb0e0",
+      "title": "Borsa İstanbul'da güçlü yükseliş: BIST 100, 11.475 puanı aştı",
+      "source": "EKOTÜRK",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOay13a0ZMYy1HV0ExYWgxRy05a3VXMFNGdVY1RHV6U1ptVWhSZG9PV3BhOVlwbDFNQjRZVllacEhlNng1bHY1VFk2cDhtYVdVNEJ3eHp5VlhSS0p1bGd5X2ZYTVRFTXpOaU1EbDZiNVVPdl9tSFVTN0tHN0JnTUh2b2xMMGMyQTRtWE1WU2dkajhndw?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-30T03:17:17+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul'da BIST 100 endeksi 11.475 puan seviyesini aştı. Endekste yükseliş eğilimi gözlemlendi."
+    },
+    {
+      "id": "e4c28f48d64c",
+      "title": "Küresel Piyasalar: Azalan likidite ortamında risk iştahı zayıf",
+      "source": "Para Analiz",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONmtfbVVrOVdRSUthMlVaQmJWNDltMVI5TmcxdUMxVjBPbFcxUW41TlVzamVTUVhDYzVueDZEd0pFUDZTTkFWODZTbUMwLThzZTRMbnctTHljSDA2QTNIemgwQ1BkVlpCZDNDZkdyYUdjMFBNdlozUkpqX2JzNWU5QUU0Xy1QQ2V1VW9WWGhfbEFBSkVQVDU1TlNSTkkxUQ?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-30T02:28:08+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Küresel piyasalarda likidite koşulları daralmaya devam ediyor. Risk iştahında zayıflama eğilimi izleniyor."
+    },
+    {
+      "id": "cc3ada783d55",
+      "title": "SPK, Fon işlemleri ve şirket ortaklık bilgileri için yeni kurallar getirdi",
+      "source": "dikGAZETE.com",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON0d1U191TjliUjZueWNrY0pGekZBdl9SZ05TaktqbDRwZUtGMzQwQjdKcXFRUDZMWHNZakhIeXdQNmJ1SXo5WnVQZlZFaUU5U2ZvNV94ek1tUHg4NlYwY0RIUDFaUjBJaTBoNmVxcnF6d3NrWENTQk1DSTZqNVFDSFNGV25hd1NpQ09MZHR6aDh1SEFNQm5rY0E1OUJfQ05rUDRLdkljMzVSQkpGZkxPNC1kR0t0cVlveWc?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-29T23:03:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "SPK, fon işlemleri ve şirket ortaklık bilgileri için yeni kurallar getirdi. Düzenlemeler piyasa şeffaflığını hedefliyor."
+    },
+    {
+      "id": "bc580162023c",
+      "title": "SPK'dan 12 yatırım fonu için yeni karar: Tasfiyede son aşamaya gelindi",
+      "source": "Ekonomim",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2xJM29NckZJUGFDeDZtUHR3TWtlWkRRSURFbGtNbEdfOTM0eGRZUWc2NGhOOHE3RTk3VDc5bXlSNXdZY1E4ZHM5elVCQkdCd0NYbXluRHNBX2NhSm52NFV3dUNCTFlpR1duX25HV2QySmZfVWJjZmcweGtDanBwR2l5X01CMlEzSXl1TVkyZ1pJUDBpSW94NDlRcHBNeHZZXzc4NmRPNjdVd0RoZnB6Y01XX0l1QQ?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-29T21:23:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "SPK, 12 yatırım fonu hakkında yeni karar aldı. Fonların tasfiye sürecinde son aşamaya gelindiği açıklandı."
+    },
+    {
+      "id": "5ffe33da4089",
+      "title": "SPK'den Borsa İstanbul kararı! Fon piyasalarında yeni dönem! Muaf tutuldular",
+      "source": "Haber 7",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUnlZX1hqblFTQUw0YXpfWC1qd0FkNDRGYkhKQlJUMzcxSWM3bkViWGVvVXJiM3c0VmlQU0hxbnJTdEhiMnhzcXFPNVYyaGE0U0xIU0kwWW05WDY4ODNGNkxUT01QOF9SbXZkTENhNkZTUnQwUWxDOE5VV1BYMUs4RnhFdWZBd3M5TE9rNmJWbjkzd1lHQWhOVnJJZXR3ZUpkMkJKUkIwTVBDWlRVaExtOFFtVlVIMERzT2ZudThkONIBwgFBVV95cUxOaE1mTVhFTnE2SGV4RFNQMWo1SmtnSUVQTnRJT0s0U1RyTm9TMDJNVHBiRVZsR1JPRU91a2FSQ3lSdy16cGlfbmpwbzBaMEhHYzVvTno2TTN6R2tmSjNoX2dzanpOQ2xTTERCdUhIeEJ4b19hSnNhaGNDWFpGLUs0Tl9jRDE4QlBlTXNTMjNzTWpxTmhDa0xBd3hqX0hfb1hIR2xIc2c5WVpKLXhBZFdTT3BmSzNyVTYxVGExTC1jeHhkQQ?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-29T21:22:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "SPK, Borsa İstanbul ve fon piyasaları için yeni düzenlemeler yayımladı. Bazı işlemler için muafiyet kararı alındı."
+    },
     {
       "id": "6334af7ad9a7",
       "title": "SPK son tarihi verdi: 12 fonda kritik süreç başlıyor!",
@@ -113,32 +412,6 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "Sermaye Piyasası Kurulu, 12 yatırım fonu için belirlenen kritik sürecin başlayacağını duyurdu. İlgili fonlar için yasal takvim ve son başvuru tarihleri açıklandı."
-    },
-    {
-      "id": "1f42a377b971",
-      "title": "SPK'dan fon tasfiyelerine ilişkin yeni açıklama: 131 fondan 97'si tasfiye edildi",
-      "source": "Dünya Gazetesi",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWVpmZnoxaWxxbzZ5aUFoUGVmNjZySGtaY2I4NDZvcy1LUDNleWdkYUxqQ3VDMWFKVTJ1anlMVUlBU2JYNUNIX1owYlBwUFlxY3VjMGxNYkIzcHFLNHUzWjR2aVlJVUFmVFBIdjhzYkZLblNIakZIcjRROS1EazVlcFl4blhaOUNlM3ZBTFVMZDNkUm1aV1czbmlaRlZJMUowLXNIVlB5dkIySTVJcWotaDVPZFRvdFpza2kzdGZ3?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-29T21:07:00+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Sermaye Piyasası Kurulu, fon tasfiye süreçlerine dair güncel verileri paylaştı. Toplam 131 fondan 97'sinin tasfiye işlemleri tamamlandı."
-    },
-    {
-      "id": "4dbe9e3ed620",
-      "title": "SPK, pay sahipliği açıklamalarında eşiği yüzde 3'e indirdi",
-      "source": "Bloomberght",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU1NPX2kyU0NDNE03X0FlaGVYYkszWHBUcm1ZWHBySFF0SmF0ZkZaR3E1TnpRVGprakFPaFRsbmRyck9TdE1CRkJNd3kwY0pEOWFNd1hSV0xVWnVRX3dhenJsTTdPUDIwZ0NVMHJPNDRRSmpoN3RRVllaMzMwRU55ckNUUXpiQ3FUUS1ibW02Z0tYdUZ1SzhSNA?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-29T21:00:25+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Sermaye Piyasası Kurulu, pay sahipliği bildirim yükümlülüğüne ilişkin eşiği yüzde 3 seviyesine çekti. Düzenleme, şirketlerdeki pay sahipliği açıklamalarını kapsıyor."
     },
     {
       "id": "0b5342a6e034",
@@ -154,45 +427,6 @@
       "ai_summary": "Sermaye Piyasası Kurulu, Borsa İstanbul'da serbest fonlar için BIST 100 muafiyeti getirdi. Ayrıca pay sahipliği bildirimlerine yönelik yeni düzenlemeler yürürlüğe girdi."
     },
     {
-      "id": "75049511f495",
-      "title": "SPK'dan altı yatırım fonu için tasfiye kararı",
-      "source": "Ekonomim",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUFFYakRNQ1pJTmdxQ0ZTNXU2RkV6cmo1SHVRY2JwbE5xZzFua01FSUdpaXpjSWowd2NkMXRpZVY2bnA5RGlPVDdtX3h5VEtCQUc4ekN5cUcwMUN5dnE5b3Q2Qzdoci1UNUJCMS1udm9EYXFtZlVxTkRqSkdOZTE3aERsR3dIcExOcWRmbl9LYTJPUU1LTEE?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-29T19:52:00+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Sermaye Piyasası Kurulu, altı adet yatırım fonunun tasfiye edilmesine karar verdi. Söz konusu fonların faaliyetleri ilgili kurul kararı doğrultusunda sonlandırıldı."
-    },
-    {
-      "id": "738bd8b4fb2a",
-      "title": "Gram altın neden 6 bin TL'nin altına indi, ons altın kaç dolara geriledi?",
-      "source": "kayserihaber.com",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbGVPQ0xGbWVsVWVSRllhVjFETl9EeUZBSHlJNUhTbnViVGw1VVFqdzJIakk3RC1BOWdFZDhDYTZSbGJoX0lseDVNd19ISjlRUjdwWURodTJiX0M1SHZOYjllSzg5Vm5DaGttb0ZSd3pqWWx5M1MwN1BnZ3hmRVNQTDBRZ21JV1FlSm1KaHNZZW5iN0E3MmJoNXJUMGxJRzR6?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-29T19:50:00+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Gram altın fiyatı 6 bin TL seviyesinin altına geriledi. Ons altın fiyatında da düşüş kaydedildi."
-    },
-    {
-      "id": "834545da457c",
-      "title": "SPK'dan BIST 100 hamlesi: Kapsam genişletildi",
-      "source": "Ekonomim",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ2RNTnViMjdacWV2aHlfaV9uNGIwQlNNampwLWFMRjhNRHZnTkF3VldRai03MHU2cFlHcmQ4cEVwNFJMLXdPWFJiT01iZ3JJM05Ja0Q3VERwZGd5U2hITmRFRFprQTlhNkJDS0hJd1ZWbXhPbGhIXy1OUWNWdmQ2d2QtR01QUnROcHpsWHNBYUR6VFVnZFBaQ0RpcjdkM05pUmk5M3hhVQ?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-29T19:47:00+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Sermaye Piyasası Kurulu, BIST 100 endeksine ilişkin düzenlemede değişikliğe giderek kapsamı genişletti. Yeni düzenleme ile endekse dahil olan varlıkların nitelikleri yeniden belirlendi."
-    },
-    {
       "id": "ae205ae7c54b",
       "title": "Borsa İstanbul'da yeni dönem: Yüzde 10'luk sınır yüzde 3'e indirildi",
       "source": "Ekonomim",
@@ -204,45 +438,6 @@
       "impact_level": "medium",
       "related_tickers": [],
       "ai_summary": "Borsa İstanbul'da uygulanan yüzde 10'luk sınır, yüzde 3 seviyesine düşürüldü. İşlem kurallarındaki bu değişiklik piyasa uygulamalarında yeni bir dönemi başlattı."
-    },
-    {
-      "id": "33aaedc5a231",
-      "title": "Borsa İstanbul'da en çok işlem yapan Aracı Kurumlar",
-      "source": "Borsa Gundem",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHY1UUQ2RDFkV2t1eTFhN25IMUphLUFtTGlqanE4YmNSQmZJRnNHZG5nMlp2UVMxT0J4T2tNaWJib2tPYlRVUWNXaUp1UncxSVhPT09SaGVCVERxWDFGZ3V5ZW00MXJwS09FQWFqNUV3b3NEeUcydERKd2dmRjczM3Utb0M1dFNLbkdMM3RB?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-29T16:36:00+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Borsa İstanbul'da işlem hacmi bakımından öne çıkan aracı kurumların listesi açıklandı. Veriler, piyasadaki aracı kurumların işlem paylarına dair güncel durumu ortaya koyuyor."
-    },
-    {
-      "id": "92eb6f47ed7d",
-      "title": "29 Aralık 2026 Piyasa Kapanışı: BIST 100 %3,92 yükseldi, dolar 51,6712 ₺, gram altın 5.942",
-      "source": "Aposto",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYk9CX09RWlhaR2pYTFNoMnVrS01MQktQUDVmMDRpaGtCcGpTQmlhVlhFRTFYVkh3NnVCM2pGUTlPX1R0Slc2TW15V013M1F6bTh3Ykp4bnZlRzQ?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-29T16:07:10+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "29 Aralık 2026 piyasa kapanışında BIST 100 endeksi yüzde 3,92 yükseldi. Dolar 51,6712 TL, gram altın ise 5.942 TL seviyesinden günü tamamladı."
-    },
-    {
-      "id": "260b69590394",
-      "title": "Borsa İstanbul'da sert yükseliş, BIST 100 endeksi günü yüzde 3,92 artışla kapattı, endeksin yıllık getirisi pozitife döndü",
-      "source": "Patronlar Dünyası",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbnRXVVhFeFRvY1VZbHEyZkUwdU1QcDRoSzRob2hKcU1sTHpkRUI2eVZpWHlrNm93YnVyVVFUdzZSV3NzZVJwcTc1a0lMa2M0OVc2eFdMNl8xTXQzSEdfMWVaVWdodElLNDl5OGNEeFNhRW9LRWJqSWhVTXZKSm1qWGcta2NzMEhjYXFmVzVDUEhTaUVZSFpnSEhUMUhyNW5WOWZvVG1JWmJ6anpPN29Zc21ibGctTEhyX1lSMFBnZWR6eS0xOGRrTk5BSWYyNm92MTktSFVNZnZZc0N5b3UxenVES3V4dWM?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-29T15:49:08+00:00",
-      "is_breaking": true,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Borsa İstanbul BIST 100 endeksi günü yüzde 3,92 oranında yükselişle tamamladı. Endeksin yıllık getirisi bu artışla birlikte pozitif bölgeye geçti."
     },
     {
       "id": "93026954e56d",
@@ -284,32 +479,6 @@
       "ai_summary": "Borsa İstanbul'da yer alan şirketlerin piyasa çarpanları dip seviyelere ulaştı. Veriler, borsa genelindeki fiyatlama göstergelerindeki değişimi yansıtıyor."
     },
     {
-      "id": "3137528947a3",
-      "title": "Altın yükselişini koruyamadı, Fed tutanakları öncesi yön arayışı sürüyor",
-      "source": "Foreks.com",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOczN0Mk5hUGlhYTQwYjhONzk1V3loTU4tWUFLUFh0cEloTXl1TFZHMmp1ckFzalJVQkJCY1FUc0NJcW83SnBJSlVDYm5wempmTEVodVRoZVRzT3Q0SFplNkRXUjBzbmRiMnhGQWVhd25rYy1GcFZJT2wzZk5HRUtRNlRQTlBIUE9fNjRNX0FmazZtR0RGZFFKWXQ5VmlyUjFtamZrQ2huVmxXeHAyZG01ZTgyYk1lQkFjdERmRXVObUxNWHplSElpR2doWHo4YTZ4Wld4OENGbERFeHBHbEFVa1hCbHV0dm8?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-29T14:51:21+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Altın fiyatları kazançlarını koruyamayarak geri çekildi. Piyasalar Fed tutanaklarının açıklanmasını bekliyor."
-    },
-    {
-      "id": "151f79248cb2",
-      "title": "ABD restoran sektöründe dev kriz: İflaslar pandemi dönemini geride bıraktı",
-      "source": "Doviz.com",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMm5LMkVKbkxDZXI2VFh0M3IxRnR4TXFiWjRsQVdqbDMySXJJc1gtdTVVU190eUVLTDlHWHVSaHBMNWljd1Z1NXNmVGc0eldrLWRiR2pNN1FYWGQ1R3JBYUtSbXcybmlzY1hMbzhXdXpQLVRWbWFYd2tMVUpIdmM0T0YzeWlGNmpmRFJSZjB0WjVYaVVBLXNLcDcxejJNVXJUa0VJRlhvcGZiaU92cWMzcTlZdkxieXh3LVhROFlkONIBxAFBVV95cUxOZ3FpZU9rNy1XUElHcjU0ZlM2UURFSW1GOVptOF9SNWstMGJaaEtaZ1puZ1Z0TDJkR3U0bVZJMWlXT2R1X3VTNU91TzVQZDYxV2lLalF2WHY1UGdXVzhJUTBBQjY0V0RsajZzcmRpOXV6OWJxVUgyZFdnbmlxWHVCTzFpdDlxN2tpNlBhU2NVTm9vUnkxcS1JemRFSlpCN0p3VHUweVhyQ0c2Q0ZvcW9UWExTS1hNTDFUTmhwaUtLM0lRU3hY?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-29T13:23:09+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "ABD restoran sektöründe yaşanan iflaslar pandemi dönemindeki seviyeleri aştı. Sektör genelinde faaliyet gösteren işletmelerde finansal zorluklar artış gösterdi."
-    },
-    {
       "id": "be083cfa72ca",
       "title": "Çin, dört kredi faiz desteği programını 2027 sonuna kadar uzattı",
       "source": "Paratic Haber",
@@ -323,56 +492,17 @@
       "ai_summary": "Çin yönetimi, dört farklı kredi faiz desteği programının süresini 2027 yılı sonuna kadar uzatma kararı aldı. Söz konusu desteklerin finansal piyasalardaki uygulaması devam edecek."
     },
     {
-      "id": "4b5295c80771",
-      "title": "Gram altında 2027 tahmini: 7 bin 200 TL’ye ulaşabilir",
-      "source": "Paratic Haber",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tSk54bUFqUUUtOXdkLUVGbjN4cTg3bWg3U1JzQzJnZlpKR2tacDlOZ2l1UkhsZWQ4WGxtZ3VETkRCV2pIVDFmNkI1RUhHaHdXbWFJQ1ljZjRnUmxFd1M0Y2d1R3hNSkJmSVhtN1dkRU40THlpQ2RTdDJfdXY?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-29T12:46:27+00:00",
+      "id": "e0a45e25e68f",
+      "title": "Borsa günün ilk yarısında pozitif seyretti",
+      "source": "Uzmanpara",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZE92TXlfd2xaZmt3Qzh4LWxXbkJVbnp0Q09jU3hiMFJsMFZPNWlVX3ZFZ3QyU3JTV00xMTlnY2EzandTSW1PeVpnUVdQVy12TG52MjQ3WnlESXhJQnl3RzRadm15eXp3WlVwbzhmdGJZLW5jMF9haFUtYmZhZGxaZ0I3RGV6a3pfOUZ2Z3otNGhmT1g1N0didnlB?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-29T10:17:26+00:00",
       "is_breaking": false,
       "impact_level": "normal",
       "related_tickers": [],
-      "ai_summary": "Gram altın için paylaşılan 2027 dönemi öngörüsünde fiyatın belirli bir seviyeye ulaşabileceği aktarıldı. İlgili değerlendirmede kıymetli madenin gelecekteki olası seviyelerine dair tahminler yer aldı."
-    },
-    {
-      "id": "eb93fb5b9578",
-      "title": "Küresel piyasalarda gözler Fed tutanakları ve ABD-Çin geriliminde",
-      "source": "hibya.com",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd2E2d0dtcmk3bklMQmxoSnhZV1NPUHU5ODlOY2paVHBDeHI5UnRJUkFPR0NPX2tGX3VSOHc5QUN6VlBzdHJIZjhhTjI0UUdDT3Vlc01jZW1YZW5Gb0VkWnRPY1pYVmRIaWROanN0blBKSEYwUU4yWFFIMURyQmp6LXBYTk9pazJWb3o3ZHAyLWhmMG52?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-29T11:44:18+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Küresel piyasalar Fed tutanaklarının açıklanmasını bekliyor. ABD ve Çin arasındaki gerilim süreci yakından takip ediliyor."
-    },
-    {
-      "id": "8ecdaf8a6156",
-      "title": "Altın 2027 tahmini: UBS 5.000 dolar, BofA 3.500 dolar diyor",
-      "source": "Investing.com Türkiye",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNWZQYVdhMXJWQ1MwYXYyTVJSRF8zS3ZQNVpwMmk2NDdwa0VfdXM2NzRYNFFZaThoSnExaVltSXZmZ0trS3RNaDIzOHUwSURCVWlzZnhmbXFCR1BSdmlXTXcyc2tGd3RGQ1NKQ1ZJalRmXzQwQUVPb19pY2YwaHQweHFINXBSelpZNmlPSmoyZ3BYZXpuRElzaW5ibVlhRmhkYzNyUTA2Q0U?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-29T10:32:02+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "UBS, altın fiyatlarına ilişkin 2027 yılı beklentisini 5.000 dolar seviyesinde açıkladı. Bank of America ise aynı dönem için 3.500 dolarlık bir fiyat öngörüsünde bulundu."
-    },
-    {
-      "id": "aed85f5c9a01",
-      "title": "Sanayiciden faiz tepkisi: Yüzde 50 faizle yatırım beklenemez!",
-      "source": "Ege'de Sonsöz",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOTYzVWswd2xEVVFrYWNlVjhnU09VQXltbjZlOEFfUXFrYjJOTWNXNzdlMFI0cWVjWHB3U1NoTFdsWE9EcXB3c1M0N3dpYXpIcFUzWmR2RE1UM3ZZbXllaEZJRkF1MkRiNDRHWm5ELUhWTFJrUTRsWGtFZkFRTzFob1FIOFpXWFM4X3BQeGhJXzdwVTNwd2xFU2RhZGItSmV6V1E?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-29T09:37:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Sanayiciler, mevcut yüzde 50 seviyesindeki faiz oranlarının yatırımları kısıtladığını ifade etti. Sektör temsilcileri yüksek faiz ortamının yeni yatırımlar üzerindeki etkisine dikkat çekti."
+      "ai_summary": "Borsa İstanbul, günün ilk yarısında alıcılı bir seyir izledi. Endeks, seansın başlangıcından itibaren pozitif bir performans sergiledi."
     },
     {
       "id": "d5fb2e0e9213",
@@ -388,32 +518,6 @@
       "ai_summary": "Küba'daki jeopolitik gerilimler ve yükselen petrol fiyatları küresel piyasalarda hareketliliğe neden oldu. Fed'in faiz politikasına dair beklentiler yatırımcı kararlarında etkili olmaya devam ediyor."
     },
     {
-      "id": "6f0fd411e0bd",
-      "title": "Altın fiyatları sürpriz yapabilir! Kritik tarih belli oldu",
-      "source": "Dünya Gazetesi",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGxXeEE2TFhLX0R3S2pDM1FISVhLQklyMmR6MVZ6Qy14dXR4NEJub0gtVkJxYURVUXZzU3Exa3I3SXhCdkxYNk0wNVJQVDRNREVXM3pEdjNjQnAyaG1ic3REMFpoem9fN2NtYThwQjNoWnBJVzRsa043eGV5bUl1UlBCekN2eXVUSzhIa0RleXZMRU4xcG5Venl3NUVKMzh1dUJzbmRiOVpHN3BKMDRoV0ZYNA?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-29T09:03:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Altın fiyatlarının önümüzdeki dönemde farklı bir seyir izleyebileceği ifade edildi. İlgili piyasa hareketi için kritik bir tarihin bulunduğu duyuruldu."
-    },
-    {
-      "id": "d33a366506ab",
-      "title": "Uzmanından gram altın uyarısı: 2027 sonunda da 8500 TL zor",
-      "source": "Ekonomim",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXNRU0VrX1hhdVVaSm1RWTNFdEVfZzVqWHVKeGZWT0g5WGlBcFRCelZoc3p0Y2ppWWV6VVNzcDdsVkgxSkluZ3VzWTRhZWlUR3pDYU1tSV9fM0tPVkVMVVRWTGdNb3JfVFk1RHU4VmM1S3NtN2lPOGktcHVWd3J2Z1BvVnVVZjhoVnk0ZDBuQlhsRmFrbmRUVEkzR0RNcHdhN2xSX0sxcUhHSHRrTkVoNFZqeDNKM2RPbFE?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-29T08:25:00+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Bir piyasa uzmanı, gram altının 2027 yılı sonu fiyat beklentisine ilişkin görüşlerini paylaştı. Gram altın fiyatlarının gelecekteki seyri üzerine projeksiyonlar yapıldı."
-    },
-    {
       "id": "d5da2831c14c",
       "title": "SPK’nın fonlarla ilgili açıklamasına ilişkin detaylar",
       "source": "Bloomberght",
@@ -425,19 +529,6 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "Sermaye Piyasası Kurulu, yatırım fonlarının işleyişine dair yeni düzenleme detaylarını duyurdu. Açıklanan kurallar fonların operasyonel süreçlerini ve denetim esaslarını kapsıyor."
-    },
-    {
-      "id": "158a56a94dd1",
-      "title": "Borsa güne yükselişle başladı",
-      "source": "Uzmanpara",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXlpblQ2VE9FSVphbFZzM1FZWVp3eFhSdXR5elpINDhIVFoyZDZrbVRpU056TkFNVmx4akVoSlpPR3NpT2FMX012ZnZCNDFQZTB5SnZ1b01hMWdvMTAwOTJIcEYxTGRTYmY0RTFOZlh4TGx0OTlOOF9fX242V2R0SGVoYUVDLXFD?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-29T07:13:20+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Borsa İstanbul güne pozitif bir seyirle başlangıç yaptı. Endeks değerindeki değişim günün ilk işlemlerine yansıdı."
     },
     {
       "id": "7d54af03486e",
@@ -481,32 +572,6 @@
       "ai_summary": "Altın ve petrol fiyatlarında yükseliş eğilimi gözlemleniyor. Piyasalar Fed'in açıklayacağı kararlara odaklandı."
     },
     {
-      "id": "3ac8dbe7af3d",
-      "title": "Küresel piyasalar jeopolitik ve ticari gerilimlerle karışık seyrediyor",
-      "source": "Anadolu Ajansı",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQnRMdGJGUHRnR3E5UEZzTmFOXzlFNjI1YkxLVGtMNm83MlY2YXQ1Rmc3RzhRVVlJNHFKSUdicEJibXg1Wjg1REJLTzFtR0doMDZoNmRMREt6MzZGd0dDMDhvVmE2TzRpQVNmNUtKLVBWS2dPMXpTOWVTNm9LeGZVdkExMmw3N3d6em9GZXZqcUYtMlR0MnMwYUFldzliUEE2VC1xWmhXRHUtQ3lDU2VFVw?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-29T06:15:57+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Küresel piyasalar jeopolitik gelişmeler ve ticari gerilimlerin etkisiyle karışık bir seyir izliyor. Yatırımcılar uluslararası ticaret dinamiklerini takip ediyor."
-    },
-    {
-      "id": "062e4a2266e0",
-      "title": "Altın fiyatlarında son durum: Gram altın 6 bin TL sınırında!",
-      "source": "Konya Şehir Haberleri",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeTRzT3cxX0tVVEFfY3JjMk44MDNicTU4ZnhIM1ZpeGU5am9PMExfOUg2X19PSG9xZnZGOGcyRmwtVTNBb1pDNUtQTGRIc2FfcG83bS1QUGg1TVZzWDZ0dlF0am55ZzA1NGgya1RkZ3dObzJwV2VmMTBsODRWbEtxVzktVVpjdk9xTlZCRTBKSVFZNUQ3bm9xSmsyNllneGN6LTYxdHFR0gGrAUFVX3lxTFBHMlBNWUktMHZJZmpQTDROSi12MHpfWlFTUk94M243dnNCX0dyZFlHenN3OEZfTlM3ZnY1ZmFxUnpiSGt0Q2hfME1IdVpDOFhQdkhUck9ZejVMb095eTlzaVNKZFpMTGhST0RaWThPZHVqSnkyTl9sLXRQcUlnMEwtUEJGMTAxQ0E5Q2dGTmlIOFYzakowbGM5dFVaRV9mRGxsdGtSRWdXX0VBMA?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-29T06:05:32+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Gram altın fiyatları 6 bin TL sınırında işlem görüyor. Altın piyasasındaki güncel fiyat hareketleri bu seviyeler etrafında şekilleniyor."
-    },
-    {
       "id": "edad4ec8a5dd",
       "title": "Altın fiyatları yükselişe geçti! Gram altın yeniden 6 bin TL'nin üzerinde: Gözler Fed tutanaklarında",
       "source": "Herbir Emlak",
@@ -520,17 +585,17 @@
       "ai_summary": "Altın fiyatları piyasalardaki hareketlilikle birlikte yukarı yönlü bir ivme kazandı. Gram altın tarafındaki değişimler izlenirken piyasanın odağı Fed tutanaklarına çevrildi."
     },
     {
-      "id": "ad795dbc80e4",
+      "id": "e6050eb34423",
       "title": "Küresel piyasalarda Hürmüz gerilimi ve ABD-Çin ticaret anlaşmazlığı izleniyor",
       "source": "hibya.com",
       "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3pXVjF5SHB2eWxMT01vNXk5SDluWE5rdjJMM2FVVm9wTVFHek9XVG9hR3lKSjlUOGIwTE1VSWRBd1pIMlFMRmZKbXhZUjBHeVdmMlV3akdjZE92bnZfVkVaU2I5S0w4bW1FdTRUdmU3WndmeXFweHgxNjl5YUVrNTRSQ1laQ1o5cFg3RXJhOWhMd0NzcHIxT0dQMV9TMjBFQk0tUA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVGs4TjNSZU1oU2g2UVZDTFBaa2hnSFNOOEo2TUVUNHBkYkhwS3RKVDF3bnNWVC1fV2JVRWhPUGJHcUE5UHp6WGM2OVYweGx5SUJsN1ZZaVhTQzFUSlFVMmVEZEgtTExYMk5RbkNwRFNIQXo3Mkc0ekMyNjFFbE92Mnc2NkxYYmF4SzdMdTIxQXRjdDFmbVJaQjVOa3E3X1c1c25j?oc=5",
       "category": "Küresel",
       "published_at": "2026-12-29T05:09:17+00:00",
       "is_breaking": false,
       "impact_level": "normal",
       "related_tickers": [],
-      "ai_summary": "Küresel piyasalar Hürmüz Boğazı'ndaki jeopolitik gerilimi yakından takip ediyor. ABD ile Çin arasındaki ticaret anlaşmazlıkları da piyasa gündemindeki yerini koruyor."
+      "ai_summary": "Küresel piyasalarda Hürmüz Boğazı'ndaki jeopolitik gerilimler takip ediliyor. ABD ile Çin arasındaki ticaret anlaşmazlıkları da piyasaların gündeminde yer alıyor."
     },
     {
       "id": "48a66461e5c2",
@@ -574,19 +639,6 @@
       "ai_summary": "Küresel piyasalardaki çip krizi ve jeopolitik gelişmeler teknoloji sektörünü etkiledi. Nvidia, Intel ve Micron hisselerinde değer kaybı yaşandı."
     },
     {
-      "id": "db117bbf461a",
-      "title": "Fon ve borsa mağdurları SPK önünde toplandı: FOMADER’den şeffaflık ve ödeme takvimi çağrısı",
-      "source": "12punto",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFdBNjRQMmplRVhzZ3FYNlBfcF9zOEstcS1ISkNBVWUtS0UzalNuSFJVZC1KaHFGN1I0UWJicm5HSlUta3NDU1pBYVVUQ0M2c0pmM2kwSG93U1FSdlVta3I4VllJMmRzejRHZUphRkh3Y3R1TUtoZUJpY2NwR2NpTHZYdXZuVm8tUU9QVHNFM09rOEZ6TDlrS083bWVBeXFBQnB1c1pnWWpJNk9YQm15MEpOeFVtaU84NzlKVVgtbng3V0R2cGc?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-28T14:25:37+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Fon ve borsa mağdurları SPK binası önünde bir araya geldi. FOMADER, şeffaflık ve ödeme takvimi oluşturulması talebini iletti."
-    },
-    {
       "id": "1917c8ff86d0",
       "title": "Altın 4 bin 500 dolara çıkabilir mi? Uzman isimden dikkat çeken tahmin",
       "source": "CNBC-e",
@@ -611,36 +663,9 @@
       "impact_level": "normal",
       "related_tickers": [],
       "ai_summary": "Kredi kartı borçlarında asgari ödeme tutarını yapanlar için yeni düzenleme 4 gün içinde yürürlüğe giriyor. Bankacılık sektöründeki bu uygulama kart kullanıcılarını doğrudan etkileyecek."
-    },
-    {
-      "id": "ed40cb6492b6",
-      "title": "Küresel piyasalar yılın son haftasına negatif başladı - Ekonomi Haberleri",
-      "source": "A Para",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWnk3MDFoXzI1Um1xMkcxay1JXzRGUFgyMmtkVnlWcUZlOW9JNGlYYWR2WEt4TEJjV196OGVWQlptSHRjZzd4UUh1QmNhRGtrMzBWb1BZZzUxX2s4Z1BmZk5ZTVFUZGVNLXpUNjRTVGtpaXR5anlOT3RnaDhzYjhLSi1aeHE0ZlhOc3FlV3ktaXNWSUgwbF9nNVB2UTdvQQ?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-28T10:45:13+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Küresel piyasalar yılın son haftasına negatif bir seyirle giriş yaptı. Uluslararası borsalarda genel olarak satış ağırlıklı bir başlangıç gözlemlendi."
     }
   ],
   "notification_candidates": [
-    {
-      "id": "260b69590394",
-      "notification_key": "2011652fecb6",
-      "title": "Borsa & KAP • Patronlar Dünyası",
-      "headline": "Borsa İstanbul'da sert yükseliş, BIST 100 endeksi günü yüzde 3,92 artışla kapattı, endeksin…",
-      "body": "Borsa İstanbul'da sert yükseliş, BIST 100 endeksi günü yüzde 3,92 artışla kapattı, endeksin…",
-      "source": "Patronlar Dünyası",
-      "category": "Borsa & KAP",
-      "ai_summary": "Borsa İstanbul BIST 100 endeksi günü yüzde 3,92 oranında yükselişle tamamladı. Endeksin yıllık getirisi bu artışla birlikte pozitif bölgeye geçti.",
-      "impact_level": "medium",
-      "related_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbnRXVVhFeFRvY1VZbHEyZkUwdU1QcDRoSzRob2hKcU1sTHpkRUI2eVZpWHlrNm93YnVyVVFUdzZSV3NzZVJwcTc1a0lMa2M0OVc2eFdMNl8xTXQzSEdfMWVaVWdodElLNDl5OGNEeFNhRW9LRWJqSWhVTXZKSm1qWGcta2NzMEhjYXFmVzVDUEhTaUVZSFpnSEhUMUhyNW5WOWZvVG1JWmJ6anpPN29Zc21ibGctTEhyX1lSMFBnZWR6eS0xOGRrTk5BSWYyNm92MTktSFVNZnZZc0N5b3UxenVES3V4dWM?oc=5",
-      "published_at": "2026-12-29T15:49:08+00:00"
-    },
     {
       "id": "7d54af03486e",
       "notification_key": "ea0e0ad92690",
