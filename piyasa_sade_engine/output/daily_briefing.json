@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T08:38:21.369297+00:00",
-  "istanbul_time": "31.12.2026 11:38",
+  "generated_at": "2026-12-31T09:37:30.510252+00:00",
+  "istanbul_time": "31.12.2026 12:37",
   "date": "31.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 519,
-    "decliners": 74,
-    "unchanged": 31,
+    "advancers": 490,
+    "decliners": 102,
+    "unchanged": 32,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11658.1,
+      "price": 11605.25,
       "previous_close": 11516.85,
-      "change_percent": 1.23,
-      "as_of": "2026-12-31T08:38:11.402559+00:00"
+      "change_percent": 0.77,
+      "as_of": "2026-12-31T09:37:20.849912+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14771.94,
+      "price": 14698.51,
       "previous_close": 14586.36,
-      "change_percent": 1.27,
-      "as_of": "2026-12-31T08:38:11.402559+00:00"
+      "change_percent": 0.77,
+      "as_of": "2026-12-31T09:37:20.849912+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.8352,
+      "price": 51.8324,
       "previous_close": 51.7134,
-      "change_percent": 0.24,
-      "as_of": "2026-12-31T08:38:11.402559+00:00"
+      "change_percent": 0.23,
+      "as_of": "2026-12-31T09:37:20.849912+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 54.8342,
+      "price": 54.9559,
       "previous_close": 54.8173,
-      "change_percent": 0.03,
-      "as_of": "2026-12-31T08:38:11.402559+00:00"
+      "change_percent": 0.25,
+      "as_of": "2026-12-31T09:37:20.849912+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3572.0,
+      "price": 3575.3,
       "previous_close": 3564.2,
-      "change_percent": 0.22,
-      "as_of": "2026-12-31T08:38:11.402559+00:00"
+      "change_percent": 0.31,
+      "as_of": "2026-12-31T09:37:20.849912+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5952.88,
+      "price": 5958.06,
       "previous_close": 5925.93,
-      "change_percent": 0.45,
-      "as_of": "2026-12-31T08:38:11.402559+00:00"
+      "change_percent": 0.54,
+      "as_of": "2026-12-31T09:37:20.849912+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "31.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Yılın Son İşlem Gününde Borsa İstanbul'da Kapanış",
-    "headline": "BIST 100 endeksi, yılın son işlem gününü 11.658,10 puan seviyesinden güçlü bir yükselişle tamamladı.",
-    "notification_body": "519 hissenin değer kazandığı günde BANVT ve VRGYO tavan serisiyle öne çıktı. Yarın piyasalar yeni yıl tatili nedeniyle kapalı olacak.",
+    "title": "🌙 2026'nın Son Kapanışı: Borsa'da Yıl Sonu Raporu",
+    "headline": "Borsa İstanbul, 490 hissenin değer kazandığı pozitif bir seyirle 2026 yılını geride bıraktı.",
+    "notification_body": "Bugün 490 hisse yükselirken 102 hisse değer kaybetti. BANVT ve VRGYO tavan fiyatla öne çıkarken, gözler yeni yılın ilk verisi olan Aralık ayı enflasyonuna çevrildi.",
     "bullets": [
-      "Günü %1,23 artışla kapatan endekste BANVT, VRGYO, ONCSM, LYDHO ve RTALB en çok yükselen hisseler arasında yer aldı.",
-      "KONTR, IDGYO ve PRZMA hisseleri ise günün en çok değer kaybedenleri olarak kaydedildi.",
-      "Yeni yılın ilk günlerinde piyasaların odağında TÜİK tarafından açıklanacak Aralık ayı enflasyon verileri ve Fed'in faiz politikasına dair beklentiler bulunuyor.",
-      "Ekonomi gündeminde Mahfi Eğilmez'in enflasyon tahminleri ve 2027 yılına dair küresel fiyatlama beklentileri takip edilmeye devam edilecek."
+      "BIST 30 endeksi günü %0,77 artışla 14.698,51 puandan tamamladı.",
+      "BANVT, VRGYO, ONCSM, LYDHO ve RTALB günün en çok yükselen hisseleri olarak öne çıktı.",
+      "KONTR, PRZMA ve SELEC hisseleri ise günün en çok değer kaybedenleri arasında yer aldı.",
+      "Yarın piyasalar TÜİK tarafından açıklanacak Aralık ayı enflasyon rakamlarına ve Ocak ayı kira artış oranlarına odaklanacak."
     ],
     "ai_generated": true
   }
