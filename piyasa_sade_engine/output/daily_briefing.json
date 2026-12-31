@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T20:24:11.049795+00:00",
-  "istanbul_time": "31.12.2026 23:24",
-  "date": "31.12.2026",
-  "market_status": "closed",
+  "generated_at": "2026-12-31T21:22:59.519494+00:00",
+  "istanbul_time": "01.01.2027 00:22",
+  "date": "01.01.2027",
+  "market_status": "holiday",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
@@ -19,7 +19,7 @@
       "price": 11762.39,
       "previous_close": 11516.85,
       "change_percent": 2.13,
-      "as_of": "2026-12-31T20:24:05.978448+00:00"
+      "as_of": "2026-12-31T21:22:54.702387+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,71 +27,73 @@
       "price": 14915.22,
       "previous_close": 14586.36,
       "change_percent": 2.25,
-      "as_of": "2026-12-31T20:24:05.978448+00:00"
+      "as_of": "2026-12-31T21:22:54.702387+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.8328,
+      "price": 51.8184,
       "previous_close": 51.7134,
-      "change_percent": 0.23,
-      "as_of": "2026-12-31T20:24:05.978448+00:00"
+      "change_percent": 0.2,
+      "as_of": "2026-12-31T21:22:54.702387+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 54.6317,
+      "price": 54.6178,
       "previous_close": 54.8173,
-      "change_percent": -0.34,
-      "as_of": "2026-12-31T20:24:05.978448+00:00"
+      "change_percent": -0.36,
+      "as_of": "2026-12-31T21:22:54.702387+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3587.8,
+      "price": 3584.8,
       "previous_close": 3533.6,
-      "change_percent": 1.53,
-      "as_of": "2026-12-31T20:24:05.978448+00:00"
+      "change_percent": 1.45,
+      "as_of": "2026-12-31T21:22:54.702387+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5978.94,
+      "price": 5972.28,
       "previous_close": 5875.05,
-      "change_percent": 1.77,
-      "as_of": "2026-12-31T20:24:05.978448+00:00"
+      "change_percent": 1.65,
+      "as_of": "2026-12-31T21:22:54.702387+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-31",
+    "id": "morning-2027-01-01",
     "type": "morning",
-    "date": "31.12.2026",
-    "ready_at_tr": "09:30",
-    "title": "☀️ Piyasa Açılışına 30 dk: Yılın Son İşlem Günü",
-    "headline": "BIST 100 endeksi, yılın son işlem gününe 11.475,92 puanlık önceki kapanışın ardından pozitif bir ivmeyle giriş yapıyor.",
-    "notification_body": "Dolar/TL 51,66 seviyesinden işlem görürken, gram altın %0,57 artışla 5.959,57 TL seviyesinde güne başlıyor. BIST 100 endeksi 11.500 puanın üzerinde seyrediyor.",
+    "date": "01.01.2027",
+    "ready_at_tr": "kapali",
+    "title": "📅 Resmi Tatil · Dünün Özeti & Güncel Kur (01.01.2027)",
+    "headline": "Borsa İstanbul resmi tatil nedeniyle kapalı; son kapanış ve güncel döviz/altın (01.01.2027)",
+    "notification_body": "Son kapanış: BIST 100 11.762,39 (+%2,13). Bugünün güncel döviz ve altın verileri: Dolar/TL 51,82 (+%0,20) · Gram Altın (Spot/Banka) 5.972,28 TL (+%1,65).",
     "bullets": [
-      "Dolar/TL 51,6620, Euro/TL ise 54,9117 seviyesinden güne başladı.",
-      "Ons altın 3.588,00 dolar seviyesine yükselirken, gram altın 5.959,57 TL ile güne hareketli bir başlangıç yaptı.",
-      "SPK'nın 29 yatırım fonunu yeniden işleme açma kararı, piyasalarda yakından takip edilen ana gündem maddeleri arasında yer alıyor.",
-      "Küresel piyasalarda yılın son gününde Fed'in faiz politikasına dair şahin tutum ve Orta Doğu'daki jeopolitik riskler nedeniyle risk iştahı düşük seyrediyor."
+      "Dünkü/son kapanış referansı: BIST 100 11.762,39 (+%2,13).",
+      "Bugünün güncel döviz ve altın verileri: Dolar/TL 51,82 (+%0,20) · Gram Altın (Spot/Banka) 5.972,28 TL (+%1,65).",
+      "Güncel seansta öne çıkan ilk hareketler: BANVT (+%10,00), MMCAS (+%10,00), VRGYO (+%10,00).",
+      "Bugünün sıcak gündemi: SPK'dan yatırım fonlarına ilişkin yeni kararlar: 29 fon yeniden işleme açılacak.",
+      "İzlenen ikinci başlık: Yatırımcının bu haftaki gözdesi borsa oldu! BIST 100 yüzde 6,22 yükseldi."
     ],
-    "ai_generated": true
+    "ai_generated": false
   },
   "evening": {
-    "id": "evening-2026-12-31",
+    "id": "evening-2027-01-01",
     "type": "evening",
-    "date": "31.12.2026",
-    "ready_at_tr": "18:25",
-    "title": "🌙 Borsa İstanbul'da Yıl Sonu Kapanış Raporu",
-    "headline": "Borsa İstanbul, yılın son gününü 536 hissenin değer kazandığı güçlü bir performansla 11.762,39 puandan tamamladı.",
-    "notification_body": "BIST 100 endeksi günü %2,13 yükselişle kapatırken, BANVT, MMCAS ve VRGYO tavan fiyatla öne çıkan hisseler oldu.",
+    "date": "01.01.2027",
+    "ready_at_tr": "kapali",
+    "title": "🌙 Resmi Tatil · Yeni Hafta Beklentileri (01.01.2027)",
+    "headline": "Son seans kapanışı (536 yükselen, 70 düşen) ve açılış öncesi takip edilecekler",
+    "notification_body": "BIST 100 11.762,39 (+%2,13). 624 ana BIST hissesinden 70 tanesi düşüşte, 536 tanesi yükselişte kapattı.",
     "bullets": [
-      "BIST 100 endeksi 11.762,39 puana ulaşırken, BIST 30 endeksi günü %2,25'lik artışla 14.915,22 puandan kapattı.",
-      "SPK'nın 29 fonu işleme açma kararı ve BIST 100'e yönelik yeni muafiyet düzenlemeleri piyasa gündeminin ana başlıkları oldu.",
-      "TCMB verilerine göre brüt rezervler 146,4 milyar dolara yükselirken, geniş para arzındaki değişimler yakından takip ediliyor.",
-      "Yarın için piyasalar, 20 ekonomistin katılımıyla açıklanan Aralık ayı enflasyon tahminlerine ve SPK'nın bilanço ek süresi tanıdığı şirketlerin süreçlerine odaklanacak."
+      "Son işlem günü kapanışı: BIST 100 11.762,39 (+%2,13); 624 BIST hissesinden 536 hisse artıda, 70 hisse ekside yer aldı.",
+      "Günün öne çıkanları — Yükselenler: BANVT (+%10,00), MMCAS (+%10,00) | Baskı görenler: KONTR (-%9,94), SELEC (-%7,04).",
+      "Yarın ve yaklaşan takvim: TÜİK Aralık Enflasyonu (TÜFE) (3 gün kaldı, 04.01.2027) piyasanın ana odağında.",
+      "Yarına taşınan başlık: BIST 100 Gün Sonu: En Çok Düşen Hisseler Listesi.",
+      "Yarına taşınan başlık: 31 Aralık 2026 Piyasa Kapanışı: BIST 100 %2,13 yükseldi, dolar 51,8317 ₺, gram altın 5.969."
     ],
-    "ai_generated": true
+    "ai_generated": false
   }
 }
