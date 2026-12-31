@@ -1,10 +1,9 @@
 {
-  "last_breaking_id": "5c7916302984",
-  "last_open_date": "2026-12-30",
+  "last_breaking_id": "03c1bea4b779",
+  "last_open_date": "2026-12-31",
   "last_evening_date": "2026-12-30",
   "last_morning_date": "2026-12-31",
   "sent_breaking_ids": [
-    "5d659886c204",
     "756b29e9df12",
     "f08263b785f7",
     "f89d94812a20",
@@ -63,36 +62,10 @@
     "4803054b3d3d",
     "baddacd33e78",
     "5a27bd480bd0",
-    "5c7916302984"
+    "5c7916302984",
+    "03c1bea4b779"
   ],
   "sent_breaking_stories": [
-    {
-      "id": "4dbe9e3ed620",
-      "title": "SPK, pay sahipliği açıklamalarında eşiği yüzde 3'e indirdi",
-      "tokens": [
-        "açıklama",
-        "eşiği",
-        "indirdi",
-        "sahipliği",
-        "spk",
-        "yüzde"
-      ],
-      "date": "2026-12-30",
-      "ts_utc": "2026-12-29T21:26:08.255683+00:00"
-    },
-    {
-      "id": "3c8fa0e70d0c",
-      "title": "Küresel piyasalarda yılın son Fed sınavı",
-      "tokens": [
-        "fed",
-        "küresel",
-        "piyasalarda",
-        "sınavı",
-        "yılın"
-      ],
-      "date": "2026-12-30",
-      "ts_utc": "2026-12-30T07:34:04.163732+00:00"
-    },
     {
       "id": "e3a25d0cbd77",
       "title": "Gamze Kıvanç | Fed’de Şahin Zirve Tartışması:",
@@ -154,16 +127,28 @@
       ],
       "date": "2026-12-31",
       "ts_utc": "2026-12-30T21:24:49.422876+00:00"
+    },
+    {
+      "id": "03c1bea4b779",
+      "title": "SON DAKİKA | Borsa yılın son işlem gününe yükselişle başladı",
+      "tokens": [
+        "başladı",
+        "daki",
+        "gününe",
+        "işlem",
+        "yükselişle",
+        "yılın"
+      ],
+      "date": "2026-12-31",
+      "ts_utc": "2026-12-31T07:36:11.985437+00:00"
     }
   ],
   "sent_anomaly_alerts": {
     "TRILC": "2026-12-29T07:58:20.479815+00:00",
     "RTALB": "2026-12-30T11:27:17.587568+00:00",
-    "GLRYH": "2026-12-28T15:32:35.279860+00:00",
-    "SEYKM": "2026-12-28T17:31:15.663005+00:00",
-    "KRONT": "2026-12-29T06:42:49.223750+00:00",
-    "PRZMA": "2026-12-30T10:32:39.292908+00:00"
+    "PRZMA": "2026-12-30T10:32:39.292908+00:00",
+    "BEGYO": "2026-12-31T07:36:11.985437+00:00"
   },
-  "anomaly_daily_date": "2026-12-30",
-  "anomaly_daily_count": 2
+  "anomaly_daily_date": "2026-12-31",
+  "anomaly_daily_count": 1
 }

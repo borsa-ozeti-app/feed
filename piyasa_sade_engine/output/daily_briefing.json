@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T06:10:06.115381+00:00",
-  "istanbul_time": "31.12.2026 09:10",
+  "generated_at": "2026-12-31T07:36:11.536114+00:00",
+  "istanbul_time": "31.12.2026 10:36",
   "date": "31.12.2026",
-  "market_status": "pre_market",
+  "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 546,
-    "decliners": 60,
-    "unchanged": 18,
+    "advancers": 469,
+    "decliners": 107,
+    "unchanged": 48,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11516.85,
-      "previous_close": 11475.92,
-      "change_percent": 0.36,
-      "as_of": "2026-12-31T06:09:59.758205+00:00"
+      "price": 11616.43,
+      "previous_close": 11516.85,
+      "change_percent": 0.86,
+      "as_of": "2026-12-31T07:36:02.943347+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14586.36,
-      "previous_close": 14570.13,
-      "change_percent": 0.11,
-      "as_of": "2026-12-31T06:09:59.758205+00:00"
+      "price": 14711.67,
+      "previous_close": 14586.36,
+      "change_percent": 0.86,
+      "as_of": "2026-12-31T07:36:02.943347+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.662,
+      "price": 51.8324,
       "previous_close": 51.7134,
-      "change_percent": -0.1,
-      "as_of": "2026-12-31T06:09:59.758205+00:00"
+      "change_percent": 0.23,
+      "as_of": "2026-12-31T07:36:02.943347+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 54.9117,
+      "price": 54.8781,
       "previous_close": 54.8173,
-      "change_percent": 0.17,
-      "as_of": "2026-12-31T06:09:59.758205+00:00"
+      "change_percent": 0.11,
+      "as_of": "2026-12-31T07:36:02.943347+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3588.0,
+      "price": 3581.4,
       "previous_close": 3564.2,
-      "change_percent": 0.67,
-      "as_of": "2026-12-31T06:09:59.758205+00:00"
+      "change_percent": 0.48,
+      "as_of": "2026-12-31T07:36:02.943347+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5959.57,
+      "price": 5968.23,
       "previous_close": 5925.93,
-      "change_percent": 0.57,
-      "as_of": "2026-12-31T06:09:59.758205+00:00"
+      "change_percent": 0.71,
+      "as_of": "2026-12-31T07:36:02.943347+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "31.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: 2026'ya Veda",
-    "headline": "Borsa İstanbul, yılın son gününü 546 hissenin değer kazandığı, 60 hissenin ise değer kaybettiği geniş katılımlı bir yükselişle tamamladı.",
-    "notification_body": "BIST 100 endeksi günü %0,36 artışla 11.516,85 puandan kapattı. YYAPI, BRKVY ve INTEK günü tavan fiyatla tamamlayan hisseler arasında öne çıktı.",
+    "title": "🌙 2026'nın Finali: Borsa'da Yıl Sonu Tablosu",
+    "headline": "Borsa İstanbul, 469 hissenin değer kazandığı güçlü bir kapanışla 2026 yılına veda etti.",
+    "notification_body": "Yılın son gününde 11.616,43 puan seviyesinden kapanış gerçekleşti. 2027 yılına girerken gözler enflasyon verilerine ve yeni dönem ekonomi politikalarına çevrildi.",
     "bullets": [
-      "BIST 100 endeksi 11.516,85 puana ulaşırken, BIST 30 endeksi günü %0,11'lik sınırlı bir yükselişle 14.586,36 puandan kapattı.",
-      "Günü en çok yükselenler listesinde %10,0 artışla YYAPI, BRKVY, INTEK, SMRTG ve BTCIM yer alırken; KERVN ve BRSAN en çok değer kaybedenler oldu.",
-      "Yarın açıklanacak TÜİK Aralık ayı enflasyon rakamları, yeni yılın ilk işlem gününde piyasaların ana odak noktası olacak.",
-      "2027 yılına girerken yatırımcılar, Fed'in enflasyonla mücadele kapsamında devam ettirebileceği faiz artış senaryolarını ve TCMB'nin yeni dönem kredi desteklerini izlemeye devam edecek."
+      "Yılın son gününde 469 hisse yükselirken, 107 hisse değer kaybetti; ONCSM ve PENTA günü en çok yükselenler arasında tamamladı.",
+      "KONTR ve SELEC hisseleri, günün en çok değer kaybedenleri arasında öne çıkarak dikkat çekti.",
+      "Yarın itibarıyla kredi kartı asgari ödeme faizlerinde yeni düzenlemeler devreye girerken, piyasalar TÜİK'in açıklayacağı enflasyon verilerine odaklanacak.",
+      "Yeni yılın ilk günlerinde AA Finans enflasyon beklenti anketi ve Fed'in faiz politikasına dair sinyaller, yatırımcıların takibindeki ana başlıklar olacak."
     ],
     "ai_generated": true
   }
