@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T18:25:29.467582+00:00",
+  "generated_at": "2026-12-31T19:29:35.880984+00:00",
   "market_status": "closed",
   "universe": "BIST",
   "scanned_count": 624,
@@ -332,10 +332,15 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%201,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%201,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 2 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 1,
+      "news_count_7d": 2,
       "recent_news": [
+        {
+          "title": "InvestingPro’nun adil değer tahmini RTALB’de %56 kazandırdı",
+          "source": "Investing.com Türkiye",
+          "published_at": "2026-12-31T11:50:41+00:00"
+        },
         {
           "title": "RTA Laboratuvarları (RTALB), fiyat hareketine ilişkin açıklama yaptı",
           "source": "Borsatek",
@@ -581,9 +586,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "10 günde +%21,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 9 haber/KAP kaydı eşleşti.",
+      "summary_tr": "10 günde +%21,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 8 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 9,
+      "news_count_7d": 8,
       "recent_news": [
         {
           "title": "Meditera (MEDTR) Sakarya'da 22 kalemlik ihaleye katıldı",
@@ -964,9 +969,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%44,6 yükselerek aşırı hareket bölgesine girdi; son 7 günde 12 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%44,6 yükselerek aşırı hareket bölgesine girdi; son 7 günde 10 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 12,
+      "news_count_7d": 10,
       "recent_news": [
         {
           "title": "Oncosem, COVID-19 test kiti üretimi için tedarikçilerle görüşmeye başladı",
@@ -1015,14 +1020,14 @@
       "news_count_7d": 2,
       "recent_news": [
         {
+          "title": "NETGL Hisse Yorumları (NET GLOBAL ENDUSTRIYEL YAT. Güncel Yorumlar)",
+          "source": "Mynet Finans",
+          "published_at": "2026-12-31T06:09:21+00:00"
+        },
+        {
           "title": "Halka Arz Edilen Son Hisselerde Haftanın Lideri NETGL Oldu!",
           "source": "Borsa Gundem",
           "published_at": "2026-12-26T07:06:00+00:00"
-        },
-        {
-          "title": "NETGL Hisse Yorumları (NET GLOBAL ENDUSTRIYEL YAT. Güncel Yorumlar)",
-          "source": "Mynet Finans",
-          "published_at": "2026-12-25T08:00:00+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1191,9 +1196,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 7,6 katına çıkarken gün içi değişim +%1,6 oldu; son 7 günde 7 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 7,6 katına çıkarken gün içi değişim +%1,6 oldu; son 7 günde 6 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 7,
+      "news_count_7d": 6,
       "recent_news": [
         {
           "title": "Alfa Solar Enerji, 2027’de panel üretimini yüzde 30 artırmayı hedefliyor",
@@ -1460,17 +1465,17 @@
       "phase_label": "Erken Sıkışma (Pre-Move)",
       "summary_tr": "Son 10 günde dar bantta sıkışırken hacim ortalamanın 1,5 katına çıktı — erken kırılım sinyali.",
       "is_unexplained": false,
-      "news_count_7d": 4,
+      "news_count_7d": 3,
       "recent_news": [
-        {
-          "title": "Avrupa Yatırım Holding held its 2025 general assembly",
-          "source": "Borsatek",
-          "published_at": "2026-12-25T14:09:40+00:00"
-        },
         {
           "title": "Avrupa Yatırım made changes to its board of directors at the 2025 general assembly",
           "source": "Borsatek",
           "published_at": "2026-12-25T13:35:15+00:00"
+        },
+        {
+          "title": "Avrupa Yatırım Holding (AVHOL) 2025 kârını ortaklarıyla paylaşmayacak",
+          "source": "Paratic Haber",
+          "published_at": "2026-12-25T13:00:27+00:00"
         }
       ],
       "active_engine_count": 6,
