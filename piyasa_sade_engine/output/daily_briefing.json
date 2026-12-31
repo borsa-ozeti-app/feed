@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T10:35:08.207259+00:00",
-  "istanbul_time": "31.12.2026 13:35",
+  "generated_at": "2026-12-31T11:30:48.015492+00:00",
+  "istanbul_time": "31.12.2026 14:30",
   "date": "31.12.2026",
   "market_status": "open",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 501,
-    "decliners": 107,
-    "unchanged": 16,
+    "advancers": 482,
+    "decliners": 121,
+    "unchanged": 21,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11587.09,
+      "price": 11586.68,
       "previous_close": 11516.85,
       "change_percent": 0.61,
-      "as_of": "2026-12-31T10:34:57.439954+00:00"
+      "as_of": "2026-12-31T11:30:38.543977+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14666.49,
+      "price": 14675.1,
       "previous_close": 14586.36,
-      "change_percent": 0.55,
-      "as_of": "2026-12-31T10:34:57.439954+00:00"
+      "change_percent": 0.61,
+      "as_of": "2026-12-31T11:30:38.543977+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.8347,
+      "price": 51.8324,
       "previous_close": 51.7134,
       "change_percent": 0.23,
-      "as_of": "2026-12-31T10:34:57.439954+00:00"
+      "as_of": "2026-12-31T11:30:38.543977+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 54.9664,
+      "price": 54.9405,
       "previous_close": 54.8173,
-      "change_percent": 0.27,
-      "as_of": "2026-12-31T10:34:57.439954+00:00"
+      "change_percent": 0.22,
+      "as_of": "2026-12-31T11:30:38.543977+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3574.9,
+      "price": 3563.6,
       "previous_close": 3564.2,
-      "change_percent": 0.3,
-      "as_of": "2026-12-31T10:34:57.439954+00:00"
+      "change_percent": -0.02,
+      "as_of": "2026-12-31T11:30:38.543977+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (Spot/Banka)",
-      "price": 5957.66,
+      "price": 5938.56,
       "previous_close": 5925.93,
-      "change_percent": 0.54,
-      "as_of": "2026-12-31T10:34:57.439954+00:00"
+      "change_percent": 0.21,
+      "as_of": "2026-12-31T11:30:38.543977+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "31.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 2026'nın Son Kapanışı: Borsa'da Yıl Sonu",
-    "headline": "Borsa İstanbul, 501 hissenin yükselişiyle yılı olumlu bir seyirle tamamladı.",
-    "notification_body": "BIST 100 endeksi 11.587,09 puandan kapanırken, 624 hisse içerisinde 501'i değer kazandı. Yarın kredi kartı faiz düzenlemeleri ve küresel Fed beklentileri takip edilecek.",
+    "title": "🌙 2026'ya Veda: Borsa İstanbul'da Yıl Sonu Özeti",
+    "headline": "Borsa İstanbul, 482 hissenin değer kazandığı güçlü bir kapanışla 2026 yılını geride bıraktı.",
+    "notification_body": "Yılın son işlem gününde BIST 100, %0,61'lik yükselişle 11.586,68 puandan kapandı. 2027 yılına girerken gözler TÜİK enflasyon verileri ve Fed'in faiz politikalarına çevrildi.",
     "bullets": [
-      "BIST 100 endeksi günü 11.587,09 seviyesinden tamamlarken, toplam 624 hisse içerisinde 501 hisse yükselişle günü kapattı.",
-      "BANVT ve VRGYO tavan serisiyle öne çıkarken, KONTR hissesi günün en çok değer kaybedenleri arasında yer aldı.",
-      "Yarın itibarıyla kredi kartı borçlarında yeni faiz tablosu uygulamaya girecek, yatırımcılar bu değişikliğin etkilerini izleyecek.",
-      "Yeni yılın ilk işlem günlerinde küresel piyasalardaki Fed tutanakları, faiz artış sinyalleri ve jeopolitik riskler yön belirleyici olacak."
+      "Bugün piyasa genişliği oldukça pozitifti; 482 hisse değer kazanırken 121 hisse günü düşüşle tamamladı.",
+      "BANVT ve VRGYO %10,0'luk yükselişlerle günün en çok kazandıranları arasında yer aldı.",
+      "Yarın ve önümüzdeki günlerde TÜİK tarafından açıklanacak Aralık ayı enflasyon rakamları, kira artış oranları ve 2027 yılı para politikası beklentileri takip edilecek.",
+      "Küresel piyasalarda Fed'in faiz artışlarına dair sinyaller ve jeopolitik riskler, yeni yılın ilk işlem günlerinde yatırımcıların radarında olmaya devam edecek."
     ],
     "ai_generated": true
   }
