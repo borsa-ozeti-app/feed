@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:33:04.461672+00:00",
+  "generated_at": "2026-12-31T16:32:48.867709+00:00",
   "market_status": "closed",
   "universe": "BIST",
   "scanned_count": 624,
@@ -9,10 +9,10 @@
   "news_cross_check_available": true,
   "data_note": "AKD, L2 emir defteri ve tick taraf kimliği ücretsiz veride yoktur; sadece OHLCV + haber/KAP çapraz kontrolü kullanılır.",
   "summary": {
-    "strong_count": 5,
-    "attention_count": 29,
+    "strong_count": 4,
+    "attention_count": 30,
     "watch_count": 71,
-    "unexplained_count": 7,
+    "unexplained_count": 6,
     "pre_move_count": 31
   },
   "items": [
@@ -57,42 +57,6 @@
       "first_seen_date": "2026-12-25",
       "first_seen_price": 0.73,
       "since_first_seen_pct": 27.4
-    },
-    {
-      "symbol": "INTEK",
-      "name": "İNNOSA TEKNOLOJİ A.Ş.",
-      "price": 211.5,
-      "change_1d": 9.87,
-      "ret_10d": 12.5,
-      "ret_20d": 56.67,
-      "vs_xu100_20d": 48.64,
-      "rvol": 1.14,
-      "score": 83,
-      "level": "strong",
-      "is_pre_move": false,
-      "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%56,7 yükselerek aşırı hareket bölgesine girdi; son 7 günde eşleşen KAP/haber kaydı bulunmadı.",
-      "is_unexplained": true,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 6,
-      "engine_scores": {
-        "rvol": 0,
-        "pre_move": 0,
-        "xu100_divergence": 100,
-        "parabolic": 100,
-        "gap_reversal": 0,
-        "unexplained_move": 95
-      },
-      "evidences": [
-        "BIST 100'e göre 20G +%48,6 pozitif ayrışma",
-        "20G +%56,7 hızlı yükseliş (2 güçlü gün)",
-        "Son 7 günde eşleşen haber/KAP kaydı yok"
-      ],
-      "alternative": "Haber akışı dışında kalan yerel kurum hareketi veya sektör bazlı geçiş olabilir.",
-      "first_seen_date": "2026-12-24",
-      "first_seen_price": 181.6,
-      "since_first_seen_pct": 16.46
     },
     {
       "symbol": "GLRYH",
@@ -154,9 +118,9 @@
       "level": "strong",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%114,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 6 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%114,1 yükselerek aşırı hareket bölgesine girdi; son 7 günde 5 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 6,
+      "news_count_7d": 5,
       "recent_news": [
         {
           "title": "Anatolia Tanı'dan (ANGEN) 64,8 milyon TL'lik laboratuvar hizmeti sözleşmesi",
@@ -400,6 +364,47 @@
       "first_seen_date": "2026-12-24",
       "first_seen_price": 3.46,
       "since_first_seen_pct": 60.12
+    },
+    {
+      "symbol": "INTEK",
+      "name": "İNNOSA TEKNOLOJİ A.Ş.",
+      "price": 211.5,
+      "change_1d": 9.87,
+      "ret_10d": 12.5,
+      "ret_20d": 56.67,
+      "vs_xu100_20d": 48.64,
+      "rvol": 1.14,
+      "score": 73,
+      "level": "attention",
+      "is_pre_move": false,
+      "phase_label": "Aşırı Hareket (Pump Riski)",
+      "summary_tr": "20 günde +%56,7 yükselerek aşırı hareket bölgesine girdi; son 7 günde 1 haber/KAP kaydı eşleşti.",
+      "is_unexplained": false,
+      "news_count_7d": 1,
+      "recent_news": [
+        {
+          "title": "İntek (INTEK) Bağlı Ortaklığı 7 Yeni Sözleşme İmzaladı",
+          "source": "Finans Hattı",
+          "published_at": "2026-12-31T15:45:15+00:00"
+        }
+      ],
+      "active_engine_count": 6,
+      "engine_scores": {
+        "rvol": 0,
+        "pre_move": 0,
+        "xu100_divergence": 100,
+        "parabolic": 100,
+        "gap_reversal": 0,
+        "unexplained_move": 0
+      },
+      "evidences": [
+        "BIST 100'e göre 20G +%48,6 pozitif ayrışma",
+        "20G +%56,7 hızlı yükseliş (2 güçlü gün)"
+      ],
+      "alternative": "Endeks dışı sektör rotasyonu veya olağan piyasa dalgalanması olabilir.",
+      "first_seen_date": "2026-12-24",
+      "first_seen_price": 181.6,
+      "since_first_seen_pct": 16.46
     },
     {
       "symbol": "BEGYO",
@@ -877,19 +882,19 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%50,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 9 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%50,3 yükselerek aşırı hareket bölgesine girdi; son 7 günde 11 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 9,
+      "news_count_7d": 11,
       "recent_news": [
         {
-          "title": "Efor Yatırım'da (EFOR) Finans Başkanı Saniye Selin Uras görevinden ayrıldı",
-          "source": "Borsatek",
-          "published_at": "2026-12-31T15:31:11+00:00"
+          "title": "Efor Yatırım'da mali işler ve finans başkanı görevinden ayrıldı",
+          "source": "Afyon Star Haber",
+          "published_at": "2026-12-31T15:40:06+00:00"
         },
         {
-          "title": "[Son Dakika] Efor Yatırım, küresel içecek markası için ön görüşme başlattı",
-          "source": "Investing.com Türkiye",
-          "published_at": "2026-12-28T10:34:20+00:00"
+          "title": "Efor Yatırım’da mali işler ve finans başkanı görevinden ayrıldı",
+          "source": "hibya.com",
+          "published_at": "2026-12-31T15:32:29+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -964,9 +969,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%44,6 yükselerek aşırı hareket bölgesine girdi; son 7 günde 12 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%44,6 yükselerek aşırı hareket bölgesine girdi; son 7 günde 11 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 12,
+      "news_count_7d": 11,
       "recent_news": [
         {
           "title": "Oncosem, COVID-19 test kiti üretimi için tedarikçilerle görüşmeye başladı",
@@ -1015,14 +1020,14 @@
       "news_count_7d": 2,
       "recent_news": [
         {
+          "title": "NETGL Hisse Yorumları (NET GLOBAL ENDUSTRIYEL YAT. Güncel Yorumlar)",
+          "source": "Mynet Finans",
+          "published_at": "2026-12-31T06:09:21+00:00"
+        },
+        {
           "title": "Halka Arz Edilen Son Hisselerde Haftanın Lideri NETGL Oldu!",
           "source": "Borsa Gundem",
           "published_at": "2026-12-26T07:06:00+00:00"
-        },
-        {
-          "title": "NETGL Hisse Yorumları (NET GLOBAL ENDUSTRIYEL YAT. Güncel Yorumlar)",
-          "source": "Mynet Finans",
-          "published_at": "2026-12-25T08:00:00+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1056,9 +1061,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Aşırı Hareket (Pump Riski)",
-      "summary_tr": "20 günde +%33,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 8 haber/KAP kaydı eşleşti.",
+      "summary_tr": "20 günde +%33,4 yükselerek aşırı hareket bölgesine girdi; son 7 günde 7 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 8,
+      "news_count_7d": 7,
       "recent_news": [
         {
           "title": "İş Yatırım (ISMEN) 463 Milyon TL’lik Satın Almayı Tamamladı",
@@ -1191,9 +1196,9 @@
       "level": "attention",
       "is_pre_move": false,
       "phase_label": "Hacim Patlaması",
-      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 7,6 katına çıkarken gün içi değişim +%1,6 oldu; son 7 günde 7 haber/KAP kaydı eşleşti.",
+      "summary_tr": "İşlem hacmi 20 günlük ortalamanın 7,6 katına çıkarken gün içi değişim +%1,6 oldu; son 7 günde 6 haber/KAP kaydı eşleşti.",
       "is_unexplained": false,
-      "news_count_7d": 7,
+      "news_count_7d": 6,
       "recent_news": [
         {
           "title": "Alfa Solar Enerji, 2027’de panel üretimini yüzde 30 artırmayı hedefliyor",
@@ -1327,14 +1332,14 @@
       "news_count_7d": 12,
       "recent_news": [
         {
+          "title": "Kartonsan'ın 1 milyar liraya sattığı arsaya dev lojistik depo geliyor",
+          "source": "Kocaeli Denge",
+          "published_at": "2026-12-30T10:58:00+00:00"
+        },
+        {
           "title": "Kartonsan’ın 1 milyar TL’ye sattığı arazinin alıcısı ortaya çıktı: Yıllık 4,92 milyon dolar kira getirecek",
           "source": "Kocaeli Gazetesi",
           "published_at": "2026-12-30T10:31:00+00:00"
-        },
-        {
-          "title": "Kocaeli’de üretim yapıyor: Kartonsan yönetiminde önemli atamalar",
-          "source": "Kocaeli Barış Gazetesi",
-          "published_at": "2026-12-29T10:11:31+00:00"
         }
       ],
       "active_engine_count": 6,
@@ -1574,6 +1579,41 @@
       "since_first_seen_pct": 1.92
     },
     {
+      "symbol": "BOSSA",
+      "name": "BOSSA TİCARET VE SANAYİ İŞLETMELERİ T.A.Ş.",
+      "price": 4.75,
+      "change_1d": 3.04,
+      "ret_10d": 4.4,
+      "ret_20d": 0.85,
+      "vs_xu100_20d": -7.18,
+      "rvol": 1.68,
+      "score": 59,
+      "level": "watch",
+      "is_pre_move": true,
+      "phase_label": "Erken Sıkışma (Pre-Move)",
+      "summary_tr": "Son 10 günde dar bantta sıkışırken hacim ortalamanın 1,7 katına çıktı — erken kırılım sinyali.",
+      "is_unexplained": false,
+      "news_count_7d": 0,
+      "recent_news": [],
+      "active_engine_count": 5,
+      "engine_scores": {
+        "rvol": 25,
+        "pre_move": 76,
+        "xu100_divergence": 0,
+        "parabolic": 0,
+        "gap_reversal": 0,
+        "unexplained_move": null
+      },
+      "evidences": [
+        "10G yatay bantta (+%4,4) ATR sıkışması ve hacim artışı",
+        "Hacim 20G ortalamanın 1,7 katına çıktı"
+      ],
+      "alternative": "Bilanço veya sektör katalizörü öncesi olağan volatilite sıkışması olabilir.",
+      "first_seen_date": null,
+      "first_seen_price": null,
+      "since_first_seen_pct": null
+    },
+    {
       "symbol": "TSGYO",
       "name": "TSKB GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "price": 3.97,
@@ -1678,41 +1718,6 @@
       "first_seen_date": "2026-12-31",
       "first_seen_price": 17.17,
       "since_first_seen_pct": 1.34
-    },
-    {
-      "symbol": "BOSSA",
-      "name": "BOSSA TİCARET VE SANAYİ İŞLETMELERİ T.A.Ş.",
-      "price": 4.75,
-      "change_1d": 3.04,
-      "ret_10d": 4.4,
-      "ret_20d": 0.85,
-      "vs_xu100_20d": -7.18,
-      "rvol": 1.68,
-      "score": 58,
-      "level": "watch",
-      "is_pre_move": true,
-      "phase_label": "Erken Sıkışma (Pre-Move)",
-      "summary_tr": "Son 10 günde dar bantta sıkışırken hacim ortalamanın 1,7 katına çıktı — erken kırılım sinyali.",
-      "is_unexplained": false,
-      "news_count_7d": 0,
-      "recent_news": [],
-      "active_engine_count": 5,
-      "engine_scores": {
-        "rvol": 25,
-        "pre_move": 75,
-        "xu100_divergence": 0,
-        "parabolic": 0,
-        "gap_reversal": 0,
-        "unexplained_move": null
-      },
-      "evidences": [
-        "10G yatay bantta (+%4,4) ATR sıkışması ve hacim artışı",
-        "Hacim 20G ortalamanın 1,7 katına çıktı"
-      ],
-      "alternative": "Bilanço veya sektör katalizörü öncesi olağan volatilite sıkışması olabilir.",
-      "first_seen_date": null,
-      "first_seen_price": null,
-      "since_first_seen_pct": null
     },
     {
       "symbol": "OZATD",
@@ -3129,7 +3134,6 @@
   ],
   "all_scores": {
     "TRILC": 83,
-    "INTEK": 83,
     "GLRYH": 81,
     "ANGEN": 78,
     "DMRGD": 76,
@@ -3137,6 +3141,7 @@
     "KLSYN": 74,
     "PRZMA": 74,
     "RTALB": 73,
+    "INTEK": 73,
     "BEGYO": 73,
     "KRONT": 73,
     "DGNMO": 73,
@@ -3164,10 +3169,10 @@
     "AVHOL": 60,
     "EGEPO": 59,
     "UFUK": 59,
+    "BOSSA": 59,
     "TSGYO": 59,
     "BALSU": 59,
     "DESPC": 58,
-    "BOSSA": 58,
     "OZATD": 57,
     "SNPAM": 57,
     "DZGYO": 57,
