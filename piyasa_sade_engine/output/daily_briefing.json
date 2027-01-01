@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T13:47:14.132155+00:00",
-  "istanbul_time": "01.01.2027 16:47",
-  "date": "01.01.2027",
-  "market_status": "holiday",
+  "generated_at": "2027-01-01T21:03:03.815371+00:00",
+  "istanbul_time": "02.01.2027 00:03",
+  "date": "02.01.2027",
+  "market_status": "weekend",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
@@ -19,7 +19,7 @@
       "price": 11762.39,
       "previous_close": 11516.85,
       "change_percent": 2.13,
-      "as_of": "2027-01-01T13:47:05.416478+00:00"
+      "as_of": "2027-01-01T21:02:58.541038+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,7 +27,7 @@
       "price": 14915.22,
       "previous_close": 14586.36,
       "change_percent": 2.25,
-      "as_of": "2027-01-01T13:47:05.416478+00:00"
+      "as_of": "2027-01-01T21:02:58.541038+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
@@ -35,7 +35,7 @@
       "price": 51.8364,
       "previous_close": 51.8293,
       "change_percent": 0.01,
-      "as_of": "2027-01-01T13:47:05.416478+00:00"
+      "as_of": "2027-01-01T21:02:58.541038+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
@@ -43,7 +43,7 @@
       "price": 54.6412,
       "previous_close": 54.6403,
       "change_percent": 0.0,
-      "as_of": "2027-01-01T13:47:05.416478+00:00"
+      "as_of": "2027-01-01T21:02:58.541038+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
@@ -51,7 +51,7 @@
       "price": 3588.9,
       "previous_close": 3533.6,
       "change_percent": 1.56,
-      "as_of": "2027-01-01T13:47:05.416478+00:00"
+      "as_of": "2027-01-01T21:02:58.541038+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
@@ -59,40 +59,40 @@
       "price": 5981.19,
       "previous_close": 5888.22,
       "change_percent": 1.58,
-      "as_of": "2027-01-01T13:47:05.416478+00:00"
+      "as_of": "2027-01-01T21:02:58.541038+00:00"
     }
   },
   "morning": {
-    "id": "morning-2027-01-01",
+    "id": "morning-2027-01-02",
     "type": "morning",
-    "date": "01.01.2027",
+    "date": "02.01.2027",
     "ready_at_tr": "kapali",
-    "title": "📅 Resmi Tatil · Dünün Özeti & Güncel Kur (01.01.2027)",
-    "headline": "Borsa İstanbul resmi tatil nedeniyle kapalı; son kapanış ve güncel döviz/altın (01.01.2027)",
+    "title": "📅 Hafta Sonu · Dünün Özeti & Güncel Kur (02.01.2027)",
+    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son kapanış ve güncel döviz/altın (02.01.2027)",
     "notification_body": "Son kapanış: BIST 100 11.762,39 (+%2,13). Bugünün güncel döviz ve altın verileri: Dolar/TL 51,84 (+%0,01) · Gram Altın (Spot/Banka) 5.981,19 TL (+%1,58).",
     "bullets": [
       "Dünkü/son kapanış referansı: BIST 100 11.762,39 (+%2,13).",
       "Bugünün güncel döviz ve altın verileri: Dolar/TL 51,84 (+%0,01) · Gram Altın (Spot/Banka) 5.981,19 TL (+%1,58).",
       "Güncel seansta öne çıkan ilk hareketler: BANVT (+%10,00), MMCAS (+%10,00), VRGYO (+%10,00).",
-      "Bugünün sıcak gündemi: Altın 2027’ye Yükselişle Başladı.",
-      "İzlenen ikinci başlık: Kredi kartı faiz dilimleri değişti: Yeni sınırlar açıklandı."
+      "Bugünün sıcak gündemi: 2027'de Türkiye ekonomisini neler bekliyor? Dolar, faiz ve enflasyon tahmini açıklandı.",
+      "İzlenen ikinci başlık: Son 5 Yılda Pozitif Getiri Sağlayan Hisseler Açıklandı."
     ],
     "ai_generated": false
   },
   "evening": {
-    "id": "evening-2027-01-01",
+    "id": "evening-2027-01-02",
     "type": "evening",
-    "date": "01.01.2027",
+    "date": "02.01.2027",
     "ready_at_tr": "kapali",
-    "title": "🌙 Resmi Tatil · Yeni Hafta Beklentileri (01.01.2027)",
+    "title": "🌙 Hafta Sonu · Yeni Hafta Beklentileri (02.01.2027)",
     "headline": "Son seans kapanışı (536 yükselen, 70 düşen) ve açılış öncesi takip edilecekler",
     "notification_body": "BIST 100 11.762,39 (+%2,13). 624 ana BIST hissesinden 70 tanesi düşüşte, 536 tanesi yükselişte kapattı.",
     "bullets": [
       "Son işlem günü kapanışı: BIST 100 11.762,39 (+%2,13); 624 BIST hissesinden 536 hisse artıda, 70 hisse ekside yer aldı.",
       "Günün öne çıkanları — Yükselenler: BANVT (+%10,00), MMCAS (+%10,00) | Baskı görenler: KONTR (-%9,94), SELEC (-%7,04).",
-      "Yarın ve yaklaşan takvim: TÜİK Aralık Enflasyonu (TÜFE) (3 gün kaldı, 04.01.2027) piyasanın ana odağında.",
-      "Yarına taşınan başlık: 6 Hissede Özel Emir İşlemi: THYAO ve KCHOL Listede.",
-      "Yarına taşınan başlık: Dev banka 2027 enflasyon ve faiz tahminini paylaştı!."
+      "Yarın ve yaklaşan takvim: TÜİK Aralık Enflasyonu (TÜFE) (2 gün kaldı, 04.01.2027) piyasanın ana odağında.",
+      "Yarına taşınan başlık: BIST 100 2026 Performansı: Kazanan Ve Kaybeden Hisseler Açıklandı.",
+      "Yarına taşınan başlık: 2027'de gram altın 10 bin TL olacak mı?."
     ],
     "ai_generated": false
   }
